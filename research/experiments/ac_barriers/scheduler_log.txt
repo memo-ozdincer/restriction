@@ -1,0 +1,63 @@
+tri0287
+2026-11-28T16:47:53-05:00
+3.11.5 (main, Oct 28 2026, 12:48:11) [GCC 12.3.1 20230526]
+2.4.2
+5529e5d25750e5144ef23a418f654998a03ce9cac91fa52f10efbceb897b550d  graph.py
+ea446890d0df320534ec6bd50a1b5f01e59eba5ce656430300ffe52e5ce003f7  run.py
+b1059ab751b77578079fd32c857c0919756df7db180d86a269e0b1d0da99af59  test_graph.py
+2e7cff1b2817555f0c21cef896fce37f75456a25edbcbc8a147635cfa17f48ce  PLAN.md
+101c9d8e50c4ed2fdad02d78fed87579ed831e6fe0e84e7335cd2c1d67dc32fa  sweep.sbatch
+test_native_inverse (test_graph.TestGraph.test_native_inverse) ... ok
+test_raw_bfs (test_graph.TestGraph.test_raw_bfs) ... ok
+test_signed_goal (test_graph.TestGraph.test_signed_goal) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.014s
+
+OK
+barrier candidate count 400 canonical families 13
+matched pairs 13
+completed (42, 34.0804910492152)
+completed (43, 33.98341355519369)
+completed (44, 34.95015371218324)
+completed (45, 38.881137650925666)
+2026-11-28T16:48:44-05:00
+
+scontrol show job 2963442
+JobId=2963442 JobName=ac-barrier
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12406546 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:58 TimeLimit=00:30:00 TimeMin=N/A
+   SubmitTime=2026-11-28T16:47:47 EligibleTime=2026-11-28T16:47:47
+   AccrueTime=2026-11-28T16:47:47
+   StartTime=2026-11-28T16:47:48 EndTime=2026-11-28T16:48:46 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-28T16:47:48 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login04:1806224
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0287
+   BatchHost=tri0287
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/ac-barriers-20261128-01/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/ac-barriers-20261128-01 --output=/scratch/memoozd/rrl/ac-barriers-20261128-01/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/ac-barriers-20261128-01 --output=/scratch/memoozd/rrl/ac-barriers-20261128-01/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/ac-barriers-20261128-01
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/ac-barriers-20261128-01 --output=/scratch/memoozd/rrl/ac-barriers-20261128-01/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/ac-barriers-20261128-01/2963442.log
+   TresPerTask=cpu=192
+
+sacct -j 2963442
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2963442      ac-barrier def-zhiji+   00:00:58                         00:00:00   00:00:00      0:0 
+2963442.bat+      batch def-zhiji+   00:00:58                         00:00:00   00:00:00      0:0 
+2963442.ext+     extern def-zhiji+   00:00:58                         00:00:00   00:00:00      0:0 
+

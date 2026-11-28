@@ -73,3 +73,36 @@ held-out presentation robustness within one family, NOT genuinely disjoint
 mathematical-family transfer. The graph proof is for the full primitive graph
 under total cap, with all signed-generator trivial orientations in the identity
 component as goal set. 20 moderate train/10 test canonical starts.
+
+## Offline numerical uniform-path audit (registered while learning job runs)
+
+Question: do certified barriers merely change reachability, or also make exact
+uniform-policy terminal discovery substantially rarer despite matched shortest
+distance/degree? Compute finite-horizon hitting probability by dynamic programming
+over full cap-11 graph for horizons 16,32,64,128. This is a floating-point numerical
+evaluation of the exact finite-graph recurrence, not a rollout estimate. Also
+compute probability of reaching the cap-10 solvable component (escape) for
+barrier roots and count distinct shortest action sequences. No training data
+or policy access to results, no additional cluster allocation.
+
+## Independent checkpoint audit (registered after initial result)
+
+The apparent branch advantage on held-out barriers is concentrated at seed 45,
+one root (ordinary 4/256, branch 235/256). Question: is that root-level behavior
+stable under a fresh sampling seed and model reload, or merely evaluation noise?
+Rebuild graph and verify exact hash; independently replay stored wins and fails
+from each rollout record. Evaluate frozen reloaded policies at a fresh seed
+on all held-out roots. This is a diagnostic of the observed localization, not
+more training runs for significance.
+
+## Mechanistic audit of localized branch result
+
+Seed45/root340520 fresh replay reproduces the large branch advantage.
+Question: did the final branch policy increase the probability of entering
+the low-cap connected component, improve downstream continuation, or both?
+Numerically evaluate exact finite-horizon Markov hitting probabilities
+under frozen weights, decompose successful probability by first low-component
+entry, inspect policy probabilities at the original root and sampled route
+diversity. No retraining or new selection. The reservoir snapshots themselves
+were not persisted, so this cannot causally attribute the observed route to
+specific historical restores.
