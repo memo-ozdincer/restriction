@@ -1,0 +1,939 @@
+{
+  "mode": "single",
+  "seed": 42,
+  "calls": 24576,
+  "all_training_hits": 5,
+  "first_hit_batch_start": 2304,
+  "best_train_score": 1,
+  "best": [
+    2,
+    5,
+    1,
+    1,
+    0,
+    2,
+    1,
+    9,
+    10
+  ],
+  "best_program": [
+    [
+      "r0",
+      "MUL",
+      "2",
+      "col"
+    ],
+    [
+      "r1",
+      "SUB",
+      "row",
+      "n"
+    ],
+    [
+      "r2",
+      "SUB",
+      "r0",
+      "r1"
+    ]
+  ],
+  "best_eval": {
+    "5": true,
+    "7": true,
+    "11": true,
+    "13": true,
+    "17": true,
+    "19": true,
+    "25": true,
+    "35": true
+  },
+  "evaluation_calls": 40000,
+  "frozen_per_task_hits": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "frozen_train_all": 0,
+  "frozen_heldout_all": 0,
+  "frozen_all": 0,
+  "distinct_full_bank_programs_verified": 0,
+  "history": [
+    {
+      "generation": 0,
+      "calls": 192,
+      "hit_programs": 0,
+      "best": 0
+    },
+    {
+      "generation": 1,
+      "calls": 384,
+      "hit_programs": 0,
+      "best": 0
+    },
+    {
+      "generation": 2,
+      "calls": 576,
+      "hit_programs": 0,
+      "best": 0
+    },
+    {
+      "generation": 3,
+      "calls": 768,
+      "hit_programs": 0,
+      "best": 0
+    },
+    {
+      "generation": 4,
+      "calls": 960,
+      "hit_programs": 0,
+      "best": 0
+    },
+    {
+      "generation": 5,
+      "calls": 1152,
+      "hit_programs": 0,
+      "best": 0
+    },
+    {
+      "generation": 6,
+      "calls": 1344,
+      "hit_programs": 0,
+      "best": 0
+    },
+    {
+      "generation": 7,
+      "calls": 1536,
+      "hit_programs": 0,
+      "best": 0
+    },
+    {
+      "generation": 8,
+      "calls": 1728,
+      "hit_programs": 0,
+      "best": 0
+    },
+    {
+      "generation": 9,
+      "calls": 1920,
+      "hit_programs": 0,
+      "best": 0
+    },
+    {
+      "generation": 10,
+      "calls": 2112,
+      "hit_programs": 0,
+      "best": 0
+    },
+    {
+      "generation": 11,
+      "calls": 2304,
+      "hit_programs": 0,
+      "best": 0
+    },
+    {
+      "generation": 12,
+      "calls": 2496,
+      "hit_programs": 2,
+      "best": 1
+    },
+    {
+      "generation": 13,
+      "calls": 2688,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 14,
+      "calls": 2880,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 15,
+      "calls": 3072,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 16,
+      "calls": 3264,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 17,
+      "calls": 3456,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 18,
+      "calls": 3648,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 19,
+      "calls": 3840,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 20,
+      "calls": 4032,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 21,
+      "calls": 4224,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 22,
+      "calls": 4416,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 23,
+      "calls": 4608,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 24,
+      "calls": 4800,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 25,
+      "calls": 4992,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 26,
+      "calls": 5184,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 27,
+      "calls": 5376,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 28,
+      "calls": 5568,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 29,
+      "calls": 5760,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 30,
+      "calls": 5952,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 31,
+      "calls": 6144,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 32,
+      "calls": 6336,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 33,
+      "calls": 6528,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 34,
+      "calls": 6720,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 35,
+      "calls": 6912,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 36,
+      "calls": 7104,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 37,
+      "calls": 7296,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 38,
+      "calls": 7488,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 39,
+      "calls": 7680,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 40,
+      "calls": 7872,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 41,
+      "calls": 8064,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 42,
+      "calls": 8256,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 43,
+      "calls": 8448,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 44,
+      "calls": 8640,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 45,
+      "calls": 8832,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 46,
+      "calls": 9024,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 47,
+      "calls": 9216,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 48,
+      "calls": 9408,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 49,
+      "calls": 9600,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 50,
+      "calls": 9792,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 51,
+      "calls": 9984,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 52,
+      "calls": 10176,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 53,
+      "calls": 10368,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 54,
+      "calls": 10560,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 55,
+      "calls": 10752,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 56,
+      "calls": 10944,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 57,
+      "calls": 11136,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 58,
+      "calls": 11328,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 59,
+      "calls": 11520,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 60,
+      "calls": 11712,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 61,
+      "calls": 11904,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 62,
+      "calls": 12096,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 63,
+      "calls": 12288,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 64,
+      "calls": 12480,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 65,
+      "calls": 12672,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 66,
+      "calls": 12864,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 67,
+      "calls": 13056,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 68,
+      "calls": 13248,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 69,
+      "calls": 13440,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 70,
+      "calls": 13632,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 71,
+      "calls": 13824,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 72,
+      "calls": 14016,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 73,
+      "calls": 14208,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 74,
+      "calls": 14400,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 75,
+      "calls": 14592,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 76,
+      "calls": 14784,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 77,
+      "calls": 14976,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 78,
+      "calls": 15168,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 79,
+      "calls": 15360,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 80,
+      "calls": 15552,
+      "hit_programs": 1,
+      "best": 1
+    },
+    {
+      "generation": 81,
+      "calls": 15744,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 82,
+      "calls": 15936,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 83,
+      "calls": 16128,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 84,
+      "calls": 16320,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 85,
+      "calls": 16512,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 86,
+      "calls": 16704,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 87,
+      "calls": 16896,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 88,
+      "calls": 17088,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 89,
+      "calls": 17280,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 90,
+      "calls": 17472,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 91,
+      "calls": 17664,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 92,
+      "calls": 17856,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 93,
+      "calls": 18048,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 94,
+      "calls": 18240,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 95,
+      "calls": 18432,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 96,
+      "calls": 18624,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 97,
+      "calls": 18816,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 98,
+      "calls": 19008,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 99,
+      "calls": 19200,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 100,
+      "calls": 19392,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 101,
+      "calls": 19584,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 102,
+      "calls": 19776,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 103,
+      "calls": 19968,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 104,
+      "calls": 20160,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 105,
+      "calls": 20352,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 106,
+      "calls": 20544,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 107,
+      "calls": 20736,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 108,
+      "calls": 20928,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 109,
+      "calls": 21120,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 110,
+      "calls": 21312,
+      "hit_programs": 1,
+      "best": 1
+    },
+    {
+      "generation": 111,
+      "calls": 21504,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 112,
+      "calls": 21696,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 113,
+      "calls": 21888,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 114,
+      "calls": 22080,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 115,
+      "calls": 22272,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 116,
+      "calls": 22464,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 117,
+      "calls": 22656,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 118,
+      "calls": 22848,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 119,
+      "calls": 23040,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 120,
+      "calls": 23232,
+      "hit_programs": 1,
+      "best": 1
+    },
+    {
+      "generation": 121,
+      "calls": 23424,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 122,
+      "calls": 23616,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 123,
+      "calls": 23808,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 124,
+      "calls": 24000,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 125,
+      "calls": 24192,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 126,
+      "calls": 24384,
+      "hit_programs": 0,
+      "best": 1
+    },
+    {
+      "generation": 127,
+      "calls": 24576,
+      "hit_programs": 0,
+      "best": 1
+    }
+  ],
+  "probabilities": [
+    [
+      0.13416822429906544,
+      0.16093457943925238,
+      0.13065420560747668,
+      0.15861682242990657,
+      0.10986915887850471,
+      0.12355140186915892,
+      0.10112149532710284,
+      0.08108411214953275
+    ],
+    [
+      0.06576548899129546,
+      0.11428161802355354,
+      0.17378392217101896,
+      0.14303737839221714,
+      0.12364567332309268,
+      0.10218945212493602,
+      0.07350742447516642,
+      0.10779313876088072,
+      0.09599590373783924
+    ],
+    [
+      0.10617101894521253,
+      0.08235535074244753,
+      0.13765488991295444,
+      0.09356272401433693,
+      0.12084383000512035,
+      0.08825396825396827,
+      0.1253415258576549,
+      0.14244751664106506,
+      0.10336917562724016
+    ],
+    [
+      0.13663551401869162,
+      0.09394392523364489,
+      0.18119626168224304,
+      0.10239252336448601,
+      0.1314766355140187,
+      0.08998130841121499,
+      0.12721495327102808,
+      0.13715887850467293
+    ],
+    [
+      0.10275636363636366,
+      0.09075636363636365,
+      0.09366545454545457,
+      0.1175927272727273,
+      0.0845018181818182,
+      0.07606545454545457,
+      0.13002909090909093,
+      0.1175927272727273,
+      0.10472000000000001,
+      0.08232000000000003
+    ],
+    [
+      0.13824727272727275,
+      0.1634109090909091,
+      0.0805018181818182,
+      0.12952000000000002,
+      0.06275636363636364,
+      0.07141090909090912,
+      0.08166545454545457,
+      0.09192000000000002,
+      0.10872000000000001,
+      0.07184727272727273
+    ],
+    [
+      0.16691588785046732,
+      0.10261682242990658,
+      0.1258691588785047,
+      0.11128971962616825,
+      0.160785046728972,
+      0.11689719626168227,
+      0.1225794392523365,
+      0.09304672897196266
+    ],
+    [
+      0.0644794129637179,
+      0.06907134121483897,
+      0.09116999592335916,
+      0.07423726049735019,
+      0.1239592335915206,
+      0.08980676722380758,
+      0.07344802282918875,
+      0.11542111699959237,
+      0.08916102731349368,
+      0.09633591520587037,
+      0.1129099062372605
+    ],
+    [
+      0.06957358336730533,
+      0.13041663269465958,
+      0.12101752955564617,
+      0.08377986139421116,
+      0.07165430085609457,
+      0.07165430085609457,
+      0.11628210354667755,
+      0.06706237260497351,
+      0.08406685690990624,
+      0.08636282103546676,
+      0.09812963717896453
+    ]
+  ],
+  "elapsed": 2.1607517909724265
+}

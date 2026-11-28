@@ -2206,3 +2206,15 @@ entirely new steering skill. Exact prefix occupancy supports a lateral
 coverage explanation. Ranked next tests: axis-specific resets, velocity
 cross-section, retention, and symmetry-distinct multibarrier geometry.
 See research/experiments/alchemy_racetrack/README.md. No new training.
+
+## Parametric mathematical construction council pilots
+
+47 stochastic local runs plus a generic enumerator; executable trees,
+graph families, and diagonal Latin squares with held-out sizes.
+Known post-run witness programs fit every tested DSL, but tree
+and graph family learners fail; direct graph PG solves n5 only.
+Single Latin squares produce generalizing programs even with random
+sampling (no clear CEM advantage); orthogonal pair and shared-selector
+pair remain zero. See
+[consolidated report](research/PARAMETRIC_MATHEMATICAL_CONSTRUCTION_2026-11-28.md).
+No remote jobs.
