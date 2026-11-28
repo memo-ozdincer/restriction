@@ -207,3 +207,14 @@ Scheduler jobs 2939396, 2939367, 2939371, 2939370 all completed on the
 preferred def-zhijing account, elapsed 16, 12, 10, 10 seconds respectively.
 Future tests should focus on nontrivial headroom and measurable
 mechanism differences rather than increasing seeds on these tasks.
+
+### Racetrack directional correction (Nov 28)
+
+Council found that training gap1 requires negative-y steering and all
+held-out geometries are exactly reflected training geometries. Local
+reconstruction confirms common gap1 244/256, gap8 0/256. Every final
+ordinary policy solves all held-out episodes with an exact reflected
+observation/action wrapper (1024/1024). Exposure therefore teaches
+directional deployment of an already available skill, not new physics.
+Native random resets provide substantial positive-y-needed states.
+See the [directional audit and ranked followups](experiments/alchemy_racetrack/README.md).

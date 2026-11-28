@@ -2193,3 +2193,16 @@ and final unassisted hits. Hard n56/i27, n70/n101 double remain
 unsolved. Complete cycle is not superior to single deletion in the
 strong positive comparisons. See updated tree-polynomial README and
 retrieved_cycle/retrieved_corrected evidence. No outstanding jobs.
+
+## Racetrack directional follow-up (Nov 28)
+
+Council identified prior straight-route interpretation error: training
+gap1 requires downward steering and the entire held-out split exactly
+reflects the training split. Reconstructed common policies solve gap1
+244/256, gap8 0/256; exact transition reflection verified; frozen
+ordinary finals reflected solve 1024/1024 (unreflected 768/1024).
+Exposure teaches unassisted orientation transfer rather than an
+entirely new steering skill. Exact prefix occupancy supports a lateral
+coverage explanation. Ranked next tests: axis-specific resets, velocity
+cross-section, retention, and symmetry-distinct multibarrier geometry.
+See research/experiments/alchemy_racetrack/README.md. No new training.

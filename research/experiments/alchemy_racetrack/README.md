@@ -61,8 +61,10 @@ passed. Source and result SHA-256 in scheduler_evidence.txt / job log.
 | Random native prefix | 1024 | 960 | 1.68721 | 10.02 |
 | Frozen common-policy prefix | 758 | 768 | 1.35836 | 9.44 |
 
-All common policies drive straight through y=7, which lies in every
-training gap and three held-out gaps, but not held-out gap 8. Every
+All common policies drive straight at y=7 on held-out gap 8,
+which excludes that row. The training gap 1 (rows 1..6) also
+excludes y=7, so common competence necessarily includes negative-y
+steering; held-out gap 8 requires positive-y steering. Every
 one of the 256 base gap-8 trajectories stalls at the wall; ordinary
 midpoint learns to steer around the wall in one seed, loses it during
 consolidation. All four random-prefix midpoint policies instead steer
@@ -86,12 +88,84 @@ prefixes, second 100 ordinary in all arms.
 
 Interpretation: evidence of transfer beyond initial reward bootstrapping
 on training tasks; not evidence of an advanced new computational
-principle. The training geometries all admit a straight route, so the
-problem is a simple out-of-distribution control failure. Random
-practice exposes lateral dynamics and induces useful steering, but an
+principle. Three training geometries admit a straight route; gap 1
+requires steering in the opposite direction from unseen gap 8. This
+is a directional out-of-distribution control failure, not a complete
+absence of steering capability. Random practice exposes lateral
+dynamics and induces useful positive-y steering, but an
 ordinary seed discovered it too and one exposed seed lost it on
 ordinary consolidation. Broad exploration can change *which* policy
 is learned, but no 'never otherwise' claim. A discriminating follow-up
 would measure whether retention versus forgetting tracks exposure
 support and compare equal-active-transition budgets, rather than add
 seeds for significance alone.
+
+## Council follow-up: directional symmetry audit (Nov 28)
+
+Correction identified by two independent reviewers: the barrier code accepts
+rows gap through gap+5 inclusive. Thus training gap1 excludes entrance
+y=7; the original interpretation that *all* training gaps admit a straight
+start-row route was inaccurate. No numerical result changes. To distinguish
+directional asymmetry from absence of steering, reconstruct the originally
+registered 50-generation common checkpoint for each seed and inspect
+frozen training/held-out per-gap behavior. Compare reconstructed held-out
+finish arrays against the saved checkpoint before interpreting. Diagnostic
+reproduction only, no new learner intervention or additional seeds.
+
+The audit reproduced all four common checkpoints' saved held-out finish
+arrays and training validation success exactly. Gap1 common wins
+56/64, 64/64, 60/64, 64/64 (244/256); all gap8 common wins 0/256.
+The complete 8 × 17,640 × 9 transition table (including collision
+flags) is invariant under y→14−y, vy→−vy, ay→−ay, gap→9−gap.
+The held-out split is exactly the reflected training split, not
+symmetry-distinct geometry. On the original held-out noise, a frozen
+reflected-policy evaluation (query on reflected state and action noise,
+undo action reflection) yields 1024/1024 ordinary, 1024/1024 random,
+1023/1024 common-policy-prefix finals. Ordinary already possesses the
+needed mirrored skill; exposure learns to deploy it in the opposite
+orientation without a hand-supplied reflection operation.
+
+Exact uniform random-prefix state occupancy (1..8 native actions):
+probability of ending left of barrier with y below gap is 42.88%,
+3.78%, 28.46%, 15.80% for training gaps 7,1,6,4, respectively. These
+states create need for positive-y correction despite ordinary entrances
+never requiring it. This is a plausible coverage mechanism, not a causal
+training result. See directional_audit.py/json (reproduce locally).
+
+### Ranked future experiments (council)
+
+1. **Axis-specific native exposure**: same prefix depth/clock, randomize
+   vertical vs horizontal accelerations while taking the other component
+   from common policy; full-random and ordinary controls. Match proposals
+   and compare both actual transitions and vectorized network slots
+   (simulate computes inactive candidates too). Does expanding lateral
+   state support alone explain mirrored transfer?
+2. **Frozen state cross-section**: hold legal position, geometry and clock
+   fixed, vary only physically reachable velocity; mirror pairs and
+   perturbations on disjoint states. Test direction-correct action
+   probabilities and terminal recovery. Distinguish learned feedback
+   from a fixed upward bias, and use identical observation ablations
+   only for diagnostic interpretation.
+3. **Retention**: split identical exposed midpoint population into
+   root-only, small ongoing reset mixture, and continued exposure; log
+   per-generation progress on both directional probe and official
+   root reward. Seed44 lost formerly perfect gap8 behavior; test how
+   quickly and whether a small native exposure supply prevents loss.
+4. **Symmetry-distinct multi-barrier geometry**: sample full mirror
+   orbits with both directions represented in train, hold out unseen
+   combinations of staggered gaps; both models must already solve
+   competently. Same terminal efficiency reward. Test anticipatory
+   momentum-controlled steering across successive openings and
+   terminal cost conditional on correctness, rather than whether a
+   single novel gap can be crossed.
+5. **Environment-specific advanced maneuver diagnostic**: collision
+   resets velocity in this toy engine. An agent's offline shortest-path
+   analysis suggests some reachable off-root states can benefit from
+   this instant braking; not useful on any original root-optimal
+   path. Before training, reproduce this exact audit and freeze a
+   target-independent distribution of reachable states; classify
+   acquired maneuvers afterward, never reward/teach the maneuver or
+   select training states based on oracle utility. Avoid conflating
+   simulator-specific optimization with a general physical skill.
+
+No new intervention training was launched in this critique round.
