@@ -23,3 +23,10 @@ replication:
 
 See individual registered plans. These remain small mechanism models,
 not full Sokoban, Alchemy, or LLM RLVR. 64 runs total (24+24+16).
+
+## Submission
+
+Job 2963488, def-zhijing/debug, 192 CPUs, 25-minute limit. Snapshot
+33a4212, all 22 staged hashes verified, including four compact checkpoint
+records identical to original artifacts. 19 new local tests passed.
+Remote /scratch/memoozd/rrl/internal-computation-followup-20261128-33a4212.
