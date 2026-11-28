@@ -1,0 +1,92 @@
+tri0187
+2026-11-28T16:46:42-05:00
+a8158a64ada21bae7d85f4e929ae2511d2ff8dffa24d475a248231412278a283  environment.py
+ba30e0e37bca45a5c787a7b4ed289f7397d330c85048153e93f6ca39d2f06421  train.py
+20a634fc4b09f5d463a56ff75399c4aebe46db2113c055da17c954334ec80a34  test_environment.py
+a4ab903b652decf3e21ebc2017479d75e928e684a992d5769077c4be6324d85b  PLAN.md
+0ccaccf62de3f8df25a1af4231fa9e44335d63e6857a69eb3d387a96eab84e34  sweep.sbatch
+3.11.5 (main, Oct 28 2026, 12:48:11) [GCC 12.3.1 20230526]
+2.4.2
+test_chunk_replay_and_cost (test_environment.Tests.test_chunk_replay_and_cost) ... ok
+test_common_prefix (test_environment.Tests.test_common_prefix) ... ok
+test_distance_certificate (test_environment.Tests.test_distance_certificate) ... ok
+test_exact_edges (test_environment.Tests.test_exact_edges) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.798s
+
+OK
+{'cap': 10, 'horizon': 16, 'batch': 128, 'hidden': 128, 'primitive_actions': 12, 'steps': 1800, 'seeds': (42, 43, 44, 45), 'modes': ('primitive', 'random', 'frequency', 'endogenous'), 'graph_states': 169992, 'depth_counts': [8, 64, 416, 2768, 13936, 30480, 43920, 38848, 26024, 11192, 1504, 624, 144, 64], 'train': [256, 2320, 11008, 24336, 35344], 'test': [160, 448, 2928, 6144, 8576, 8304, 4864, 2032], 'graph_sha': '4ac8b1725f3a3c24621140285b1e9d17c2cbdafd6519a2169df2b4d351bdb936'}
+random 43 Counter({'padded_primitive_slots': 3686400, 'actions': 2566911, 'rollouts': 230400, 'hits': 120487, 'verified': 120487, 'mixed_success_updates': 1763}) seconds 5.736503904219717
+primitive 43 Counter({'padded_primitive_slots': 3686400, 'actions': 2547113, 'rollouts': 230400, 'hits': 122786, 'verified': 122786, 'mixed_success_updates': 1763}) seconds 5.773021975066513
+primitive 44 Counter({'padded_primitive_slots': 3686400, 'actions': 2560154, 'rollouts': 230400, 'hits': 119443, 'verified': 119443, 'mixed_success_updates': 1781}) seconds 5.797700297087431
+frequency 42 Counter({'padded_primitive_slots': 3686400, 'actions': 2517225, 'rollouts': 230400, 'hits': 125254, 'verified': 125254, 'mixed_success_updates': 1779}) seconds 5.802993717137724
+frequency 45 Counter({'padded_primitive_slots': 3686400, 'actions': 2546370, 'rollouts': 230400, 'hits': 123122, 'verified': 123122, 'mixed_success_updates': 1775}) seconds 5.813630546908826
+frequency 44 Counter({'padded_primitive_slots': 3686400, 'actions': 2557619, 'rollouts': 230400, 'hits': 120887, 'verified': 120887, 'mixed_success_updates': 1781}) seconds 5.831347032915801
+primitive 42 Counter({'padded_primitive_slots': 3686400, 'actions': 2530754, 'rollouts': 230400, 'hits': 124891, 'verified': 124891, 'mixed_success_updates': 1779}) seconds 5.8463160446844995
+primitive 45 Counter({'padded_primitive_slots': 3686400, 'actions': 2548232, 'rollouts': 230400, 'hits': 122078, 'verified': 122078, 'mixed_success_updates': 1775}) seconds 5.887538386043161
+random 44 Counter({'padded_primitive_slots': 3686400, 'actions': 2558455, 'rollouts': 230400, 'hits': 120335, 'verified': 120335, 'mixed_success_updates': 1781}) seconds 5.91370492707938
+random 42 Counter({'padded_primitive_slots': 3686400, 'actions': 2517062, 'rollouts': 230400, 'hits': 125320, 'verified': 125320, 'mixed_success_updates': 1779}) seconds 5.958793410565704
+frequency 43 Counter({'padded_primitive_slots': 3686400, 'actions': 2533753, 'rollouts': 230400, 'hits': 126081, 'verified': 126081, 'mixed_success_updates': 1763}) seconds 5.9713541669771075
+random 45 Counter({'padded_primitive_slots': 3686400, 'actions': 2574910, 'rollouts': 230400, 'hits': 119411, 'verified': 119411, 'mixed_success_updates': 1775}) seconds 5.9816543268971145
+endogenous 44 Counter({'padded_primitive_slots': 3686400, 'actions': 2576135, 'rollouts': 230400, 'hits': 118121, 'verified': 118121, 'mixed_success_updates': 1781}) seconds 6.295301330741495
+endogenous 45 Counter({'padded_primitive_slots': 3686400, 'actions': 2556280, 'rollouts': 230400, 'hits': 120421, 'verified': 120421, 'mixed_success_updates': 1775}) seconds 6.318585495930165
+endogenous 43 Counter({'padded_primitive_slots': 3686400, 'actions': 2569365, 'rollouts': 230400, 'hits': 120236, 'verified': 120236, 'mixed_success_updates': 1763}) seconds 6.390281850006431
+endogenous 42 Counter({'padded_primitive_slots': 3686400, 'actions': 2520261, 'rollouts': 230400, 'hits': 125121, 'verified': 125121, 'mixed_success_updates': 1779}) seconds 6.735341754276305
+2026-11-28T16:46:57-05:00
+f05db37797063d99894041347e422f226c684f90d7e40b767cb4ca9fde663e07  results/endogenous-42.json
+642d7a856ce0c692646de2249b07feaf620af3c774e6a612580ed62760739ef2  results/endogenous-43.json
+e505a5913dee73ea3f489e3d10477133fe08c1625f237d9bad172b1dde8ac060  results/endogenous-44.json
+f623d8f69a34fbaa6b8a3a53cc1eea8695ebd98c17b247ad211755faa696330c  results/endogenous-45.json
+c4a68d164087befd852c8a3c43609355e352f489ebfc8efab1452d5ada4fd0e0  results/frequency-42.json
+dbf7dd357bb1977ec9bdc33e82c0b4cdf718f4d9878e6917fb1050e04c7f449e  results/frequency-43.json
+572c6b4f7908b2ff7a81a89844df89af10f5e41361d82067ace1f03188295d60  results/frequency-44.json
+3e82a2fbf68da371207620e773c5d03820a67694590a9a998d7a3776c2c836b7  results/frequency-45.json
+7335ffbde6c00348cdac5665091260a009b2bfc892acd0e18feba4d8d8395905  results/metadata.json
+bc50fc14a5639b2f131969d2212cee7aae28a5665e5216073bbed75b097f87e9  results/primitive-42.json
+b2018ba7bf0d028bbff12b32e98d096cd2eaf4d7e3340520b1e50309880b3b56  results/primitive-43.json
+2b32a57b9f578907d3ef8e0d7e49df6beb85cc9fcd8d9cbb4f8f656aa1ed69bc  results/primitive-44.json
+760b81c9887acfe131669eda346a42122525a7fa91a150d1775d833f13a0fc3d  results/primitive-45.json
+a6951888a1af0813bbde383f286d8de9bfc92b760a3b1ca26734ab103246c6d1  results/random-42.json
+62280ed8d6d55b760ea6a6ff23e8215836637bed24210ab4e7e4c4d59e876262  results/random-43.json
+bd3ea40d940d02c3d12039fb632ee3a61952e214555b3796007a87a9da9be315  results/random-44.json
+d7bdec6665bae3479a3e80d1b0b5b766c23b1a2f1f018de6bf269a79cd65ebf5  results/random-45.json
+
+scontrol show job 2963438
+JobId=2963438 JobName=ac-abstraction-pilot
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2406546 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:20 TimeLimit=00:20:00 TimeMin=N/A
+   SubmitTime=2026-11-28T16:46:11 EligibleTime=2026-11-28T16:46:11
+   AccrueTime=2026-11-28T16:46:11
+   StartTime=2026-11-28T16:46:37 EndTime=2026-11-28T16:46:57 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-28T16:46:37 Scheduler=Main
+   Partition=compute AllocNode:Sid=tri-login04:1794800
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0187
+   BatchHost=tri0187
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/ac-abstraction-20261128-a/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --partition=compute --chdir=/scratch/memoozd/rrl/ac-abstraction-20261128-a --output=/scratch/memoozd/rrl/ac-abstraction-20261128-a/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --partition=compute --chdir=/scratch/memoozd/rrl/ac-abstraction-20261128-a --output=/scratch/memoozd/rrl/ac-abstraction-20261128-a/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/ac-abstraction-20261128-a
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --partition=compute --chdir=/scratch/memoozd/rrl/ac-abstraction-20261128-a --output=/scratch/memoozd/rrl/ac-abstraction-20261128-a/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/ac-abstraction-20261128-a/2963438.log
+   TresPerTask=cpu=192
+
+sacct -j 2963438
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2963438      ac-abstra+ def-zhiji+   00:00:20                         00:00:00   00:00:00      0:0 
+2963438.bat+      batch def-zhiji+   00:00:20                         00:00:00   00:00:00      0:0 
+2963438.ext+     extern def-zhiji+   00:00:20                         00:00:00   00:00:00      0:0 
+

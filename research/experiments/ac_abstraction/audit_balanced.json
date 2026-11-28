@@ -1,0 +1,3569 @@
+[
+  {
+    "mode": "endogenous",
+    "seed": 42,
+    "fresh_eval": [
+      {
+        "depth": 2,
+        "trials": 128,
+        "off": {
+          "hits": 113,
+          "verified": 113,
+          "actions": 625
+        },
+        "on": {
+          "hits": 113,
+          "verified": 113,
+          "actions": 680
+        },
+        "allocated": {
+          "hits": 112,
+          "verified": 112,
+          "actions": 747
+        }
+      },
+      {
+        "depth": 3,
+        "trials": 128,
+        "off": {
+          "hits": 106,
+          "verified": 106,
+          "actions": 986
+        },
+        "on": {
+          "hits": 102,
+          "verified": 102,
+          "actions": 1156
+        },
+        "allocated": {
+          "hits": 94,
+          "verified": 94,
+          "actions": 1249
+        }
+      },
+      {
+        "depth": 4,
+        "trials": 128,
+        "off": {
+          "hits": 97,
+          "verified": 97,
+          "actions": 1216
+        },
+        "on": {
+          "hits": 79,
+          "verified": 79,
+          "actions": 1407
+        },
+        "allocated": {
+          "hits": 85,
+          "verified": 85,
+          "actions": 1431
+        }
+      },
+      {
+        "depth": 5,
+        "trials": 128,
+        "off": {
+          "hits": 70,
+          "verified": 70,
+          "actions": 1518
+        },
+        "on": {
+          "hits": 64,
+          "verified": 64,
+          "actions": 1626
+        },
+        "allocated": {
+          "hits": 59,
+          "verified": 59,
+          "actions": 1678
+        }
+      },
+      {
+        "depth": 6,
+        "trials": 128,
+        "off": {
+          "hits": 40,
+          "verified": 40,
+          "actions": 1808
+        },
+        "on": {
+          "hits": 41,
+          "verified": 41,
+          "actions": 1829
+        },
+        "allocated": {
+          "hits": 39,
+          "verified": 39,
+          "actions": 1872
+        }
+      },
+      {
+        "depth": 7,
+        "trials": 128,
+        "off": {
+          "hits": 35,
+          "verified": 35,
+          "actions": 1867
+        },
+        "on": {
+          "hits": 27,
+          "verified": 27,
+          "actions": 1929
+        },
+        "allocated": {
+          "hits": 14,
+          "verified": 14,
+          "actions": 1997
+        }
+      },
+      {
+        "depth": 8,
+        "trials": 128,
+        "off": {
+          "hits": 16,
+          "verified": 16,
+          "actions": 1968
+        },
+        "on": {
+          "hits": 11,
+          "verified": 11,
+          "actions": 1991
+        },
+        "allocated": {
+          "hits": 15,
+          "verified": 15,
+          "actions": 1999
+        }
+      },
+      {
+        "depth": 9,
+        "trials": 128,
+        "off": {
+          "hits": 10,
+          "verified": 10,
+          "actions": 2017
+        },
+        "on": {
+          "hits": 6,
+          "verified": 6,
+          "actions": 2030
+        },
+        "allocated": {
+          "hits": 3,
+          "verified": 3,
+          "actions": 2041
+        }
+      }
+    ],
+    "program_effect": {
+      "n": 2048,
+      "lengths": [
+        0,
+        0,
+        2000,
+        9,
+        39
+      ],
+      "distinct_generated_programs": 205,
+      "top_programs": [
+        [
+          0,
+          [
+            6,
+            6
+          ],
+          205
+        ],
+        [
+          2,
+          [
+            7,
+            7
+          ],
+          205
+        ],
+        [
+          1,
+          [
+            9,
+            9
+          ],
+          182
+        ],
+        [
+          2,
+          [
+            4,
+            4
+          ],
+          122
+        ],
+        [
+          1,
+          [
+            8,
+            8
+          ],
+          117
+        ],
+        [
+          1,
+          [
+            11,
+            11
+          ],
+          109
+        ],
+        [
+          0,
+          [
+            10,
+            10
+          ],
+          95
+        ],
+        [
+          0,
+          [
+            8,
+            8
+          ],
+          91
+        ],
+        [
+          2,
+          [
+            10,
+            10
+          ],
+          88
+        ],
+        [
+          1,
+          [
+            5,
+            5
+          ],
+          69
+        ],
+        [
+          2,
+          [
+            5,
+            5
+          ],
+          58
+        ],
+        [
+          1,
+          [
+            10,
+            10
+          ],
+          52
+        ],
+        [
+          3,
+          [
+            9,
+            9
+          ],
+          43
+        ],
+        [
+          3,
+          [
+            5,
+            5
+          ],
+          37
+        ],
+        [
+          2,
+          [
+            8,
+            8
+          ],
+          22
+        ],
+        [
+          2,
+          [
+            0,
+            0
+          ],
+          18
+        ]
+      ],
+      "selected_macro_probability": 0.11146634817123413,
+      "comparisons": {
+        "program": {
+          "mean_distance_drop": 0.21484375,
+          "improvements": 769,
+          "regressions": 487,
+          "noop": 156,
+          "terminal": 0
+        },
+        "random": {
+          "mean_distance_drop": 0.013671875,
+          "improvements": 382,
+          "regressions": 359,
+          "noop": 1047,
+          "terminal": 0
+        },
+        "feedback_primitives": {
+          "mean_distance_drop": 0.4619140625,
+          "improvements": 877,
+          "regressions": 326,
+          "noop": 277,
+          "terminal": 1
+        }
+      }
+    }
+  },
+  {
+    "mode": "endogenous",
+    "seed": 43,
+    "fresh_eval": [
+      {
+        "depth": 2,
+        "trials": 128,
+        "off": {
+          "hits": 125,
+          "verified": 125,
+          "actions": 464
+        },
+        "on": {
+          "hits": 124,
+          "verified": 124,
+          "actions": 580
+        },
+        "allocated": {
+          "hits": 121,
+          "verified": 121,
+          "actions": 604
+        }
+      },
+      {
+        "depth": 3,
+        "trials": 128,
+        "off": {
+          "hits": 114,
+          "verified": 114,
+          "actions": 989
+        },
+        "on": {
+          "hits": 104,
+          "verified": 104,
+          "actions": 1179
+        },
+        "allocated": {
+          "hits": 100,
+          "verified": 100,
+          "actions": 1221
+        }
+      },
+      {
+        "depth": 4,
+        "trials": 128,
+        "off": {
+          "hits": 105,
+          "verified": 105,
+          "actions": 1174
+        },
+        "on": {
+          "hits": 90,
+          "verified": 90,
+          "actions": 1320
+        },
+        "allocated": {
+          "hits": 81,
+          "verified": 81,
+          "actions": 1458
+        }
+      },
+      {
+        "depth": 5,
+        "trials": 128,
+        "off": {
+          "hits": 72,
+          "verified": 72,
+          "actions": 1570
+        },
+        "on": {
+          "hits": 71,
+          "verified": 71,
+          "actions": 1608
+        },
+        "allocated": {
+          "hits": 52,
+          "verified": 52,
+          "actions": 1772
+        }
+      },
+      {
+        "depth": 6,
+        "trials": 128,
+        "off": {
+          "hits": 54,
+          "verified": 54,
+          "actions": 1775
+        },
+        "on": {
+          "hits": 52,
+          "verified": 52,
+          "actions": 1789
+        },
+        "allocated": {
+          "hits": 32,
+          "verified": 32,
+          "actions": 1892
+        }
+      },
+      {
+        "depth": 7,
+        "trials": 128,
+        "off": {
+          "hits": 41,
+          "verified": 41,
+          "actions": 1852
+        },
+        "on": {
+          "hits": 33,
+          "verified": 33,
+          "actions": 1922
+        },
+        "allocated": {
+          "hits": 27,
+          "verified": 27,
+          "actions": 1939
+        }
+      },
+      {
+        "depth": 8,
+        "trials": 128,
+        "off": {
+          "hits": 15,
+          "verified": 15,
+          "actions": 1976
+        },
+        "on": {
+          "hits": 9,
+          "verified": 9,
+          "actions": 2001
+        },
+        "allocated": {
+          "hits": 9,
+          "verified": 9,
+          "actions": 2020
+        }
+      },
+      {
+        "depth": 9,
+        "trials": 128,
+        "off": {
+          "hits": 10,
+          "verified": 10,
+          "actions": 2013
+        },
+        "on": {
+          "hits": 10,
+          "verified": 10,
+          "actions": 2022
+        },
+        "allocated": {
+          "hits": 4,
+          "verified": 4,
+          "actions": 2039
+        }
+      }
+    ],
+    "program_effect": {
+      "n": 2048,
+      "lengths": [
+        0,
+        0,
+        2004,
+        42,
+        2
+      ],
+      "distinct_generated_programs": 185,
+      "top_programs": [
+        [
+          0,
+          [
+            5,
+            5
+          ],
+          164
+        ],
+        [
+          2,
+          [
+            11,
+            11
+          ],
+          162
+        ],
+        [
+          2,
+          [
+            6,
+            6
+          ],
+          154
+        ],
+        [
+          2,
+          [
+            4,
+            4
+          ],
+          152
+        ],
+        [
+          2,
+          [
+            9,
+            9
+          ],
+          146
+        ],
+        [
+          2,
+          [
+            10,
+            10
+          ],
+          138
+        ],
+        [
+          1,
+          [
+            8,
+            8
+          ],
+          124
+        ],
+        [
+          0,
+          [
+            10,
+            10
+          ],
+          111
+        ],
+        [
+          2,
+          [
+            7,
+            7
+          ],
+          102
+        ],
+        [
+          0,
+          [
+            11,
+            11
+          ],
+          70
+        ],
+        [
+          1,
+          [
+            10,
+            10
+          ],
+          54
+        ],
+        [
+          0,
+          [
+            7,
+            7
+          ],
+          32
+        ],
+        [
+          0,
+          [
+            1,
+            1
+          ],
+          28
+        ],
+        [
+          2,
+          [
+            3,
+            3
+          ],
+          24
+        ],
+        [
+          7,
+          [
+            6,
+            6,
+            6
+          ],
+          24
+        ],
+        [
+          2,
+          [
+            0,
+            0
+          ],
+          24
+        ]
+      ],
+      "selected_macro_probability": 0.11236752569675446,
+      "comparisons": {
+        "program": {
+          "mean_distance_drop": 0.20361328125,
+          "improvements": 769,
+          "regressions": 509,
+          "noop": 169,
+          "terminal": 0
+        },
+        "random": {
+          "mean_distance_drop": 0.0087890625,
+          "improvements": 389,
+          "regressions": 369,
+          "noop": 1067,
+          "terminal": 0
+        },
+        "feedback_primitives": {
+          "mean_distance_drop": 0.47216796875,
+          "improvements": 942,
+          "regressions": 346,
+          "noop": 243,
+          "terminal": 0
+        }
+      }
+    }
+  },
+  {
+    "mode": "endogenous",
+    "seed": 44,
+    "fresh_eval": [
+      {
+        "depth": 2,
+        "trials": 128,
+        "off": {
+          "hits": 121,
+          "verified": 121,
+          "actions": 496
+        },
+        "on": {
+          "hits": 119,
+          "verified": 119,
+          "actions": 633
+        },
+        "allocated": {
+          "hits": 118,
+          "verified": 118,
+          "actions": 621
+        }
+      },
+      {
+        "depth": 3,
+        "trials": 128,
+        "off": {
+          "hits": 113,
+          "verified": 113,
+          "actions": 977
+        },
+        "on": {
+          "hits": 98,
+          "verified": 98,
+          "actions": 1147
+        },
+        "allocated": {
+          "hits": 98,
+          "verified": 98,
+          "actions": 1231
+        }
+      },
+      {
+        "depth": 4,
+        "trials": 128,
+        "off": {
+          "hits": 87,
+          "verified": 87,
+          "actions": 1290
+        },
+        "on": {
+          "hits": 90,
+          "verified": 90,
+          "actions": 1340
+        },
+        "allocated": {
+          "hits": 79,
+          "verified": 79,
+          "actions": 1416
+        }
+      },
+      {
+        "depth": 5,
+        "trials": 128,
+        "off": {
+          "hits": 65,
+          "verified": 65,
+          "actions": 1562
+        },
+        "on": {
+          "hits": 46,
+          "verified": 46,
+          "actions": 1722
+        },
+        "allocated": {
+          "hits": 53,
+          "verified": 53,
+          "actions": 1733
+        }
+      },
+      {
+        "depth": 6,
+        "trials": 128,
+        "off": {
+          "hits": 47,
+          "verified": 47,
+          "actions": 1769
+        },
+        "on": {
+          "hits": 39,
+          "verified": 39,
+          "actions": 1831
+        },
+        "allocated": {
+          "hits": 40,
+          "verified": 40,
+          "actions": 1845
+        }
+      },
+      {
+        "depth": 7,
+        "trials": 128,
+        "off": {
+          "hits": 29,
+          "verified": 29,
+          "actions": 1887
+        },
+        "on": {
+          "hits": 25,
+          "verified": 25,
+          "actions": 1931
+        },
+        "allocated": {
+          "hits": 23,
+          "verified": 23,
+          "actions": 1931
+        }
+      },
+      {
+        "depth": 8,
+        "trials": 128,
+        "off": {
+          "hits": 12,
+          "verified": 12,
+          "actions": 1983
+        },
+        "on": {
+          "hits": 11,
+          "verified": 11,
+          "actions": 2014
+        },
+        "allocated": {
+          "hits": 10,
+          "verified": 10,
+          "actions": 1990
+        }
+      },
+      {
+        "depth": 9,
+        "trials": 128,
+        "off": {
+          "hits": 8,
+          "verified": 8,
+          "actions": 2015
+        },
+        "on": {
+          "hits": 5,
+          "verified": 5,
+          "actions": 2026
+        },
+        "allocated": {
+          "hits": 9,
+          "verified": 9,
+          "actions": 2039
+        }
+      }
+    ],
+    "program_effect": {
+      "n": 2048,
+      "lengths": [
+        0,
+        0,
+        1947,
+        88,
+        13
+      ],
+      "distinct_generated_programs": 217,
+      "top_programs": [
+        [
+          2,
+          [
+            5,
+            5
+          ],
+          211
+        ],
+        [
+          3,
+          [
+            10,
+            10
+          ],
+          158
+        ],
+        [
+          3,
+          [
+            9,
+            9
+          ],
+          142
+        ],
+        [
+          3,
+          [
+            11,
+            11
+          ],
+          127
+        ],
+        [
+          0,
+          [
+            6,
+            6
+          ],
+          123
+        ],
+        [
+          0,
+          [
+            7,
+            7
+          ],
+          94
+        ],
+        [
+          2,
+          [
+            10,
+            10
+          ],
+          89
+        ],
+        [
+          0,
+          [
+            4,
+            4
+          ],
+          84
+        ],
+        [
+          2,
+          [
+            6,
+            6
+          ],
+          76
+        ],
+        [
+          3,
+          [
+            8,
+            8
+          ],
+          73
+        ],
+        [
+          2,
+          [
+            4,
+            4
+          ],
+          60
+        ],
+        [
+          1,
+          [
+            11,
+            11
+          ],
+          59
+        ],
+        [
+          2,
+          [
+            9,
+            9
+          ],
+          56
+        ],
+        [
+          1,
+          [
+            6,
+            6
+          ],
+          50
+        ],
+        [
+          2,
+          [
+            8,
+            8
+          ],
+          47
+        ],
+        [
+          1,
+          [
+            8,
+            8
+          ],
+          29
+        ]
+      ],
+      "selected_macro_probability": 0.18785503506660461,
+      "comparisons": {
+        "program": {
+          "mean_distance_drop": 0.17431640625,
+          "improvements": 733,
+          "regressions": 522,
+          "noop": 190,
+          "terminal": 0
+        },
+        "random": {
+          "mean_distance_drop": -0.01416015625,
+          "improvements": 354,
+          "regressions": 388,
+          "noop": 1087,
+          "terminal": 0
+        },
+        "feedback_primitives": {
+          "mean_distance_drop": 0.44189453125,
+          "improvements": 882,
+          "regressions": 342,
+          "noop": 298,
+          "terminal": 2
+        }
+      }
+    }
+  },
+  {
+    "mode": "endogenous",
+    "seed": 45,
+    "fresh_eval": [
+      {
+        "depth": 2,
+        "trials": 128,
+        "off": {
+          "hits": 122,
+          "verified": 122,
+          "actions": 482
+        },
+        "on": {
+          "hits": 118,
+          "verified": 118,
+          "actions": 720
+        },
+        "allocated": {
+          "hits": 121,
+          "verified": 121,
+          "actions": 594
+        }
+      },
+      {
+        "depth": 3,
+        "trials": 128,
+        "off": {
+          "hits": 108,
+          "verified": 108,
+          "actions": 957
+        },
+        "on": {
+          "hits": 95,
+          "verified": 95,
+          "actions": 1228
+        },
+        "allocated": {
+          "hits": 96,
+          "verified": 96,
+          "actions": 1256
+        }
+      },
+      {
+        "depth": 4,
+        "trials": 128,
+        "off": {
+          "hits": 95,
+          "verified": 95,
+          "actions": 1260
+        },
+        "on": {
+          "hits": 75,
+          "verified": 75,
+          "actions": 1508
+        },
+        "allocated": {
+          "hits": 78,
+          "verified": 78,
+          "actions": 1474
+        }
+      },
+      {
+        "depth": 5,
+        "trials": 128,
+        "off": {
+          "hits": 72,
+          "verified": 72,
+          "actions": 1556
+        },
+        "on": {
+          "hits": 53,
+          "verified": 53,
+          "actions": 1734
+        },
+        "allocated": {
+          "hits": 67,
+          "verified": 67,
+          "actions": 1683
+        }
+      },
+      {
+        "depth": 6,
+        "trials": 128,
+        "off": {
+          "hits": 62,
+          "verified": 62,
+          "actions": 1720
+        },
+        "on": {
+          "hits": 43,
+          "verified": 43,
+          "actions": 1819
+        },
+        "allocated": {
+          "hits": 38,
+          "verified": 38,
+          "actions": 1855
+        }
+      },
+      {
+        "depth": 7,
+        "trials": 128,
+        "off": {
+          "hits": 30,
+          "verified": 30,
+          "actions": 1895
+        },
+        "on": {
+          "hits": 23,
+          "verified": 23,
+          "actions": 1981
+        },
+        "allocated": {
+          "hits": 21,
+          "verified": 21,
+          "actions": 1945
+        }
+      },
+      {
+        "depth": 8,
+        "trials": 128,
+        "off": {
+          "hits": 19,
+          "verified": 19,
+          "actions": 1977
+        },
+        "on": {
+          "hits": 8,
+          "verified": 8,
+          "actions": 2017
+        },
+        "allocated": {
+          "hits": 13,
+          "verified": 13,
+          "actions": 1999
+        }
+      },
+      {
+        "depth": 9,
+        "trials": 128,
+        "off": {
+          "hits": 9,
+          "verified": 9,
+          "actions": 2014
+        },
+        "on": {
+          "hits": 6,
+          "verified": 6,
+          "actions": 2031
+        },
+        "allocated": {
+          "hits": 5,
+          "verified": 5,
+          "actions": 2035
+        }
+      }
+    ],
+    "program_effect": {
+      "n": 2048,
+      "lengths": [
+        0,
+        0,
+        2036,
+        6,
+        6
+      ],
+      "distinct_generated_programs": 155,
+      "top_programs": [
+        [
+          1,
+          [
+            7,
+            7
+          ],
+          258
+        ],
+        [
+          1,
+          [
+            6,
+            6
+          ],
+          229
+        ],
+        [
+          1,
+          [
+            5,
+            5
+          ],
+          189
+        ],
+        [
+          3,
+          [
+            9,
+            9
+          ],
+          178
+        ],
+        [
+          3,
+          [
+            10,
+            10
+          ],
+          153
+        ],
+        [
+          3,
+          [
+            11,
+            11
+          ],
+          127
+        ],
+        [
+          3,
+          [
+            8,
+            8
+          ],
+          111
+        ],
+        [
+          1,
+          [
+            4,
+            4
+          ],
+          109
+        ],
+        [
+          0,
+          [
+            8,
+            8
+          ],
+          85
+        ],
+        [
+          3,
+          [
+            3,
+            3
+          ],
+          51
+        ],
+        [
+          3,
+          [
+            4,
+            4
+          ],
+          41
+        ],
+        [
+          1,
+          [
+            9,
+            9
+          ],
+          34
+        ],
+        [
+          1,
+          [
+            8,
+            8
+          ],
+          33
+        ],
+        [
+          3,
+          [
+            6,
+            6
+          ],
+          28
+        ],
+        [
+          3,
+          [
+            2,
+            2
+          ],
+          21
+        ],
+        [
+          1,
+          [
+            1,
+            1
+          ],
+          18
+        ]
+      ],
+      "selected_macro_probability": 0.2636759877204895,
+      "comparisons": {
+        "program": {
+          "mean_distance_drop": 0.21337890625,
+          "improvements": 771,
+          "regressions": 484,
+          "noop": 149,
+          "terminal": 0
+        },
+        "random": {
+          "mean_distance_drop": 0.02880859375,
+          "improvements": 377,
+          "regressions": 327,
+          "noop": 1102,
+          "terminal": 0
+        },
+        "feedback_primitives": {
+          "mean_distance_drop": 0.47509765625,
+          "improvements": 939,
+          "regressions": 323,
+          "noop": 218,
+          "terminal": 0
+        }
+      }
+    }
+  },
+  {
+    "mode": "frequency",
+    "seed": 42,
+    "fresh_eval": [
+      {
+        "depth": 2,
+        "trials": 128,
+        "off": {
+          "hits": 115,
+          "verified": 115,
+          "actions": 582
+        },
+        "on": {
+          "hits": 109,
+          "verified": 109,
+          "actions": 740
+        },
+        "allocated": {
+          "hits": 103,
+          "verified": 103,
+          "actions": 910
+        }
+      },
+      {
+        "depth": 3,
+        "trials": 128,
+        "off": {
+          "hits": 107,
+          "verified": 107,
+          "actions": 973
+        },
+        "on": {
+          "hits": 86,
+          "verified": 86,
+          "actions": 1218
+        },
+        "allocated": {
+          "hits": 71,
+          "verified": 71,
+          "actions": 1479
+        }
+      },
+      {
+        "depth": 4,
+        "trials": 128,
+        "off": {
+          "hits": 95,
+          "verified": 95,
+          "actions": 1209
+        },
+        "on": {
+          "hits": 74,
+          "verified": 74,
+          "actions": 1466
+        },
+        "allocated": {
+          "hits": 48,
+          "verified": 48,
+          "actions": 1748
+        }
+      },
+      {
+        "depth": 5,
+        "trials": 128,
+        "off": {
+          "hits": 82,
+          "verified": 82,
+          "actions": 1442
+        },
+        "on": {
+          "hits": 48,
+          "verified": 48,
+          "actions": 1704
+        },
+        "allocated": {
+          "hits": 35,
+          "verified": 35,
+          "actions": 1855
+        }
+      },
+      {
+        "depth": 6,
+        "trials": 128,
+        "off": {
+          "hits": 42,
+          "verified": 42,
+          "actions": 1800
+        },
+        "on": {
+          "hits": 33,
+          "verified": 33,
+          "actions": 1886
+        },
+        "allocated": {
+          "hits": 19,
+          "verified": 19,
+          "actions": 1949
+        }
+      },
+      {
+        "depth": 7,
+        "trials": 128,
+        "off": {
+          "hits": 42,
+          "verified": 42,
+          "actions": 1805
+        },
+        "on": {
+          "hits": 19,
+          "verified": 19,
+          "actions": 1950
+        },
+        "allocated": {
+          "hits": 17,
+          "verified": 17,
+          "actions": 1978
+        }
+      },
+      {
+        "depth": 8,
+        "trials": 128,
+        "off": {
+          "hits": 14,
+          "verified": 14,
+          "actions": 1991
+        },
+        "on": {
+          "hits": 5,
+          "verified": 5,
+          "actions": 2024
+        },
+        "allocated": {
+          "hits": 3,
+          "verified": 3,
+          "actions": 2044
+        }
+      },
+      {
+        "depth": 9,
+        "trials": 128,
+        "off": {
+          "hits": 9,
+          "verified": 9,
+          "actions": 2004
+        },
+        "on": {
+          "hits": 5,
+          "verified": 5,
+          "actions": 2021
+        },
+        "allocated": {
+          "hits": 1,
+          "verified": 1,
+          "actions": 2046
+        }
+      }
+    ],
+    "program_effect": {
+      "n": 2048,
+      "lengths": [
+        0,
+        0,
+        1046,
+        996,
+        6
+      ],
+      "distinct_generated_programs": 9,
+      "top_programs": [
+        [
+          1,
+          [
+            0,
+            0
+          ],
+          646
+        ],
+        [
+          7,
+          [
+            1,
+            6,
+            0
+          ],
+          569
+        ],
+        [
+          6,
+          [
+            1,
+            7,
+            0
+          ],
+          387
+        ],
+        [
+          3,
+          [
+            1,
+            7
+          ],
+          300
+        ],
+        [
+          0,
+          [
+            1,
+            6
+          ],
+          95
+        ],
+        [
+          4,
+          [
+            1,
+            1,
+            6
+          ],
+          40
+        ],
+        [
+          2,
+          [
+            1,
+            1
+          ],
+          5
+        ],
+        [
+          11,
+          [
+            1,
+            1,
+            6,
+            0
+          ],
+          4
+        ],
+        [
+          10,
+          [
+            6,
+            1,
+            1,
+            6
+          ],
+          2
+        ]
+      ],
+      "selected_macro_probability": 0.149990975856781,
+      "comparisons": {
+        "program": {
+          "mean_distance_drop": 0.099609375,
+          "improvements": 461,
+          "regressions": 293,
+          "noop": 1092,
+          "terminal": 0
+        },
+        "random": {
+          "mean_distance_drop": -0.01025390625,
+          "improvements": 411,
+          "regressions": 424,
+          "noop": 953,
+          "terminal": 0
+        },
+        "feedback_primitives": {
+          "mean_distance_drop": 0.564453125,
+          "improvements": 940,
+          "regressions": 376,
+          "noop": 290,
+          "terminal": 0
+        }
+      }
+    }
+  },
+  {
+    "mode": "frequency",
+    "seed": 43,
+    "fresh_eval": [
+      {
+        "depth": 2,
+        "trials": 128,
+        "off": {
+          "hits": 120,
+          "verified": 120,
+          "actions": 542
+        },
+        "on": {
+          "hits": 118,
+          "verified": 118,
+          "actions": 621
+        },
+        "allocated": {
+          "hits": 113,
+          "verified": 113,
+          "actions": 763
+        }
+      },
+      {
+        "depth": 3,
+        "trials": 128,
+        "off": {
+          "hits": 102,
+          "verified": 102,
+          "actions": 1077
+        },
+        "on": {
+          "hits": 95,
+          "verified": 95,
+          "actions": 1169
+        },
+        "allocated": {
+          "hits": 80,
+          "verified": 80,
+          "actions": 1430
+        }
+      },
+      {
+        "depth": 4,
+        "trials": 128,
+        "off": {
+          "hits": 88,
+          "verified": 88,
+          "actions": 1266
+        },
+        "on": {
+          "hits": 87,
+          "verified": 87,
+          "actions": 1325
+        },
+        "allocated": {
+          "hits": 71,
+          "verified": 71,
+          "actions": 1577
+        }
+      },
+      {
+        "depth": 5,
+        "trials": 128,
+        "off": {
+          "hits": 65,
+          "verified": 65,
+          "actions": 1611
+        },
+        "on": {
+          "hits": 65,
+          "verified": 65,
+          "actions": 1619
+        },
+        "allocated": {
+          "hits": 44,
+          "verified": 44,
+          "actions": 1838
+        }
+      },
+      {
+        "depth": 6,
+        "trials": 128,
+        "off": {
+          "hits": 45,
+          "verified": 45,
+          "actions": 1808
+        },
+        "on": {
+          "hits": 36,
+          "verified": 36,
+          "actions": 1862
+        },
+        "allocated": {
+          "hits": 17,
+          "verified": 17,
+          "actions": 1966
+        }
+      },
+      {
+        "depth": 7,
+        "trials": 128,
+        "off": {
+          "hits": 32,
+          "verified": 32,
+          "actions": 1894
+        },
+        "on": {
+          "hits": 30,
+          "verified": 30,
+          "actions": 1925
+        },
+        "allocated": {
+          "hits": 8,
+          "verified": 8,
+          "actions": 2000
+        }
+      },
+      {
+        "depth": 8,
+        "trials": 128,
+        "off": {
+          "hits": 14,
+          "verified": 14,
+          "actions": 1991
+        },
+        "on": {
+          "hits": 12,
+          "verified": 12,
+          "actions": 1999
+        },
+        "allocated": {
+          "hits": 3,
+          "verified": 3,
+          "actions": 2043
+        }
+      },
+      {
+        "depth": 9,
+        "trials": 128,
+        "off": {
+          "hits": 7,
+          "verified": 7,
+          "actions": 2019
+        },
+        "on": {
+          "hits": 6,
+          "verified": 6,
+          "actions": 2028
+        },
+        "allocated": {
+          "hits": 4,
+          "verified": 4,
+          "actions": 2038
+        }
+      }
+    ],
+    "program_effect": {
+      "n": 2048,
+      "lengths": [
+        0,
+        0,
+        1254,
+        572,
+        222
+      ],
+      "distinct_generated_programs": 12,
+      "top_programs": [
+        [
+          0,
+          [
+            11,
+            8
+          ],
+          523
+        ],
+        [
+          1,
+          [
+            5,
+            5
+          ],
+          358
+        ],
+        [
+          5,
+          [
+            9,
+            8,
+            9
+          ],
+          341
+        ],
+        [
+          6,
+          [
+            4,
+            1,
+            7
+          ],
+          210
+        ],
+        [
+          10,
+          [
+            10,
+            11,
+            10,
+            11
+          ],
+          203
+        ],
+        [
+          2,
+          [
+            6,
+            5
+          ],
+          191
+        ],
+        [
+          3,
+          [
+            9,
+            10
+          ],
+          182
+        ],
+        [
+          7,
+          [
+            1,
+            0,
+            0
+          ],
+          20
+        ],
+        [
+          8,
+          [
+            8,
+            9,
+            8,
+            9
+          ],
+          9
+        ],
+        [
+          9,
+          [
+            9,
+            8,
+            9,
+            8
+          ],
+          8
+        ],
+        [
+          11,
+          [
+            3,
+            9,
+            3,
+            9
+          ],
+          2
+        ],
+        [
+          4,
+          [
+            3,
+            3,
+            9
+          ],
+          1
+        ]
+      ],
+      "selected_macro_probability": 0.06516434252262115,
+      "comparisons": {
+        "program": {
+          "mean_distance_drop": 0.1181640625,
+          "improvements": 615,
+          "regressions": 410,
+          "noop": 555,
+          "terminal": 0
+        },
+        "random": {
+          "mean_distance_drop": 0.02783203125,
+          "improvements": 414,
+          "regressions": 349,
+          "noop": 998,
+          "terminal": 0
+        },
+        "feedback_primitives": {
+          "mean_distance_drop": 0.5,
+          "improvements": 941,
+          "regressions": 398,
+          "noop": 257,
+          "terminal": 8
+        }
+      }
+    }
+  },
+  {
+    "mode": "frequency",
+    "seed": 44,
+    "fresh_eval": [
+      {
+        "depth": 2,
+        "trials": 128,
+        "off": {
+          "hits": 114,
+          "verified": 114,
+          "actions": 554
+        },
+        "on": {
+          "hits": 97,
+          "verified": 97,
+          "actions": 934
+        },
+        "allocated": {
+          "hits": 105,
+          "verified": 105,
+          "actions": 912
+        }
+      },
+      {
+        "depth": 3,
+        "trials": 128,
+        "off": {
+          "hits": 109,
+          "verified": 109,
+          "actions": 1014
+        },
+        "on": {
+          "hits": 64,
+          "verified": 64,
+          "actions": 1510
+        },
+        "allocated": {
+          "hits": 65,
+          "verified": 65,
+          "actions": 1584
+        }
+      },
+      {
+        "depth": 4,
+        "trials": 128,
+        "off": {
+          "hits": 94,
+          "verified": 94,
+          "actions": 1212
+        },
+        "on": {
+          "hits": 49,
+          "verified": 49,
+          "actions": 1658
+        },
+        "allocated": {
+          "hits": 55,
+          "verified": 55,
+          "actions": 1652
+        }
+      },
+      {
+        "depth": 5,
+        "trials": 128,
+        "off": {
+          "hits": 68,
+          "verified": 68,
+          "actions": 1588
+        },
+        "on": {
+          "hits": 24,
+          "verified": 24,
+          "actions": 1917
+        },
+        "allocated": {
+          "hits": 28,
+          "verified": 28,
+          "actions": 1871
+        }
+      },
+      {
+        "depth": 6,
+        "trials": 128,
+        "off": {
+          "hits": 49,
+          "verified": 49,
+          "actions": 1716
+        },
+        "on": {
+          "hits": 20,
+          "verified": 20,
+          "actions": 1927
+        },
+        "allocated": {
+          "hits": 22,
+          "verified": 22,
+          "actions": 1933
+        }
+      },
+      {
+        "depth": 7,
+        "trials": 128,
+        "off": {
+          "hits": 26,
+          "verified": 26,
+          "actions": 1921
+        },
+        "on": {
+          "hits": 5,
+          "verified": 5,
+          "actions": 2029
+        },
+        "allocated": {
+          "hits": 5,
+          "verified": 5,
+          "actions": 2028
+        }
+      },
+      {
+        "depth": 8,
+        "trials": 128,
+        "off": {
+          "hits": 19,
+          "verified": 19,
+          "actions": 1957
+        },
+        "on": {
+          "hits": 5,
+          "verified": 5,
+          "actions": 2039
+        },
+        "allocated": {
+          "hits": 6,
+          "verified": 6,
+          "actions": 2030
+        }
+      },
+      {
+        "depth": 9,
+        "trials": 128,
+        "off": {
+          "hits": 10,
+          "verified": 10,
+          "actions": 2009
+        },
+        "on": {
+          "hits": 3,
+          "verified": 3,
+          "actions": 2045
+        },
+        "allocated": {
+          "hits": 3,
+          "verified": 3,
+          "actions": 2041
+        }
+      }
+    ],
+    "program_effect": {
+      "n": 2048,
+      "lengths": [
+        0,
+        0,
+        1459,
+        192,
+        397
+      ],
+      "distinct_generated_programs": 11,
+      "top_programs": [
+        [
+          3,
+          [
+            9,
+            11
+          ],
+          782
+        ],
+        [
+          2,
+          [
+            6,
+            5
+          ],
+          671
+        ],
+        [
+          11,
+          [
+            10,
+            10,
+            10,
+            10
+          ],
+          392
+        ],
+        [
+          7,
+          [
+            3,
+            10,
+            2
+          ],
+          182
+        ],
+        [
+          5,
+          [
+            1,
+            1,
+            7
+          ],
+          6
+        ],
+        [
+          0,
+          [
+            2,
+            2
+          ],
+          4
+        ],
+        [
+          8,
+          [
+            3,
+            3,
+            10,
+            2
+          ],
+          4
+        ],
+        [
+          6,
+          [
+            3,
+            3,
+            10
+          ],
+          2
+        ],
+        [
+          1,
+          [
+            10,
+            9
+          ],
+          2
+        ],
+        [
+          4,
+          [
+            2,
+            2,
+            9
+          ],
+          2
+        ],
+        [
+          10,
+          [
+            3,
+            3,
+            11,
+            2
+          ],
+          1
+        ]
+      ],
+      "selected_macro_probability": 0.1509038507938385,
+      "comparisons": {
+        "program": {
+          "mean_distance_drop": 0.02490234375,
+          "improvements": 419,
+          "regressions": 391,
+          "noop": 916,
+          "terminal": 0
+        },
+        "random": {
+          "mean_distance_drop": -0.001953125,
+          "improvements": 409,
+          "regressions": 396,
+          "noop": 998,
+          "terminal": 0
+        },
+        "feedback_primitives": {
+          "mean_distance_drop": 0.48486328125,
+          "improvements": 918,
+          "regressions": 383,
+          "noop": 240,
+          "terminal": 4
+        }
+      }
+    }
+  },
+  {
+    "mode": "frequency",
+    "seed": 45,
+    "fresh_eval": [
+      {
+        "depth": 2,
+        "trials": 128,
+        "off": {
+          "hits": 122,
+          "verified": 122,
+          "actions": 451
+        },
+        "on": {
+          "hits": 106,
+          "verified": 106,
+          "actions": 901
+        },
+        "allocated": {
+          "hits": 117,
+          "verified": 117,
+          "actions": 910
+        }
+      },
+      {
+        "depth": 3,
+        "trials": 128,
+        "off": {
+          "hits": 103,
+          "verified": 103,
+          "actions": 968
+        },
+        "on": {
+          "hits": 75,
+          "verified": 75,
+          "actions": 1436
+        },
+        "allocated": {
+          "hits": 79,
+          "verified": 79,
+          "actions": 1517
+        }
+      },
+      {
+        "depth": 4,
+        "trials": 128,
+        "off": {
+          "hits": 85,
+          "verified": 85,
+          "actions": 1355
+        },
+        "on": {
+          "hits": 58,
+          "verified": 58,
+          "actions": 1618
+        },
+        "allocated": {
+          "hits": 58,
+          "verified": 58,
+          "actions": 1693
+        }
+      },
+      {
+        "depth": 5,
+        "trials": 128,
+        "off": {
+          "hits": 70,
+          "verified": 70,
+          "actions": 1534
+        },
+        "on": {
+          "hits": 46,
+          "verified": 46,
+          "actions": 1812
+        },
+        "allocated": {
+          "hits": 46,
+          "verified": 46,
+          "actions": 1774
+        }
+      },
+      {
+        "depth": 6,
+        "trials": 128,
+        "off": {
+          "hits": 49,
+          "verified": 49,
+          "actions": 1759
+        },
+        "on": {
+          "hits": 30,
+          "verified": 30,
+          "actions": 1925
+        },
+        "allocated": {
+          "hits": 26,
+          "verified": 26,
+          "actions": 1974
+        }
+      },
+      {
+        "depth": 7,
+        "trials": 128,
+        "off": {
+          "hits": 32,
+          "verified": 32,
+          "actions": 1853
+        },
+        "on": {
+          "hits": 15,
+          "verified": 15,
+          "actions": 1992
+        },
+        "allocated": {
+          "hits": 10,
+          "verified": 10,
+          "actions": 2000
+        }
+      },
+      {
+        "depth": 8,
+        "trials": 128,
+        "off": {
+          "hits": 13,
+          "verified": 13,
+          "actions": 1999
+        },
+        "on": {
+          "hits": 3,
+          "verified": 3,
+          "actions": 2038
+        },
+        "allocated": {
+          "hits": 4,
+          "verified": 4,
+          "actions": 2038
+        }
+      },
+      {
+        "depth": 9,
+        "trials": 128,
+        "off": {
+          "hits": 10,
+          "verified": 10,
+          "actions": 2007
+        },
+        "on": {
+          "hits": 5,
+          "verified": 5,
+          "actions": 2030
+        },
+        "allocated": {
+          "hits": 2,
+          "verified": 2,
+          "actions": 2043
+        }
+      }
+    ],
+    "program_effect": {
+      "n": 2048,
+      "lengths": [
+        0,
+        0,
+        1456,
+        169,
+        423
+      ],
+      "distinct_generated_programs": 10,
+      "top_programs": [
+        [
+          1,
+          [
+            4,
+            7
+          ],
+          715
+        ],
+        [
+          0,
+          [
+            5,
+            7
+          ],
+          427
+        ],
+        [
+          10,
+          [
+            9,
+            8,
+            9,
+            8
+          ],
+          412
+        ],
+        [
+          3,
+          [
+            6,
+            4
+          ],
+          262
+        ],
+        [
+          6,
+          [
+            2,
+            10,
+            3
+          ],
+          130
+        ],
+        [
+          2,
+          [
+            7,
+            4
+          ],
+          52
+        ],
+        [
+          5,
+          [
+            2,
+            2,
+            10
+          ],
+          22
+        ],
+        [
+          4,
+          [
+            7,
+            5,
+            7
+          ],
+          15
+        ],
+        [
+          9,
+          [
+            5,
+            7,
+            5,
+            7
+          ],
+          11
+        ],
+        [
+          7,
+          [
+            4,
+            7,
+            4
+          ],
+          2
+        ]
+      ],
+      "selected_macro_probability": 0.12956365942955017,
+      "comparisons": {
+        "program": {
+          "mean_distance_drop": 0.12451171875,
+          "improvements": 559,
+          "regressions": 354,
+          "noop": 777,
+          "terminal": 0
+        },
+        "random": {
+          "mean_distance_drop": 0.02392578125,
+          "improvements": 407,
+          "regressions": 358,
+          "noop": 1063,
+          "terminal": 0
+        },
+        "feedback_primitives": {
+          "mean_distance_drop": 0.548828125,
+          "improvements": 960,
+          "regressions": 355,
+          "noop": 232,
+          "terminal": 16
+        }
+      }
+    }
+  },
+  {
+    "mode": "random",
+    "seed": 42,
+    "fresh_eval": [
+      {
+        "depth": 2,
+        "trials": 128,
+        "off": {
+          "hits": 123,
+          "verified": 123,
+          "actions": 498
+        },
+        "on": {
+          "hits": 50,
+          "verified": 50,
+          "actions": 1611
+        },
+        "allocated": {
+          "hits": 120,
+          "verified": 120,
+          "actions": 723
+        }
+      },
+      {
+        "depth": 3,
+        "trials": 128,
+        "off": {
+          "hits": 115,
+          "verified": 115,
+          "actions": 879
+        },
+        "on": {
+          "hits": 22,
+          "verified": 22,
+          "actions": 1876
+        },
+        "allocated": {
+          "hits": 105,
+          "verified": 105,
+          "actions": 1218
+        }
+      },
+      {
+        "depth": 4,
+        "trials": 128,
+        "off": {
+          "hits": 99,
+          "verified": 99,
+          "actions": 1203
+        },
+        "on": {
+          "hits": 28,
+          "verified": 28,
+          "actions": 1840
+        },
+        "allocated": {
+          "hits": 79,
+          "verified": 79,
+          "actions": 1511
+        }
+      },
+      {
+        "depth": 5,
+        "trials": 128,
+        "off": {
+          "hits": 76,
+          "verified": 76,
+          "actions": 1453
+        },
+        "on": {
+          "hits": 10,
+          "verified": 10,
+          "actions": 2002
+        },
+        "allocated": {
+          "hits": 63,
+          "verified": 63,
+          "actions": 1716
+        }
+      },
+      {
+        "depth": 6,
+        "trials": 128,
+        "off": {
+          "hits": 56,
+          "verified": 56,
+          "actions": 1711
+        },
+        "on": {
+          "hits": 7,
+          "verified": 7,
+          "actions": 2024
+        },
+        "allocated": {
+          "hits": 36,
+          "verified": 36,
+          "actions": 1881
+        }
+      },
+      {
+        "depth": 7,
+        "trials": 128,
+        "off": {
+          "hits": 30,
+          "verified": 30,
+          "actions": 1886
+        },
+        "on": {
+          "hits": 1,
+          "verified": 1,
+          "actions": 2043
+        },
+        "allocated": {
+          "hits": 14,
+          "verified": 14,
+          "actions": 1999
+        }
+      },
+      {
+        "depth": 8,
+        "trials": 128,
+        "off": {
+          "hits": 21,
+          "verified": 21,
+          "actions": 1940
+        },
+        "on": {
+          "hits": 2,
+          "verified": 2,
+          "actions": 2042
+        },
+        "allocated": {
+          "hits": 9,
+          "verified": 9,
+          "actions": 2018
+        }
+      },
+      {
+        "depth": 9,
+        "trials": 128,
+        "off": {
+          "hits": 10,
+          "verified": 10,
+          "actions": 2003
+        },
+        "on": {
+          "hits": 0,
+          "verified": 0,
+          "actions": 2048
+        },
+        "allocated": {
+          "hits": 2,
+          "verified": 2,
+          "actions": 2035
+        }
+      }
+    ],
+    "program_effect": {
+      "n": 2048,
+      "lengths": [
+        0,
+        0,
+        1813,
+        221,
+        14
+      ],
+      "distinct_generated_programs": 8,
+      "top_programs": [
+        [
+          3,
+          [
+            0,
+            1
+          ],
+          1450
+        ],
+        [
+          1,
+          [
+            0,
+            10
+          ],
+          363
+        ],
+        [
+          5,
+          [
+            11,
+            7,
+            6
+          ],
+          212
+        ],
+        [
+          4,
+          [
+            0,
+            3,
+            1
+          ],
+          9
+        ],
+        [
+          11,
+          [
+            6,
+            8,
+            6,
+            10
+          ],
+          6
+        ],
+        [
+          10,
+          [
+            7,
+            0,
+            11,
+            0
+          ],
+          3
+        ],
+        [
+          8,
+          [
+            1,
+            2,
+            4,
+            0
+          ],
+          3
+        ],
+        [
+          9,
+          [
+            2,
+            7,
+            1,
+            6
+          ],
+          2
+        ]
+      ],
+      "selected_macro_probability": 0.15108196437358856,
+      "comparisons": {
+        "program": {
+          "mean_distance_drop": 0.09765625,
+          "improvements": 357,
+          "regressions": 154,
+          "noop": 1419,
+          "terminal": 0
+        },
+        "random": {
+          "mean_distance_drop": -0.0048828125,
+          "improvements": 392,
+          "regressions": 395,
+          "noop": 1028,
+          "terminal": 0
+        },
+        "feedback_primitives": {
+          "mean_distance_drop": 0.47509765625,
+          "improvements": 890,
+          "regressions": 336,
+          "noop": 298,
+          "terminal": 2
+        }
+      }
+    }
+  },
+  {
+    "mode": "random",
+    "seed": 43,
+    "fresh_eval": [
+      {
+        "depth": 2,
+        "trials": 128,
+        "off": {
+          "hits": 119,
+          "verified": 119,
+          "actions": 542
+        },
+        "on": {
+          "hits": 80,
+          "verified": 80,
+          "actions": 1117
+        },
+        "allocated": {
+          "hits": 118,
+          "verified": 118,
+          "actions": 738
+        }
+      },
+      {
+        "depth": 3,
+        "trials": 128,
+        "off": {
+          "hits": 102,
+          "verified": 102,
+          "actions": 1068
+        },
+        "on": {
+          "hits": 43,
+          "verified": 43,
+          "actions": 1743
+        },
+        "allocated": {
+          "hits": 89,
+          "verified": 89,
+          "actions": 1392
+        }
+      },
+      {
+        "depth": 4,
+        "trials": 128,
+        "off": {
+          "hits": 101,
+          "verified": 101,
+          "actions": 1175
+        },
+        "on": {
+          "hits": 44,
+          "verified": 44,
+          "actions": 1692
+        },
+        "allocated": {
+          "hits": 70,
+          "verified": 70,
+          "actions": 1564
+        }
+      },
+      {
+        "depth": 5,
+        "trials": 128,
+        "off": {
+          "hits": 69,
+          "verified": 69,
+          "actions": 1599
+        },
+        "on": {
+          "hits": 16,
+          "verified": 16,
+          "actions": 1948
+        },
+        "allocated": {
+          "hits": 51,
+          "verified": 51,
+          "actions": 1818
+        }
+      },
+      {
+        "depth": 6,
+        "trials": 128,
+        "off": {
+          "hits": 55,
+          "verified": 55,
+          "actions": 1724
+        },
+        "on": {
+          "hits": 15,
+          "verified": 15,
+          "actions": 1965
+        },
+        "allocated": {
+          "hits": 26,
+          "verified": 26,
+          "actions": 1945
+        }
+      },
+      {
+        "depth": 7,
+        "trials": 128,
+        "off": {
+          "hits": 35,
+          "verified": 35,
+          "actions": 1864
+        },
+        "on": {
+          "hits": 11,
+          "verified": 11,
+          "actions": 1991
+        },
+        "allocated": {
+          "hits": 16,
+          "verified": 16,
+          "actions": 1997
+        }
+      },
+      {
+        "depth": 8,
+        "trials": 128,
+        "off": {
+          "hits": 14,
+          "verified": 14,
+          "actions": 1982
+        },
+        "on": {
+          "hits": 2,
+          "verified": 2,
+          "actions": 2038
+        },
+        "allocated": {
+          "hits": 6,
+          "verified": 6,
+          "actions": 2031
+        }
+      },
+      {
+        "depth": 9,
+        "trials": 128,
+        "off": {
+          "hits": 9,
+          "verified": 9,
+          "actions": 2019
+        },
+        "on": {
+          "hits": 2,
+          "verified": 2,
+          "actions": 2039
+        },
+        "allocated": {
+          "hits": 4,
+          "verified": 4,
+          "actions": 2039
+        }
+      }
+    ],
+    "program_effect": {
+      "n": 2048,
+      "lengths": [
+        0,
+        0,
+        1998,
+        22,
+        28
+      ],
+      "distinct_generated_programs": 9,
+      "top_programs": [
+        [
+          0,
+          [
+            0,
+            1
+          ],
+          1946
+        ],
+        [
+          3,
+          [
+            7,
+            4
+          ],
+          49
+        ],
+        [
+          10,
+          [
+            3,
+            3,
+            8,
+            4
+          ],
+          25
+        ],
+        [
+          7,
+          [
+            4,
+            8,
+            2
+          ],
+          19
+        ],
+        [
+          9,
+          [
+            10,
+            0,
+            5,
+            10
+          ],
+          3
+        ],
+        [
+          2,
+          [
+            3,
+            7
+          ],
+          2
+        ],
+        [
+          5,
+          [
+            6,
+            0,
+            6
+          ],
+          2
+        ],
+        [
+          1,
+          [
+            5,
+            3
+          ],
+          1
+        ],
+        [
+          6,
+          [
+            8,
+            7,
+            5
+          ],
+          1
+        ]
+      ],
+      "selected_macro_probability": 0.1790381371974945,
+      "comparisons": {
+        "program": {
+          "mean_distance_drop": 0.0400390625,
+          "improvements": 127,
+          "regressions": 43,
+          "noop": 1858,
+          "terminal": 0
+        },
+        "random": {
+          "mean_distance_drop": 0.02978515625,
+          "improvements": 404,
+          "regressions": 332,
+          "noop": 1085,
+          "terminal": 0
+        },
+        "feedback_primitives": {
+          "mean_distance_drop": 0.44921875,
+          "improvements": 910,
+          "regressions": 349,
+          "noop": 266,
+          "terminal": 1
+        }
+      }
+    }
+  },
+  {
+    "mode": "random",
+    "seed": 44,
+    "fresh_eval": [
+      {
+        "depth": 2,
+        "trials": 128,
+        "off": {
+          "hits": 114,
+          "verified": 114,
+          "actions": 597
+        },
+        "on": {
+          "hits": 87,
+          "verified": 87,
+          "actions": 1108
+        },
+        "allocated": {
+          "hits": 119,
+          "verified": 119,
+          "actions": 711
+        }
+      },
+      {
+        "depth": 3,
+        "trials": 128,
+        "off": {
+          "hits": 106,
+          "verified": 106,
+          "actions": 998
+        },
+        "on": {
+          "hits": 58,
+          "verified": 58,
+          "actions": 1577
+        },
+        "allocated": {
+          "hits": 104,
+          "verified": 104,
+          "actions": 1266
+        }
+      },
+      {
+        "depth": 4,
+        "trials": 128,
+        "off": {
+          "hits": 94,
+          "verified": 94,
+          "actions": 1205
+        },
+        "on": {
+          "hits": 61,
+          "verified": 61,
+          "actions": 1590
+        },
+        "allocated": {
+          "hits": 73,
+          "verified": 73,
+          "actions": 1576
+        }
+      },
+      {
+        "depth": 5,
+        "trials": 128,
+        "off": {
+          "hits": 61,
+          "verified": 61,
+          "actions": 1601
+        },
+        "on": {
+          "hits": 27,
+          "verified": 27,
+          "actions": 1885
+        },
+        "allocated": {
+          "hits": 49,
+          "verified": 49,
+          "actions": 1786
+        }
+      },
+      {
+        "depth": 6,
+        "trials": 128,
+        "off": {
+          "hits": 52,
+          "verified": 52,
+          "actions": 1705
+        },
+        "on": {
+          "hits": 27,
+          "verified": 27,
+          "actions": 1894
+        },
+        "allocated": {
+          "hits": 34,
+          "verified": 34,
+          "actions": 1890
+        }
+      },
+      {
+        "depth": 7,
+        "trials": 128,
+        "off": {
+          "hits": 23,
+          "verified": 23,
+          "actions": 1937
+        },
+        "on": {
+          "hits": 4,
+          "verified": 4,
+          "actions": 2035
+        },
+        "allocated": {
+          "hits": 15,
+          "verified": 15,
+          "actions": 1999
+        }
+      },
+      {
+        "depth": 8,
+        "trials": 128,
+        "off": {
+          "hits": 23,
+          "verified": 23,
+          "actions": 1943
+        },
+        "on": {
+          "hits": 14,
+          "verified": 14,
+          "actions": 1999
+        },
+        "allocated": {
+          "hits": 14,
+          "verified": 14,
+          "actions": 2003
+        }
+      },
+      {
+        "depth": 9,
+        "trials": 128,
+        "off": {
+          "hits": 8,
+          "verified": 8,
+          "actions": 2021
+        },
+        "on": {
+          "hits": 2,
+          "verified": 2,
+          "actions": 2041
+        },
+        "allocated": {
+          "hits": 3,
+          "verified": 3,
+          "actions": 2045
+        }
+      }
+    ],
+    "program_effect": {
+      "n": 2048,
+      "lengths": [
+        0,
+        0,
+        1777,
+        236,
+        35
+      ],
+      "distinct_generated_programs": 11,
+      "top_programs": [
+        [
+          2,
+          [
+            1,
+            0
+          ],
+          1288
+        ],
+        [
+          0,
+          [
+            9,
+            2
+          ],
+          461
+        ],
+        [
+          4,
+          [
+            1,
+            0,
+            8
+          ],
+          232
+        ],
+        [
+          3,
+          [
+            3,
+            0
+          ],
+          27
+        ],
+        [
+          11,
+          [
+            9,
+            4,
+            1,
+            3
+          ],
+          25
+        ],
+        [
+          10,
+          [
+            11,
+            1,
+            8,
+            4
+          ],
+          8
+        ],
+        [
+          5,
+          [
+            9,
+            3,
+            2
+          ],
+          3
+        ],
+        [
+          1,
+          [
+            3,
+            5
+          ],
+          1
+        ],
+        [
+          8,
+          [
+            11,
+            9,
+            3,
+            5
+          ],
+          1
+        ],
+        [
+          9,
+          [
+            1,
+            8,
+            5,
+            9
+          ],
+          1
+        ],
+        [
+          6,
+          [
+            11,
+            9,
+            1
+          ],
+          1
+        ]
+      ],
+      "selected_macro_probability": 0.08160527050495148,
+      "comparisons": {
+        "program": {
+          "mean_distance_drop": 0.08984375,
+          "improvements": 380,
+          "regressions": 225,
+          "noop": 1296,
+          "terminal": 0
+        },
+        "random": {
+          "mean_distance_drop": -0.00927734375,
+          "improvements": 385,
+          "regressions": 386,
+          "noop": 1062,
+          "terminal": 0
+        },
+        "feedback_primitives": {
+          "mean_distance_drop": 0.435546875,
+          "improvements": 882,
+          "regressions": 383,
+          "noop": 233,
+          "terminal": 1
+        }
+      }
+    }
+  },
+  {
+    "mode": "random",
+    "seed": 45,
+    "fresh_eval": [
+      {
+        "depth": 2,
+        "trials": 128,
+        "off": {
+          "hits": 121,
+          "verified": 121,
+          "actions": 487
+        },
+        "on": {
+          "hits": 99,
+          "verified": 99,
+          "actions": 910
+        },
+        "allocated": {
+          "hits": 118,
+          "verified": 118,
+          "actions": 818
+        }
+      },
+      {
+        "depth": 3,
+        "trials": 128,
+        "off": {
+          "hits": 107,
+          "verified": 107,
+          "actions": 996
+        },
+        "on": {
+          "hits": 66,
+          "verified": 66,
+          "actions": 1519
+        },
+        "allocated": {
+          "hits": 71,
+          "verified": 71,
+          "actions": 1518
+        }
+      },
+      {
+        "depth": 4,
+        "trials": 128,
+        "off": {
+          "hits": 91,
+          "verified": 91,
+          "actions": 1301
+        },
+        "on": {
+          "hits": 50,
+          "verified": 50,
+          "actions": 1676
+        },
+        "allocated": {
+          "hits": 54,
+          "verified": 54,
+          "actions": 1705
+        }
+      },
+      {
+        "depth": 5,
+        "trials": 128,
+        "off": {
+          "hits": 71,
+          "verified": 71,
+          "actions": 1525
+        },
+        "on": {
+          "hits": 41,
+          "verified": 41,
+          "actions": 1798
+        },
+        "allocated": {
+          "hits": 40,
+          "verified": 40,
+          "actions": 1809
+        }
+      },
+      {
+        "depth": 6,
+        "trials": 128,
+        "off": {
+          "hits": 54,
+          "verified": 54,
+          "actions": 1723
+        },
+        "on": {
+          "hits": 22,
+          "verified": 22,
+          "actions": 1916
+        },
+        "allocated": {
+          "hits": 25,
+          "verified": 25,
+          "actions": 1944
+        }
+      },
+      {
+        "depth": 7,
+        "trials": 128,
+        "off": {
+          "hits": 33,
+          "verified": 33,
+          "actions": 1876
+        },
+        "on": {
+          "hits": 12,
+          "verified": 12,
+          "actions": 1992
+        },
+        "allocated": {
+          "hits": 10,
+          "verified": 10,
+          "actions": 2013
+        }
+      },
+      {
+        "depth": 8,
+        "trials": 128,
+        "off": {
+          "hits": 10,
+          "verified": 10,
+          "actions": 2013
+        },
+        "on": {
+          "hits": 8,
+          "verified": 8,
+          "actions": 2017
+        },
+        "allocated": {
+          "hits": 4,
+          "verified": 4,
+          "actions": 2034
+        }
+      },
+      {
+        "depth": 9,
+        "trials": 128,
+        "off": {
+          "hits": 6,
+          "verified": 6,
+          "actions": 2021
+        },
+        "on": {
+          "hits": 1,
+          "verified": 1,
+          "actions": 2044
+        },
+        "allocated": {
+          "hits": 3,
+          "verified": 3,
+          "actions": 2040
+        }
+      }
+    ],
+    "program_effect": {
+      "n": 2048,
+      "lengths": [
+        0,
+        0,
+        967,
+        896,
+        185
+      ],
+      "distinct_generated_programs": 10,
+      "top_programs": [
+        [
+          4,
+          [
+            0,
+            1,
+            5
+          ],
+          873
+        ],
+        [
+          0,
+          [
+            6,
+            8
+          ],
+          410
+        ],
+        [
+          2,
+          [
+            3,
+            4
+          ],
+          358
+        ],
+        [
+          8,
+          [
+            2,
+            6,
+            3,
+            10
+          ],
+          166
+        ],
+        [
+          3,
+          [
+            2,
+            5
+          ],
+          146
+        ],
+        [
+          1,
+          [
+            5,
+            8
+          ],
+          53
+        ],
+        [
+          5,
+          [
+            3,
+            1,
+            8
+          ],
+          22
+        ],
+        [
+          9,
+          [
+            2,
+            7,
+            2,
+            5
+          ],
+          18
+        ],
+        [
+          6,
+          [
+            6,
+            1,
+            5
+          ],
+          1
+        ],
+        [
+          11,
+          [
+            4,
+            11,
+            1,
+            5
+          ],
+          1
+        ]
+      ],
+      "selected_macro_probability": 0.09968117624521255,
+      "comparisons": {
+        "program": {
+          "mean_distance_drop": 0.17578125,
+          "improvements": 727,
+          "regressions": 393,
+          "noop": 598,
+          "terminal": 0
+        },
+        "random": {
+          "mean_distance_drop": 0.01708984375,
+          "improvements": 410,
+          "regressions": 371,
+          "noop": 1022,
+          "terminal": 0
+        },
+        "feedback_primitives": {
+          "mean_distance_drop": 0.5693359375,
+          "improvements": 999,
+          "regressions": 406,
+          "noop": 255,
+          "terminal": 8
+        }
+      }
+    }
+  }
+]
