@@ -50,3 +50,13 @@ rrg-aspuru; prefer def-zhijing. Debug 1h maximum, 192 physical CPUs per node.
 scipy-stack/2026a has NumPy/SciPy, torch not installed. No user jobs in
 queue at initial check. Stage only explicit source snapshots after local
 tests, verify hashes, avoid duplicate jobs. Results to be appended.
+
+## Submission
+
+Job 2963472, def-zhijing/debug, one 192-core node, 25-minute wall limit.
+Source snapshot 2ef75bc; all sixteen staged source hashes verified on
+remote. Directory /scratch/memoozd/rrl/internal-computation-panel-20261128-2ef75bc.
+76 registered runs (44 recurrent corridor, 16 history, 16 latent branching).
+All 19 local tests passed. The latent workspace design was revised after
+independent review: matched stochastic updates now allow distinct equal-depth
+latent trajectories, plus pre-switch fork comparisons.
