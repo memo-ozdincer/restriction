@@ -164,3 +164,21 @@ algorithm. Common learned/switch pre-fork checkpoint hashes match.
 Architecture differs in effective memory, and generic routing consumes
 learning capacity. Good negative diagnostic rather than a reason to
 scale indiscriminately.
+
+#### Post-hoc Alchemy audit: accidental prior shortcut
+
+Independent agent analysis of retrieved policies found the 16/8 split
+had complementary marginal label/outcome biases. The best memoryless
+training prior scores 34.375% train but 6.25% heldout; identity-only
+learner's actual no-history action probabilities yield 34.33%/6.33%,
+almost exactly this shortcut. Identity branching 33.20/8.60, slot
+independent 26.82/21.35, slot branch 27.18/20.65. Single-event
+counterfactual outcome matching increases choice of the observed
+identity by +11.8/13.0 points (independent/branch); slot +0.1/-0.3.
+Thus identity policies did acquire some conditional evidence use,
+but converged to an accidental training prior. They also sample
+far fewer distinct labels (independent mean 2.10 train/1.83 heldout,
+branch 2.27/2.20). This confounds the small branch benefit and motivates
+a new even/odd permutation split with matched unary/pair marginals,
+not a repeat intended to establish significance. Retain initial
+results transparently rather than discard the failure.

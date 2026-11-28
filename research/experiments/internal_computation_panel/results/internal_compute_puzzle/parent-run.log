@@ -1,0 +1,76 @@
+tri1119
+2026-11-28T16:51:17-05:00
+3.11.5 (main, Oct 28 2026, 12:48:11) [GCC 12.3.1 20230526] 2.4.2
+18e08ab2c05b449b09c1712c4c6986494e74419a73290ea324996149a257f6a8  run.py
+d5b04e6880319e2ea8871584ca355c303e2decec3032507232bf13c124d4abee  test_run.py
+cdf69894e452d018d55562f1740c2607e817c1d4fdd4051461c2316b003612d2  audit.py
+42dbfa1fb24ec9b3310da2e8170960f5d0d8cc11f95feacb47d6ac3f1132801d  README.md
+22794ce6f1678633aa14eb9593d07e8c14c600d5187a0baf0db19e370ca771f3  sweep.sbatch
+test_all_arms_exact_budget_and_verified (test_run.TestPuzzle.test_all_arms_exact_budget_and_verified) ... ok
+test_exact_correct_actions (test_run.TestPuzzle.test_exact_correct_actions) ... ok
+test_gradient (test_run.TestPuzzle.test_gradient) ... ok
+test_locality_bound_long_scale (test_run.TestPuzzle.test_locality_bound_long_scale) ... ok
+test_position_renaming_invariant (test_run.TestPuzzle.test_position_renaming_invariant) ... ok
+test_replay_all_leaves (test_run.TestPuzzle.test_replay_all_leaves) ... ok
+test_schedule (test_run.TestPuzzle.test_schedule) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.206s
+
+OK
+{"seed": 45, "mode": "logit_noise", "elapsed": 9.554782629013062, "native": {"same": 0.9996530288647668, "longer": 0.817996598541362, "long": 0.3945157958455132, "deeper": 0.9224468212008419, "imbalanced": 0.9995597893418449}}
+{"seed": 44, "mode": "variable", "elapsed": 9.612437009811401, "native": {"same": 0.9999053646289038, "longer": 0.6525479439090106, "long": 0.34741703465993024, "deeper": 0.6824908737966631, "imbalanced": 0.9999510054148288}}
+{"seed": 45, "mode": "variable", "elapsed": 9.651657819747925, "native": {"same": 0.9996047885713875, "longer": 0.6103859603036021, "long": 0.3174525910901658, "deeper": 0.6179440703368575, "imbalanced": 0.9999824762763865}}
+{"seed": 42, "mode": "variable", "elapsed": 9.64232587814331, "native": {"same": 0.99945370846801, "longer": 0.9306205392478, "long": 0.46243077786405584, "deeper": 0.9686608893472827, "imbalanced": 0.9996673737633728}}
+{"seed": 44, "mode": "logit_noise", "elapsed": 9.660712003707886, "native": {"same": 0.9996415217670309, "longer": 0.858290235360764, "long": 0.4020886010483312, "deeper": 0.9300950650794779, "imbalanced": 0.9996003179192314}}
+{"seed": 44, "mode": "logit_noise", "elapsed": 9.746558904647827, "native": {"same": 0.9995717380640086, "longer": 0.8597494969146066, "long": 0.41181306945776064, "deeper": 0.925267021510302, "imbalanced": 0.9994846404444644}}
+{"seed": 42, "mode": "variable", "elapsed": 9.792502403259277, "native": {"same": 0.999776409330261, "longer": 0.8917077476006181, "long": 0.4121050504764193, "deeper": 0.9477383800433435, "imbalanced": 0.9998586225613195}}
+{"seed": 42, "mode": "logit_noise", "elapsed": 9.790171384811401, "native": {"same": 0.9990308029603222, "longer": 0.7057794340951108, "long": 0.3653063733657023, "deeper": 0.8031747538379265, "imbalanced": 0.9979091979609507}}
+{"seed": 42, "mode": "dropout", "elapsed": 9.821727275848389, "native": {"same": 0.999492119653127, "longer": 0.7689204027831923, "long": 0.37922901453146846, "deeper": 0.8583347428954987, "imbalanced": 0.9990464438073232}}
+{"seed": 42, "mode": "fixed", "elapsed": 9.845863342285156, "native": {"same": 0.9991816291313389, "longer": 0.8912864085575376, "long": 0.44207225811973905, "deeper": 0.9336344819415351, "imbalanced": 0.999460709286204}}
+{"seed": 43, "mode": "variable", "elapsed": 9.859682559967041, "native": {"same": 0.9986855304218654, "longer": 0.8897505628903533, "long": 0.4250225442259531, "deeper": 0.8906818987943969, "imbalanced": 0.9999620918044911}}
+{"seed": 45, "mode": "logit_noise", "elapsed": 9.849156141281128, "native": {"same": 0.9997318031945569, "longer": 0.7875264292102269, "long": 0.37279250426281924, "deeper": 0.9107366813149945, "imbalanced": 0.999657704925113}}
+{"seed": 45, "mode": "variable", "elapsed": 9.85605263710022, "native": {"same": 0.9999125875069936, "longer": 0.6869908267536777, "long": 0.3446599377527405, "deeper": 0.8736992565424587, "imbalanced": 0.9999347931733382}}
+{"seed": 43, "mode": "logit_noise", "elapsed": 9.860995054244995, "native": {"same": 0.9994969357203916, "longer": 0.7135286756811516, "long": 0.36484535442271215, "deeper": 0.8426352946847702, "imbalanced": 0.9992212669177434}}
+{"seed": 43, "mode": "fixed", "elapsed": 9.881966352462769, "native": {"same": 0.9995330660256396, "longer": 0.7288137280148346, "long": 0.35304769811178927, "deeper": 0.880156390909274, "imbalanced": 0.9992179271051782}}
+{"seed": 44, "mode": "fixed", "elapsed": 9.888335943222046, "native": {"same": 0.9995369300234117, "longer": 0.8819794982253433, "long": 0.41985669612274124, "deeper": 0.9550213507587855, "imbalanced": 0.9995388213723686}}
+{"seed": 42, "mode": "logit_noise", "elapsed": 9.898637533187866, "native": {"same": 0.9995936813071364, "longer": 0.8731134937367405, "long": 0.4171242648343346, "deeper": 0.9608005888512458, "imbalanced": 0.999558012199941}}
+{"seed": 44, "mode": "variable", "elapsed": 9.92205262184143, "native": {"same": 0.9997816210753551, "longer": 0.7132481221712929, "long": 0.3642209350683401, "deeper": 0.7464248952279373, "imbalanced": 0.9997934756854079}}
+{"seed": 43, "mode": "logit_noise", "elapsed": 9.929591178894043, "native": {"same": 0.9969137091470237, "longer": 0.6415668441619173, "long": 0.33659746000238344, "deeper": 0.6993943931518627, "imbalanced": 0.9903253748035468}}
+{"seed": 42, "mode": "interrupt", "elapsed": 9.957406282424927, "native": {"same": 0.9997402281479195, "longer": 0.905505930826569, "long": 0.44087968390634197, "deeper": 0.9736638965546265, "imbalanced": 0.99971004174499}}
+{"seed": 43, "mode": "variable", "elapsed": 9.962258338928223, "native": {"same": 0.990353648847404, "longer": 0.6122010488000023, "long": 0.31977875983215454, "deeper": 0.5820735029840645, "imbalanced": 0.9563286238210367}}
+{"seed": 45, "mode": "fixed", "elapsed": 9.9622220993042, "native": {"same": 0.9995495934567695, "longer": 0.886220938968675, "long": 0.4316817244410566, "deeper": 0.9612876096759223, "imbalanced": 0.9996027723220848}}
+{"seed": 45, "mode": "dropout", "elapsed": 9.99133586883545, "native": {"same": 0.9996371355104583, "longer": 0.8178833923040914, "long": 0.3818888978921825, "deeper": 0.9066670796730076, "imbalanced": 0.999661398973096}}
+{"seed": 45, "mode": "interrupt", "elapsed": 10.054895162582397, "native": {"same": 0.9995845991416202, "longer": 0.7475053036954843, "long": 0.36625864356290827, "deeper": 0.8564446486426038, "imbalanced": 0.9995588773673347}}
+{"seed": 45, "mode": "interrupt", "elapsed": 10.076964139938354, "native": {"same": 0.9997586187358168, "longer": 0.8059352709552701, "long": 0.391694030721809, "deeper": 0.8917711755271943, "imbalanced": 0.9997137245736383}}
+{"seed": 42, "mode": "interrupt", "elapsed": 10.091911315917969, "native": {"same": 0.9992509981495883, "longer": 0.7510738476213699, "long": 0.37130514474800563, "deeper": 0.8549354823163149, "imbalanced": 0.9984505989284571}}
+{"seed": 45, "mode": "dropout", "elapsed": 10.082849740982056, "native": {"same": 0.999696617865003, "longer": 0.9007107801216074, "long": 0.43197826910119996, "deeper": 0.9662933057153307, "imbalanced": 0.9996362581158564}}
+{"seed": 43, "mode": "dropout", "elapsed": 10.11244511604309, "native": {"same": 0.9997270377783009, "longer": 0.7744715705836434, "long": 0.3655305518187556, "deeper": 0.9056976594909433, "imbalanced": 0.9996673626760284}}
+{"seed": 44, "mode": "interrupt", "elapsed": 10.143761157989502, "native": {"same": 0.9996370478914691, "longer": 0.7768767434100035, "long": 0.37639201743266937, "deeper": 0.8612631914669004, "imbalanced": 0.9992844120203301}}
+{"seed": 44, "mode": "dropout", "elapsed": 10.148211240768433, "native": {"same": 0.9992036597483127, "longer": 0.7289290285186631, "long": 0.37262994936984767, "deeper": 0.7968123411244314, "imbalanced": 0.9981064103629151}}
+{"seed": 43, "mode": "interrupt", "elapsed": 10.156668186187744, "native": {"same": 0.9997877343483068, "longer": 0.7761710852480341, "long": 0.364191610758255, "deeper": 0.9076301536419065, "imbalanced": 0.999756404653084}}
+{"seed": 44, "mode": "dropout", "elapsed": 10.228289604187012, "native": {"same": 0.9996489147319279, "longer": 0.8810752719850918, "long": 0.4274904250382753, "deeper": 0.9368712853916423, "imbalanced": 0.99958135991983}}
+{"seed": 43, "mode": "dropout", "elapsed": 10.298089981079102, "native": {"same": 0.9994210832777524, "longer": 0.7475373989480121, "long": 0.3768049696671757, "deeper": 0.8487177161841328, "imbalanced": 0.9990506205990783}}
+{"seed": 43, "mode": "interrupt", "elapsed": 10.342509031295776, "native": {"same": 0.999476462595491, "longer": 0.7833968468003806, "long": 0.38694643442434884, "deeper": 0.8705541345207937, "imbalanced": 0.9994854612959969}}
+{"seed": 44, "mode": "interrupt", "elapsed": 10.36295747756958, "native": {"same": 0.997966739726206, "longer": 0.7468770392114283, "long": 0.38423004717542836, "deeper": 0.8132172773238437, "imbalanced": 0.9930285679758981}}
+{"seed": 42, "mode": "dropout", "elapsed": 10.379594326019287, "native": {"same": 0.9993242389932051, "longer": 0.8975059345072524, "long": 0.4408211124216464, "deeper": 0.9626872743713839, "imbalanced": 0.9992410681066346}}
+{"seed": 42, "mode": "hidden_noise", "elapsed": 10.409799098968506, "native": {"same": 0.9996577030990099, "longer": 0.8960543266302444, "long": 0.4290442282002049, "deeper": 0.9618729982961599, "imbalanced": 0.9997388283510986}}
+{"seed": 43, "mode": "hidden_noise", "elapsed": 10.415356874465942, "native": {"same": 0.9997687641009882, "longer": 0.7898438079098065, "long": 0.3708569464696555, "deeper": 0.8918358304358315, "imbalanced": 0.999751276918488}}
+{"seed": 44, "mode": "hidden_noise", "elapsed": 10.592994928359985, "native": {"same": 0.9996133644171614, "longer": 0.9356185415064351, "long": 0.450314569547762, "deeper": 0.9822165862942018, "imbalanced": 0.9997360871735879}}
+{"seed": 45, "mode": "hidden_noise", "elapsed": 10.782177209854126, "native": {"same": 0.9998340354842228, "longer": 0.8434122300377368, "long": 0.4184333909192085, "deeper": 0.8744075109854228, "imbalanced": 0.9998482498189105}}
+{"seed": 45, "mode": "hidden_noise", "elapsed": 10.986611604690552, "native": {"same": 0.999805406929641, "longer": 0.8211032344897151, "long": 0.4172872193855989, "deeper": 0.8533611317732801, "imbalanced": 0.999769274955284}}
+{"seed": 43, "mode": "hidden_noise", "elapsed": 11.027398347854614, "native": {"same": 0.998974775350498, "longer": 0.8969190533265898, "long": 0.4512116784456416, "deeper": 0.9472897464210512, "imbalanced": 0.9995117775189577}}
+{"seed": 44, "mode": "hidden_noise", "elapsed": 11.29972791671753, "native": {"same": 0.998752481742736, "longer": 0.8362810845680351, "long": 0.42548506308203116, "deeper": 0.889613469323655, "imbalanced": 0.9977453755121424}}
+{"seed": 42, "mode": "hidden_noise", "elapsed": 11.368526220321655, "native": {"same": 0.9991688237899848, "longer": 0.8086632281411863, "long": 0.4183219261121134, "deeper": 0.8785333982713798, "imbalanced": 0.9985561607363813}}
+verified 44 runs; common fork 4 seeds
+dropout {'same': [1.0, 0.844, 0.804], 'longer': [0.857, 0.754, 0.687], 'long': [0.419, 0.375, 0.377], 'deeper': [0.929, 0.651, 0.557]}
+dropout-switch {'same': [1.0, 0.924, 0.84], 'longer': [0.773, 0.793, 0.716], 'long': [0.375, 0.407, 0.409], 'deeper': [0.867, 0.63, 0.48]}
+fixed {'same': [0.999, 0.874, 0.734], 'longer': [0.847, 0.751, 0.617], 'long': [0.412, 0.378, 0.361], 'deeper': [0.933, 0.559, 0.429]}
+hidden_noise {'same': [0.999, 0.918, 0.912], 'longer': [0.841, 0.927, 0.925], 'long': [0.428, 0.519, 0.596], 'deeper': [0.892, 0.79, 0.731]}
+hidden_noise-switch {'same': [1.0, 0.912, 0.822], 'longer': [0.866, 0.71, 0.621], 'long': [0.417, 0.428, 0.396], 'deeper': [0.928, 0.564, 0.486]}
+interrupt {'same': [0.999, 0.834, 0.791], 'longer': [0.81, 0.659, 0.591], 'long': [0.401, 0.37, 0.354], 'deeper': [0.887, 0.524, 0.484]}
+interrupt-switch {'same': [1.0, 0.915, 0.837], 'longer': [0.763, 0.783, 0.732], 'long': [0.37, 0.398, 0.397], 'deeper': [0.87, 0.634, 0.524]}
+logit_noise {'same': [0.999, 0.921, 0.788], 'longer': [0.798, 0.708, 0.693], 'long': [0.388, 0.402, 0.369], 'deeper': [0.878, 0.55, 0.419]}
+logit_noise-switch {'same': [0.999, 0.943, 0.865], 'longer': [0.767, 0.852, 0.875], 'long': [0.379, 0.398, 0.406], 'deeper': [0.87, 0.755, 0.615]}
+variable {'same': [0.999, 0.998, 0.941], 'longer': [0.771, 0.807, 0.798], 'long': [0.388, 0.425, 0.448], 'deeper': [0.79, 0.731, 0.669]}
+variable-switch {'same': [0.997, 0.971, 0.853], 'longer': [0.726, 0.637, 0.662], 'long': [0.36, 0.381, 0.366], 'deeper': [0.787, 0.541, 0.458]}
