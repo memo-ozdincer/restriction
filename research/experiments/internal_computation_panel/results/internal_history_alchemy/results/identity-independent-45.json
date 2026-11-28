@@ -1,0 +1,642 @@
+{
+  "view": "identity",
+  "sampler": "independent",
+  "seed": 45,
+  "updates": 2000,
+  "batch": 128,
+  "hidden": 48,
+  "lr": 0.003,
+  "train_chemistries": [
+    [
+      2,
+      3,
+      0,
+      1
+    ],
+    [
+      3,
+      1,
+      2,
+      0
+    ],
+    [
+      2,
+      3,
+      1,
+      0
+    ],
+    [
+      0,
+      2,
+      3,
+      1
+    ],
+    [
+      3,
+      2,
+      0,
+      1
+    ],
+    [
+      1,
+      3,
+      0,
+      2
+    ],
+    [
+      0,
+      3,
+      2,
+      1
+    ],
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      3,
+      0,
+      2,
+      1
+    ],
+    [
+      2,
+      1,
+      3,
+      0
+    ],
+    [
+      1,
+      2,
+      3,
+      0
+    ],
+    [
+      1,
+      2,
+      0,
+      3
+    ],
+    [
+      2,
+      0,
+      3,
+      1
+    ],
+    [
+      1,
+      3,
+      2,
+      0
+    ],
+    [
+      1,
+      0,
+      3,
+      2
+    ],
+    [
+      0,
+      1,
+      3,
+      2
+    ]
+  ],
+  "test_chemistries": [
+    [
+      3,
+      2,
+      1,
+      0
+    ],
+    [
+      3,
+      1,
+      0,
+      2
+    ],
+    [
+      2,
+      0,
+      1,
+      3
+    ],
+    [
+      3,
+      0,
+      1,
+      2
+    ],
+    [
+      2,
+      1,
+      0,
+      3
+    ],
+    [
+      1,
+      0,
+      2,
+      3
+    ],
+    [
+      0,
+      2,
+      1,
+      3
+    ],
+    [
+      0,
+      3,
+      1,
+      2
+    ]
+  ],
+  "initial_hash": "aefdadff4fff1740b5fc913750c83f04440216781baa196069677fe8669dc43f",
+  "checkpoints": [
+    {
+      "update": 0,
+      "evaluation": {
+        "fresh_train": {
+          "episodes": 512,
+          "hits": 1024,
+          "perfect": 0,
+          "score": 0.25,
+          "trial_hits": [
+            116,
+            128,
+            129,
+            134,
+            128,
+            126,
+            132,
+            131
+          ],
+          "early": 0.24283854166666666,
+          "late": 0.254296875,
+          "previously_observed_target_cases": 2232,
+          "previously_observed_target_hits": 570,
+          "unobserved_target_cases": 1864,
+          "unobserved_target_hits": 454,
+          "fresh_action_proposals": 4096,
+          "primitive_transition_slots": 4096,
+          "verified_action_slots": 4096,
+          "lookup_reference": {
+            "episodes": 512,
+            "hits": 3115,
+            "perfect": 21,
+            "score": 0.760498046875,
+            "trial_hits": [
+              115,
+              257,
+              369,
+              408,
+              469,
+              493,
+              496,
+              508
+            ],
+            "early": 0.482421875,
+            "late": 0.92734375
+          }
+        },
+        "heldout": {
+          "episodes": 512,
+          "hits": 1042,
+          "perfect": 0,
+          "score": 0.25439453125,
+          "trial_hits": [
+            117,
+            124,
+            142,
+            121,
+            129,
+            140,
+            144,
+            125
+          ],
+          "early": 0.24934895833333334,
+          "late": 0.257421875,
+          "previously_observed_target_cases": 2164,
+          "previously_observed_target_hits": 596,
+          "unobserved_target_cases": 1932,
+          "unobserved_target_hits": 446,
+          "fresh_action_proposals": 4096,
+          "primitive_transition_slots": 4096,
+          "verified_action_slots": 4096,
+          "lookup_reference": {
+            "episodes": 512,
+            "hits": 3140,
+            "perfect": 19,
+            "score": 0.7666015625,
+            "trial_hits": [
+              121,
+              264,
+              365,
+              426,
+              469,
+              492,
+              498,
+              505
+            ],
+            "early": 0.48828125,
+            "late": 0.93359375
+          }
+        }
+      }
+    },
+    {
+      "update": 500,
+      "evaluation": {
+        "fresh_train": {
+          "episodes": 512,
+          "hits": 1528,
+          "perfect": 1,
+          "score": 0.373046875,
+          "trial_hits": [
+            180,
+            202,
+            196,
+            174,
+            187,
+            189,
+            201,
+            199
+          ],
+          "early": 0.3763020833333333,
+          "late": 0.37109375,
+          "previously_observed_target_cases": 1555,
+          "previously_observed_target_hits": 1154,
+          "unobserved_target_cases": 2541,
+          "unobserved_target_hits": 374,
+          "fresh_action_proposals": 4096,
+          "primitive_transition_slots": 4096,
+          "verified_action_slots": 4096,
+          "lookup_reference": {
+            "episodes": 512,
+            "hits": 3115,
+            "perfect": 21,
+            "score": 0.760498046875,
+            "trial_hits": [
+              115,
+              257,
+              369,
+              408,
+              469,
+              493,
+              496,
+              508
+            ],
+            "early": 0.482421875,
+            "late": 0.92734375
+          }
+        },
+        "heldout": {
+          "episodes": 512,
+          "hits": 275,
+          "perfect": 0,
+          "score": 0.067138671875,
+          "trial_hits": [
+            20,
+            24,
+            31,
+            35,
+            26,
+            44,
+            45,
+            50
+          ],
+          "early": 0.048828125,
+          "late": 0.078125,
+          "previously_observed_target_cases": 1506,
+          "previously_observed_target_hits": 236,
+          "unobserved_target_cases": 2590,
+          "unobserved_target_hits": 39,
+          "fresh_action_proposals": 4096,
+          "primitive_transition_slots": 4096,
+          "verified_action_slots": 4096,
+          "lookup_reference": {
+            "episodes": 512,
+            "hits": 3140,
+            "perfect": 19,
+            "score": 0.7666015625,
+            "trial_hits": [
+              121,
+              264,
+              365,
+              426,
+              469,
+              492,
+              498,
+              505
+            ],
+            "early": 0.48828125,
+            "late": 0.93359375
+          }
+        }
+      }
+    },
+    {
+      "update": 1000,
+      "evaluation": {
+        "fresh_train": {
+          "episodes": 512,
+          "hits": 1647,
+          "perfect": 1,
+          "score": 0.402099609375,
+          "trial_hits": [
+            182,
+            211,
+            207,
+            194,
+            205,
+            203,
+            218,
+            227
+          ],
+          "early": 0.390625,
+          "late": 0.408984375,
+          "previously_observed_target_cases": 1532,
+          "previously_observed_target_hits": 1289,
+          "unobserved_target_cases": 2564,
+          "unobserved_target_hits": 358,
+          "fresh_action_proposals": 4096,
+          "primitive_transition_slots": 4096,
+          "verified_action_slots": 4096,
+          "lookup_reference": {
+            "episodes": 512,
+            "hits": 3115,
+            "perfect": 21,
+            "score": 0.760498046875,
+            "trial_hits": [
+              115,
+              257,
+              369,
+              408,
+              469,
+              493,
+              496,
+              508
+            ],
+            "early": 0.482421875,
+            "late": 0.92734375
+          }
+        },
+        "heldout": {
+          "episodes": 512,
+          "hits": 548,
+          "perfect": 0,
+          "score": 0.1337890625,
+          "trial_hits": [
+            18,
+            52,
+            77,
+            80,
+            74,
+            94,
+            75,
+            78
+          ],
+          "early": 0.095703125,
+          "late": 0.156640625,
+          "previously_observed_target_cases": 1245,
+          "previously_observed_target_hits": 524,
+          "unobserved_target_cases": 2851,
+          "unobserved_target_hits": 24,
+          "fresh_action_proposals": 4096,
+          "primitive_transition_slots": 4096,
+          "verified_action_slots": 4096,
+          "lookup_reference": {
+            "episodes": 512,
+            "hits": 3140,
+            "perfect": 19,
+            "score": 0.7666015625,
+            "trial_hits": [
+              121,
+              264,
+              365,
+              426,
+              469,
+              492,
+              498,
+              505
+            ],
+            "early": 0.48828125,
+            "late": 0.93359375
+          }
+        }
+      }
+    },
+    {
+      "update": 1500,
+      "evaluation": {
+        "fresh_train": {
+          "episodes": 512,
+          "hits": 1746,
+          "perfect": 1,
+          "score": 0.42626953125,
+          "trial_hits": [
+            185,
+            225,
+            225,
+            203,
+            218,
+            215,
+            229,
+            246
+          ],
+          "early": 0.4134114583333333,
+          "late": 0.433984375,
+          "previously_observed_target_cases": 1506,
+          "previously_observed_target_hits": 1380,
+          "unobserved_target_cases": 2590,
+          "unobserved_target_hits": 366,
+          "fresh_action_proposals": 4096,
+          "primitive_transition_slots": 4096,
+          "verified_action_slots": 4096,
+          "lookup_reference": {
+            "episodes": 512,
+            "hits": 3115,
+            "perfect": 21,
+            "score": 0.760498046875,
+            "trial_hits": [
+              115,
+              257,
+              369,
+              408,
+              469,
+              493,
+              496,
+              508
+            ],
+            "early": 0.482421875,
+            "late": 0.92734375
+          }
+        },
+        "heldout": {
+          "episodes": 512,
+          "hits": 739,
+          "perfect": 0,
+          "score": 0.180419921875,
+          "trial_hits": [
+            18,
+            84,
+            108,
+            110,
+            96,
+            108,
+            106,
+            109
+          ],
+          "early": 0.13671875,
+          "late": 0.206640625,
+          "previously_observed_target_cases": 1141,
+          "previously_observed_target_hits": 721,
+          "unobserved_target_cases": 2955,
+          "unobserved_target_hits": 18,
+          "fresh_action_proposals": 4096,
+          "primitive_transition_slots": 4096,
+          "verified_action_slots": 4096,
+          "lookup_reference": {
+            "episodes": 512,
+            "hits": 3140,
+            "perfect": 19,
+            "score": 0.7666015625,
+            "trial_hits": [
+              121,
+              264,
+              365,
+              426,
+              469,
+              492,
+              498,
+              505
+            ],
+            "early": 0.48828125,
+            "late": 0.93359375
+          }
+        }
+      }
+    },
+    {
+      "update": 2000,
+      "evaluation": {
+        "fresh_train": {
+          "episodes": 512,
+          "hits": 1783,
+          "perfect": 1,
+          "score": 0.435302734375,
+          "trial_hits": [
+            185,
+            237,
+            231,
+            208,
+            222,
+            217,
+            233,
+            250
+          ],
+          "early": 0.4251302083333333,
+          "late": 0.44140625,
+          "previously_observed_target_cases": 1510,
+          "previously_observed_target_hits": 1420,
+          "unobserved_target_cases": 2586,
+          "unobserved_target_hits": 363,
+          "fresh_action_proposals": 4096,
+          "primitive_transition_slots": 4096,
+          "verified_action_slots": 4096,
+          "lookup_reference": {
+            "episodes": 512,
+            "hits": 3115,
+            "perfect": 21,
+            "score": 0.760498046875,
+            "trial_hits": [
+              115,
+              257,
+              369,
+              408,
+              469,
+              493,
+              496,
+              508
+            ],
+            "early": 0.482421875,
+            "late": 0.92734375
+          }
+        },
+        "heldout": {
+          "episodes": 512,
+          "hits": 841,
+          "perfect": 0,
+          "score": 0.205322265625,
+          "trial_hits": [
+            18,
+            114,
+            122,
+            122,
+            111,
+            124,
+            113,
+            117
+          ],
+          "early": 0.16536458333333334,
+          "late": 0.229296875,
+          "previously_observed_target_cases": 1099,
+          "previously_observed_target_hits": 823,
+          "unobserved_target_cases": 2997,
+          "unobserved_target_hits": 18,
+          "fresh_action_proposals": 4096,
+          "primitive_transition_slots": 4096,
+          "verified_action_slots": 4096,
+          "lookup_reference": {
+            "episodes": 512,
+            "hits": 3140,
+            "perfect": 19,
+            "score": 0.7666015625,
+            "trial_hits": [
+              121,
+              264,
+              365,
+              426,
+              469,
+              492,
+              498,
+              505
+            ],
+            "early": 0.48828125,
+            "late": 0.93359375
+          }
+        }
+      }
+    }
+  ],
+  "training_windows": [
+    {
+      "update": 500,
+      "score": 0.316822265625
+    },
+    {
+      "update": 1000,
+      "score": 0.36455078125
+    },
+    {
+      "update": 1500,
+      "score": 0.39993359375
+    },
+    {
+      "update": 2000,
+      "score": 0.410560546875
+    }
+  ],
+  "totals": {
+    "hits": 763836,
+    "episodes": 256000,
+    "primitive_transition_slots": 2048000,
+    "fresh_action_proposals": 2048000,
+    "different_group_returns": 62894,
+    "nonzero_gradients": 2000
+  },
+  "elapsed_s": 2.1504203216172755
+}
