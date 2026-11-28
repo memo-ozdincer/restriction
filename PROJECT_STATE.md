@@ -2218,3 +2218,22 @@ sampling (no clear CEM advantage); orthogonal pair and shared-selector
 pair remain zero. See
 [consolidated report](research/PARAMETRIC_MATHEMATICAL_CONSTRUCTION_2026-11-28.md).
 No remote jobs.
+
+## Andrews–Curtis discovery panel (Nov 28) complete
+
+All four registered tracks and explanatory follow-ups finished, six
+Trillium jobs (2963438, 2963442, 2963454, 2963476, 2963481, 2963486).
+Native frozen ACSolverX audit: fresh automorphic images 1273/1392,
+parents 512/512; matched image-length/witness controls 1364/1392.
+Swap and first-relator inversion depress performance despite exact
+canonical successor-set equality and equally short transported
+witnesses. Failed snapshot continuation loses to residual-budget
+root restart 130/1024 vs 227/1024. Small primitive barrier graph:
+ordinary 131/4096 heldout barrier vs 1233/4096 matched controls;
+branch 330/4096 driven by one seed/root. Exact Markov recurrence on
+that root: ordinary gate-entry 1.42%, conditional finish 99.27%;
+branch entry 91.75%, conditional finish 99.95%. Autonomous 2–4
+primitive programs do not improve heldout performance, even after
+externally allocated exploration. No claim of generic superiority,
+novel conjecture solution, or full upstream training reproduction.
+See [panel report](research/experiments/ac_panel/README.md).
