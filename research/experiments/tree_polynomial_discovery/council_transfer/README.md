@@ -24,3 +24,7 @@ Two saved seeds, 84 runs (72 learned +12 uniform), 22,020,096 calls.
 This is diagnostic, not a claim that degree shuffling matches all
 initial statistics or that cross-index transfer proves general math.
 No more compute merely for statistical polishing.
+
+Submitted on Trillium as job 2963436, def-zhijing/debug, 192 CPUs,
+15-minute limit. Remote snapshot /scratch/memoozd/rrl/tree-transfer-20261128-3ab593a.
+All ten input/source checksums matched before submission.
