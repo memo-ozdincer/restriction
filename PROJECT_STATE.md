@@ -2182,3 +2182,14 @@ Both observed running before SSH multiplex expired; pending retrieval,
 no duplicate submissions. See
 [experiment report](research/experiments/tree_polynomial_discovery/README.md)
 and [historical audit](research/experiments/tree_polynomial_discovery/AUDIT_RESULTS.md).
+
+Tree-polynomial followups retrieved November 28: 2957070 and 2957103
+both completed exit 0, all 129 final batches independently replayed
+exact, no warnings. Corrected normalized PG remains zero-hit and
+collapses to stars on independence tasks. Raw CEM plus local search
+at equal 4.194M calls per start arm yields 768 vs 2 successful endpoints
+(n56/i28) and 833 vs 3 (n60/i30), learned vs uniform; zero initial
+and final unassisted hits. Hard n56/i27, n70/n101 double remain
+unsolved. Complete cycle is not superior to single deletion in the
+strong positive comparisons. See updated tree-polynomial README and
+retrieved_cycle/retrieved_corrected evidence. No outstanding jobs.

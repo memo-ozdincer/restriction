@@ -150,3 +150,72 @@ not final adjudication. On Nov 28 SSH socket was absent and
 Pending restoration of existing authentication: obtain scheduler
 exit states, retrieve result directories/checksums, independently
 verify and report. No duplicate submissions.
+
+## Final followup outcomes (retrieved November 28)
+
+Both followups completed exit 0, 192 CPUs each: 2957070 (cycle
+panel, tri0002, 8m49s), 2957103 (corrected PG, tri0341, 2m33s).
+All retrieved source-output manifests checked; strict independent
+replay matches all 129 final frozen batches, checks 1,208 saved
+graph records, zero warnings. Training-call consistency checked
+for 92,274,688 and 4,325,376 respectively; evaluation calls 152,832
+and 76,032. Saved witnesses are capped per run; cumulative training
+counters are consistency checked, not every historical proposal replayed.
+
+### Corrected PG (33 runs)
+
+No assigned-target hits in any training or evaluation. Equality guard
+eliminates all artificial constant-group updates; normalized independence
+PG still converges to star scores (n26/i13 -1/13, n56/i27 and i28
+-1/28, n70 double -1/35). The ordinary and structural-balanced n56/i27
+final samples are all one exact unlabeled class in every seed. Matched
+random withholding preserves a few additional classes but generates
+no success. Domination normalized PG likewise collapses to a narrow
+class, not a star necessarily. Thus normalized PG failure and the
+independence star attractor survive correction; no credible advantage
+for balancing.
+
+### Complete-cycle versus single deletion, uniform versus learned proposer
+
+The raw-score groups below each use four runs (two seeds x two
+deletion strategies), equal verifier-call budgets within target.
+Endpoint counts are successful local-search starts, not necessarily
+unique across runs. Training-hit counts include intermediate candidate
+checks. Learned CEM is elite imitation of search-improved trees, not
+ordinary on-policy RLVR.
+
+| Target | Calls per start arm | Uniform endpoint successes / starts | Learned endpoint successes / starts | Uniform successful candidate checks | Learned successful candidate checks |
+|---|---:|---:|---:|---:|---:|
+| n26 i13 | 4194304 | 6/64848 | 21/18622 | 9 | 45 |
+| n56 i28 | 4194304 | 2/97988 | 768/24493 | 9 | 3622 |
+| n60 i30 | 4194304 | 3/98979 | 833/26000 | 8 | 3697 |
+| n56 i27 | 4194304 | 0/97812 | 0/18397 | 0 | 0 |
+| n70 double | 4194304 | 0/96430 | 0/95691 | 0 | 0 |
+| n101 double | 2097152 | 0/46681 | 0/22462 | 0 | 0 |
+
+At n56/i28, raw CEM cycle and single arms produce respectively
+202 and 566 successful endpoints (both two seeds); at n60/i30,
+200 and 633. Single deletion outperforms complete cycle in these
+aggregates, despite lower search completeness per insertion: no
+claim complete-cycle search is the mechanism. Some raw learned
+first hits arrive below original 131072-call budget (n56/i28 35712,
+n60/i30 34359). Normalized CEM finds no target hit on any task;
+normalized uniform search finds four n26 endpoint successes only.
+No initial proposal in any group is a target success; all final
+fresh-policy evaluations zero. The hard i27 and both double targets
+remain unsolved in all arms (including raw and normalized).
+Off-target single violations occur in a few raw n56 hard runs.
+This substantially reproduces the published pattern of useful
+learned proposal distributions with no observed autonomous generation,
+and suggests a large efficiency advantage in search-assisted discovery
+without implying learned generalization or evidence of new mathematical
+construction principles. Because iterative learning and local search
+are coupled, the comparison is whole-algorithm, not isolated causal
+effect of a frozen proposer. The independent historical frozen-start
+probe separately supports a learned-distribution effect.
+
+No further runs launched merely to improve replication counts.
+Next research question, if selected, is whether the search-useful
+distribution can be converted into independent capability, and why
+the gap persists despite thousands of successful searched objects.
+Fixed-n policies do not yet test cross-size transfer.

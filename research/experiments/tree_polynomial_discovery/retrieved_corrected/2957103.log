@@ -1,0 +1,98 @@
+tri0341
+2026-11-27T21:08:24-05:00
+3.11.5 (main, Oct 28 2026, 12:48:11) [GCC 12.3.1 20230526]
+2.4.2
+environment.py: OK
+test_environment.py: OK
+train.py: OK
+test_train.py: OK
+panel.py: OK
+corrected_panel.py: OK
+corrected.sbatch: OK
+{"output": "/tmp/tmpwtp1p9cg/o.json", "calls": 16, "hits": 0, "unique_hits": 0, "best": -0.3192019950124688, "max_violations": 0, "elapsed": 0.002445263002300635, "qps": 11450.711017038288}
+{"output": "/tmp/tmpwtp1p9cg/o.json", "calls": 16, "hits": 0, "unique_hits": 0, "best": -0.3192019950124688, "max_violations": 0, "elapsed": 0.001005131023703143, "qps": 27857.06474051642}
+{"output": "/tmp/tmpwtp1p9cg/o.json", "calls": 16, "hits": 0, "unique_hits": 0, "best": -0.3568904593639576, "max_violations": 0, "elapsed": 0.004710025008535013, "qps": 5944.76673675009}
+{"output": "/tmp/tmpwtp1p9cg/o.json", "calls": 16, "hits": 0, "unique_hits": 0, "best": -0.3568904593639576, "max_violations": 0, "elapsed": 0.0016830020176712424, "qps": 16636.937868169283}
+{"output": "/tmp/tmpwtp1p9cg/o.json", "calls": 16, "hits": 0, "unique_hits": 0, "best": -0.3192019950124688, "max_violations": 0, "elapsed": 0.0020419319916982204, "qps": 13712.503704255667}
+{"output": "/tmp/tmpwtp1p9cg/o.json", "calls": 16, "hits": 0, "unique_hits": 0, "best": -0.3192019950124688, "max_violations": 0, "elapsed": 0.002012982004089281, "qps": 13909.712030767925}
+{"output": "/tmp/tmpwtp1p9cg/o.json", "calls": 48, "hits": 0, "unique_hits": 0, "best": -0.3192019950124688, "max_violations": 0, "elapsed": 0.00372906299890019, "qps": 16089.832758978799}
+{"output": "/tmp/tmpwtp1p9cg/o.json", "calls": 48, "hits": 0, "unique_hits": 0, "best": -0.3192019950124688, "max_violations": 0, "elapsed": 0.0037716329970862716, "qps": 15908.22862307978}
+{"output": "/tmp/tmpwtp1p9cg/o.json", "calls": 24, "hits": 0, "unique_hits": 0, "best": -0.3192019950124688, "max_violations": 0, "elapsed": 0.0015886010078247637, "qps": 22661.448546664342}
+{"output": "/tmp/tmpwtp1p9cg/o.json", "calls": 24, "hits": 0, "unique_hits": 0, "best": -0.3192019950124688, "max_violations": 0, "elapsed": 0.0015692920133005828, "qps": 22940.281155375094}
+----------------------------------------------------------------------
+Ran 14 tests in 0.684s
+
+OK
+i26-13-pg-normalized-ordinary-43 0
+i26-13-pg-normalized-ordinary-42 0
+i26-13-pg-normalized-ordinary-44 0
+i56-27-pg-normalized-balanced-43 0
+i56-28-pg-normalized-ordinary-43 0
+i56-27-pg-normalized-ordinary-43 0
+i56-27-pg-normalized-balanced-42 0
+i56-28-pg-normalized-ordinary-42 0
+i56-27-pg-normalized-balanced-44 0
+i56-28-pg-normalized-ordinary-44 0
+i56-27-pg-normalized-ordinary-44 0
+i56-27-pg-normalized-ordinary-42 0
+i56-27-pg-normalized-matched-42 0
+i56-27-pg-normalized-matched-43 0
+i56-27-pg-normalized-matched-44 0
+i70-double-pg-normalized-balanced-42 0
+i70-double-pg-normalized-ordinary-44 0
+i70-double-pg-normalized-ordinary-43 0
+i70-double-pg-normalized-ordinary-42 0
+i70-double-pg-normalized-balanced-43 0
+i70-double-pg-normalized-balanced-44 0
+i70-double-pg-normalized-matched-43 0
+i70-double-pg-normalized-matched-42 0
+i70-double-pg-normalized-matched-44 0
+d101-double-pg-normalized-ordinary-43 0
+d101-double-pg-normalized-balanced-43 0
+d101-double-pg-normalized-balanced-42 0
+d101-double-pg-normalized-ordinary-44 0
+d101-double-pg-normalized-ordinary-42 0
+d101-double-pg-normalized-balanced-44 0
+d101-double-pg-normalized-matched-42 0
+d101-double-pg-normalized-matched-44 0
+d101-double-pg-normalized-matched-43 0
+2026-11-27T21:10:51-05:00
+
+scontrol show job 2957103
+JobId=2957103 JobName=tree-poly-pg-guard
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2426677 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:02:33 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-11-27T21:08:16 EligibleTime=2026-11-27T21:08:16
+   AccrueTime=2026-11-27T21:08:16
+   StartTime=2026-11-27T21:08:19 EndTime=2026-11-27T21:10:52 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-27T21:08:19 Scheduler=Main
+   Partition=compute AllocNode:Sid=tri-login03:1655516
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0341
+   BatchHost=tri0341
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/tree-poly-pg-guard-20261127-2149260/corrected.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --output=%j.log corrected.sbatch --export=NONE --get-user-env --parsable --output=%j.log corrected.sbatch
+   WorkDir=/scratch/memoozd/rrl/tree-poly-pg-guard-20261127-2149260
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --output=%j.log corrected.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/tree-poly-pg-guard-20261127-2149260/2957103.log
+   TresPerTask=cpu=192
+
+sacct -j 2957103
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2957103      tree-poly+ def-zhiji+   00:02:33                         00:00:00   00:00:00      0:0 
+2957103.bat+      batch def-zhiji+   00:02:33                         00:00:00   00:00:00      0:0 
+2957103.ext+     extern def-zhiji+   00:02:33                         00:00:00   00:00:00      0:0 
+
