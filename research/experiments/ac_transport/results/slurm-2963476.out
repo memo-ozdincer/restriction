@@ -1,0 +1,105 @@
+probe 0.6.0 [CpuDevice(id=0)] 2.4.2
+all rollout shards done 16
+160 13 25 False False 0.186
+179 10 25 False False 0.423
+101 14 75 False False 0.684
+174 2 25 False False 0.878
+142 5 75 False False 1.188
+179 1 75 False False 1.411
+145 11 125 False False 1.611
+101 7 75 False False 1.847
+148 14 25 False False 2.232
+136 1 25 False False 2.58
+156 11 75 False False 2.643
+101 9 25 False False 2.925
+169 4 75 False False 3.232
+77 12 75 False False 3.41
+71 10 125 False False 3.574
+148 13 75 False False 3.824
+136 15 125 False False 4.014
+136 8 125 False False 4.198
+175 8 125 False False 4.328
+160 11 125 False False 4.496
+168 1 75 False False 4.804
+172 10 25 False False 5.02
+160 6 125 False False 5.205
+168 5 125 False False 5.543
+151 9 25 False False 5.912
+167 13 125 False False 6.185
+172 13 75 False False 6.362
+179 7 25 False False 6.599
+83 5 25 False False 6.851
+124 12 125 False False 7.104
+166 8 25 False False 7.406
+166 10 25 False False 7.486
+167 13 75 False False 7.796
+179 6 25 False False 8.014
+169 8 25 False False 8.32
+174 2 125 False False 8.559
+167 0 75 False False 8.927
+179 9 25 False False 9.256
+168 5 25 False False 9.543
+160 3 75 False False 9.621
+77 12 125 False False 9.857
+166 9 125 False False 10.056
+124 12 25 False False 10.283
+136 1 125 False False 10.532
+174 5 75 False False 10.667
+148 7 75 False False 11.012
+150 1 75 False False 11.191
+179 7 75 False False 11.41
+71 11 25 False False 11.61
+160 8 75 False False 11.876
+169 0 75 False False 12.064
+148 4 125 False False 12.427
+142 7 75 False False 12.503
+101 9 125 False False 12.77
+145 7 75 False False 13.014
+179 2 25 False False 13.211
+169 2 25 False False 13.505
+60 13 125 False False 13.853
+174 9 75 False False 13.928
+151 15 125 False False 14.248
+71 0 25 False False 14.463
+150 15 125 False False 14.585
+179 2 75 False False 14.805
+142 14 125 False False 14.848
+
+scontrol show job 2963476
+JobId=2963476 JobName=ac-transport
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12395026 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:02 TimeLimit=00:40:00 TimeMin=N/A
+   SubmitTime=2026-11-28T16:52:10 EligibleTime=2026-11-28T16:52:10
+   AccrueTime=2026-11-28T16:52:10
+   StartTime=2026-11-28T16:52:11 EndTime=2026-11-28T16:53:13 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-28T16:52:11 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login04:1832552
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0104
+   BatchHost=tri0104
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/ac-transport-20261128/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env sweep.sbatch --export=NONE --get-user-env sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/ac-transport-20261128
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/ac-transport-20261128/slurm-2963476.out
+   TresPerTask=cpu=192
+
+sacct -j 2963476
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2963476      ac-transp+ def-zhiji+   00:01:02                         00:00:00   00:00:00      0:0 
+2963476.bat+      batch def-zhiji+   00:01:02                         00:00:00   00:00:00      0:0 
+2963476.ext+     extern def-zhiji+   00:01:02                         00:00:00   00:00:00      0:0 
+

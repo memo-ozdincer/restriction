@@ -1,0 +1,104 @@
+all rollout shards done 16
+179 10 25 True True
+71 10 125 False True
+77 12 75 False True
+179 1 75 True False
+142 5 75 False False
+101 9 25 False False
+145 11 125 False False
+136 1 25 False False
+101 14 75 False False
+156 11 75 False False
+148 14 25 False False
+169 4 75 False False
+101 7 75 False False
+136 15 125 False False
+136 8 125 False False
+175 8 125 False False
+174 2 25 False False
+148 13 75 False False
+160 13 25 False False
+83 5 25 False True
+179 6 25 True True
+179 7 25 True False
+172 10 25 False False
+168 5 125 False False
+124 12 125 False False
+172 13 75 False False
+168 1 75 False False
+160 11 125 False False
+179 9 25 False True
+167 13 125 False False
+160 6 125 False False
+166 10 25 False False
+166 8 25 False False
+71 11 25 True True
+77 12 125 False True
+167 13 75 False False
+151 9 25 False False
+179 7 75 True True
+169 8 25 False False
+167 0 75 False False
+124 12 25 False False
+168 5 25 False False
+166 9 125 False False
+136 1 125 False False
+174 2 125 False False
+71 0 25 True True
+60 13 125 False True
+179 2 25 False True
+148 7 75 False False
+160 3 75 False False
+142 7 75 False False
+179 2 75 True True
+101 9 125 False False
+145 7 75 False False
+169 0 75 False False
+150 1 75 False False
+148 4 125 False False
+160 8 75 False False
+169 2 25 False False
+174 5 75 False False
+142 14 125 False False
+151 15 125 False False
+174 9 75 False False
+150 15 125 False False
+
+scontrol show job 2963481
+JobId=2963481 JobName=ac-transport-followup
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12395026 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:05 TimeLimit=00:40:00 TimeMin=N/A
+   SubmitTime=2026-11-28T16:55:05 EligibleTime=2026-11-28T16:55:05
+   AccrueTime=2026-11-28T16:55:05
+   StartTime=2026-11-28T16:55:06 EndTime=2026-11-28T16:56:11 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-28T16:55:06 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login04:1852270
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0104
+   BatchHost=tri0104
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/ac-transport-20261128/followup.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env followup.sbatch --export=NONE --get-user-env followup.sbatch
+   WorkDir=/scratch/memoozd/rrl/ac-transport-20261128
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env followup.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/ac-transport-20261128/slurm-2963481.out
+   TresPerTask=cpu=192
+
+sacct -j 2963481
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2963481      ac-transp+ def-zhiji+   00:01:06                         00:00:00   00:00:00      0:0 
+2963481.bat+      batch def-zhiji+   00:01:06                         00:00:00   00:00:00      0:0 
+2963481.ext+     extern def-zhiji+   00:01:06                         00:00:00   00:00:00      0:0 
+
