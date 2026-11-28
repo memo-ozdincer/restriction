@@ -1,0 +1,133 @@
+environment.py: OK
+train.py: OK
+local_search.py: OK
+council_transfer/README.md: OK
+council_transfer/run.py: OK
+council_transfer/sweep.sbatch: OK
+inputs/i56-27-raw-single-cem-42.json.gz: OK
+inputs/i56-27-raw-single-cem-43.json.gz: OK
+inputs/i56-28-raw-single-cem-42.json.gz: OK
+inputs/i56-28-raw-single-cem-43.json.gz: OK
+27-28-raw-43-original 42 210
+27-28-raw-42-shuffle 27 138
+28-28-raw-43-relabel 86 338
+28-28-raw-42-original 74 275
+28-28-raw-43-original 70 272
+27-27-raw-42-relabel 0 0
+27-28-raw-43-shuffle 35 154
+27-27-raw-42-shuffle 0 0
+28-28-raw-42-relabel 59 248
+27-28-raw-42-relabel 44 236
+27-27-raw-43-shuffle 0 0
+27-27-raw-42-original 0 0
+27-27-raw-43-relabel 0 0
+27-27-raw-43-original 0 0
+28-27-raw-43-shuffle 0 0
+27-28-raw-42-original 30 167
+28-28-raw-42-shuffle 82 233
+27-28-raw-43-relabel 32 201
+28-28-raw-43-shuffle 82 371
+28-27-raw-42-original 0 0
+28-27-raw-42-shuffle 0 0
+28-27-raw-43-original 0 0
+28-27-raw-42-relabel 0 0
+28-27-raw-43-relabel 0 0
+27-28-normalized-43-original 113 549
+27-28-normalized-43-shuffle 107 668
+27-28-binary-42-original 0 0
+27-28-normalized-42-shuffle 90 511
+27-28-normalized-42-original 103 553
+28-28-binary-43-original 0 0
+28-28-normalized-43-shuffle 26 169
+28-27-normalized-42-original 0 0
+27-28-binary-42-shuffle 0 0
+27-28-binary-43-original 0 0
+27-28-binary-43-relabel 0 0
+28-28-binary-43-shuffle 0 0
+27-28-normalized-43-relabel 95 695
+27-28-normalized-42-relabel 107 544
+28-28-normalized-43-original 39 358
+28-28-binary-42-shuffle 0 0
+27-27-normalized-42-original 0 0
+28-28-normalized-43-relabel 38 289
+27-27-binary-42-shuffle 0 0
+27-27-normalized-43-shuffle 0 0
+28-28-normalized-42-original 35 251
+28-28-binary-43-relabel 0 0
+27-27-binary-42-original 0 0
+28-28-binary-42-relabel 1 29
+27-27-normalized-43-original 0 0
+None-27-raw-43-uniform 0 0
+28-28-normalized-42-shuffle 29 217
+27-28-binary-43-shuffle 0 0
+28-28-binary-42-original 0 0
+28-27-normalized-42-relabel 0 0
+27-27-normalized-42-shuffle 0 0
+28-27-normalized-42-shuffle 0 0
+27-27-binary-43-shuffle 0 0
+None-28-raw-42-uniform 0 0
+27-27-normalized-43-relabel 0 0
+27-27-binary-43-original 0 0
+27-28-binary-42-relabel 0 0
+28-27-binary-42-shuffle 0 0
+None-28-raw-43-uniform 0 0
+27-27-binary-43-relabel 0 0
+28-28-normalized-42-relabel 37 338
+None-27-raw-42-uniform 0 0
+28-27-normalized-43-original 0 0
+28-27-binary-42-original 0 0
+27-27-binary-42-relabel 0 0
+28-27-normalized-43-shuffle 0 0
+28-27-binary-43-shuffle 0 0
+27-27-normalized-42-relabel 0 0
+28-27-binary-43-original 0 0
+28-27-normalized-43-relabel 0 0
+28-27-binary-43-relabel 0 0
+None-27-binary-42-uniform 0 0
+28-27-binary-42-relabel 0 0
+None-27-normalized-42-uniform 0 0
+None-28-normalized-42-uniform 0 0
+None-28-normalized-43-uniform 0 0
+None-28-binary-42-uniform 0 0
+None-27-normalized-43-uniform 0 0
+None-28-binary-43-uniform 0 0
+None-27-binary-43-uniform 0 0
+
+scontrol show job 2963436
+JobId=2963436 JobName=tree-transfer
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12406546 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:20 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-11-28T16:45:55 EligibleTime=2026-11-28T16:45:55
+   AccrueTime=2026-11-28T16:45:55
+   StartTime=2026-11-28T16:45:56 EndTime=2026-11-28T16:47:16 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-28T16:45:56 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login04:1792502
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0002
+   BatchHost=tri0002
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/tree-transfer-20261128-3ab593a/council_transfer/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --output=%j.log council_transfer/sweep.sbatch --export=NONE --get-user-env --parsable --output=%j.log council_transfer/sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/tree-transfer-20261128-3ab593a
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --output=%j.log council_transfer/sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/tree-transfer-20261128-3ab593a/2963436.log
+   TresPerTask=cpu=192
+
+sacct -j 2963436
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2963436      tree-tran+ def-zhiji+   00:01:20                         00:00:00   00:00:00      0:0 
+2963436.bat+      batch def-zhiji+   00:01:20                         00:00:00   00:00:00      0:0 
+2963436.ext+     extern def-zhiji+   00:01:20                         00:00:00   00:00:00      0:0 
+
