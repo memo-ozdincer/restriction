@@ -4383,3 +4383,14 @@ from the algorithmic commit where possible.
   the model and action distribution unchanged. No claim of reproducing
   610 reported beam solves. If native/independent disagree, investigate
   before evaluation.
+
+- D-172 resolution (same session, before panel inference): native JAX
+  replay validates all 607/607 flagged roots. The independent checker
+  had assumed lexicographically minimal cyclic rotation, whereas the
+  pinned padded masked-Booth implementation can return a different
+  orientation (e.g. (-2,-1,-2) rather than (-2,-2,-1)), which changes
+  subsequent packed action indices. Mirror actual native orientation
+  in the independent scalar transition replay, keep mathematical
+  canonicalization separate for split deduplication. Corrected scalar
+  replay also validates 607/607; no exclusion of flagged roots for
+  the earlier mismatch. No upstream code or weights changed.
