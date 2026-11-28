@@ -1,0 +1,64 @@
+tri0196
+2026-11-28T16:59:24-05:00
+3.11.5 (main, Oct 28 2026, 12:48:11) [GCC 12.3.1 20230526] 2.4.2
+internal_replan_followup/README.md: OK
+internal_replan_followup/base.py: OK
+internal_replan_followup/train.py: OK
+internal_replan_followup/audit.py: OK
+internal_replan_followup/test_train.py: OK
+internal_replan_followup/sweep.sbatch: OK
+internal_replan_followup/checkpoints/hidden_noise-42.json: OK
+internal_replan_followup/checkpoints/hidden_noise-43.json: OK
+internal_replan_followup/checkpoints/hidden_noise-44.json: OK
+internal_replan_followup/checkpoints/hidden_noise-45.json: OK
+internal_snapshot_exposure/README.md: OK
+internal_snapshot_exposure/corridor.py: OK
+internal_snapshot_exposure/run.py: OK
+internal_snapshot_exposure/test_run.py: OK
+internal_snapshot_exposure/audit.py: OK
+internal_snapshot_exposure/sweep.sbatch: OK
+internal_history_balanced/README.md: OK
+internal_history_balanced/run.py: OK
+internal_history_balanced/test_run.py: OK
+internal_history_balanced/sweep.sbatch: OK
+README.md: OK
+sweep.sbatch: OK
+
+scontrol show job 2963488
+JobId=2963488 JobName=internal-compute-followup
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12392722 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:40 TimeLimit=00:25:00 TimeMin=N/A
+   SubmitTime=2026-11-28T16:59:13 EligibleTime=2026-11-28T16:59:13
+   AccrueTime=2026-11-28T16:59:13
+   StartTime=2026-11-28T16:59:20 EndTime=2026-11-28T17:00:00 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-28T16:59:20 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login04:1878346
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0196
+   BatchHost=tri0196
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/internal-computation-followup-20261128-33a4212/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/internal-computation-followup-20261128-33a4212 --output=/scratch/memoozd/rrl/internal-computation-followup-20261128-33a4212/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/internal-computation-followup-20261128-33a4212 --output=/scratch/memoozd/rrl/internal-computation-followup-20261128-33a4212/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/internal-computation-followup-20261128-33a4212
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/internal-computation-followup-20261128-33a4212 --output=/scratch/memoozd/rrl/internal-computation-followup-20261128-33a4212/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/internal-computation-followup-20261128-33a4212/2963488.log
+   TresPerTask=cpu=192
+
+sacct -j 2963488
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2963488      internal-+ def-zhiji+   00:00:40                         00:00:00   00:00:00      0:0 
+2963488.bat+      batch def-zhiji+   00:00:40                         00:00:00   00:00:00      0:0 
+2963488.ext+     extern def-zhiji+   00:00:40                         00:00:00   00:00:00      0:0 
+

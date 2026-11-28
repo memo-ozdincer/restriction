@@ -111,3 +111,39 @@ parent panel may run one per worker. Use default registered config:
 `python run.py --mode MODE --seed SEED --out results/MODE-SEED.json`.
 Audit with `python audit.py results`. No remote submission in this
 implementation session.
+
+### Outcome-motivated inference-only follow-up (registered before audit)
+
+The paired panel's same-observation reuse seed 42 produced 99.87% exact
+long-scale 18-tick success (256/256 sampled), versus 24.33% independent
+noise and 25.00% fixed. Other paired seed differences were small. This
+motivates a fixed-weight test to distinguish an artifact of the original
+held-out bank from actual algorithm extrapolation. Evaluate only the
+four paired seed42 arms (fixed, independent, same, same-switch) at
+6/12/18/24/32 ticks on fresh long same-family boards and longer-distance,
+deeper long, and depth-four families, fixed independent seeds 99001–99004
+and 512 boards each. No training, checkpoint selection, or tuning.
+This selected-seed audit does not estimate an intervention's average effect.
+The exact panel and evaluation code are in audit_outlier.py.
+
+Results (exact success probabilities; sampled wins in parentheses) for the
+seed42 outcome-motivated fresh test:
+
+| Fresh family and diagnostic ticks | Fixed | Independent noise | Same-observation reuse | Same→fixed |
+|---|---:|---:|---:|---:|
+| Depth2, lengths4–6, 18 ticks | 24.99% (130/512) | 24.20% (130/512) | 99.86% (512/512) | 50.01% (246/512) |
+| Depth2, lengths7–9, 32 ticks | 25.00% (134/512) | 25.00% (134/512) | 99.75% (510/512) | 49.97% (259/512) |
+| Depth3, lengths3–4, 18 ticks | 18.41% (97/512) | 12.45% (74/512) | 99.79% (510/512) | 37.08% (203/512) |
+| Depth4, lengths1–2, 12 ticks | 12.50% (67/512) | 7.96% (41/512) | 97.16% (497/512) | 42.29% (218/512) |
+
+The exceptional shared-prefix policy reproducibly extrapolates far beyond
+its original six-tick training range, including novel depth and primitive
+path lengths. It is NOT uniformly robust to extra ticks: depth4 success
+drops from 97.16% at 12 to 49.57% at 18 and 42.17% at 32. This complements
+the original poor stale-goal revision diagnostic. These selected-seed
+results are evidence of actual acquired computation, not evidence that
+snapshot reuse systematically beats independent training. At native six
+ticks the original four-seed snapshot reuse average was worse than
+independent hidden noise; the long18 mean advantage was overwhelmingly
+driven by seed42. All exact and independently sampled results:
+outlier_audit.json. No training took place in this audit.

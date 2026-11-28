@@ -1,0 +1,55 @@
+tri0196
+2026-11-28T16:59:25-05:00
+3.11.5 (main, Oct 28 2026, 12:48:11) [GCC 12.3.1 20230526] 2.4.2
+691dea36bf46b1d2450a37c1a65d22e467ff9d67b191946ce6d901049434adf8  train.py
+18e08ab2c05b449b09c1712c4c6986494e74419a73290ea324996149a257f6a8  base.py
+073910b26895c2db8bfead4317e2277dc28ab8216036a1b4c00b8de89bfff258  test_train.py
+f9b60fd36d3c131620342c91c5c83a991475e3c941929a7162d5bc22a28c83c3  audit.py
+e62a5feaea9bc3f2507d0c8ce2cf3f9303f30209e7c699fda38843ce6eec7357  README.md
+852b5d826582389388a778a96fcfb1623faed1f1f635ef3b447eda4c46ee039e  sweep.sbatch
+50163acbe3ee7c022650719b33039ba7bbd1f44f24888c7b325a2a3696b8f52b  checkpoints/hidden_noise-42.json
+3ad8975dcd89bc2b5f142af45cdb1c52e5ac25c08f6b2d7682cb3cbdaee9d953  checkpoints/hidden_noise-43.json
+3d0f90619d1bc4e045e15758ed78c2c0f58b80e18f48f152e91183d4502a881b  checkpoints/hidden_noise-44.json
+674a85caf241268a48eb549055913a82041d625194501804d809eec00ce0e74c  checkpoints/hidden_noise-45.json
+test_bptt_across_changed_goal (test_train.Tests.test_bptt_across_changed_goal) ... ok
+test_mode_budgets (test_train.Tests.test_mode_budgets) ... ok
+test_ordinary12_equals_contiguous (test_train.Tests.test_ordinary12_equals_contiguous) ... ok
+test_reset_equals_six_ticks (test_train.Tests.test_reset_equals_six_ticks) ... ok
+test_revision_no_prior_exact_matches_baseline (test_train.Tests.test_revision_no_prior_exact_matches_baseline) ... ok
+test_revision_same_equals_combined_root (test_train.Tests.test_revision_same_equals_combined_root) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.270s
+
+OK
+{"seed": 42, "mode": "reset", "sec": 11.642115116119385, "fresh18": 0.25030007228397666, "stale6_18": 0.2503000253547258}
+{"seed": 43, "mode": "ordinary12", "sec": 11.684340238571167, "fresh18": 0.50370169665264, "stale6_18": 0.4341691302613336}
+{"seed": 42, "mode": "replan", "sec": 11.71803331375122, "fresh18": 0.17059781697041296, "stale6_18": 0.1904503988005865}
+{"seed": 43, "mode": "reset", "sec": 11.725836038589478, "fresh18": 0.3673029063063211, "stale6_18": 0.36641766469561227}
+{"seed": 45, "mode": "reset", "sec": 11.758761644363403, "fresh18": 0.4797460455445652, "stale6_18": 0.4797458995037684}
+{"seed": 43, "mode": "replan", "sec": 11.7689950466156, "fresh18": 0.5224094619234328, "stale6_18": 0.39210490900582345}
+{"seed": 42, "mode": "replan_interrupt", "sec": 11.770694255828857, "fresh18": 0.011023319839410411, "stale6_18": 0.004939569803002734}
+{"seed": 45, "mode": "ordinary12", "sec": 11.777166843414307, "fresh18": 0.4671808023041041, "stale6_18": 0.4658776232380283}
+{"seed": 45, "mode": "replan", "sec": 11.776521444320679, "fresh18": 0.017000919650909798, "stale6_18": 0.016833524610462593}
+{"seed": 44, "mode": "ordinary12", "sec": 11.788869857788086, "fresh18": 0.43342447509214777, "stale6_18": 0.43342276029619387}
+{"seed": 42, "mode": "ordinary12", "sec": 11.788002014160156, "fresh18": 0.5002659431374448, "stale6_18": 0.49971603125807545}
+{"seed": 44, "mode": "reset", "sec": 11.793792247772217, "fresh18": 0.43289638160947475, "stale6_18": 0.4328959427365219}
+{"seed": 45, "mode": "replan_interrupt", "sec": 11.79685664176941, "fresh18": 0.5114194896037954, "stale6_18": 0.9093235280056802}
+{"seed": 44, "mode": "replan_interrupt", "sec": 11.81770133972168, "fresh18": 0.24396245572824882, "stale6_18": 0.21057807446318766}
+{"seed": 43, "mode": "replan_interrupt", "sec": 11.84029483795166, "fresh18": 0.1992029511874237, "stale6_18": 0.21439380015109566}
+{"seed": 44, "mode": "replan", "sec": 11.856819152832031, "fresh18": 0.20485863976010418, "stale6_18": 0.1781333191328901}
+{"seed": 44, "mode": "replan_noise", "sec": 12.18818187713623, "fresh18": 0.5161881923064022, "stale6_18": 0.5347285260134571}
+{"seed": 45, "mode": "noise6", "sec": 12.223737001419067, "fresh18": 0.43769315309421936, "stale6_18": 0.4376918055132437}
+{"seed": 43, "mode": "noise6", "sec": 12.239875316619873, "fresh18": 0.49948770347571325, "stale6_18": 0.499419738196532}
+{"seed": 45, "mode": "replan_noise", "sec": 12.28181767463684, "fresh18": 0.3695347694113131, "stale6_18": 0.36638788145960693}
+{"seed": 43, "mode": "replan_noise", "sec": 12.303742408752441, "fresh18": 0.2869491690137652, "stale6_18": 0.31789516614804586}
+{"seed": 42, "mode": "noise6", "sec": 12.333087682723999, "fresh18": 0.25055517769347113, "stale6_18": 0.25057164051504777}
+{"seed": 44, "mode": "noise6", "sec": 12.342567443847656, "fresh18": 0.45795072078003435, "stale6_18": 0.4579480451636096}
+{"seed": 42, "mode": "replan_noise", "sec": 12.395795822143555, "fresh18": 0.1693870852855197, "stale6_18": 0.13803458656412745}
+Verified 24 rows and 4 paired seeds.
+noise6 {'same6': 1.0, 'longer6': 0.862, 'deeper6': 0.898, 'fresh18': 0.411, 'stale6_18': 0.411, 'stale12_18': 0.411, 'same6_18': 0.411, 'same12_18': 0.411}
+ordinary12 {'same6': 0.985, 'longer6': 0.745, 'deeper6': 0.798, 'fresh18': 0.476, 'stale6_18': 0.458, 'stale12_18': 0.43, 'same6_18': 0.486, 'same12_18': 0.514}
+replan {'same6': 0.724, 'longer6': 0.526, 'deeper6': 0.43, 'fresh18': 0.229, 'stale6_18': 0.194, 'stale12_18': 0.165, 'same6_18': 0.199, 'same12_18': 0.25}
+replan_interrupt {'same6': 0.841, 'longer6': 0.689, 'deeper6': 0.685, 'fresh18': 0.241, 'stale6_18': 0.335, 'stale12_18': 0.148, 'same6_18': 0.132, 'same12_18': 0.32}
+replan_noise {'same6': 0.823, 'longer6': 0.6, 'deeper6': 0.601, 'fresh18': 0.336, 'stale6_18': 0.339, 'stale12_18': 0.315, 'same6_18': 0.34, 'same12_18': 0.312}
+reset {'same6': 1.0, 'longer6': 0.898, 'deeper6': 0.938, 'fresh18': 0.383, 'stale6_18': 0.382, 'stale12_18': 0.382, 'same6_18': 0.383, 'same12_18': 0.383}

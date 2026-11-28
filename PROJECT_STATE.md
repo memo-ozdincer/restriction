@@ -2237,3 +2237,29 @@ primitive programs do not improve heldout performance, even after
 externally allocated exploration. No claim of generic superiority,
 novel conjecture solution, or full upstream training reproduction.
 See [panel report](research/experiments/ac_panel/README.md).
+
+## Internal computation exploration (2026-11-28)
+
+Completed two Trillium CPU panels, jobs 2963472 and 2963488 (76+64
+runs), all 38 unit tests pass, 1,372 local evaluation panels replay
+without count discrepancy. Small terminal-only NumPy REINFORCE models,
+not upstream Sokoban or Alchemy reproductions. On branching corridors,
+six-tick training with isotropic hidden noise improved unperturbed
+18-tick longer-path exact success 61.7%→92.5% across four seeds, no
+native six-tick improvement; ordinary specialization erases most gain.
+Live same-observation latent snapshots give one exceptional seed:
+512/512 fresh long boards at18 ticks, 510/512 much longer boards at32,
+510/512 deeper long boards at18. Other seeds less dramatic; reuse
+not generally better at native budget. Replanning intervention harms
+fresh and stale performance; a superficially strong revision case is
+actually phase-dependent oscillation. Independent diagnostic confirms
+an already-learned computation can become fragile under continuation.
+Generic workspace routing not superior at native compute. Alchemy toy:
+original hidden permutation split confounded by marginal prior;
+balanced parity followup validates partial evidence-use benefit from
+visible identity (37.61% vs slot25.05%), history branching worse
+(33.25%). Learned favorite-action fixation survives balanced prior.
+See [first panel](research/experiments/internal_computation_panel/README.md)
+and [followup](research/experiments/internal_computation_followup/README.md).
+No additional scale solely for significance; identify next discriminating
+hypothesis, preferably richer creative environment.

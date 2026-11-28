@@ -1,0 +1,53 @@
+test_donor_provenance (test_run.Tests.test_donor_provenance) ... ok
+test_fixed_matches_direct_gradient (test_run.Tests.test_fixed_matches_direct_gradient) ... ok
+test_matched_compute_and_reuse (test_run.Tests.test_matched_compute_and_reuse) ... ok
+test_scattered_gradient (test_run.Tests.test_scattered_gradient) ... ok
+test_schedule (test_run.Tests.test_schedule) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.430s
+
+OK
+Paired fork, board streams, pre-switch hashes, donor usage and compute match
+same 6
+fixed mean 99.95% paired [-0.01, 0.05, 0.0, -0.01] sampled [256, 256, 256, 256]
+independent mean 99.94% paired [0.0, 0.0, 0.0, 0.0] sampled [256, 256, 256, 256]
+same mean 99.91% paired [-0.11, 0.03, -0.03, -0.0] sampled [255, 256, 256, 256]
+unrelated mean 92.43% paired [-17.56, -3.68, -5.26, -3.53] sampled [219, 249, 243, 249]
+scrambled mean 93.22% paired [-2.08, -20.74, -1.9, -2.15] sampled [252, 208, 250, 253]
+same-switch mean 99.95% paired [-0.03, 0.08, -0.02, 0.0] sampled [256, 256, 256, 256]
+longer 6
+fixed mean 84.71% paired [-0.17, -12.61, 1.03, 2.43] sampled [235, 199, 234, 233]
+independent mean 87.04% paired [0.0, 0.0, 0.0, 0.0] sampled [236, 226, 232, 232]
+same mean 83.65% paired [-15.21, 2.39, -3.06, 2.32] sampled [195, 231, 227, 237]
+unrelated mean 50.64% paired [-53.66, -34.93, -28.86, -28.14] sampled [106, 139, 159, 160]
+scrambled mean 61.01% paired [-21.78, -41.5, -20.85, -19.99] sampled [179, 126, 181, 177]
+same-switch mean 79.40% paired [-18.88, -10.27, 8.56, -9.95] sampled [185, 199, 248, 203]
+deeper 6
+fixed mean 93.25% paired [-1.03, -2.14, 4.3, 5.38] sampled [244, 228, 250, 251]
+independent mean 91.62% paired [0.0, 0.0, 0.0, 0.0] sampled [245, 231, 238, 237]
+same mean 88.37% paired [-12.73, 1.45, -3.19, 1.43] sampled [208, 238, 227, 242]
+unrelated mean 56.14% paired [-55.6, -30.83, -26.48, -29.04] sampled [104, 148, 160, 152]
+scrambled mean 63.61% paired [-24.33, -47.73, -16.09, -23.92] sampled [177, 112, 194, 166]
+same-switch mean 85.36% paired [-18.75, -3.79, 7.43, -9.96] sampled [193, 221, 254, 205]
+long 12
+fixed mean 37.81% paired [2.63, -9.92, -2.44, -3.59] sampled [92, 106, 120, 114]
+independent mean 41.14% paired [0.0, 0.0, 0.0, 0.0] sampled [90, 121, 128, 117]
+same mean 48.76% paired [31.32, -2.5, 0.59, 1.06] sampled [162, 117, 128, 119]
+unrelated mean 33.38% paired [-6.49, -16.02, -10.45, 1.93] sampled [75, 86, 107, 122]
+scrambled mean 32.96% paired [2.59, -21.07, -10.09, -4.15] sampled [102, 71, 104, 113]
+same-switch mean 43.38% paired [18.6, -9.36, 2.31, -2.57] sampled [132, 107, 136, 111]
+long 18
+fixed mean 36.11% paired [0.67, -9.82, -2.4, -2.09] sampled [76, 104, 127, 114]
+independent mean 39.53% paired [0.0, 0.0, 0.0, 0.0] sampled [74, 121, 131, 113]
+same mean 58.88% paired [75.54, -0.59, 0.57, 1.89] sampled [256, 120, 132, 118]
+unrelated mean 32.24% paired [0.97, -13.02, -28.93, 11.83] sampled [75, 89, 63, 140]
+scrambled mean 36.86% paired [9.29, -6.24, -11.93, -1.8] sampled [102, 102, 107, 115]
+same-switch mean 42.68% paired [25.68, -8.87, -3.71, -0.49] sampled [134, 107, 128, 112]
+Archive reuse
+fixed 0.00%
+independent 0.00%
+same 31.35%
+unrelated 28.96%
+scrambled 28.77%
+same-switch 18.71%
