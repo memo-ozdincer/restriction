@@ -4355,3 +4355,17 @@ from the algorithmic commit where possible.
   to restore matched controls. The motivating question is whether
   score-induced star collapse and no-success result survive the fix,
   not improving statistical significance. No other trainer changes.
+
+### D-171 - ACSolverX released checkpoint metadata length mismatch
+
+- Pinned upstream 6a12515fe1d95178a483b76d5553266e61122417,
+  checkpoint 610model/1000: solve_data saved shape (157217,96)
+  differs from released AC19_extended.txt count 156762; unchanged
+  upstream loader raises ValueError when constructing the restore target.
+- For the frozen transport audit, restore the exact saved metadata shape
+  rather than pad/truncate data or alter trained policy weights. Restrict
+  claimed index provenance to the first 634 verified benchmark-prefix
+  entries; independently replay every selected stored witness under
+  native and elementary AC operations. Do not assume remaining saved
+  indices align with the released data or claim full upstream beam
+  reproduction. Record actual shapes, counts and replay failures.
