@@ -4369,3 +4369,17 @@ from the algorithmic commit where possible.
   native and elementary AC operations. Do not assume remaining saved
   indices align with the released data or claim full upstream beam
   reproduction. Record actual shapes, counts and replay failures.
+
+### D-172 - ACSolverX saved path/index replay mismatch
+
+- In the D-171 frozen audit the checkpoint marks 607 of the first 634
+  entries solved; initial independent replay against released positional
+  roots validates 352 and fails 255. Native replay is being checked
+  separately. Do not silently reinterpret indices, edit the verifier or
+  infer that all saved paths correspond to released roots.
+- Parent selection was registered to require both native and independent
+  successful replay. Restrict to that explicitly verified subset,
+  report rejections and the resulting selection bias, and preserve
+  the model and action distribution unchanged. No claim of reproducing
+  610 reported beam solves. If native/independent disagree, investigate
+  before evaluation.
