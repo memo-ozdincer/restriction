@@ -2,7 +2,7 @@
 import json,os,subprocess,sys,math
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
-p=Path("../results")
+p=Path(os.environ.get("AC_TRANSPORT_RESULTS","../results"))
 n=len(json.loads((p/"panel.json").read_text())["records"])
 cpus=sorted(os.sched_getaffinity(0)); workers=min(16,len(cpus)//8,n)
 stride=math.ceil(n/workers)
@@ -16,4 +16,4 @@ def shard(args):
 with ThreadPoolExecutor(max_workers=len(ranges)) as pool:
     list(pool.map(shard,[(k,i,j) for k,(i,j) in enumerate(ranges)]))
 print("all rollout shards done",len(ranges),flush=True)
-subprocess.run([sys.executable,"../audit.py","--out",str(p)],check=True)
+if os.environ.get("AC_TRANSPORT_SKIP_SUFFIX")!="1":subprocess.run([sys.executable,"../audit.py","--out",str(p)],check=True)
