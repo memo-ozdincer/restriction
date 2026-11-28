@@ -72,8 +72,9 @@ def make_rollout(net,params,random_walk=False):
     return rollout
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--out",required=True);p.add_argument("--panel",action="store_true");p.add_argument("--smoke",action="store_true");p.add_argument("--start",type=int,default=0);p.add_argument("--end",type=int,default=-1);p.add_argument("--batch",type=int,default=4);p.add_argument("--weights",type=str,default=None)
-    args=p.parse_args();out=Path(args.out).resolve();out.mkdir(parents=True,exist_ok=True)
+    global H
+    p=argparse.ArgumentParser();p.add_argument("--out",required=True);p.add_argument("--panel",action="store_true");p.add_argument("--smoke",action="store_true");p.add_argument("--start",type=int,default=0);p.add_argument("--end",type=int,default=-1);p.add_argument("--batch",type=int,default=4);p.add_argument("--weights",type=str,default=None);p.add_argument("--horizon",type=int,default=150)
+    args=p.parse_args();H=args.horizon;out=Path(args.out).resolve();out.mkdir(parents=True,exist_ok=True)
     t0=time.monotonic()
     if args.weights:
         net=RelativeDualRingActorCritic(activation="gelu");dummy=net.init(jax.random.PRNGKey(SEED),jnp.zeros((1,2*L)));params=from_bytes(dummy,Path(args.weights).read_bytes());sd=None;cfg=json.loads(Path("ppo_checkpoints/610model/1000/config/metadata").read_text())
