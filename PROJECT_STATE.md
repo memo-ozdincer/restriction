@@ -2263,3 +2263,22 @@ See [first panel](research/experiments/internal_computation_panel/README.md)
 and [followup](research/experiments/internal_computation_followup/README.md).
 No additional scale solely for significance; identify next discriminating
 hypothesis, preferably richer creative environment.
+
+## Andrews–Curtis gateway council (Nov 30) complete
+
+Six council jobs plus exact 76-policy/400-state audit completed exit0.
+Best implemented mechanism: independent lineages share verified successful
+native snapshots (not solutions), matched to own-bank root/depth/count,
+with source generation charged to ordinary comparator. Peer matched
+553/4096 vs extra ordinary128, improves all four seeds and aggregate
+control/moderate. Exact 124 nonrepresentative test roots per seed:
+peer21.75% vs extra ordinary14.61%, all four seeds improve; excluding
+historical gateway's entire group21.64% vs15.44%. Still one cyclic
+conjugacy family; no universal high-success claim. Full-prefix verified
+credit consistently broadens access but harms downstream execution;
+ordinary specialization restores execution and preserves entry, exact
+representatives13.45% vs ordinary3.20%, 3/4 seeds improved. Temperature
+gains mostly historical root; gradient projection negative. Do not
+assume combinations additive. See
+[combined council adjudication](research/experiments/ac_gateway_council/README.md).
+No further panel jobs running.
