@@ -16,3 +16,7 @@ development separately; no claim of DRC replication.
 
 Trillium SSH verified tri-login02; def-zhijing valid; no active jobs at
 initial check. One 192 CPU debug node, same NumPy/SciPy stack.
+
+Submission job 2978483, def-zhijing/debug, one 192-CPU node,
+30-minute limit. Source a30b5bd; all 22 staged files hash verified,
+14 local tests passed. Remote /scratch/memoozd/rrl/noise-aggressive-20261130-a30b5bd.
