@@ -26,3 +26,23 @@ root340520, report exploratory selection and any corroboration separately.
 Trillium CPU live check: tri-login02, def-zhijing association valid,
 no jobs at initial check. SSH alias available as user confirmed.
 No jobs launched by root; agents coordinate unique directories.
+
+## Registered expanded frozen-policy audit (before inspecting new results)
+
+The original four held-out representatives are a small sample of the
+400 certified length-10 barrier states, and the historical large gain
+is concentrated on one representative. To distinguish an isolated
+representation effect from consistent access within the same cyclic
+family, evaluate each final policy on **all** 400 native barrier starts,
+partitioned by the same 13 simpler canonical groups and their original
+train/test assignment. Evaluate the original test representatives and
+all test-group variants both with and excluding those representatives.
+Use the original horizon 64 and exact numerical Markov recurrence
+(success, entry into low-cap solvable component, conditional success).
+No rollouts or training on these audit starts. Record per-state and
+per-group results, paired seed comparisons and probability of success
+at least 50% as a descriptive reliability measure, not a new reward.
+No policy or intervention selected using this audit, and no claim of
+cross-cyclic-family generalization. Predictions: if a method improves
+only historical root340520 or a subset of seed/representations, it will
+not show broad paired improvements on this larger frozen state set.
