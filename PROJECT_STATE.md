@@ -2363,3 +2363,30 @@ schedule-dependent failures. No population estimate for selected base,
 no proof of unlimited arithmetic, no LLM result. See
 [research synthesis](research/NOISE_EXTRAPOLATION_RESULTS_2026-11-30.md)
 and [full addition](research/experiments/noise_addition_selected/RESULTS.md).
+
+## Snapshot reuse causal investigation (Nov 30) complete
+
+Three Trillium jobs 2978501/2978522/2978534 completed exit0. 127 paired
+training/continuation runs, exact historical replay intervals and
+5,880 frozen coast endpoints. All 12 historical runs reproduce
+bitwise. Same reuse is not reliably superior to independent noise
+or permuted unique donors on new seeds; root-only modest native
+advantage, Boolean negative, native push-Sokoban two-box gain small
+and independently verified. Among 1,491 captures, 40 >=90% fresh long18,
+only historical same42@600 exhibits strong natural-range portable
+local goal mark. Independent42@550 fresh long18 99.18% without
+same signature; loses to24.29%. Causal goal-delta transplant and
+boundary clamps identify localized nonlinear propagation and loss
+of spatial exclusivity. Strict replay from captured full Adam/RNG
+state: eleven zero-current-gradient updates587–597, mark appears592,
+success99.79%593; native score unchanged. Momentum-only drift alone
+can destroy full competence through spillover into wrong branch.
+Coast screen finds 32 robust >=90% acquired endpoints (27 captures)
+and 70 losses (22 captures), mean declines and no newly acquired
+same portable mark. No reliable acquisition/retention intervention
+or broad generalization claim. See
+[mechanism program](research/SNAPSHOT_REUSE_MECHANISM_2026-11-30.md),
+[panel](research/experiments/snapshot_research_panel/README.md),
+[strict replay](research/experiments/snapshot_transition_replay/RESULTS.md).
+Bulk 71-run capture archive retained locally/cluster; compact metrics,
+final policies, checksum manifest and selected fixtures published.

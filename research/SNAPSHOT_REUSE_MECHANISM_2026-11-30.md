@@ -102,3 +102,19 @@ This establishes immediate capability emergence/destruction under
 zero-current-gradient updates, not that all earlier training gradients
 were irrelevant. Useful algorithms can be extremely sensitive to
 optimizer dynamics despite unchanged native reward.
+
+## Broad frozen optimizer-coast screen
+
+[Coast screen](experiments/snapshot_optimizer_coast/README.md), job
+2978534, tested all 1,176 base captures and five fixed horizons
+0/1/5/10/20 zero-current-gradient Adam updates; no new reward-bearing
+training. All 5,880 endpoint weights independently rederived exactly;
+105/105 candidate confirmations replayed. 32 endpoints from 27
+captures cross >=90% on three independent banks from below threshold,
+but 70 endpoints from 22 captures robustly lose >=90%. Only
+initializations42/47 acquire; fixed ordinary arm never crosses >=90.
+Mean long score declines 43.55→38.67% across coast20, native mean
+99.31→93.87%. Selected independent42@525+20 improves 24.1→99.96%
+on third fresh bank, yet no newly acquired strong portable-mark
+signature. Coasting alone can reveal high-performing regimes,
+but is not a generally effective improvement or unsupervised selector.
