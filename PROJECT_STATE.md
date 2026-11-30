@@ -2593,19 +2593,24 @@ optimization. 652 full new training records, 240 frozen architecture
 stress records, four external qualification pilots. All jobs exit0;
 no pending work. See [stronger-baseline report](research/NOISE_STRONGER_BASELINES_2026-11-30.md).
 
-## Hard mathematical search noise transfer (in progress, 2026-11-30)
+## Hard mathematical search noise transfer (complete, 2026-11-30)
 
 User requested challenging existing search/discovery tasks and scaling,
-not more supplied circuit execution. Tree-polynomial discovery job
-2982303 complete: 40 runs, 5,242,880 exact verifier checks, no verified
-target witness (raw/normalized dense terminal margin and binary arms);
-no new discovery despite nonzero dense score signal. Rare four-wire
-reversible synthesis 2982304: all 20 runs zero root reward, despite
-~79–81% local goal4 completion; exact root support collapses below
-untrained baseline, noise alone does not fix. Frozen tick/action horizon
-audit 2982338 pending. AC recurrent 2982301 complete, initial architecture
-underperforms old MLP; warm-start test 2982360 and frozen scaling
-2982336 pending. 15-puzzle 2982305 initial native qualification fails,
-frozen hard PDB bank/timing 2982355 pending. Variable-size parametric
-graph family 2982358 pending. Scope: these are exact mathematical
-search learning tasks, not claims to beat all existing exact solvers.
+not more supplied circuit execution. Tree-polynomial 2982303: 40 runs,
+5,242,880 verifier checks, zero verified witnesses despite dense terminal
+signal. Parametric graph family 2982358: native five-vertex noise exact
+probability 74.99% at6 ticks→99.86% at12, but zero n>=10 success across
+all frozen samples and greedy ticks1–128. Rare reversible 2982304/2982338:
+all 20 runs zero exact ten-gate root reward despite ~79–81% local native;
+long action horizon64 permits 366/4096 ordinary vs440/4096 noisy
+(nonoptimal), extra inner ticks degrade; exact root support below random.
+AC 2982301/2982336/2982360/2982372: competent exact MLP warm-start
+14.99% frozen, recurrent ordinary14.15%, noise .1 16.13%, .3 15.39%;
+cap12 all near zero, more ticks no rescue. 15-puzzle 2982305/2982355/
+2982368/2982375: baseline and curriculum fail native qualification;
+frozen competent 2x3 policies transfer to easier 4x4 shallow/medium
+with noise gain, no hard/PDB-hard success at any tested horizon/ticks.
+All jobs exit0, no pending work. Main conclusion: hard search/discovery
+does not replicate dramatically stable supplied-DAG execution; native
+settling and modest easier transfer effects only. See
+[complete hard-search report](research/NOISE_HARD_SEARCH_TRANSFER_2026-11-30.md).

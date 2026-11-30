@@ -138,3 +138,70 @@ Shortest found paths 17 vs15 gates at this setting; noise finds14
 at inner12. No ten-gate solutions. Longer action time can rescue
 some searches, unlike extra internal ticks; relaxed target is not
 a success on the original optimum.
+
+## Fifteen-puzzle: stronger classical comparator and actual size transfer
+
+[Full results](experiments/noise_fifteen_puzzle/RESULTS.md).
+Initial recurrent 4x4 policy common prefix fails native qualification:
+~4.6–5.0% shallow heldout vs threshold70%; ~30% native train success,
+so not complete reward starvation. Both continuations zero medium/
+hard successes. A separately registered exact terminal curriculum
+(d1/2→4→6→8) reaches only ~83% train d1/2; unseen d3/4 1/704 in three
+seeds, 122/704 in one. Zero of four qualify, so no further noisy
+continuations. Do not interpret these as negative on a competent
+4x4 learner.
+
+Classical solver qualification: stronger disjoint additive pattern
+database IDA* solves all24 medium roots within10k expansions and
+22/24 original hard by1M. Thus the latter bank is not categorically
+hard for classical methods. Freeze independently 16 additional
+feasible roots, each fails the PDB solver under1M expansion cap.
+Both 4x4 trained arms 0 on medium/hard/stress at all tested
+3/6/12/24 recurrent ticks and native horizons up to320.
+
+Actual cross-size test: reuse saved native-competent 2x3 policies,
+unchanged local recurrence and input feature semantics, on larger
+3x3/4x4 boards. No retraining.
+
+| Frozen transfer, horizon320 | Ordinary | Noise |
+|---|---:|---:|
+| 3x3 all depth bins, 3 ticks | 1492/4096 | 1444/4096 |
+| 3x3 all depth bins, 6 ticks | 1234/4096 | 1277/4096 |
+| 3x3 all depth bins, 24 ticks | 522/4096 | 810/4096 |
+| 3x3 exact deepest d21–31, 3 ticks | 55/1024 | 23/1024 |
+| 4x4 shallow, 3 ticks | 1577/2880 | 2057/2880 |
+| 4x4 medium, 3 ticks | 13/1536 | 50/1536 |
+| 4x4 hard/PDB-hard stress | 0 at all settings | 0 at all settings |
+
+Noise improves some easier cross-size cases, but not the truly hard
+subset. Longer internal recurrence degrades overall 3x3 transfer for
+both arms. The stronger classical solver trivially solves all medium
+cases relative to its registered cap; no claim of novel solver benefit.
+
+## Conclusion
+
+The dramatic robust execution/size extrapolation results do not
+currently replicate on these hard discovery/search tasks. Positive
+secondary effects are small AC warm-fork gains, native graph
+settling, some easier puzzle transfer, and relaxed-action-budget
+reversible successes. None crosses the strongest specified hard
+objective; none replicates stable arbitrary-depth execution. Two
+different obstacles are evident: native competence fails in some
+architectures, and genuine native competence in other tasks does not
+transfer into sparse search/constructive discovery.
+
+This is a useful boundary for the research. Noise can favor robust
+local computations, but these tests do not show that it creates
+new mathematical strategies where ordinary learning cannot reach
+the necessary trajectory. Prior trajectory-revival AC result remains
+stronger than the noise-only intervention. Do not escalate additional
+seeds or budgets without a concrete alternative hypothesis.
+
+## Provenance
+
+All jobs completed: 2982301/2982336/2982360/2982372 AC;
+2982303 tree polynomial; 2982358 graph family; 2982304/2982338
+rare reversible; 2982305/2982355/2982368/2982375 puzzle.
+Full per-task source, manifests, accounting, terminal verifier checks,
+paired results and frozen evaluations in each experiment directory.
+No pending work from this cycle. Other sessions' work not modified.
