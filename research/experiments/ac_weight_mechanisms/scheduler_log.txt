@@ -1,0 +1,63 @@
+barrier candidate count 400 canonical families 13
+matched pairs 13
+frozen 42 rank 411
+frozen 43 rank 438
+frozen 44 rank 331
+frozen 45 rank 318
+barrier candidate count 400 canonical families 13
+matched pairs 13
+train 42 ordinary {'train_barrier': 0.22135416666666666, 'train_control': 0.6657986111111112, 'train_moderate': 0.89765625, 'test_barrier': 0.009765625, 'test_control': 0.25, 'test_moderate': 0.2953125}
+train 42 iso {'train_barrier': 0.2222222222222222, 'train_control': 0.6649305555555556, 'train_moderate': 0.899609375, 'test_barrier': 0.00390625, 'test_control': 0.25, 'test_moderate': 0.23203125}
+train 42 null {'train_barrier': 0.22135416666666666, 'train_control': 0.6657986111111112, 'train_moderate': 0.853515625, 'test_barrier': 0.0, 'test_control': 0.25, 'test_moderate': 0.27421875}
+train 43 ordinary {'train_barrier': 0.3272569444444444, 'train_control': 0.5546875, 'train_moderate': 0.844921875, 'test_barrier': 0.0, 'test_control': 0.232421875, 'test_moderate': 0.1828125}
+train 44 ordinary {'train_barrier': 0.5555555555555556, 'train_control': 0.5538194444444444, 'train_moderate': 0.95, 'test_barrier': 0.251953125, 'test_control': 0.4765625, 'test_moderate': 0.21875}
+train 43 null {'train_barrier': 0.21961805555555555, 'train_control': 0.5538194444444444, 'train_moderate': 0.77890625, 'test_barrier': 0.0, 'test_control': 0.244140625, 'test_moderate': 0.17578125}
+train 45 ordinary {'train_barrier': 0.8671875, 'train_control': 0.4444444444444444, 'train_moderate': 0.85, 'test_barrier': 0.001953125, 'test_control': 0.2109375, 'test_moderate': 0.1}
+train 43 iso {'train_barrier': 0.3324652777777778, 'train_control': 0.5555555555555556, 'train_moderate': 0.8, 'test_barrier': 0.0078125, 'test_control': 0.25, 'test_moderate': 0.196875}
+train 44 iso {'train_barrier': 0.5546875, 'train_control': 0.5555555555555556, 'train_moderate': 0.949609375, 'test_barrier': 0.232421875, 'test_control': 0.486328125, 'test_moderate': 0.21640625}
+train 42 isokl {'train_barrier': 0.4444444444444444, 'train_control': 0.7690972222222222, 'train_moderate': 0.899609375, 'test_barrier': 0.005859375, 'test_control': 0.48046875, 'test_moderate': 0.29140625}
+train 44 null {'train_barrier': 0.5503472222222222, 'train_control': 0.5529513888888888, 'train_moderate': 0.90859375, 'test_barrier': 0.0390625, 'test_control': 0.49609375, 'test_moderate': 0.25859375}
+train 45 iso {'train_barrier': 0.8880208333333334, 'train_control': 0.4444444444444444, 'train_moderate': 0.84921875, 'test_barrier': 0.005859375, 'test_control': 0.21484375, 'test_moderate': 0.1}
+train 43 isokl {'train_barrier': 0.328125, 'train_control': 0.5529513888888888, 'train_moderate': 0.799609375, 'test_barrier': 0.001953125, 'test_control': 0.24609375, 'test_moderate': 0.17578125}
+train 44 isokl {'train_barrier': 0.5546875, 'train_control': 0.5546875, 'train_moderate': 0.934765625, 'test_barrier': 0.01953125, 'test_control': 0.48828125, 'test_moderate': 0.21796875}
+train 45 isokl {'train_barrier': 0.8871527777777778, 'train_control': 0.4444444444444444, 'train_moderate': 0.85, 'test_barrier': 0.0, 'test_control': 0.181640625, 'test_moderate': 0.1}
+train 45 null {'train_barrier': 0.8888888888888888, 'train_control': 0.4444444444444444, 'train_moderate': 0.85, 'test_barrier': 0.0078125, 'test_control': 0.240234375, 'test_moderate': 0.10078125}
+
+scontrol show job 2978433
+JobId=2978433 JobName=ac-weight-null
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2380910 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:33 TimeLimit=00:20:00 TimeMin=N/A
+   SubmitTime=2026-11-30T04:03:08 EligibleTime=2026-11-30T04:03:08
+   AccrueTime=2026-11-30T04:03:08
+   StartTime=2026-11-30T04:03:11 EndTime=2026-11-30T04:03:44 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T04:03:11 Scheduler=Main
+   Partition=compute AllocNode:Sid=tri-login02:4056414
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0063
+   BatchHost=tri0063
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/ac-weight-null-20261130-a/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable sweep.sbatch --export=NONE --get-user-env --parsable sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/ac-weight-null-20261130-a
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/ac-weight-null-20261130-a/slurm-2978433.out
+   TresPerTask=cpu=192
+
+sacct -j 2978433
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2978433      ac-weight+ def-zhiji+   00:00:33                         00:00:00   00:00:00      0:0 
+2978433.bat+      batch def-zhiji+   00:00:33                         00:00:00   00:00:00      0:0 
+2978433.ext+     extern def-zhiji+   00:00:33                         00:00:00   00:00:00      0:0 
+
