@@ -29,3 +29,27 @@ Test whether geometry alone can yield persistent oscillation in the hidden activ
 ### Symmetry-control result
 
 Every one of the 24 policies has exactly zero candidate vector difference and readout margin in the symmetric no-goal condition. Nevertheless every one of the ten previously oscillatory policies exhibits large late one-tick hidden RMS changes, ranging 0.174–1.000 (interruption seed45 = 0.365), under identical symmetric no-goal stimulation. Twelve ordinary-control policies have hidden RMS at most 1.90e-5; the remaining two replanning-with-noise policies have 0.00197 and <1e-8. Therefore the hidden dynamics are not contingent upon asymmetry or goal information. In the asymmetric graph condition, geometry differences can expose those dynamics through nonzero action margins. This distinguishes recurrent instability from goal-inference and numerical symmetry breaking. A systematic oscillation can be autonomous without being a mathematical limit cycle, and no-goal OOD performance is not interpreted as learned planning.
+
+## Fresh replication result and adjacent-readout diagnostic
+
+The 29-run independent-stream replication reproduces the seed45 training run exactly and tests whether alternate-goal carry, interruption, fixed prethought boundary, and total compute determine phase instability. Existing archived results show mean individual late persistent switch percentages (updates 0/100/200/300): ordinary12 0/0/0/0; replan 0/25.0/49.7/47.9%; replan_interrupt 0/16.8/52.4/40.4%; same_interrupt 0/0/0/0; reset 0/0/0/0; jitter_replan 0/32.5/29.0/51.7%; jitter_interrupt 0/51.3/6.8/20.1%. Stress evaluation replicates final percentages. Treat these as conditional on four fixed source checkpoints and matched new streams, not independent model families.
+
+Registered frozen diagnostic: given that native 12-tick same-scale success is near ceiling despite recurrent oscillation, can averaging adjacent readouts improve or degrade final exact task success with no extra recurrent ticks? For each of the 28 new-stream final policies, use the same main/stress evaluation banks (256 boards each) and compute exact path probabilities under (a) last-tick readout, (b) mean action probabilities across last three consecutive ticks, and (c) mean action probabilities across last six consecutive ticks, using budgets 6,12,18. The only extra computation is readout at intermediate states, not additional recurrent updates; this is a diagnostic for sensitivity to endpoint, not a proposed trained intervention. Evaluate same-scale, longer, long, and deeper. Confirm last-tick full-solve exact probabilities match stored reference (tolerance 1e-6) before comparing. No post hoc best-phase selection, no new training.
+
+### Adjacent-readout results
+
+All 672 exact full-solve probabilities (28 final policies × 2 banks × 4 splits × 3 budgets) reproduce the archived last-tick result to 1e-6. The readout averaging was performed over probabilities, not logits, independently at each physical decision on the unique verified successful route. It is not additional recurrent computation; readout overhead is additional.
+
+Four-seed means, original main evaluation. Columns each show last tick / last three ticks averaged / last six ticks averaged.
+
+| Arm | Same-scale 12 | Long 12 | Long 18 |
+|---|---:|---:|---:|
+| Ordinary12 | 100/100/100 | 46.4/46.0/44.8 | 46.9/46.8/46.7 |
+| Replan | 99.9/96.3/87.1 | 47.1/39.8/35.9 | 16.6/18.0/28.5 |
+| Replan interruption | 98.4/98.5/92.2 | 54.8/49.7/43.2 | 25.5/25.3/32.2 |
+| Same-goal interruption | 100/100/100 | 45.6/45.6/44.7 | 45.8/45.6/45.6 |
+| Reset | 95.8/96.9/98.4 | 44.7/44.9/44.4 | 42.0/42.7/43.4 |
+| Jitter replan | 97.3/89.4/72.2 | 32.3/28.4/25.9 | 29.4/26.0/26.6 |
+| Jitter interruption | 99.7/96.0/88.5 | 39.9/37.0/34.2 | 26.4/24.7/27.4 |
+
+Six-adjacent averaging partially rescues a subset of late extrapolation failures but harms highly competent native endpoint, and never closes the long18 gap to ordinary12. The model optimizes a particular endpoint under training conditions rather than producing a uniformly valid computation. Fixed boundary not necessary (jitter replan still oscillates) and erasure alone insufficient (same-goal interruption does not oscillate). These controls strengthen the association with training under a changed goal and retained stale internal state. Not evidence of learned explicit planning or mathematical novelty; no further training needed to establish existence.

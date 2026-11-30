@@ -105,3 +105,26 @@ The policies can solve familiar boards well at the trained readout
 despite pathological longer computation. Hypothesis for next targeted
 test: variable final readout time at exactly matched mean active budget
 might suppress phase-specific dynamics unlike switch-boundary jitter.
+
+Independent local reload of all 29 final weights reproduced 696 exact
+episode probability panels and sampled wins (max probability
+difference 1.11e-7; zero count differences). All early/late oscillation
+fractions matched, max mean-curve discrepancy 1.73e-7. See
+[replay records](../oscillation_replication/replay.json).
+
+Separate two-bank 192-tick frozen replication confirms strong flips
+in 444/512 pure replan, 261/512 replan+interrupt, 354/512 boundary-jitter
+replan, 298/512 jitter+interrupt; 0/1536 across three controls.
+All 2048 stale-retention policy-board cases lack approximate recurrence
+lag<=48 at RMS<1e-3; 1523/1536 ordinary controls approximate fixed
+points. Tangent growth is not synonymous with switching: 678 of
+1,357 strong-flip cases have positive finite-time exponent, 679 do not.
+Within-treatment correlation can be weak or negative. See
+[replication dynamics](../oscillation_dynamics/replication_summary.json).
+
+Averaging the last six readout probabilities improves off-budget
+long18 replan 16.6→28.5%, interrupt 25.5→32.2%, but ordinary46.9→46.7%.
+At the training readout (12 ticks) familiar performance falls from
+99.9→87.1% and 98.4→92.2% respectively. This is consistent with
+phase-specific competence, not a superior robust computation rescued
+by trivial ensembling. See [adjacent readout audit](../oscillation_critique/adjacent_readout.json).

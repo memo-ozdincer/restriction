@@ -93,3 +93,65 @@ python3 research/experiments/oscillation_dynamics/plot.py
 No training or cluster submissions. Policy source hashes in results.json,
 native forward equality assertion on each bank, analytic JVP against
 finite differences; exact deterministic sampling of geometries.
+
+## Replication panel frozen extension (registered before running)
+
+The 29 newly trained replication records distinguish stale-goal continuation,
+same-goal interruption, and jittered boundaries. Apply exactly the same
+state-recurrence and tangent-growth probes to these records only, on two
+unused 64-board banks (99013, 99014); include offset-zero replay as a
+numerical cross-check but exclude it from seven-arm means. Hypothesis:
+strong readout oscillation reflects sustained nonconvergent dynamics and
+local tangent expansion; same-goal interruption and randomized phase
+boundaries may separate these properties from stale-goal training.
+Compute per-policy-board binary strong-flip / positive tangent-growth
+cross-tab and point-biserial correlation; report same-state recurrence,
+not just output flips. Because weak cycles may be stable, positive
+expansion is not required for oscillation. Tangent calculation begins
+later than the readout window and is not a causal diagnosis. No training.
+
+### Replication extension results
+
+| Mode | Strong flips /512 | Approx. period 1 | No recurrence <=48 | Median tangent exponent | Positive tangent cases |
+|---|---:|---:|---:|---:|---:|
+| Reset | 0 | 512 | 0 | -.5624 | 0 |
+| Ordinary 12 | 0 | 512 | 0 | -.5237 | 0 |
+| Same-goal interruption | 0 | 499 | 7 | -.4779 | 0 |
+| Replan | 444 | 0 | 512 | +.000184 | 262 |
+| Replan + interruption | 261 | 0 | 512 | +.001206 | 300 |
+| Jitter replan | 354 | 0 | 512 | +.000895 | 310 |
+| Jitter interruption | 298 | 0 | 512 | -.000548 | 206 |
+
+Strong = P(correct first branch) at some late tick <.25 and at
+another >.75; late window ticks129–192. Same-goal interruption had
+six additional cases with approximate periods >1 and seven unresolved.
+All 16 stale-retained policies showed persistent sign switching on
+essentially all boards (2047/2048), unresolved recurrence in every
+case. All 12 controls had zero strong flips; 1523/1536 approximate
+fixed point. The historical offset-zero reproduction also oscillates
+strongly on all 128 fresh boards, median tangent exponent .0477/.0406.
+
+**Stale history appears essential in this controlled family; interruption
+alone is insufficient, and random boundary does not remove the effect.**
+This is a frozen diagnostic on the same new policies, not new training.
+
+The relationship between strong output oscillation and tangent growth
+is nuanced: among all 3584 paired cases (excluding replay), 678 have
+both strong flips and positive FTLE, 679 strong flips but nonpositive
+FTLE, 400 nonstrong but positive, 1827 neither. Pooled point-biserial
+correlation +.585, but this is heavily confounded by intervention
+groups. Within replan +.045, replan+interruption +.371, jitter replan
+-.706, jitter+interruption -.034. In particular, jitter-replan seed45
+has high positive exponent and almost no high-amplitude readout flips;
+conversely several robust sign-switching policies have low/negative
+finite-time exponent. Do not equate an oscillating decision with
+chaos, nor a near-zero finite-time exponent with a mathematically
+established limit cycle. The two diagnostics use different time windows.
+
+Run:
+```sh
+OPENBLAS_NUM_THREADS=1 python3 research/experiments/oscillation_dynamics/replication_probe.py
+```
+Outputs replication_results.json (full records including source file
+SHA256, bank seeds, validation, and per-board tangent growth),
+replication_summary.json (paired-case aggregates).
