@@ -1,0 +1,70 @@
+test_budget_streams (test_run.Tests.test_budget_streams) ... ok
+test_catalan (test_run.Tests.test_catalan) ... ok
+test_generator (test_run.Tests.test_generator) ... ok
+test_gradient (test_run.Tests.test_gradient) ... ok
+test_prefix_pairs (test_run.Tests.test_prefix_pairs) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.303s
+
+OK
+logit 44 43.61 {'6-balanced': 1.0, '8-balanced': 0.859, '10-balanced': 0.828, '12-balanced': 0.712, '16-balanced': 0.742, '32-balanced': 0.68, '64-balanced': 0.648}
+fixed 42 43.62 {'6-balanced': 1.0, '8-balanced': 0.914, '10-balanced': 0.891, '12-balanced': 0.805, '16-balanced': 0.742, '32-balanced': 0.711, '64-balanced': 0.687}
+noise30 42 43.71 {'6-balanced': 1.0, '8-balanced': 0.914, '10-balanced': 0.914, '12-balanced': 0.844, '16-balanced': 0.773, '32-balanced': 0.719, '64-balanced': 0.687}
+fixed 43 43.8 {'6-balanced': 1.0, '8-balanced': 0.914, '10-balanced': 0.891, '12-balanced': 0.805, '16-balanced': 0.742, '32-balanced': 0.711, '64-balanced': 0.687}
+noise10 42 43.82 {'6-balanced': 1.0, '8-balanced': 0.914, '10-balanced': 0.914, '12-balanced': 0.844, '16-balanced': 0.773, '32-balanced': 0.719, '64-balanced': 0.687}
+noise10 45 43.9 {'6-balanced': 1.0, '8-balanced': 1.0, '10-balanced': 1.0, '12-balanced': 0.945, '16-balanced': 0.959, '32-balanced': 0.797, '64-balanced': 0.843}
+noise10 44 43.91 {'6-balanced': 1.0, '8-balanced': 0.914, '10-balanced': 0.914, '12-balanced': 0.844, '16-balanced': 0.773, '32-balanced': 0.656, '64-balanced': 0.586}
+logit 42 43.95 {'6-balanced': 1.0, '8-balanced': 0.914, '10-balanced': 0.891, '12-balanced': 0.805, '16-balanced': 0.742, '32-balanced': 0.711, '64-balanced': 0.688}
+noise10 43 44.03 {'6-balanced': 1.0, '8-balanced': 0.914, '10-balanced': 0.914, '12-balanced': 0.844, '16-balanced': 0.773, '32-balanced': 0.719, '64-balanced': 0.687}
+fixed 44 44.04 {'6-balanced': 1.0, '8-balanced': 0.914, '10-balanced': 0.914, '12-balanced': 0.844, '16-balanced': 0.773, '32-balanced': 0.719, '64-balanced': 0.687}
+logit 43 44.07 {'6-balanced': 1.0, '8-balanced': 0.914, '10-balanced': 0.914, '12-balanced': 0.836, '16-balanced': 0.773, '32-balanced': 0.719, '64-balanced': 0.688}
+noise30 44 44.08 {'6-balanced': 1.0, '8-balanced': 1.0, '10-balanced': 1.0, '12-balanced': 0.945, '16-balanced': 0.961, '32-balanced': 0.805, '64-balanced': 0.828}
+noise30 45 44.27 {'6-balanced': 1.0, '8-balanced': 1.0, '10-balanced': 1.0, '12-balanced': 0.945, '16-balanced': 0.961, '32-balanced': 0.805, '64-balanced': 0.812}
+logit 45 44.33 {'6-balanced': 0.902, '8-balanced': 0.867, '10-balanced': 0.806, '12-balanced': 0.635, '16-balanced': 0.679, '32-balanced': 0.546, '64-balanced': 0.5}
+fixed 45 44.39 {'6-balanced': 1.0, '8-balanced': 1.0, '10-balanced': 1.0, '12-balanced': 0.945, '16-balanced': 0.961, '32-balanced': 0.805, '64-balanced': 0.828}
+noise30 43 44.67 {'6-balanced': 1.0, '8-balanced': 0.914, '10-balanced': 0.914, '12-balanced': 0.844, '16-balanced': 0.773, '32-balanced': 0.719, '64-balanced': 0.687}
+fixed {'10-balanced': 0.924, '10-deep': 1.0, '10-prefix': 0.678, '16-balanced': 0.805, '16-deep': 1.0, '16-prefix': 0.543, '32-balanced': 0.736, '32-deep': 1.0, '32-prefix': 0.5, '64-balanced': 0.723, '64-deep': 1.0, '64-prefix': 0.5}
+noise10 {'10-balanced': 0.936, '10-deep': 1.0, '10-prefix': 0.783, '16-balanced': 0.82, '16-deep': 1.0, '16-prefix': 0.543, '32-balanced': 0.723, '32-deep': 0.875, '32-prefix': 0.5, '64-balanced': 0.701, '64-deep': 0.875, '64-prefix': 0.5}
+noise30 {'10-balanced': 0.957, '10-deep': 1.0, '10-prefix': 0.855, '16-balanced': 0.867, '16-deep': 1.0, '16-prefix': 0.586, '32-balanced': 0.762, '32-deep': 1.0, '32-prefix': 0.5, '64-balanced': 0.754, '64-deep': 1.0, '64-prefix': 0.5}
+logit {'10-balanced': 0.86, '10-deep': 1.0, '10-prefix': 0.662, '16-balanced': 0.734, '16-deep': 1.0, '16-prefix': 0.535, '32-balanced': 0.664, '32-deep': 1.0, '32-prefix': 0.5, '64-balanced': 0.631, '64-deep': 1.0, '64-prefix': 0.5}
+verified paired budgets and replay 16 max probability diff 0.0
+
+scontrol show job 2981052
+JobId=2981052 JobName=noise-dyck
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2351568 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:07 TimeLimit=00:20:00 TimeMin=N/A
+   SubmitTime=2026-11-30T11:33:18 EligibleTime=2026-11-30T11:33:18
+   AccrueTime=2026-11-30T11:33:18
+   StartTime=2026-11-30T11:33:33 EndTime=2026-11-30T11:34:40 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T11:33:33 Scheduler=Main
+   Partition=compute AllocNode:Sid=tri-login05:3054898
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0788
+   BatchHost=tri0788
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/noise-dyck-retry-20261130-a48978a/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --partition=compute --time=00:20:00 --chdir=/scratch/memoozd/rrl/noise-dyck-retry-20261130-a48978a --output=/scratch/memoozd/rrl/noise-dyck-retry-20261130-a48978a/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --partition=compute --time=00:20:00 --chdir=/scratch/memoozd/rrl/noise-dyck-retry-20261130-a48978a --output=/scratch/memoozd/rrl/noise-dyck-retry-20261130-a48978a/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/noise-dyck-retry-20261130-a48978a
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --partition=compute --time=00:20:00 --chdir=/scratch/memoozd/rrl/noise-dyck-retry-20261130-a48978a --output=/scratch/memoozd/rrl/noise-dyck-retry-20261130-a48978a/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/noise-dyck-retry-20261130-a48978a/2981052.log
+   TresPerTask=cpu=192
+
+sacct -j 2981052
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2981052      noise-dyck def-zhiji+   00:01:07                         00:00:00   00:00:00      0:0 
+2981052.bat+      batch def-zhiji+   00:01:07                         00:00:00   00:00:00      0:0 
+2981052.ext+     extern def-zhiji+   00:01:07                         00:00:00   00:00:00      0:0 
+

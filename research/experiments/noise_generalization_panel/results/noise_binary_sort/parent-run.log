@@ -1,0 +1,29 @@
+test_budget (test_run.Tests.test_budget) ... ok
+test_gradient (test_run.Tests.test_gradient) ... ok
+test_verifier (test_run.Tests.test_verifier) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.103s
+
+OK
+fixed 43 {'exact': 0.9978742166083245, 'sampled': 255, 'greedy': 256, 'bit': 0.9995745937805622, 'n': 256}
+noise10 45 {'exact': 0.9998216000009252, 'sampled': 256, 'greedy': 256, 'bit': 0.9999643178656697, 'n': 256}
+logit 43 {'exact': 0.96875, 'sampled': 248, 'greedy': 248, 'bit': 0.99375, 'n': 256}
+fixed 45 {'exact': 0.8778983133677654, 'sampled': 225, 'greedy': 225, 'bit': 0.967180626775729, 'n': 256}
+logit 45 {'exact': 1.0, 'sampled': 256, 'greedy': 256, 'bit': 1.0, 'n': 256}
+logit 42 {'exact': 0.96875, 'sampled': 248, 'greedy': 248, 'bit': 0.99375, 'n': 256}
+noise30 45 {'exact': 0.9977179216029628, 'sampled': 256, 'greedy': 256, 'bit': 0.9995425006840378, 'n': 256}
+fixed 42 {'exact': 0.9994677200866686, 'sampled': 256, 'greedy': 256, 'bit': 0.9998935265466571, 'n': 256}
+noise30 42 {'exact': 0.9989578886064686, 'sampled': 256, 'greedy': 256, 'bit': 0.9997913186438382, 'n': 256}
+noise10 43 {'exact': 0.9995459484193128, 'sampled': 256, 'greedy': 256, 'bit': 0.9999091709498316, 'n': 256}
+noise30 44 {'exact': 0.9990159783265256, 'sampled': 256, 'greedy': 256, 'bit': 0.9998030909337103, 'n': 256}
+noise10 42 {'exact': 0.9995691534692552, 'sampled': 256, 'greedy': 256, 'bit': 0.9999137870967388, 'n': 256}
+logit 44 {'exact': 0.8333401832496747, 'sampled': 215, 'greedy': 211, 'bit': 0.966668036649935, 'n': 256}
+noise10 44 {'exact': 0.9995146617068627, 'sampled': 256, 'greedy': 256, 'bit': 0.9999029156751931, 'n': 256}
+noise30 43 {'exact': 0.9989883015014038, 'sampled': 256, 'greedy': 256, 'bit': 0.9997973786201328, 'n': 256}
+fixed 44 {'exact': 0.9988908478723262, 'sampled': 256, 'greedy': 256, 'bit': 0.9997781460173428, 'n': 256}
+fixed {'5/6': 0.9685, '8/12': 0.6207, '16/32': 0.021, '32/64': 0.0032}
+noise10 {'5/6': 0.9996, '8/12': 0.2572, '16/32': 0.0298, '32/64': 0.0053}
+noise30 {'5/6': 0.9987, '8/12': 0.1508, '16/32': 0.0272, '32/64': 0.0001}
+logit {'5/6': 0.9427, '8/12': 0.5741, '16/32': 0.0625, '32/64': 0.0098}
+Saved-policy replay all 16 policies passed

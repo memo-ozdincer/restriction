@@ -2425,3 +2425,25 @@ Conditioning, Go-Explore, stitching are close precedents; focus temporal
 complementarity and lost access, not novel replay claim. See
 [combined maturation report](research/experiments/maturation_council/README.md).
 No outstanding council jobs.
+
+## Computational generalization beyond arithmetic (2026-11-30)
+
+User asked whether ordinary RL on 256-bit inputs could learn the same
+skill; three-agent cross-domain panel completed 66 records, jobs
+2981028 (50 valid runs, Dyck test startup roundoff only), 2981052
+(16 recovered, exit0). Exact selected full-adder checkpoint direct256
+finite uniform bank expected full-word reward 5.61e-149; even 10x
+coasting screen virtually no mixed groups, not trained. Direct32
+matched ordinary 0.39% width32, 10x4.97%; ordinary width curriculum
+61.14% width32 /7.47% width256, 10x56.88/7.27%; short-noise reference
+99.88/99.04%, same checkpoint and counted recurrent compute. Full-adder
+frozen diagnostics show noise helps compose generate/kill/overwrite,
+not just long initial-carry propagation. New NAND domain, train depth<=3:
+four paired initializations, noise .3 full depth8 512/512 vs ordinary
+337/512; frozen depth12 (8191 nodes) 128/128 vs80/128; irregular256
+leaves256/256 vs171/256, matched extra inference, shared test banks.
+Binary sort negative (conserves counts better but loses order); Dyck
+finite-prefix improvement, long matched-suffix all chance; S3 and simple
+Boolean automaton did not qualify. 108 direct, 1152 sort, 1296 Dyck
+frozen replay panels match; NAND remote audit passed, frozen stretch
+exact recursive verifier. See [panel](research/experiments/noise_generalization_panel/README.md).

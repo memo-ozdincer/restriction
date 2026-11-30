@@ -1,0 +1,1666 @@
+{
+  "bank_meta": {
+    "full-10": {
+      "seed": 70101,
+      "boards": 32,
+      "bank_sha256": "ebeff2e4d94564806c37ac5066abd4d514b3c159e86b9006394b1663be6abc1d",
+      "depth_min": 10,
+      "depth_max": 10
+    },
+    "full-12": {
+      "seed": 70102,
+      "boards": 32,
+      "bank_sha256": "d0d608af4d9307abd4b15bf2d33175a235fa70082b20b8000db1bd0dc8984fbe",
+      "depth_min": 12,
+      "depth_max": 12
+    },
+    "irregular-64": {
+      "seed": 70103,
+      "boards": 64,
+      "bank_sha256": "2b99443a12411745f572ed1f83c5ab787e42fa2405ad5fde4a5da2f20373bdd3",
+      "depth_min": 9,
+      "depth_max": 15
+    },
+    "irregular-256": {
+      "seed": 70104,
+      "boards": 64,
+      "bank_sha256": "7d48ff2dbcb67c93e250e5f92a60917f165ad1ebd24b9d3457f31feb4a319f54",
+      "depth_min": 13,
+      "depth_max": 21
+    }
+  },
+  "rows": [
+    {
+      "policy": "fixed-42",
+      "seed": 42,
+      "mode": "fixed",
+      "source_sha256": "96b9c84d82e25484b9e6555596df7f6d61e84af6ac9e30ceb220ca9dde8b85e9",
+      "eval": {
+        "full-10": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.9999294802546501,
+            "sampled": 32,
+            "greedy": 32,
+            "logical_inference_ticks": 704
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.9999294802546501,
+            "sampled": 32,
+            "greedy": 32,
+            "logical_inference_ticks": 1408
+          }
+        },
+        "full-12": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.9999294579029083,
+            "sampled": 32,
+            "greedy": 32,
+            "logical_inference_ticks": 832
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.9999294579029083,
+            "sampled": 32,
+            "greedy": 32,
+            "logical_inference_ticks": 1664
+          }
+        },
+        "irregular-64": {
+          "native6": {
+            "n": 64,
+            "exact": 0.6708388891103141,
+            "sampled": 43,
+            "greedy": 43,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.7030995416996575,
+            "sampled": 45,
+            "greedy": 45,
+            "logical_inference_ticks": 1616
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.7030995416996575,
+            "sampled": 45,
+            "greedy": 45,
+            "logical_inference_ticks": 3232
+          }
+        },
+        "irregular-256": {
+          "native6": {
+            "n": 64,
+            "exact": 0.5965459593434161,
+            "sampled": 38,
+            "greedy": 38,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.6562297041590455,
+            "sampled": 42,
+            "greedy": 42,
+            "logical_inference_ticks": 2238
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.6562297041590455,
+            "sampled": 42,
+            "greedy": 42,
+            "logical_inference_ticks": 4476
+          }
+        }
+      },
+      "actual_node_ticks": 19209700,
+      "seconds": 0.8532174170250073
+    },
+    {
+      "policy": "fixed-43",
+      "seed": 43,
+      "mode": "fixed",
+      "source_sha256": "67532da649645e2c6dbb01b65d1690e22f878cd244f1b0da5921cf681648cd2f",
+      "eval": {
+        "full-10": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 15,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.5000000111106147,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 704
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.5000000111106147,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 1408
+          }
+        },
+        "full-12": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.5000000084437488,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 832
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.5000000084437488,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 1664
+          }
+        },
+        "irregular-64": {
+          "native6": {
+            "n": 64,
+            "exact": 0.6818667786392325,
+            "sampled": 44,
+            "greedy": 44,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.6874771557953636,
+            "sampled": 44,
+            "greedy": 44,
+            "logical_inference_ticks": 1616
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.6874771552494394,
+            "sampled": 44,
+            "greedy": 44,
+            "logical_inference_ticks": 3232
+          }
+        },
+        "irregular-256": {
+          "native6": {
+            "n": 64,
+            "exact": 0.5992074511997316,
+            "sampled": 39,
+            "greedy": 39,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.6874747084467572,
+            "sampled": 44,
+            "greedy": 44,
+            "logical_inference_ticks": 2238
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.6874747084467572,
+            "sampled": 44,
+            "greedy": 44,
+            "logical_inference_ticks": 4476
+          }
+        }
+      },
+      "actual_node_ticks": 19209700,
+      "seconds": 0.9015575410448946
+    },
+    {
+      "policy": "fixed-44",
+      "seed": 44,
+      "mode": "fixed",
+      "source_sha256": "940bab89d174e3d1d6a48f70de5352a75832c8dcab8695322d871d274d22fcdb",
+      "eval": {
+        "full-10": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 15,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.5000009192333437,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 704
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.5000009177940683,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 1408
+          }
+        },
+        "full-12": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.4999999971350917,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 832
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.4999999971350917,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 1664
+          }
+        },
+        "irregular-64": {
+          "native6": {
+            "n": 64,
+            "exact": 0.6731576985064294,
+            "sampled": 44,
+            "greedy": 43,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.7187281333121973,
+            "sampled": 46,
+            "greedy": 46,
+            "logical_inference_ticks": 1616
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.7187281333121973,
+            "sampled": 46,
+            "greedy": 46,
+            "logical_inference_ticks": 3232
+          }
+        },
+        "irregular-256": {
+          "native6": {
+            "n": 64,
+            "exact": 0.6003062055816599,
+            "sampled": 38,
+            "greedy": 38,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.6562348112238396,
+            "sampled": 42,
+            "greedy": 42,
+            "logical_inference_ticks": 2238
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.6562348112238396,
+            "sampled": 42,
+            "greedy": 42,
+            "logical_inference_ticks": 4476
+          }
+        }
+      },
+      "actual_node_ticks": 19209700,
+      "seconds": 0.8869133330299519
+    },
+    {
+      "policy": "fixed-45",
+      "seed": 45,
+      "mode": "fixed",
+      "source_sha256": "e8430a21d107874586123a38d2cfbeb9e4d4ddcecf66accd1b7249c6eb82e23e",
+      "eval": {
+        "full-10": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.5000000073141564,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 704
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.5000000073141564,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 1408
+          }
+        },
+        "full-12": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.5000000073141564,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 832
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.5000000073141564,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 1664
+          }
+        },
+        "irregular-64": {
+          "native6": {
+            "n": 64,
+            "exact": 0.6853300966969869,
+            "sampled": 44,
+            "greedy": 44,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.6874802117752665,
+            "sampled": 44,
+            "greedy": 44,
+            "logical_inference_ticks": 1616
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.6874802117752665,
+            "sampled": 44,
+            "greedy": 44,
+            "logical_inference_ticks": 3232
+          }
+        },
+        "irregular-256": {
+          "native6": {
+            "n": 64,
+            "exact": 0.5952347238267066,
+            "sampled": 39,
+            "greedy": 39,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.6718539139027939,
+            "sampled": 43,
+            "greedy": 43,
+            "logical_inference_ticks": 2238
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.6718539130153545,
+            "sampled": 43,
+            "greedy": 43,
+            "logical_inference_ticks": 4476
+          }
+        }
+      },
+      "actual_node_ticks": 19209700,
+      "seconds": 0.8631174170295708
+    },
+    {
+      "policy": "logit-42",
+      "seed": 42,
+      "mode": "logit",
+      "source_sha256": "50d5326e1f978c99fe234e6c0032d3a2fafeaf888a10e9219f2a7169ec710e3a",
+      "eval": {
+        "full-10": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.9062500000000013,
+            "sampled": 29,
+            "greedy": 29,
+            "logical_inference_ticks": 704
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.9062500000000013,
+            "sampled": 29,
+            "greedy": 29,
+            "logical_inference_ticks": 1408
+          }
+        },
+        "full-12": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.5000000000000071,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 832
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.5000000000000071,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 1664
+          }
+        },
+        "irregular-64": {
+          "native6": {
+            "n": 64,
+            "exact": 0.6874966854468216,
+            "sampled": 44,
+            "greedy": 44,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.6875000000000018,
+            "sampled": 44,
+            "greedy": 44,
+            "logical_inference_ticks": 1616
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.6875000000000018,
+            "sampled": 44,
+            "greedy": 44,
+            "logical_inference_ticks": 3232
+          }
+        },
+        "irregular-256": {
+          "native6": {
+            "n": 64,
+            "exact": 0.6137295169759026,
+            "sampled": 38,
+            "greedy": 39,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.6562500000000022,
+            "sampled": 42,
+            "greedy": 42,
+            "logical_inference_ticks": 2238
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.6562500000000022,
+            "sampled": 42,
+            "greedy": 42,
+            "logical_inference_ticks": 4476
+          }
+        }
+      },
+      "actual_node_ticks": 19209700,
+      "seconds": 0.8552236669929698
+    },
+    {
+      "policy": "logit-43",
+      "seed": 43,
+      "mode": "logit",
+      "source_sha256": "1dfd9eed4a5b5d48dcd474d51bbc678c57c27cc03e61a16f7ca7c7f892387bd9",
+      "eval": {
+        "full-10": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.5312500000000007,
+            "sampled": 17,
+            "greedy": 17,
+            "logical_inference_ticks": 704
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.5312500000000007,
+            "sampled": 17,
+            "greedy": 17,
+            "logical_inference_ticks": 1408
+          }
+        },
+        "full-12": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.5000000000000007,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 832
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.5000000000000007,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 1664
+          }
+        },
+        "irregular-64": {
+          "native6": {
+            "n": 64,
+            "exact": 0.6250061497570694,
+            "sampled": 40,
+            "greedy": 40,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.6250000000000002,
+            "sampled": 40,
+            "greedy": 40,
+            "logical_inference_ticks": 1616
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.6250000000000002,
+            "sampled": 40,
+            "greedy": 40,
+            "logical_inference_ticks": 3232
+          }
+        },
+        "irregular-256": {
+          "native6": {
+            "n": 64,
+            "exact": 0.5937628116554297,
+            "sampled": 38,
+            "greedy": 38,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.6562500000000002,
+            "sampled": 42,
+            "greedy": 42,
+            "logical_inference_ticks": 2238
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.6562500000000002,
+            "sampled": 42,
+            "greedy": 42,
+            "logical_inference_ticks": 4476
+          }
+        }
+      },
+      "actual_node_ticks": 19209700,
+      "seconds": 0.8521227079909295
+    },
+    {
+      "policy": "logit-44",
+      "seed": 44,
+      "mode": "logit",
+      "source_sha256": "10aad886d080b9d3ebf512018e7e6b9cdb4ff971cb7c2c86f7ecc425ffb4ef04",
+      "eval": {
+        "full-10": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.53125,
+            "sampled": 17,
+            "greedy": 17,
+            "logical_inference_ticks": 704
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.53125,
+            "sampled": 17,
+            "greedy": 17,
+            "logical_inference_ticks": 1408
+          }
+        },
+        "full-12": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 832
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 1664
+          }
+        },
+        "irregular-64": {
+          "native6": {
+            "n": 64,
+            "exact": 0.6874920339214423,
+            "sampled": 44,
+            "greedy": 44,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.703125,
+            "sampled": 45,
+            "greedy": 45,
+            "logical_inference_ticks": 1616
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.703125,
+            "sampled": 45,
+            "greedy": 45,
+            "logical_inference_ticks": 3232
+          }
+        },
+        "irregular-256": {
+          "native6": {
+            "n": 64,
+            "exact": 0.597719348126077,
+            "sampled": 38,
+            "greedy": 38,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.6875,
+            "sampled": 44,
+            "greedy": 44,
+            "logical_inference_ticks": 2238
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.6875,
+            "sampled": 44,
+            "greedy": 44,
+            "logical_inference_ticks": 4476
+          }
+        }
+      },
+      "actual_node_ticks": 19209700,
+      "seconds": 0.8534274999983609
+    },
+    {
+      "policy": "logit-45",
+      "seed": 45,
+      "mode": "logit",
+      "source_sha256": "6ba1ab582435680f8b50aea761c8fbfeef206f9ac6d4372e503faaffe9898e3c",
+      "eval": {
+        "full-10": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 704
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 1408
+          }
+        },
+        "full-12": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 832
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 1664
+          }
+        },
+        "irregular-64": {
+          "native6": {
+            "n": 64,
+            "exact": 0.6283736933258321,
+            "sampled": 40,
+            "greedy": 40,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.640625,
+            "sampled": 41,
+            "greedy": 41,
+            "logical_inference_ticks": 1616
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.640625,
+            "sampled": 41,
+            "greedy": 41,
+            "logical_inference_ticks": 3232
+          }
+        },
+        "irregular-256": {
+          "native6": {
+            "n": 64,
+            "exact": 0.5620746563731559,
+            "sampled": 36,
+            "greedy": 36,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.640625,
+            "sampled": 41,
+            "greedy": 41,
+            "logical_inference_ticks": 2238
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.640625,
+            "sampled": 41,
+            "greedy": 41,
+            "logical_inference_ticks": 4476
+          }
+        }
+      },
+      "actual_node_ticks": 19209700,
+      "seconds": 0.846558291988913
+    },
+    {
+      "policy": "noise10-42",
+      "seed": 42,
+      "mode": "noise10",
+      "source_sha256": "4b1422c36034c334d82e0d86a7915685c1d8ffd0e949363f04ef6d0272a96d21",
+      "eval": {
+        "full-10": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 15,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.500007109224498,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 704
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.5000071027275226,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 1408
+          }
+        },
+        "full-12": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.4999999863903213,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 832
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.4999999863903213,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 1664
+          }
+        },
+        "irregular-64": {
+          "native6": {
+            "n": 64,
+            "exact": 0.6930392385355617,
+            "sampled": 45,
+            "greedy": 45,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.7187250177074702,
+            "sampled": 46,
+            "greedy": 46,
+            "logical_inference_ticks": 1616
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.7187250177074702,
+            "sampled": 46,
+            "greedy": 46,
+            "logical_inference_ticks": 3232
+          }
+        },
+        "irregular-256": {
+          "native6": {
+            "n": 64,
+            "exact": 0.5942591134382837,
+            "sampled": 38,
+            "greedy": 38,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.6718555782750855,
+            "sampled": 43,
+            "greedy": 43,
+            "logical_inference_ticks": 2238
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.6718555782750855,
+            "sampled": 43,
+            "greedy": 43,
+            "logical_inference_ticks": 4476
+          }
+        }
+      },
+      "actual_node_ticks": 19209700,
+      "seconds": 0.854861790954601
+    },
+    {
+      "policy": "noise10-43",
+      "seed": 43,
+      "mode": "noise10",
+      "source_sha256": "f14219d6f1f130e0e7b4d80a552a5651eaec4088b66fe0f5007f573c8e1758a3",
+      "eval": {
+        "full-10": {
+          "native6": {
+            "n": 32,
+            "exact": 0.4999999850988388,
+            "sampled": 15,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.5000000181751147,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 704
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 1408
+          }
+        },
+        "full-12": {
+          "native6": {
+            "n": 32,
+            "exact": 0.4999999850988388,
+            "sampled": 15,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.49465751882235054,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 832
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 1664
+          }
+        },
+        "irregular-64": {
+          "native6": {
+            "n": 64,
+            "exact": 0.7206100257405978,
+            "sampled": 44,
+            "greedy": 46,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.8602770410046787,
+            "sampled": 55,
+            "greedy": 55,
+            "logical_inference_ticks": 1616
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.8436693413123066,
+            "sampled": 54,
+            "greedy": 54,
+            "logical_inference_ticks": 3232
+          }
+        },
+        "irregular-256": {
+          "native6": {
+            "n": 64,
+            "exact": 0.601826812240688,
+            "sampled": 37,
+            "greedy": 39,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.7968414123434968,
+            "sampled": 51,
+            "greedy": 51,
+            "logical_inference_ticks": 2238
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.7812083359007147,
+            "sampled": 50,
+            "greedy": 50,
+            "logical_inference_ticks": 4476
+          }
+        }
+      },
+      "actual_node_ticks": 19209700,
+      "seconds": 0.8563237499911338
+    },
+    {
+      "policy": "noise10-44",
+      "seed": 44,
+      "mode": "noise10",
+      "source_sha256": "10b3eccec1cd22e8e3a5d32ba42a347807760484b6f36ae82b3f964de27bd6ee",
+      "eval": {
+        "full-10": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 15,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.5000000080723339,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 704
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.5000000080692644,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 1408
+          }
+        },
+        "full-12": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 18,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.5000000059499143,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 832
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.5000000059499143,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 1664
+          }
+        },
+        "irregular-64": {
+          "native6": {
+            "n": 64,
+            "exact": 0.6838482061294826,
+            "sampled": 44,
+            "greedy": 43,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.7656000894397721,
+            "sampled": 49,
+            "greedy": 49,
+            "logical_inference_ticks": 1616
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.765600089418399,
+            "sampled": 49,
+            "greedy": 49,
+            "logical_inference_ticks": 3232
+          }
+        },
+        "irregular-256": {
+          "native6": {
+            "n": 64,
+            "exact": 0.611309734885026,
+            "sampled": 38,
+            "greedy": 39,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.7499739220355082,
+            "sampled": 48,
+            "greedy": 48,
+            "logical_inference_ticks": 2238
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.7499739220355082,
+            "sampled": 48,
+            "greedy": 48,
+            "logical_inference_ticks": 4476
+          }
+        }
+      },
+      "actual_node_ticks": 19209700,
+      "seconds": 0.8750397080439143
+    },
+    {
+      "policy": "noise10-45",
+      "seed": 45,
+      "mode": "noise10",
+      "source_sha256": "bc671c5ebf32231723dd021a68651bbec12e17cfbadf7b780813850bf8f8f200",
+      "eval": {
+        "full-10": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 15,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.500002321023544,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 704
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.500002318355655,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 1408
+          }
+        },
+        "full-12": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 11,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.5000000064537744,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 832
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.5000000064537744,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 1664
+          }
+        },
+        "irregular-64": {
+          "native6": {
+            "n": 64,
+            "exact": 0.7180265565170885,
+            "sampled": 45,
+            "greedy": 46,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.8749539396898172,
+            "sampled": 56,
+            "greedy": 56,
+            "logical_inference_ticks": 1616
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.8749539425057833,
+            "sampled": 56,
+            "greedy": 56,
+            "logical_inference_ticks": 3232
+          }
+        },
+        "irregular-256": {
+          "native6": {
+            "n": 64,
+            "exact": 0.628223296814781,
+            "sampled": 39,
+            "greedy": 40,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.7655981046278839,
+            "sampled": 49,
+            "greedy": 49,
+            "logical_inference_ticks": 2238
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.7655981018255034,
+            "sampled": 49,
+            "greedy": 49,
+            "logical_inference_ticks": 4476
+          }
+        }
+      },
+      "actual_node_ticks": 19209700,
+      "seconds": 0.8669087910093367
+    },
+    {
+      "policy": "noise30-42",
+      "seed": 42,
+      "mode": "noise30",
+      "source_sha256": "8aa99194acd6448413ea987b6f468d3df206fe45c66d0285b0cce97be7fb3d1e",
+      "eval": {
+        "full-10": {
+          "native6": {
+            "n": 32,
+            "exact": 0.4999999860301614,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.9999410286545753,
+            "sampled": 32,
+            "greedy": 32,
+            "logical_inference_ticks": 704
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.9999410286545753,
+            "sampled": 32,
+            "greedy": 32,
+            "logical_inference_ticks": 1408
+          }
+        },
+        "full-12": {
+          "native6": {
+            "n": 32,
+            "exact": 0.4999999860301614,
+            "sampled": 15,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.9999399315565825,
+            "sampled": 32,
+            "greedy": 32,
+            "logical_inference_ticks": 832
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.9999399315565825,
+            "sampled": 32,
+            "greedy": 32,
+            "logical_inference_ticks": 1664
+          }
+        },
+        "irregular-64": {
+          "native6": {
+            "n": 64,
+            "exact": 0.7710458139598586,
+            "sampled": 49,
+            "greedy": 50,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.9999476820230484,
+            "sampled": 64,
+            "greedy": 64,
+            "logical_inference_ticks": 1616
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.9999476820230484,
+            "sampled": 64,
+            "greedy": 64,
+            "logical_inference_ticks": 3232
+          }
+        },
+        "irregular-256": {
+          "native6": {
+            "n": 64,
+            "exact": 0.6672573278534628,
+            "sampled": 40,
+            "greedy": 42,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.9999493369832635,
+            "sampled": 64,
+            "greedy": 64,
+            "logical_inference_ticks": 2238
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.9999493369832635,
+            "sampled": 64,
+            "greedy": 64,
+            "logical_inference_ticks": 4476
+          }
+        }
+      },
+      "actual_node_ticks": 19209700,
+      "seconds": 0.8722165420185775
+    },
+    {
+      "policy": "noise30-43",
+      "seed": 43,
+      "mode": "noise30",
+      "source_sha256": "43e9c5755c27c23f589dbde40c19c5933284f7d474077102d8126cefa2298659",
+      "eval": {
+        "full-10": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.9999332427978516,
+            "sampled": 32,
+            "greedy": 32,
+            "logical_inference_ticks": 704
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.9999332427978516,
+            "sampled": 32,
+            "greedy": 32,
+            "logical_inference_ticks": 1408
+          }
+        },
+        "full-12": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.9999326132237911,
+            "sampled": 32,
+            "greedy": 32,
+            "logical_inference_ticks": 832
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.9999326132237911,
+            "sampled": 32,
+            "greedy": 32,
+            "logical_inference_ticks": 1664
+          }
+        },
+        "irregular-64": {
+          "native6": {
+            "n": 64,
+            "exact": 0.7727717024858975,
+            "sampled": 48,
+            "greedy": 51,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.9999378975480795,
+            "sampled": 64,
+            "greedy": 64,
+            "logical_inference_ticks": 1616
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.9999378975480795,
+            "sampled": 64,
+            "greedy": 64,
+            "logical_inference_ticks": 3232
+          }
+        },
+        "irregular-256": {
+          "native6": {
+            "n": 64,
+            "exact": 0.6573736114230542,
+            "sampled": 42,
+            "greedy": 42,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.9999392163008451,
+            "sampled": 64,
+            "greedy": 64,
+            "logical_inference_ticks": 2238
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.9999392163008451,
+            "sampled": 64,
+            "greedy": 64,
+            "logical_inference_ticks": 4476
+          }
+        }
+      },
+      "actual_node_ticks": 19209700,
+      "seconds": 0.8776884590042755
+    },
+    {
+      "policy": "noise30-44",
+      "seed": 44,
+      "mode": "noise30",
+      "source_sha256": "3c3869b7649073f4aa56002a79bffb453cd48571fc4e9e9f8334debb80c33dc9",
+      "eval": {
+        "full-10": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.9999549742788076,
+            "sampled": 32,
+            "greedy": 32,
+            "logical_inference_ticks": 704
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.9999549742788076,
+            "sampled": 32,
+            "greedy": 32,
+            "logical_inference_ticks": 1408
+          }
+        },
+        "full-12": {
+          "native6": {
+            "n": 32,
+            "exact": 0.5,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.9999548774212599,
+            "sampled": 32,
+            "greedy": 32,
+            "logical_inference_ticks": 832
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.9999548774212599,
+            "sampled": 32,
+            "greedy": 32,
+            "logical_inference_ticks": 1664
+          }
+        },
+        "irregular-64": {
+          "native6": {
+            "n": 64,
+            "exact": 0.729095744620281,
+            "sampled": 47,
+            "greedy": 47,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.9999565165489912,
+            "sampled": 64,
+            "greedy": 64,
+            "logical_inference_ticks": 1616
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.9999565165489912,
+            "sampled": 64,
+            "greedy": 64,
+            "logical_inference_ticks": 3232
+          }
+        },
+        "irregular-256": {
+          "native6": {
+            "n": 64,
+            "exact": 0.6464662811913513,
+            "sampled": 41,
+            "greedy": 42,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.9999571153894067,
+            "sampled": 64,
+            "greedy": 64,
+            "logical_inference_ticks": 2238
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.9999571153894067,
+            "sampled": 64,
+            "greedy": 64,
+            "logical_inference_ticks": 4476
+          }
+        }
+      },
+      "actual_node_ticks": 19209700,
+      "seconds": 0.8602820829837583
+    },
+    {
+      "policy": "noise30-45",
+      "seed": 45,
+      "mode": "noise30",
+      "source_sha256": "1c9187759b8c239790843f7f7973825e45ca545d853598e9e901c3c51bd9b974",
+      "eval": {
+        "full-10": {
+          "native6": {
+            "n": 32,
+            "exact": 0.4999999850988388,
+            "sampled": 14,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.9998847376555204,
+            "sampled": 32,
+            "greedy": 32,
+            "logical_inference_ticks": 704
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.9999393969774246,
+            "sampled": 32,
+            "greedy": 32,
+            "logical_inference_ticks": 1408
+          }
+        },
+        "full-12": {
+          "native6": {
+            "n": 32,
+            "exact": 0.4999999850988388,
+            "sampled": 16,
+            "greedy": 16,
+            "logical_inference_ticks": 192
+          },
+          "2D+2": {
+            "n": 32,
+            "exact": 0.5684324242465664,
+            "sampled": 18,
+            "greedy": 17,
+            "logical_inference_ticks": 832
+          },
+          "4D+4": {
+            "n": 32,
+            "exact": 0.9999386332929134,
+            "sampled": 32,
+            "greedy": 32,
+            "logical_inference_ticks": 1664
+          }
+        },
+        "irregular-64": {
+          "native6": {
+            "n": 64,
+            "exact": 0.7259181335730318,
+            "sampled": 46,
+            "greedy": 47,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.9999447418376803,
+            "sampled": 64,
+            "greedy": 64,
+            "logical_inference_ticks": 1616
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.9999447418376803,
+            "sampled": 64,
+            "greedy": 64,
+            "logical_inference_ticks": 3232
+          }
+        },
+        "irregular-256": {
+          "native6": {
+            "n": 64,
+            "exact": 0.6725519181868549,
+            "sampled": 43,
+            "greedy": 43,
+            "logical_inference_ticks": 384
+          },
+          "2D+2": {
+            "n": 64,
+            "exact": 0.999946060590446,
+            "sampled": 64,
+            "greedy": 64,
+            "logical_inference_ticks": 2238
+          },
+          "4D+4": {
+            "n": 64,
+            "exact": 0.999946060590446,
+            "sampled": 64,
+            "greedy": 64,
+            "logical_inference_ticks": 4476
+          }
+        }
+      },
+      "actual_node_ticks": 19209700,
+      "seconds": 0.8809769169893116
+    }
+  ]
+}

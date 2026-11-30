@@ -1,0 +1,33 @@
+test_budget_streams (test_run.Tests.test_budget_streams) ... ok
+test_catalan (test_run.Tests.test_catalan) ... ok
+test_generator (test_run.Tests.test_generator) ... ok
+test_gradient (test_run.Tests.test_gradient) ... ok
+test_prefix_pairs (test_run.Tests.test_prefix_pairs) ... FAIL
+
+======================================================================
+FAIL: test_prefix_pairs (test_run.Tests.test_prefix_pairs)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/scratch/memoozd/rrl/noise-generalization-20261130-6ecb0eb/noise_dyck/test_run.py", line 24, in test_prefix_pairs
+    np.testing.assert_array_equal(l[y==0],l[y==1])
+  File "/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v4/Compiler/gcccore/scipy-stack/2026a/lib/python3.11/site-packages/numpy/testing/_private/utils.py", line 1121, in assert_array_equal
+    assert_array_compare(operator.__eq__, actual, desired, err_msg=err_msg,
+  File "/cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v4/Compiler/gcccore/scipy-stack/2026a/lib/python3.11/site-packages/numpy/testing/_private/utils.py", line 983, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+Mismatched elements: 1 / 10 (10%)
+Mismatch at index:
+ [8]: 0.09871242940425873 (ACTUAL), 0.09871242195367813 (DESIRED)
+Max absolute difference among violations: 7.450581e-09
+Max relative difference among violations: 7.547764e-08
+ ACTUAL: array([0.072927, 0.092081, 0.070614, 0.073701, 0.092181, 0.094197,
+       0.069914, 0.072413, 0.098712, 0.070717], dtype=float32)
+ DESIRED: array([0.072927, 0.092081, 0.070614, 0.073701, 0.092181, 0.094197,
+       0.069914, 0.072413, 0.098712, 0.070717], dtype=float32)
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.962s
+
+FAILED (failures=1)
