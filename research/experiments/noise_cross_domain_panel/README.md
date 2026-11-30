@@ -24,3 +24,10 @@ more seeds. 40 training runs plus 20 frozen arithmetic extended sweeps:
 No action/goal/reward changes within any family. Cross-domain differences
 are not a controlled architecture comparison. Native inference and
 extended inference results distinct. Exact plans in individual READMEs.
+
+Submission: initial sbatch rejected because another user-session debug
+job (2978495) was active; verified it subsequently completed and queue
+empty before retry. Job 2978499 accepted on def-zhijing/debug, 192 CPUs,
+40-minute limit. Snapshot 5d73108; all 42 staged hashes checked; 15
+local unit tests passed. Remote
+/scratch/memoozd/rrl/noise-cross-domain-20261130-5d73108.
