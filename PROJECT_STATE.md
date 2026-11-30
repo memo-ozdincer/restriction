@@ -2563,3 +2563,25 @@ certificate for actual 22p noisy seed42 proves persistent correct
 Boolean DAG execution by 15+5D under bounded 1e-5 update error;
 binary32 corollary conditional on stated numerical approximation bounds.
 All jobs exit0, no pending work. See [next-cycle report](research/NOISE_NEXT_CYCLE_2026-11-30.md).
+
+## Stronger baseline cycle (2026-11-30; external DNAR final evaluation pending)
+
+240 architecture training endpoints plus 240 frozen stress records:
+NAND full long-battery pass (six seeds) tanh RL 0→5, GRU RL 0→6,
+GRU CE1→6, hard-sign RL2→2, stateless MLP RL5→5 and CE6→6.
+Thus simpler architecture displaces noise on NAND. Mixed MIN/RPS
+fully reachable depth67 DAG all-gate exact: stateless CE78.78→94.14,
+RL21.88→38.15; GRU RL14.19→68.62. Noise benefit survives richer
+processors and even stateless composition, but is not universally
+necessary. 304 stability suffixes: explicit Jacobian71.58, local
+perturbation consistency71.34 vs ordinary54.72/noise78.00 on deep
+irregular; local robustness exceeds noise. Zero-clean-gradient
+calibration correction retained. 48 combinatorial endpoints:
+MaxCut n256 86.58→85.93%, sequential legal MIS n256 43.73→43.82%
+vs min-degree42.90%; no meaningful noise quality improvement.
+Standard PyTorch recurrent relative attention addition 32 endpoints
++16 competent CE→RL forks: native CE perfect; RL from scratch
+fails; noise protects native competence against ordinary RL
+collapse but does not beat frozen deep arithmetic. Published
+DNAR pinned official implementation (supervised state transitions,
+not terminal RL) full 12-run comparison 2982137 in progress.
