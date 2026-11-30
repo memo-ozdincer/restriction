@@ -1,0 +1,73 @@
+tri0065
+2026-11-30T03:55:44-05:00
+train.py: OK
+test_train.py: OK
+dp_audit.py: OK
+PLAN.md: OK
+sweep.sbatch: OK
+baseline/graph.py: OK
+baseline/run.py: OK
+historical/seed42-ordinary.npz: OK
+historical/seed43-ordinary.npz: OK
+historical/seed44-ordinary.npz: OK
+historical/seed45-ordinary.npz: OK
+3.11.5 (main, Oct 28 2026, 12:48:11) [GCC 12.3.1 20230526]
+2.4.2
+test_gradient (test_train.Tests.test_gradient) ... ok
+test_legal_and_group_mixture (test_train.Tests.test_legal_and_group_mixture) ... ok
+test_temperature_one (test_train.Tests.test_temperature_one) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.292s
+
+OK
+barrier candidate count 400 canonical families 13
+matched pairs 13
+ordinary wrapper exact d3d8aa52e95d2dc4b58460f1f1287c116ccb631c6b271e0ecfc01fdef33287ff
+(42, 44.104013542993926)
+(43, 43.86944066802971)
+(44, 45.302491309004836)
+(45, 53.399712640966754)
+barrier candidate count 400 canonical families 13
+matched pairs 13
+DP DONE 44
+2026-11-30T03:57:01-05:00
+
+scontrol show job 2978379
+JobId=2978379 JobName=ac-gateway-temp
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2403548 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:26 TimeLimit=00:20:00 TimeMin=N/A
+   SubmitTime=2026-11-30T03:55:28 EligibleTime=2026-11-30T03:55:28
+   AccrueTime=2026-11-30T03:55:28
+   StartTime=2026-11-30T03:55:35 EndTime=2026-11-30T03:57:01 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T03:55:35 Scheduler=Backfill
+   Partition=compute AllocNode:Sid=tri-login02:4016795
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0065
+   BatchHost=tri0065
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/ac-gateway-temp-20261130a/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --partition=compute --chdir=/scratch/memoozd/rrl/ac-gateway-temp-20261130a --output=/scratch/memoozd/rrl/ac-gateway-temp-20261130a/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --partition=compute --chdir=/scratch/memoozd/rrl/ac-gateway-temp-20261130a --output=/scratch/memoozd/rrl/ac-gateway-temp-20261130a/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/ac-gateway-temp-20261130a
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --partition=compute --chdir=/scratch/memoozd/rrl/ac-gateway-temp-20261130a --output=/scratch/memoozd/rrl/ac-gateway-temp-20261130a/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/ac-gateway-temp-20261130a/2978379.log
+   TresPerTask=cpu=192
+
+sacct -j 2978379
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2978379      ac-gatewa+ def-zhiji+   00:01:26                         00:00:00   00:00:00      0:0 
+2978379.bat+      batch def-zhiji+   00:01:26                         00:00:00   00:00:00      0:0 
+2978379.ext+     extern def-zhiji+   00:01:26                         00:00:00   00:00:00      0:0 
+
