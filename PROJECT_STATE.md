@@ -2592,3 +2592,20 @@ not equal-supervision terminal RL and not maximum independent set
 optimization. 652 full new training records, 240 frozen architecture
 stress records, four external qualification pilots. All jobs exit0;
 no pending work. See [stronger-baseline report](research/NOISE_STRONGER_BASELINES_2026-11-30.md).
+
+## Hard mathematical search noise transfer (in progress, 2026-11-30)
+
+User requested challenging existing search/discovery tasks and scaling,
+not more supplied circuit execution. Tree-polynomial discovery job
+2982303 complete: 40 runs, 5,242,880 exact verifier checks, no verified
+target witness (raw/normalized dense terminal margin and binary arms);
+no new discovery despite nonzero dense score signal. Rare four-wire
+reversible synthesis 2982304: all 20 runs zero root reward, despite
+~79–81% local goal4 completion; exact root support collapses below
+untrained baseline, noise alone does not fix. Frozen tick/action horizon
+audit 2982338 pending. AC recurrent 2982301 complete, initial architecture
+underperforms old MLP; warm-start test 2982360 and frozen scaling
+2982336 pending. 15-puzzle 2982305 initial native qualification fails,
+frozen hard PDB bank/timing 2982355 pending. Variable-size parametric
+graph family 2982358 pending. Scope: these are exact mathematical
+search learning tasks, not claims to beat all existing exact solvers.
