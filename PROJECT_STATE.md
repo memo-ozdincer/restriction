@@ -2321,3 +2321,19 @@ remain a plausible alternative mechanism. All retrieved records verified
 and independent local replay matched 696+384 episode panels, no count
 mismatches. Trillium jobs 2978495,2978505 completed exit0. See
 [oscillation study](research/experiments/oscillation_study/README.md).
+
+## Complementary experience cross-domain panel (Nov 30) complete
+
+Four Trillium jobs completed; direct AC peer→ordinary exact
+nonrepresentative20.61% vs persistent21.75% vs extra ordinary14.61%.
+Sliding persistent peer28.93% vs own25.74 and ordinary25.45 (all4);
+Sokoban peer→ordinary67.18 vs ordinary66.14 (all4, small); Hanoi no
+gain; GL4/perm3 ceiling ~99%, tight perm3 diagnostic modest gain.
+Single-donor discriminator on sliding joint support: own28.85,
+single23.98, pooled27.50%; pool beats single all4 but not own.
+Peer identity not automatically beneficial; candidate support and
+experience coverage matter. Prior art substantially overlaps with
+restart curricula, multi-policy roll-in and cross-model prefix
+training; exact matched native state-only comparison not found,
+no firstness claim. See [cross-domain synthesis](research/experiments/peer_exposure_synthesis/README.md)
+and [literature review](research/PEER_EXPOSURE_PRIOR_ART.md).

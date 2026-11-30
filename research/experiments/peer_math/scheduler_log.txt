@@ -1,0 +1,94 @@
+tri0027
+2026-11-30T04:27:15-05:00
+3.11.5 (main, Oct 28 2026, 12:48:11) [GCC 12.3.1 20230526] 2.4.2 1.17.0
+PLAN.md: OK
+env.py: OK
+run.py: OK
+test_peer.py: OK
+sweep.sbatch: OK
+source_commit.txt: OK
+source_dirty.txt: OK
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.525s
+
+OK
+linear4 done (42, 'ordinary', 19.6816445600125)
+linear4 done (42, 'own', 18.92415889701806)
+linear4 done (42, 'peer', 19.074875299003907)
+linear4 done (42, 'own-switch', 19.124616075016093)
+linear4 done (42, 'peer-switch', 19.086949467018712)
+linear4 done (43, 'ordinary', 19.604255919053685)
+linear4 done (43, 'own', 19.002104558981955)
+linear4 done (43, 'peer', 19.019650494970847)
+linear4 done (43, 'own-switch', 19.00505289301509)
+linear4 done (43, 'peer-switch', 18.773776624992024)
+linear4 done (44, 'ordinary', 19.80537449399708)
+linear4 done (44, 'own', 18.714687358005904)
+linear4 done (44, 'peer', 18.889353924023453)
+linear4 done (44, 'own-switch', 19.181494175980333)
+linear4 done (44, 'peer-switch', 19.077041335985996)
+linear4 done (45, 'ordinary', 19.652686645975336)
+linear4 done (45, 'own', 19.04913800896611)
+linear4 done (45, 'peer', 19.04716027196264)
+linear4 done (45, 'own-switch', 19.02792041900102)
+linear4 done (45, 'peer-switch', 19.168198491970543)
+perm3 done (42, 'ordinary', 14.861505053995643)
+perm3 done (42, 'own', 14.606957882002462)
+perm3 done (42, 'peer', 14.799603319959715)
+perm3 done (42, 'own-switch', 14.506783435004763)
+perm3 done (42, 'peer-switch', 14.743196966999676)
+perm3 done (43, 'ordinary', 15.19749990303535)
+perm3 done (43, 'own', 14.928147019003518)
+perm3 done (43, 'peer', 15.093235014006495)
+perm3 done (43, 'own-switch', 14.784044627042022)
+perm3 done (43, 'peer-switch', 14.921266851015389)
+perm3 done (44, 'ordinary', 15.915847893978935)
+perm3 done (44, 'own', 15.484637497982476)
+perm3 done (44, 'peer', 15.712884754000697)
+perm3 done (44, 'own-switch', 15.388020395010244)
+perm3 done (44, 'peer-switch', 15.545585873012897)
+perm3 done (45, 'ordinary', 16.562207317969296)
+perm3 done (45, 'own', 16.152081855980214)
+perm3 done (45, 'peer', 16.049045633000787)
+perm3 done (45, 'own-switch', 16.187159255961888)
+perm3 done (45, 'peer-switch', 16.09871343895793)
+
+scontrol show job 2978519
+JobId=2978519 JobName=peer-math
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2371701 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:01 TimeLimit=00:20:00 TimeMin=N/A
+   SubmitTime=2026-11-30T04:27:05 EligibleTime=2026-11-30T04:27:05
+   AccrueTime=2026-11-30T04:27:05
+   StartTime=2026-11-30T04:27:11 EndTime=2026-11-30T04:28:12 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T04:27:11 Scheduler=Main
+   Partition=compute AllocNode:Sid=tri-login02:4176570
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0027
+   BatchHost=tri0027
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/peer-math-20261201-v1/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/peer-math-20261201-v1 --output=/scratch/memoozd/rrl/peer-math-20261201-v1/%j.out sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/peer-math-20261201-v1 --output=/scratch/memoozd/rrl/peer-math-20261201-v1/%j.out sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/peer-math-20261201-v1
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/peer-math-20261201-v1 --output=/scratch/memoozd/rrl/peer-math-20261201-v1/%j.out sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/peer-math-20261201-v1/2978519.out
+   TresPerTask=cpu=192
+
+sacct -j 2978519
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2978519       peer-math def-zhiji+   00:01:01                        00:02.466  12:23.888      0:0 
+2978519.bat+      batch def-zhiji+   00:01:01          0    940060K  00:02.466  12:23.888      0:0 
+2978519.ext+     extern def-zhiji+   00:01:01                         00:00:00   00:00:00      0:0 
+
