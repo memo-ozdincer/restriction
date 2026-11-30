@@ -1,0 +1,42 @@
+tri0001
+2026-11-30T11:36:40-05:00
+18e08ab2c05b449b09c1712c4c6986494e74419a73290ea324996149a257f6a8  corridor.py
+e07a8d33edfe1483f53665e8bb73e401ec93b4c4d6e976646a1e6b5556115611  run.py
+5da0f00dc082016f9e936593795152d3ea1f56fb3bb1fc030a09cbdcfcb47b27  test_run.py
+0bc55a9cadc0aa0216cd53682478f8c9add1bb755d9ba34dab90c4be0074f5f1  audit.py
+78bd8b3128d9c0f8fcb59011fcc3bb5fde9773222cd6130e8b13e8958a9701d3  README.md
+3858ddd2c6271d119d056f18025be1bacda6fc28ed4a44f1403165a4247bb7fc  sweep.sbatch
+test_cost (test_run.Tests.test_cost) ... ok
+test_original_exact (test_run.Tests.test_original_exact) ... ok
+test_replay (test_run.Tests.test_replay) ... ok
+test_zero_coast (test_run.Tests.test_zero_coast) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.138s
+
+OK
+long-budget 44 updates 97 ratio 0.996 long 0.818 giant 0.523 retain100 0.271 seconds 14.2
+long-budget 42 updates 97 ratio 0.992 long 0.446 giant 0.257 retain100 0.273 seconds 14.2
+long-budget 45 updates 98 ratio 0.998 long 0.494 giant 0.25 retain100 0.407 seconds 14.3
+full-budget 44 updates 112 ratio 0.993 long 0.38 giant 0.25 retain100 0.485 seconds 14.3
+full-budget 42 updates 113 ratio 0.997 long 0.682 giant 0.668 retain100 0.228 seconds 14.3
+full-budget 43 updates 114 ratio 0.999 long 0.25 giant 0.25 retain100 0.402 seconds 14.3
+long-budget 43 updates 97 ratio 0.995 long 0.25 giant 0.25 retain100 0.385 seconds 14.3
+full-budget 45 updates 113 ratio 0.999 long 0.837 giant 0.528 retain100 0.338 seconds 14.3
+short-fixed 45 updates 500 ratio 1.0 long 0.4 giant 0.25 retain100 0.357 seconds 16.3
+short-fixed 44 updates 500 ratio 1.0 long 0.462 giant 0.25 retain100 0.399 seconds 16.3
+short-fixed 43 updates 500 ratio 1.0 long 0.33 giant 0.251 retain100 0.335 seconds 16.3
+short-fixed 42 updates 500 ratio 1.0 long 0.25 giant 0.25 retain100 0.25 seconds 16.5
+short-noise 45 updates 500 ratio 1.0 long 0.396 giant 0.25 retain100 0.397 seconds 17.6
+short-noise 44 updates 500 ratio 1.0 long 0.497 giant 0.353 retain100 0.514 seconds 17.6
+short-noise 43 updates 500 ratio 1.0 long 0.53 giant 0.281 retain100 0.425 seconds 17.7
+short-noise 42 updates 500 ratio 1.0 long 0.959 giant 0.76 retain100 0.793 seconds 17.7
+long-attempts 45 updates 500 ratio 5.11 long 0.955 giant 0.494 retain100 0.484 seconds 32.8
+long-attempts 44 updates 500 ratio 5.117 long 0.25 giant 0.25 retain100 0.42 seconds 32.9
+long-attempts 43 updates 500 ratio 5.122 long 0.25 giant 0.25 retain100 0.346 seconds 32.9
+long-attempts 42 updates 500 ratio 5.101 long 0.58 giant 0.5 retain100 0.214 seconds 32.9
+short-fixed qualified [] compute [1. 1. 1. 1.] short6 [0.999 1.    1.    1.   ] long18 [0.25  0.33  0.462 0.4  ] giant32 [0.25  0.251 0.25  0.25 ] retain [0.25  0.335 0.399 0.357]
+short-noise qualified [42] compute [1. 1. 1. 1.] short6 [0.999 0.999 0.999 1.   ] long18 [0.959 0.53  0.497 0.396] giant32 [0.76  0.281 0.353 0.25 ] retain [0.793 0.425 0.514 0.397]
+long-budget qualified [44] compute [0.992 0.995 0.996 0.998] short6 [0.263 0.26  0.946 0.832] long18 [0.446 0.25  0.818 0.494] giant32 [0.257 0.25  0.523 0.25 ] retain [0.273 0.385 0.271 0.407]
+full-budget qualified [] compute [0.997 0.999 0.993 0.999] short6 [0.826 0.271 0.961 0.833] long18 [0.682 0.25  0.38  0.837] giant32 [0.668 0.25  0.25  0.528] retain [0.228 0.402 0.485 0.338]
+long-attempts qualified [] compute [5.101 5.122 5.117 5.11 ] short6 [0.687 0.26  0.355 0.897] long18 [0.58  0.25  0.25  0.955] giant32 [0.5   0.25  0.25  0.494] retain [0.214 0.346 0.42  0.484]

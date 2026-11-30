@@ -1,0 +1,81 @@
+tri0001
+2026-11-30T11:36:38-05:00
+3.11.5 (main, Oct 28 2026, 12:48:11) [GCC 12.3.1 20230526] 2.4.2
+fragility_full_corridor/README.md: OK
+fragility_full_corridor/corridor.py: OK
+fragility_full_corridor/run.py: OK
+fragility_full_corridor/test_run.py: OK
+fragility_full_corridor/audit.py: OK
+fragility_full_corridor/sweep.sbatch: OK
+fragility_full_corridor/source.sha256: OK
+fragility_exploration_compare/README.md: OK
+fragility_exploration_compare/base.py: OK
+fragility_exploration_compare/run.py: OK
+fragility_exploration_compare/test_run.py: OK
+fragility_exploration_compare/audit.py: OK
+fragility_exploration_compare/sweep.sbatch: OK
+fragility_exploration_compare/checkpoint.json: OK
+fragility_exploration_compare/checkpoint.npz: OK
+fragility_exploration_compare/historical_reference.json: OK
+noise_efficiency_preservation/PLAN.md: OK
+noise_efficiency_preservation/base.py: OK
+noise_efficiency_preservation/prior.py: OK
+noise_efficiency_preservation/bigint.py: OK
+noise_efficiency_preservation/run.py: OK
+noise_efficiency_preservation/test_run.py: OK
+noise_efficiency_preservation/audit.py: OK
+noise_efficiency_preservation/sweep.sbatch: OK
+noise_efficiency_preservation/source.sha256: OK
+noise_efficiency_preservation/sources/checkpoint.npz: OK
+noise_efficiency_preservation/sources/checkpoint.json: OK
+noise_efficiency_preservation/sources/noise30-0.json: OK
+noise_efficiency_preservation/sources/noise30-1.json: OK
+noise_efficiency_preservation/sources/noise30-2.json: OK
+fragility_readout_transfer/README.md: OK
+fragility_readout_transfer/base.py: OK
+fragility_readout_transfer/donors.json: OK
+fragility_readout_transfer/run.py: OK
+fragility_readout_transfer/audit.py: OK
+fragility_readout_transfer/test_run.py: OK
+fragility_readout_transfer/sweep.sbatch: OK
+README.md: OK
+sweep.sbatch: OK
+
+scontrol show job 2981079
+JobId=2981079 JobName=fragility-panel
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12349266 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:41 TimeLimit=00:25:00 TimeMin=N/A
+   SubmitTime=2026-11-30T11:36:30 EligibleTime=2026-11-30T11:36:30
+   AccrueTime=2026-11-30T11:36:30
+   StartTime=2026-11-30T11:36:32 EndTime=2026-11-30T11:38:13 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T11:36:32 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login05:3156585
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0001
+   BatchHost=tri0001
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/fragility-panel-20261130-5c6529e/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/fragility-panel-20261130-5c6529e --output=/scratch/memoozd/rrl/fragility-panel-20261130-5c6529e/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/fragility-panel-20261130-5c6529e --output=/scratch/memoozd/rrl/fragility-panel-20261130-5c6529e/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/fragility-panel-20261130-5c6529e
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/fragility-panel-20261130-5c6529e --output=/scratch/memoozd/rrl/fragility-panel-20261130-5c6529e/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/fragility-panel-20261130-5c6529e/2981079.log
+   TresPerTask=cpu=192
+
+sacct -j 2981079
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2981079      fragility+ def-zhiji+   00:01:41                         00:00:00   00:00:00      0:0 
+2981079.bat+      batch def-zhiji+   00:01:41                         00:00:00   00:00:00      0:0 
+2981079.ext+     extern def-zhiji+   00:01:41                         00:00:00   00:00:00      0:0 
+

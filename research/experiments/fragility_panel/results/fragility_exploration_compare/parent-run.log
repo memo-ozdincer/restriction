@@ -1,0 +1,30 @@
+test_control_weight_and_rng (test_run.Tests.test_control_weight_and_rng) ... ok
+test_entropy_derivative (test_run.Tests.test_entropy_derivative) ... ok
+test_fixed_exact (test_run.Tests.test_fixed_exact) ... ok
+test_temperature_derivative (test_run.Tests.test_temperature_derivative) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.609s
+
+OK
+rare-shuffle 0 30.2 {'5-random/6': 0.9942, '8-random/12': 0.4572, '16-random/32': 0.0993, '32-random/64': 0.0078}
+rare 1 30.3 {'5-random/6': 0.9869, '8-random/12': 0.6211, '16-random/32': 0.341, '32-random/64': 0.0836}
+entropy 0 30.3 {'5-random/6': 0.9958, '8-random/12': 0.4293, '16-random/32': 0.0954, '32-random/64': 0.0039}
+rare 2 30.4 {'5-random/6': 0.9971, '8-random/12': 0.2347, '16-random/32': 0.0117, '32-random/64': 0.0}
+temp 0 30.4 {'5-random/6': 0.9791, '8-random/12': 0.9551, '16-random/32': 0.8906, '32-random/64': 0.7773}
+entropy 1 30.4 {'5-random/6': 0.9897, '8-random/12': 0.3509, '16-random/32': 0.0954, '32-random/64': 0.0039}
+rare-shuffle 2 30.5 {'5-random/6': 0.9957, '8-random/12': 0.2049, '16-random/32': 0.0117, '32-random/64': 0.0}
+temp 1 30.5 {'5-random/6': 0.9872, '8-random/12': 0.3448, '16-random/32': 0.0488, '32-random/64': 0.0}
+rare-shuffle 1 30.6 {'5-random/6': 0.9954, '8-random/12': 0.3298, '16-random/32': 0.0447, '32-random/64': 0.0}
+rare 0 30.6 {'5-random/6': 0.9957, '8-random/12': 0.5927, '16-random/32': 0.187, '32-random/64': 0.0136}
+entropy 2 30.6 {'5-random/6': 0.9868, '8-random/12': 0.3241, '16-random/32': 0.0292, '32-random/64': 0.0019}
+temp 2 30.6 {'5-random/6': 0.9859, '8-random/12': 0.5504, '16-random/32': 0.0566, '32-random/64': 0.0}
+fixed {'5-random/6': [0.9881, 0.9885, 0.9895], '8-random/12': [0.1991, 0.176, 0.3219], '16-random/32': [0.0136, 0.0117, 0.0253], '32-random/64': [0.0, 0.0, 0.0019]}
+noise10 {'5-random/6': [0.9956, 0.9912, 0.988], '8-random/12': [0.8093, 0.3246, 0.2759], '16-random/32': [0.1188, 0.0177, 0.0235], '32-random/64': [0.0078, 0.0, 0.0]}
+noise30 {'5-random/6': [0.986, 0.995, 0.9878], '8-random/12': [0.9997, 0.9997, 0.9997], '16-random/32': [0.9993, 0.9994, 0.9994], '32-random/64': [0.9986, 0.9988, 0.9989]}
+logit {'5-random/6': [0.9862, 0.9697, 0.9898], '8-random/12': [0.9922, 0.9859, 0.9863], '16-random/32': [0.9492, 0.9551, 0.957], '32-random/64': [0.8848, 0.8691, 0.873]}
+rare {'5-random/6': [0.9957, 0.9869, 0.9971], '8-random/12': [0.5927, 0.6211, 0.2347], '16-random/32': [0.187, 0.341, 0.0117], '32-random/64': [0.0136, 0.0836, 0.0]}
+rare-shuffle {'5-random/6': [0.9942, 0.9954, 0.9957], '8-random/12': [0.4572, 0.3298, 0.2049], '16-random/32': [0.0993, 0.0447, 0.0117], '32-random/64': [0.0078, 0.0, 0.0]}
+temp {'5-random/6': [0.9791, 0.9872, 0.9859], '8-random/12': [0.9551, 0.3448, 0.5504], '16-random/32': [0.8906, 0.0488, 0.0566], '32-random/64': [0.7773, 0.0, 0.0]}
+entropy {'5-random/6': [0.9958, 0.9897, 0.9868], '8-random/12': [0.4293, 0.3509, 0.3241], '16-random/32': [0.0954, 0.0954, 0.0292], '32-random/64': [0.0039, 0.0039, 0.0019]}
+Exact historical fork, paired streams, node-ticks and replay passed; maxdiff 0.0
