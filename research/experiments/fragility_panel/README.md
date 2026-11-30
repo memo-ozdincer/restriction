@@ -27,3 +27,8 @@ Added 9 hybrid transplant specialization runs + three frozen hybrids
 (readout-only, full, random coordinate mask; all same terminal reward).
 Final total 62 training endpoints + six frozen controls plus corridor
 continuations, source hashes fixed before submission.
+
+Submission 2981079 on def-zhijing/debug, one 192-CPU node,
+25 minutes. Source 5c6529e, all 39 staged hashes checked.
+Remote /scratch/memoozd/rrl/fragility-panel-20261130-5c6529e.
+16 local tests passed across all four families.
