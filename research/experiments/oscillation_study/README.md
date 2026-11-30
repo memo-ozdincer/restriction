@@ -137,3 +137,60 @@ All 28 staged SHA256s verified, 3 local tests and four smoke arms pass.
 16 variable-total-duration training runs vs 16 fixed controls remeasured,
 avoiding redundant training. Exactly matched mean active ticks; padded
 15 vs prior 12 explicit. See [registered design](../oscillation_readout_jitter/README.md).
+
+## Variable total readout result (job 2978505)
+
+Completed exit 0 in 22s, tri0013, 192 CPUs. All 32
+result records (16 new + 16 fixed re-evaluations) retrieved and checksum
+verified. Main bank means across four paired seeds; late threshold
+unchanged. "Mean 9–15" averages full-episode success over fixed tick
+budgets 9,...,15; not an independently randomized per-decision test.
+
+| Training | Late flips main/stress | Familiar12 | Familiar mean9–15 | Longer12 | Very long18 |
+|---|---|---:|---:|---:|---:|
+| Ordinary12 | 0/0% | 100.0 | 100.0 | 84.7 | 46.9 |
+| Variable same-goal | 0/0% | 100.0 | 100.0 | 84.1 | 49.7 |
+| Same-goal interruption | 0/0% | 100.0 | 100.0 | 89.1 | 45.8 |
+| Variable same-goal interruption | 0/0% | 100.0 | 100.0 | 86.1 | 46.0 |
+| Replan fixed | 47.9/46.2% | 99.9 | 91.8 | 87.1 | 16.6 |
+| Replan variable | 32.0/31.2% | 97.7 | 95.4 | 76.3 | 37.5 |
+| Replan + interruption fixed | 40.4/38.4% | 98.4 | 96.2 | 87.7 | 25.5 |
+| Replan + interruption variable | 13.6/13.2% | 99.8 | 99.1 | 83.8 | 39.7 |
+
+Variable readout partially reduces phase sensitivity and improves
+longer-than-trained inference; no superiority to ordinary on very long
+cases. Variable pure replan seed43 still switches on 100% main and
+stress boards: a single fixed final decision deadline is not necessary
+for oscillation. Variable replan per-seed late [0,100,0,28.1] vs fixed
+[29.3,51.6,68.4,42.2]; variable interruption [0,54.3,0,0] vs
+[80.9,72.3,8.6,0]. Padded physical work 15 vs 12; active ticks
+exactly 12 mean in each rollout group, equivalence of fixed padded
+gradient tested before run. Group-relative comparisons with differing
+per-rollout compute are part of intervention.
+
+### Interpretation and remaining mechanism question
+
+The distinction is robust within these paired comparisons but not a
+universal statement about why every recurrent system oscillates.
+Counterfactual stale retention creates harder training, hence many
+more nonzero-gradient updates (fresh fixed replan ~146–263 of 300
+vs ordinary12 8–17; same-goal interruption 8–32). It remains unresolved
+whether conflicting observations specifically induce autonomous
+instability, or whether other ways of inducing comparable learning
+pressure in an already-competent policy can produce the same effect.
+No claim of learned useful backtracking, true proof of chaos, or novel
+general-purpose computational algorithm. No claims about LLM token
+reasoning or published Sokoban DRC without separate tests.
+
+The result is still interesting: terminal reward can train a highly
+competent fixed-budget policy whose internal dynamics do not settle
+and whose decision repeatedly reverses with further thinking, even
+on constant observations. Goal-free symmetric hidden-state controls
+and two independent training streams rule out simple evaluation
+artifacts. The next useful question (not launched) would be a matched
+learning-pressure control or richer-domain validation, not more seeds.
+
+Local final-weight re-evaluation of 16 new policies matched all 384
+6/12/18-tick episode panels and 64 late root trace panels, no sampled
+count or late-fraction discrepancies; max exact success difference 9.39e-8,
+max mean trace difference 1.73e-7. See [replay](../oscillation_readout_jitter/REPLAY.md).

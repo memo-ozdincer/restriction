@@ -1,0 +1,119 @@
+tri0013
+2026-11-30T04:25:14-05:00
+3.11.5 (main, Oct 28 2026, 12:48:11) [GCC 12.3.1 20230526] 2.4.2
+1628cbca51300ee03883705844f2944a5c410ebb5896ba547e2688f51b4c842a  run.py
+18e08ab2c05b449b09c1712c4c6986494e74419a73290ea324996149a257f6a8  base.py
+691dea36bf46b1d2450a37c1a65d22e467ff9d67b191946ce6d901049434adf8  prior_train.py
+137194fedf18793d4a680664fef62d8d241cffa6a2358981d54109380a858ce8  replication.py
+81372c8f152fc3321e4718db641c418f3b6ac2c0455de5117447e4db6d18d6ce  test_run.py
+4a88d088213751e6fee6f85848148fb4f8da8d6f6964d76d05a9e4ab647439c2  audit.py
+c2540208d7747ba7134889e62f2b6a46d2ebce9f2a0db84b604399ed508c817e  README.md
+c3939f454537db357859d1e89edb686565d96f5db7e9e98f62933eb32072aac4  sweep.sbatch
+50163acbe3ee7c022650719b33039ba7bbd1f44f24888c7b325a2a3696b8f52b  checkpoints/hidden_noise-42.json
+3ad8975dcd89bc2b5f142af45cdb1c52e5ac25c08f6b2d7682cb3cbdaee9d953  checkpoints/hidden_noise-43.json
+3d0f90619d1bc4e045e15758ed78c2c0f58b80e18f48f152e91183d4502a881b  checkpoints/hidden_noise-44.json
+674a85caf241268a48eb549055913a82041d625194501804d809eec00ce0e74c  checkpoints/hidden_noise-45.json
+3bdec16a789b7d0b34fe9a5b70401f89282cbbc45da836dbfd12ff177e80a983  fixed_results/ordinary12-42-1000.json
+895914a09d86d7d30aaa9056622f79333cbcc88820cbefe2123c052b7d8127da  fixed_results/ordinary12-43-1000.json
+96c9241c5eb870f0e77b0b2aaddb4ebf9da9468c0f5e558c0b526d40ea7fc576  fixed_results/ordinary12-44-1000.json
+76bc0ff854727f2522d1d5970fe5ba70b2eb223f7a7aefeca10a4275532a4987  fixed_results/ordinary12-45-1000.json
+4cf9b02cc947bb9b6ec73576d6ed6a2e80d7fa3a673fd157570a8b9949c984c3  fixed_results/replan-42-1000.json
+74ca935a92e1287bbf748008e73b0e0c0289163b38aace94779ac76776691813  fixed_results/replan-43-1000.json
+0d4fd71e5a1e1e800e2384c403363d4b0a1bd65c0b2dc56b65612045b9e3ed85  fixed_results/replan-44-1000.json
+2d72b8baba2080418cf2baa08fcb4c8528588a4034419b8a0175f07487ed6d59  fixed_results/replan-45-1000.json
+7ef19fa3acb9e7625fdb75ddaac3bb3d25fec6e9b10fd7e970265cd350388831  fixed_results/replan_interrupt-42-1000.json
+d5e0048e0ae21be6c40256e54adf75fd4ce015ee6966c12b76bfb50c3e706cb5  fixed_results/replan_interrupt-43-1000.json
+5e4ee9a7a427daa26d9cf14f2a7c66e6ef96b8ad71c200632abb3f6457d28b66  fixed_results/replan_interrupt-44-1000.json
+edbad0c2eeb4decf77bcb2b0e8c4825d062030fe896abce3666c0b4bc5a477b3  fixed_results/replan_interrupt-45-1000.json
+430826d84e650753e710f2292514b08756719676229f865b38e83c67872a8b0c  fixed_results/same_interrupt-42-1000.json
+3f1c159dedbc03528e1ba1b3e44b4e9191e8b5da516079efdd80f6eca037a059  fixed_results/same_interrupt-43-1000.json
+543b4a80ca529dbd8ae7efb5b4f37b5af404e224b30cc1463918aa92ba51d58c  fixed_results/same_interrupt-44-1000.json
+20e9d0e735b258c81520bc4d8c4427f45917b85bfc6f60325925e92c32ea74c9  fixed_results/same_interrupt-45-1000.json
+test_budget_and_verifier (test_run.Test.test_budget_and_verifier) ... ok
+test_fixed_padded_exact (test_run.Test.test_fixed_padded_exact) ... ok
+test_uniform_balanced (test_run.Test.test_uniform_balanced) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.316s
+
+OK
+same_interrupt 44 0.0 0.0
+ordinary12 42 0.0 0.0
+same_interrupt 42 0.0 0.0
+replan 44 0.68359375 0.66796875
+replan_interrupt 42 0.80859375 0.77734375
+ordinary12 44 0.0 0.0
+ordinary12 43 0.0 0.0
+ordinary12 45 0.0 0.0
+replan 43 0.515625 0.4765625
+replan_interrupt 43 0.72265625 0.703125
+replan_interrupt 44 0.0859375 0.0546875
+replan 45 0.421875 0.453125
+same_interrupt 45 0.0 0.0
+replan_interrupt 45 0.0 0.0
+replan 42 0.29296875 0.25
+same_interrupt 43 0.0 0.0
+var_same_interrupt 44 0.0 0.0
+var_replan_interrupt 45 0.0 0.0
+var_replan 43 1.0 1.0
+var_same 43 0.0 0.0
+var_replan 45 0.28125 0.25
+var_same 45 0.0 0.0
+var_same_interrupt 45 0.0 0.0
+var_same_interrupt 43 0.0 0.0
+var_replan 42 0.0 0.0
+var_replan_interrupt 42 0.0 0.0
+var_same_interrupt 42 0.0 0.0
+var_replan_interrupt 43 0.54296875 0.52734375
+var_replan 44 0.0 0.0
+var_same 42 0.0 0.0
+var_replan_interrupt 44 0.0 0.0
+var_same 44 0.0 0.0
+ordinary12 main flip 0.0 stress flip 0.0 same12 0.9999391989924722 same9..15 0.9999346664530768
+replan main flip 0.478515625 stress flip 0.4619140625 same12 0.998625935472217 same9..15 0.9177263440663881
+replan_interrupt main flip 0.404296875 stress flip 0.3837890625 same12 0.9835948003428228 same9..15 0.9622622890633394
+same_interrupt main flip 0.0 stress flip 0.0 same12 0.9999597490284029 same9..15 0.9999583001350713
+var_replan main flip 0.3203125 stress flip 0.3125 same12 0.9772819712413348 same9..15 0.9537006281513786
+var_replan_interrupt main flip 0.1357421875 stress flip 0.1318359375 same12 0.9983137423610384 same9..15 0.9910987995506719
+var_same main flip 0.0 stress flip 0.0 same12 0.9999528737733342 same9..15 0.9999497133508877
+var_same_interrupt main flip 0.0 stress flip 0.0 same12 0.9999514815166488 same9..15 0.9999491542702504
+Audited 32 rows
+
+scontrol show job 2978505
+JobId=2978505 JobName=osc-readout
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12375538 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:22 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-11-30T04:25:05 EligibleTime=2026-11-30T04:25:05
+   AccrueTime=2026-11-30T04:25:05
+   StartTime=2026-11-30T04:25:09 EndTime=2026-11-30T04:25:31 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T04:25:09 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login02:4162419
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0013
+   BatchHost=tri0013
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/oscillation-readout-20261130-4278764/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/oscillation-readout-20261130-4278764 --output=/scratch/memoozd/rrl/oscillation-readout-20261130-4278764/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/oscillation-readout-20261130-4278764 --output=/scratch/memoozd/rrl/oscillation-readout-20261130-4278764/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/oscillation-readout-20261130-4278764
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/oscillation-readout-20261130-4278764 --output=/scratch/memoozd/rrl/oscillation-readout-20261130-4278764/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/oscillation-readout-20261130-4278764/2978505.log
+   TresPerTask=cpu=192
+
+sacct -j 2978505
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2978505      osc-reado+ def-zhiji+   00:00:22                         00:00:00   00:00:00      0:0 
+2978505.bat+      batch def-zhiji+   00:00:22                         00:00:00   00:00:00      0:0 
+2978505.ext+     extern def-zhiji+   00:00:22                         00:00:00   00:00:00      0:0 
+

@@ -2302,3 +2302,22 @@ PSN-RLVR, 3PO, ASE, ISO and merging/rollback methods documented.
 Two cluster jobs 2978433 and 2978453 completed exit0; separate local
 exact recurrence and independent native replay verified. See
 [weight panel](research/experiments/ac_weight_panel/README.md).
+
+## Recurrent oscillation investigation (2026-11-30)
+
+The selected replan-interruption seed45 phenomenon is replicated, not
+a single-seed anomaly. Frozen all 24 archived policies: late confident
+alternations 401/512 replan, 367/512 interrupt, 163/512 replan-noise,
+0/1536 ordinary controls. Exact seed45 training replay all weights and
+training wins identical. Fresh offset1000 29-run panel: replan47.9%,
+interrupt40.4% late alternations, unchanged-goal interruption and
+alternate-goal reset zero. Goal removal and symmetric no-goal controls
+expose autonomous latent dynamics; finite-time tangent growth frequently
+positive but no proof of chaos. Vary total readout deadline (16 new
+runs, matched active compute) lowers late flips to32.0/13.6%, one seed
+still 100%. Familiar native12 competence generally remains high; long18
+worse than ordinary. More nonzero-gradient updates under stale retention
+remain a plausible alternative mechanism. All retrieved records verified
+and independent local replay matched 696+384 episode panels, no count
+mismatches. Trillium jobs 2978495,2978505 completed exit0. See
+[oscillation study](research/experiments/oscillation_study/README.md).
