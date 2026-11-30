@@ -1,0 +1,502 @@
+{
+  "ordinary": {
+    "switch": {
+      "barrier": {
+        "wins": 36,
+        "n": 4096,
+        "per_seed": [
+          9,
+          6,
+          13,
+          8
+        ],
+        "entry": 555
+      },
+      "control": {
+        "wins": 1192,
+        "n": 4096,
+        "per_seed": [
+          255,
+          254,
+          495,
+          188
+        ],
+        "entry": 4096
+      },
+      "moderate": {
+        "wins": 1469,
+        "n": 10240,
+        "per_seed": [
+          405,
+          354,
+          449,
+          261
+        ],
+        "entry": 10240
+      },
+      "totals": {
+        "padded_slots": 39321600,
+        "active_calls": 20870420,
+        "successes": 379435,
+        "mixed_groups": 2428,
+        "branch_episodes": 0,
+        "branch_success": 0,
+        "revival_mixed_groups": 0,
+        "revisited_groups": 0,
+        "newly_revived_states": 0,
+        "unique_revival_states": 0,
+        "prefix_gradient_tokens": 0
+      },
+      "mean_depth": 0.0
+    },
+    "then-ordinary": {
+      "barrier": {
+        "wins": 131,
+        "n": 4096,
+        "per_seed": [
+          17,
+          11,
+          99,
+          4
+        ],
+        "entry": 712
+      },
+      "control": {
+        "wins": 1233,
+        "n": 4096,
+        "per_seed": [
+          256,
+          256,
+          500,
+          221
+        ],
+        "entry": 4096
+      },
+      "moderate": {
+        "wins": 1955,
+        "n": 10240,
+        "per_seed": [
+          694,
+          461,
+          544,
+          256
+        ],
+        "entry": 10240
+      },
+      "totals": {
+        "padded_slots": 19660800,
+        "active_calls": 9312433,
+        "successes": 211678,
+        "mixed_groups": 785,
+        "branch_episodes": 0,
+        "branch_success": 0,
+        "revival_mixed_groups": 0,
+        "revisited_groups": 0,
+        "newly_revived_states": 0,
+        "unique_revival_states": 0,
+        "prefix_gradient_tokens": 0
+      },
+      "mean_depth": 0.0
+    }
+  },
+  "branch": {
+    "switch": {
+      "barrier": {
+        "wins": 290,
+        "n": 4096,
+        "per_seed": [
+          4,
+          2,
+          22,
+          262
+        ],
+        "entry": 696
+      },
+      "control": {
+        "wins": 1018,
+        "n": 4096,
+        "per_seed": [
+          255,
+          256,
+          258,
+          249
+        ],
+        "entry": 4096
+      },
+      "moderate": {
+        "wins": 2220,
+        "n": 10240,
+        "per_seed": [
+          328,
+          689,
+          903,
+          300
+        ],
+        "entry": 10240
+      },
+      "totals": {
+        "padded_slots": 39321600,
+        "active_calls": 18827306,
+        "successes": 242439,
+        "mixed_groups": 3488,
+        "branch_episodes": 307200,
+        "branch_success": 59188,
+        "revival_mixed_groups": 1785,
+        "revisited_groups": 1270,
+        "newly_revived_states": 2383,
+        "unique_revival_states": 8330,
+        "prefix_gradient_tokens": 0
+      },
+      "mean_depth": 31.861875
+    },
+    "then-ordinary": {
+      "barrier": {
+        "wins": 312,
+        "n": 4096,
+        "per_seed": [
+          0,
+          20,
+          38,
+          254
+        ],
+        "entry": 840
+      },
+      "control": {
+        "wins": 1453,
+        "n": 4096,
+        "per_seed": [
+          255,
+          252,
+          535,
+          411
+        ],
+        "entry": 4096
+      },
+      "moderate": {
+        "wins": 2420,
+        "n": 10240,
+        "per_seed": [
+          480,
+          660,
+          1021,
+          259
+        ],
+        "entry": 10240
+      },
+      "totals": {
+        "padded_slots": 19660800,
+        "active_calls": 9412449,
+        "successes": 206838,
+        "mixed_groups": 797,
+        "branch_episodes": 0,
+        "branch_success": 0,
+        "revival_mixed_groups": 0,
+        "revisited_groups": 0,
+        "newly_revived_states": 0,
+        "unique_revival_states": 0,
+        "prefix_gradient_tokens": 0
+      },
+      "mean_depth": 0.0
+    }
+  },
+  "branch-full-norm": {
+    "switch": {
+      "barrier": {
+        "wins": 250,
+        "n": 4096,
+        "per_seed": [
+          4,
+          20,
+          17,
+          209
+        ],
+        "entry": 1264
+      },
+      "control": {
+        "wins": 454,
+        "n": 4096,
+        "per_seed": [
+          247,
+          5,
+          0,
+          202
+        ],
+        "entry": 4096
+      },
+      "moderate": {
+        "wins": 1751,
+        "n": 10240,
+        "per_seed": [
+          421,
+          415,
+          494,
+          421
+        ],
+        "entry": 10240
+      },
+      "totals": {
+        "padded_slots": 39321600,
+        "active_calls": 21245225,
+        "successes": 198660,
+        "mixed_groups": 7550,
+        "branch_episodes": 307200,
+        "branch_success": 41528,
+        "revival_mixed_groups": 2647,
+        "revisited_groups": 1268,
+        "newly_revived_states": 2502,
+        "unique_revival_states": 8332,
+        "prefix_gradient_tokens": 672756
+      },
+      "mean_depth": 32.16125
+    },
+    "then-ordinary": {
+      "barrier": {
+        "wins": 569,
+        "n": 4096,
+        "per_seed": [
+          173,
+          165,
+          55,
+          176
+        ],
+        "entry": 1315
+      },
+      "control": {
+        "wins": 1467,
+        "n": 4096,
+        "per_seed": [
+          255,
+          502,
+          234,
+          476
+        ],
+        "entry": 4096
+      },
+      "moderate": {
+        "wins": 2010,
+        "n": 10240,
+        "per_seed": [
+          554,
+          593,
+          578,
+          285
+        ],
+        "entry": 10240
+      },
+      "totals": {
+        "padded_slots": 19660800,
+        "active_calls": 9836207,
+        "successes": 216250,
+        "mixed_groups": 3542,
+        "branch_episodes": 0,
+        "branch_success": 0,
+        "revival_mixed_groups": 0,
+        "revisited_groups": 0,
+        "newly_revived_states": 0,
+        "unique_revival_states": 0,
+        "prefix_gradient_tokens": 0
+      },
+      "mean_depth": 0.0
+    }
+  },
+  "adaptive": {
+    "switch": {
+      "barrier": {
+        "wins": 295,
+        "n": 4096,
+        "per_seed": [
+          3,
+          0,
+          255,
+          37
+        ],
+        "entry": 668
+      },
+      "control": {
+        "wins": 1215,
+        "n": 4096,
+        "per_seed": [
+          254,
+          256,
+          481,
+          224
+        ],
+        "entry": 4096
+      },
+      "moderate": {
+        "wins": 1454,
+        "n": 10240,
+        "per_seed": [
+          111,
+          506,
+          579,
+          258
+        ],
+        "entry": 10240
+      },
+      "totals": {
+        "padded_slots": 39321600,
+        "active_calls": 18664742,
+        "successes": 246037,
+        "mixed_groups": 3440,
+        "branch_episodes": 307200,
+        "branch_success": 60182,
+        "revival_mixed_groups": 1747,
+        "revisited_groups": 3148,
+        "newly_revived_states": 1862,
+        "unique_revival_states": 6452,
+        "prefix_gradient_tokens": 0
+      },
+      "mean_depth": 32.035
+    },
+    "then-ordinary": {
+      "barrier": {
+        "wins": 451,
+        "n": 4096,
+        "per_seed": [
+          0,
+          1,
+          256,
+          194
+        ],
+        "entry": 690
+      },
+      "control": {
+        "wins": 1206,
+        "n": 4096,
+        "per_seed": [
+          256,
+          255,
+          522,
+          173
+        ],
+        "entry": 4096
+      },
+      "moderate": {
+        "wins": 1660,
+        "n": 10240,
+        "per_seed": [
+          512,
+          498,
+          393,
+          257
+        ],
+        "entry": 10240
+      },
+      "totals": {
+        "padded_slots": 19660800,
+        "active_calls": 8833893,
+        "successes": 223303,
+        "mixed_groups": 1170,
+        "branch_episodes": 0,
+        "branch_success": 0,
+        "revival_mixed_groups": 0,
+        "revisited_groups": 0,
+        "newly_revived_states": 0,
+        "unique_revival_states": 0,
+        "prefix_gradient_tokens": 0
+      },
+      "mean_depth": 0.0
+    }
+  },
+  "adaptive-full-norm": {
+    "switch": {
+      "barrier": {
+        "wins": 332,
+        "n": 4096,
+        "per_seed": [
+          17,
+          75,
+          40,
+          200
+        ],
+        "entry": 1275
+      },
+      "control": {
+        "wins": 636,
+        "n": 4096,
+        "per_seed": [
+          223,
+          205,
+          1,
+          207
+        ],
+        "entry": 4096
+      },
+      "moderate": {
+        "wins": 2003,
+        "n": 10240,
+        "per_seed": [
+          554,
+          455,
+          533,
+          461
+        ],
+        "entry": 10240
+      },
+      "totals": {
+        "padded_slots": 39321600,
+        "active_calls": 21174878,
+        "successes": 204331,
+        "mixed_groups": 8026,
+        "branch_episodes": 307200,
+        "branch_success": 44551,
+        "revival_mixed_groups": 2865,
+        "revisited_groups": 3102,
+        "newly_revived_states": 2143,
+        "unique_revival_states": 6498,
+        "prefix_gradient_tokens": 728100
+      },
+      "mean_depth": 31.747708333333332
+    },
+    "then-ordinary": {
+      "barrier": {
+        "wins": 758,
+        "n": 4096,
+        "per_seed": [
+          163,
+          100,
+          265,
+          230
+        ],
+        "entry": 1299
+      },
+      "control": {
+        "wins": 1111,
+        "n": 4096,
+        "per_seed": [
+          254,
+          515,
+          0,
+          342
+        ],
+        "entry": 4096
+      },
+      "moderate": {
+        "wins": 1778,
+        "n": 10240,
+        "per_seed": [
+          496,
+          427,
+          385,
+          470
+        ],
+        "entry": 10240
+      },
+      "totals": {
+        "padded_slots": 19660800,
+        "active_calls": 9188236,
+        "successes": 229358,
+        "mixed_groups": 3756,
+        "branch_episodes": 0,
+        "branch_success": 0,
+        "revival_mixed_groups": 0,
+        "revisited_groups": 0,
+        "newly_revived_states": 0,
+        "unique_revival_states": 0,
+        "prefix_gradient_tokens": 0
+      },
+      "mean_depth": 0.0
+    }
+  }
+}
