@@ -2406,3 +2406,22 @@ later repaired after all-fail fresh group. All full paths independently
 verified, native root-only evaluation; no supplied repairs or progress
 labels. See [combined report](research/experiments/failure_revival_council/README.md).
 No outstanding council jobs.
+
+## Failure maturation structural and timing audit (Nov 30) complete
+
+All frozen-bank AC replay counts reproduced, actual repaired paths saved.
+Among162 adaptive-full repairs,150 old prefixes have cycles,60 retain>=3
+old edges after whole-path loop erasure,40 retain>=3 less-likely old
+edges plus more-likely new suffix (ordinary18/73). Exact recurrence
+finds six intersection examples with reliable matured continuation and
+<.001 upper bound on all earlier endpoint arrivals; some are redundant
+routes on already-solved roots. CNOT actual first-positive-after-zero
+uniform-full36 keys,33 retain>=3 old edges. Direct matched fixed-bank
+timing job2980953 exit0, 20 final independent recurrence checks:
+early/late suffix2.38/6.47% representative barrier, early/late full
+7.83/3.73%, ordinary2.36%. Delayed yields more successful continuations
+but not universally stronger root learning. LiDER, Failure-Prefix
+Conditioning, Go-Explore, stitching are close precedents; focus temporal
+complementarity and lost access, not novel replay claim. See
+[combined maturation report](research/experiments/maturation_council/README.md).
+No outstanding council jobs.

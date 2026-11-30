@@ -78,3 +78,129 @@ otherwise rarely encountered. Need compare mature-policy fresh failed
 prefixes at matched depth/difficulty as another control; temporal
 complementarity must be demonstrated, not inferred from stitching.
 No novelty certification.
+
+## Integrated findings
+
+### The distinction is real, but not semantic novelty
+
+The independent [structural audit](../revival_pattern_audit/README.md)
+reproduced all 16 seed/arm frozen replay counts exactly, then saved
+actual verified successful suffixes and removed literal state cycles
+across each complete joined path. Of the 162 adaptive-full repaired
+points, 150 historical prefixes contain cycles (median raw21.5 vs
+cycle-erased3); 31 repaired paths return to the original root after
+capture. Thus neither historical prefix improbability nor repair
+success alone means a useful old mathematical method survived.
+
+| Late policy | Repaired initially all-fail points | Retain >=3 old edges | Strict retained old edges less likely + new suffix more likely |
+|---|---:|---:|---:|
+| Ordinary |73|33|18|
+| Uniform full |117|42|21|
+| Adaptive full |162|60|40|
+
+The [exact counterfactual audit](../revival_counterfactual/README.md)
+measures continuation success at the identical old state/residual
+horizon, and root arrival at that state, accounting for earlier
+alternate routes. Among 162 adaptive repairs, 134 have exact
+completion probability >=10% and >=10x the common probability.
+Of those, 95 have archived-time state occupancy <0.001 and >=10x lower,
+but only 27 remain below0.001 at every earlier single time and 19
+have union bound <0.001 across all earlier/equal arrivals. Exact
+historical prefix probability grossly overstates necessary forgetting:
+a better current route can reach the same state faster.
+
+Intersect strict structural40 with exact matured-continuation24:
+six examples also satisfy the rare-endpoint union bound <0.001,
+and retain >=3 genuinely surviving old edges; three preserve the
+whole cycle-erased old prefix. These are descriptive selected
+examples, not a semantically certified new mathematical principle;
+some already have high root success by other routes. The historical
+state itself can be undone by the new continuation.
+
+### Concrete examples
+
+- Seed44,index43: root (XXyxy,xyXYY), old25-step prefix erases to7,
+  six survive in repaired route, final old step undone. At the
+  archived state (yXXyx,YYYx), exact common completion5.48e-6,
+  ordinary final4.60e-9, adaptive final84.47%. Root common9.88e-7,
+  ordinary4.03e-6, adaptive98.77%. Arrival upper3.25e-5 by archived
+  depth under adaptive. Old retained edge NLL1.324→1.475; new
+  actual suffix NLL0.786→0.034. Native root attempts ordinary0/128,
+  adaptive127/128. Exact joined route absent from latter finite
+  sample, but all surviving new suffix edges appear. Structural
+  complementarity and capability access, not causal proof this
+  particular diagnostic trajectory was used in training.
+- Seed42,index8: old41 steps→5, final continuation undoes last2,
+  retains first3; full19-edge repaired route appears naturally in
+  adaptive root successes although exact old endpoint is very rare.
+  Illustrates why preserving useful structure differs from preserving
+  the entire historical path.
+- Seed42,index131: old51 steps→10, all retained, three new moves,
+  mature continuation95.47% and rare endpoint, but ordinary root
+ 99.96% (shortest path3 vs repaired13). This is a valid alternative
+  route, not evidence of benefit. Seed42,index158: old26-step loop
+  returns to root, erases completely; ordinary/adaptive already
+  generate the same six-move solution. Forgetting the loop is good.
+- CNOT H12 actual training chronology, stricter first-success after
+  earlier zero-hit: uniform full36 keys,33 retain>=3 old edges,
+  mean4.33 retained vs3.02 among4780 first-positive keys without
+  earlier observed zero. Longer/harder inputs confound comparison;
+  capture weights not retained. Do not infer utility from counts:
+  drift40 matured keys but lower root score.
+
+Structural audit is a post-hoc frozen re-generation of common
+failures, not evidence of the precise historical training lineage.
+All old/suffix paths verified, matched fixed old-vs-later state/horizon.
+Finite fresh root route sample absence is not proof of non-discovery.
+
+### Direct causal timing contrast
+
+One new timing job 2980953 (def-zhijing debug, 76s, exit0), 4 seeds,
+fixed unfiltered bank of 582 source failures, matched 900 continuation
+updates split 300/300/300, identical block-local root schedule and
+random streams. Early=revival/ordinary/ordinary;
+late=ordinary/revival/ordinary. Both have same final ordinary block;
+early has another ordinary block before it, so post-revival age differs,
+and also compare equal 300-update age. Strict Trillium common weights
+reproduced; Mac integration smoke discrepancy D-173. All reward from
+actual complete native rollouts. See counterfactual report and timing
+artifacts for budgets and exact audits.
+
+| Schedule | Exact final representative barrier success |
+|---|---:|
+| Ordinary control (new matched schedule) |2.36%|
+| Early suffix |2.38%|
+| Delayed suffix |6.47%|
+| Early full prefix |7.83%|
+| Delayed full prefix |3.73%|
+
+At equal 300-update post-revival age, suffix early4.64% vs late6.47%;
+full early6.00% vs late3.73%. Delayed replay yields more fresh
+successes, yet full prefix delayed learning is not universally better.
+Maturation is a phenomenon; a fixed delay is not a proven algorithm.
+Training order and credit interact with specialization.
+
+## Implication and research focus
+
+The conservative conclusion: preserve *opportunity* to revisit old
+experience, not beliefs that old reasoning was good. A mature policy
+may learn downstream capability while suppressing historical route
+access. In a subset of cases, real old edges and newly likely
+continuations form a verified solution. In many other cases the old
+path is redundant or obsolete; unconditional restoration may damage
+currently useful patterns. Exact state equivalence can identify
+literal loops for these environments, but do not apply naive text
+loop deletion to Lean or reasoning traces.
+
+Important distinction between full-prefix credit and ordinary RL:
+once a fresh continuation verifies full success, the historic prefix
+can receive explicit positive off-policy credit; original terminal
+objective is preserved, not unbiased gradient estimator. No human
+proposed correction, intermediate reward or mathematical ranking.
+Evidence is about temporal complementarity and lost access, not
+novel mathematical principles or universal superiority of archive
+methods. Strong next test is generic selective credit of surviving
+exact state transitions versus raw prefix and suffix-only, plus
+fresh mature-policy failures at matched depth versus old failures.
+Timing experiments show just waiting is not enough; separate
+discovery/access from execution and retention. No further runs launched.
