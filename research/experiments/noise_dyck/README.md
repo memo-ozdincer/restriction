@@ -71,3 +71,14 @@ Catalan counts, matched causal prefix, gradient finite difference,
 paired compute/streams) and actual short CLI passed. Stage README.md,
 run.py,test_run.py,audit.py,sweep.sbatch; initial.py and qualification/
 qualification2/ are local provenance, not needed at runtime.
+
+### Trillium unit-test recovery
+
+The first remote invocation failed before training in test_prefix_pairs:
+the causally identical final-node logits differed by at most 7.45e-9
+(float32 BLAS/SIMD evaluation order). The input suffix equality remains
+bitwise checked. Change only the logits test from exact array equality
+to a tight explicit tolerance (absolute 1e-8, relative 1e-7), consistent
+with the reported roundoff. No learner, reward, generator, verifier,
+budget, seeds or evaluation changed. The original remote attempt is not
+a training run. Local five-test and actual CLI smoke rerun after fix.

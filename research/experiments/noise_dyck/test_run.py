@@ -21,7 +21,7 @@ class Tests(unittest.TestCase):
   np.testing.assert_array_equal(x[y==0,7:],x[y==1,7:])
   w=run.init(np.random.default_rng(44),8)
   _,l,_=run.forward(w,x,26)
-  np.testing.assert_array_equal(l[y==0],l[y==1])
+  np.testing.assert_allclose(l[y==0],l[y==1],rtol=1e-7,atol=1e-8)
  def test_budget_streams(self):
   w=run.init(np.random.default_rng(44),8)
   x,y=run.tasks(np.random.default_rng(42),8,10)

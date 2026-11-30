@@ -4406,3 +4406,16 @@ from the algorithmic commit where possible.
   scientific results. Keep strict equality required for all actual
   Trillium common checkpoint weights, preserved optimizer reconstruction,
   and within-seed forks. If cluster equality fails, stop and diagnose.
+
+## 2026-11-30 — Dyck causal suffix diagnostic cross-host roundoff
+
+Noise-generalization job 2981028: the Dyck test failed before training
+because logits from geometrically identical local suffixes differed
+by 7.45e-9 in float32 on AMD/NumPy while Mac results were bitwise equal.
+The suffix inputs themselves remain bitwise identical. The intended
+test is causal indistinguishability before information can propagate,
+not bitwise equality of BLAS reductions across hardware. Changed only
+the logit comparison to rtol=1e-7, atol=1e-8; no learner, verifier,
+reward, seed, data, or scientific setting changed. Five local tests and
+actual CLI smoke pass. Retry only the missing Dyck panel; preserve
+other job outputs and failure log.
