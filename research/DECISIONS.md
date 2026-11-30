@@ -4394,3 +4394,15 @@ from the algorithmic commit where possible.
   canonicalization separate for split deduplication. Corrected scalar
   replay also validates 607/607; no exclusion of flagged roots for
   the earlier mismatch. No upstream code or weights changed.
+
+### D-173 - Maturation timing local smoke versus Trillium common fork
+
+- Local Mac smoke of the AC timing panel fails strict equality of
+  recomputed common float32 weights against previously archived Trillium
+  weights. This is a cross-host training reproduction discrepancy, not
+  evidence that a specific numerical tolerance has been validated.
+- Permit a clearly labeled integration-only local smoke with one update
+  per block and equality check bypassed; do not include its metrics in
+  scientific results. Keep strict equality required for all actual
+  Trillium common checkpoint weights, preserved optimizer reconstruction,
+  and within-seed forks. If cluster equality fails, stop and diagnose.
