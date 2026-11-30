@@ -1,0 +1,75 @@
+tri0100
+2026-11-30T04:26:14-05:00
+phase.py: OK
+run.py: OK
+audit.py: OK
+baseline.py: OK
+gradient.py: OK
+graph.py: OK
+peer.py: OK
+sweep.sbatch: OK
+PLAN.md: OK
+common/metadata.json: OK
+common/seed42.json: OK
+common/seed43.json: OK
+common/seed44.json: OK
+common/seed45.json: OK
+prior/source_bank.json: OK
+prior/seed42-own-matched.json: OK
+prior/seed42-peer-matched.json: OK
+prior/seed43-own-matched.json: OK
+prior/seed43-peer-matched.json: OK
+prior/seed44-own-matched.json: OK
+prior/seed44-peer-matched.json: OK
+prior/seed45-own-matched.json: OK
+prior/seed45-peer-matched.json: OK
+barrier candidate count 400 canonical families 13
+matched pairs 13
+source certificates reverified 21832
+done peer (42, 'own-matched', 21.9382009441033)
+done peer (42, 'peer-matched', 22.047263505402952)
+done peer (43, 'own-matched', 21.593326481059194)
+done peer (43, 'peer-matched', 22.01438828697428)
+done peer (44, 'own-matched', 21.35088936192915)
+done peer (44, 'peer-matched', 22.66346610384062)
+done peer (45, 'own-matched', 25.01410062192008)
+done peer (45, 'peer-matched', 25.071726555004716)
+
+scontrol show job 2978507
+JobId=2978507 JobName=peer-ac-specialize
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2371701 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:36 TimeLimit=00:20:00 TimeMin=N/A
+   SubmitTime=2026-11-30T04:25:57 EligibleTime=2026-11-30T04:25:57
+   AccrueTime=2026-11-30T04:25:57
+   StartTime=2026-11-30T04:26:11 EndTime=2026-11-30T04:26:47 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T04:26:11 Scheduler=Main
+   Partition=compute AllocNode:Sid=tri-login02:4167843
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0100
+   BatchHost=tri0100
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/peer-ac-specialization-20261130/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/peer-ac-specialization-20261130 --output=/scratch/memoozd/rrl/peer-ac-specialization-20261130/%j.out sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/peer-ac-specialization-20261130 --output=/scratch/memoozd/rrl/peer-ac-specialization-20261130/%j.out sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/peer-ac-specialization-20261130
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/peer-ac-specialization-20261130 --output=/scratch/memoozd/rrl/peer-ac-specialization-20261130/%j.out sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/peer-ac-specialization-20261130/2978507.out
+   TresPerTask=cpu=192
+
+sacct -j 2978507
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2978507      peer-ac-s+ def-zhiji+   00:00:36                        00:05.009  03:02.800      0:0 
+2978507.bat+      batch def-zhiji+   00:00:36          0   6308760K  00:05.009  03:02.800      0:0 
+2978507.ext+     extern def-zhiji+   00:00:36                         00:00:00   00:00:00      0:0 
+
