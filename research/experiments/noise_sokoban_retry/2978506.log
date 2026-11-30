@@ -1,0 +1,61 @@
+test_backward (test_run.Tests.test_backward) ... ok
+test_cli_all_modes (test_run.Tests.test_cli_all_modes) ... ok
+test_disjoint (test_run.Tests.test_disjoint) ... ok
+test_generator (test_run.Tests.test_generator) ... ok
+test_rollout (test_run.Tests.test_rollout) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.049s
+
+OK
+fixed 44 {'same1': {'6': [254, 256], '12': [255, 256], '18': [254, 256], '32': [248, 256]}, 'same2': {'6': [251, 256], '12': [249, 256], '18': [248, 256], '32': [246, 256]}, 'long1': {'6': [227, 256], '12': [176, 256], '18': [216, 256], '32': [206, 256]}, 'long2': {'6': [225, 256], '12': [214, 256], '18': [200, 256], '32': [196, 256]}}
+fixed 42 {'same1': {'6': [254, 256], '12': [161, 256], '18': [183, 256], '32': [180, 256]}, 'same2': {'6': [246, 256], '12': [168, 256], '18': [198, 256], '32': [181, 256]}, 'long1': {'6': [233, 256], '12': [19, 256], '18': [25, 256], '32': [67, 256]}, 'long2': {'6': [201, 256], '12': [65, 256], '18': [53, 256], '32': [83, 256]}}
+fixed 43 {'same1': {'6': [254, 256], '12': [133, 256], '18': [106, 256], '32': [100, 256]}, 'same2': {'6': [253, 256], '12': [117, 256], '18': [68, 256], '32': [56, 256]}, 'long1': {'6': [236, 256], '12': [50, 256], '18': [34, 256], '32': [29, 256]}, 'long2': {'6': [225, 256], '12': [26, 256], '18': [14, 256], '32': [8, 256]}}
+logit 44 {'same1': {'6': [254, 256], '12': [201, 256], '18': [216, 256], '32': [204, 256]}, 'same2': {'6': [251, 256], '12': [205, 256], '18': [214, 256], '32': [195, 256]}, 'long1': {'6': [198, 256], '12': [126, 256], '18': [107, 256], '32': [108, 256]}, 'long2': {'6': [208, 256], '12': [146, 256], '18': [132, 256], '32': [116, 256]}}
+fixed 45 {'same1': {'6': [251, 256], '12': [147, 256], '18': [133, 256], '32': [118, 256]}, 'same2': {'6': [247, 256], '12': [172, 256], '18': [113, 256], '32': [104, 256]}, 'long1': {'6': [210, 256], '12': [65, 256], '18': [48, 256], '32': [42, 256]}, 'long2': {'6': [201, 256], '12': [77, 256], '18': [43, 256], '32': [38, 256]}}
+logit 42 {'same1': {'6': [254, 256], '12': [254, 256], '18': [243, 256], '32': [239, 256]}, 'same2': {'6': [247, 256], '12': [244, 256], '18': [241, 256], '32': [238, 256]}, 'long1': {'6': [229, 256], '12': [239, 256], '18': [199, 256], '32': [197, 256]}, 'long2': {'6': [201, 256], '12': [196, 256], '18': [166, 256], '32': [166, 256]}}
+logit 45 {'same1': {'6': [250, 256], '12': [207, 256], '18': [159, 256], '32': [130, 256]}, 'same2': {'6': [246, 256], '12': [185, 256], '18': [126, 256], '32': [109, 256]}, 'long1': {'6': [229, 256], '12': [139, 256], '18': [49, 256], '32': [33, 256]}, 'long2': {'6': [206, 256], '12': [99, 256], '18': [42, 256], '32': [33, 256]}}
+logit 43 {'same1': {'6': [254, 256], '12': [115, 256], '18': [97, 256], '32': [93, 256]}, 'same2': {'6': [249, 256], '12': [70, 256], '18': [57, 256], '32': [54, 256]}, 'long1': {'6': [244, 256], '12': [30, 256], '18': [20, 256], '32': [18, 256]}, 'long2': {'6': [213, 256], '12': [19, 256], '18': [6, 256], '32': [6, 256]}}
+noise 42 {'same1': {'6': [247, 256], '12': [143, 256], '18': [188, 256], '32': [192, 256]}, 'same2': {'6': [235, 256], '12': [148, 256], '18': [187, 256], '32': [202, 256]}, 'long1': {'6': [229, 256], '12': [4, 256], '18': [39, 256], '32': [52, 256]}, 'long2': {'6': [189, 256], '12': [27, 256], '18': [87, 256], '32': [113, 256]}}
+noise 44 {'same1': {'6': [254, 256], '12': [193, 256], '18': [209, 256], '32': [200, 256]}, 'same2': {'6': [252, 256], '12': [189, 256], '18': [208, 256], '32': [187, 256]}, 'long1': {'6': [214, 256], '12': [49, 256], '18': [124, 256], '32': [98, 256]}, 'long2': {'6': [218, 256], '12': [92, 256], '18': [102, 256], '32': [96, 256]}}
+noise 45 {'same1': {'6': [254, 256], '12': [203, 256], '18': [231, 256], '32': [209, 256]}, 'same2': {'6': [255, 256], '12': [221, 256], '18': [242, 256], '32': [211, 256]}, 'long1': {'6': [231, 256], '12': [52, 256], '18': [114, 256], '32': [118, 256]}, 'long2': {'6': [223, 256], '12': [101, 256], '18': [147, 256], '32': [141, 256]}}
+noise 43 {'same1': {'6': [245, 256], '12': [139, 256], '18': [116, 256], '32': [120, 256]}, 'same2': {'6': [250, 256], '12': [151, 256], '18': [108, 256], '32': [105, 256]}, 'long1': {'6': [237, 256], '12': [49, 256], '18': [37, 256], '32': [37, 256]}, 'long2': {'6': [213, 256], '12': [52, 256], '18': [37, 256], '32': [35, 256]}}
+
+scontrol show job 2978506
+JobId=2978506 JobName=noise-push-soko
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2371701 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:24 TimeLimit=00:25:00 TimeMin=N/A
+   SubmitTime=2026-11-30T04:25:16 EligibleTime=2026-11-30T04:25:16
+   AccrueTime=2026-11-30T04:25:16
+   StartTime=2026-11-30T04:25:55 EndTime=2026-11-30T04:27:19 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T04:25:55 Scheduler=Backfill
+   Partition=compute AllocNode:Sid=tri-login02:4163232
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0013
+   BatchHost=tri0013
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/noise-sokoban-retry-20261130-a475b32/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --partition=compute --time=00:25:00 --chdir=/scratch/memoozd/rrl/noise-sokoban-retry-20261130-a475b32 --output=/scratch/memoozd/rrl/noise-sokoban-retry-20261130-a475b32/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --partition=compute --time=00:25:00 --chdir=/scratch/memoozd/rrl/noise-sokoban-retry-20261130-a475b32 --output=/scratch/memoozd/rrl/noise-sokoban-retry-20261130-a475b32/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/noise-sokoban-retry-20261130-a475b32
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --partition=compute --time=00:25:00 --chdir=/scratch/memoozd/rrl/noise-sokoban-retry-20261130-a475b32 --output=/scratch/memoozd/rrl/noise-sokoban-retry-20261130-a475b32/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/noise-sokoban-retry-20261130-a475b32/2978506.log
+   TresPerTask=cpu=192
+
+sacct -j 2978506
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2978506      noise-pus+ def-zhiji+   00:01:24                         00:00:00   00:00:00      0:0 
+2978506.bat+      batch def-zhiji+   00:01:24                         00:00:00   00:00:00      0:0 
+2978506.ext+     extern def-zhiji+   00:01:24                         00:00:00   00:00:00      0:0 
+
