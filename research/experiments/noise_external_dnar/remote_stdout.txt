@@ -1,0 +1,110 @@
+Looking in links: /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/gentoo2023/x86-64-v4, /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/gentoo2023/x86-64-v3, /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/gentoo2023/generic, /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/generic
+Processing /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/gentoo2023/x86-64-v3/torch-2.14.1+computecanada-cp311-cp311-linux_x86_64.whl
+Processing /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/generic/torch_geometric-2.8.1+computecanada-py3-none-any.whl
+Processing /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/generic/tqdm-4.70.1+computecanada-py3-none-any.whl
+Requirement already satisfied: PyYAML in /home/memoozd/.local/lib/python3.11/site-packages (6.0.2+computecanada)
+Processing /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/generic/networkx-3.7+computecanada-py3-none-any.whl
+Requirement already satisfied: filelock in /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v4/Compiler/gcccore/python/3.11.5/lib/python3.11/site-packages (from torch) (3.12.2)
+Requirement already satisfied: typing-extensions>=4.10.0 in /home/memoozd/.local/lib/python3.11/site-packages (from torch) (4.15.0+computecanada)
+Processing /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/generic/setuptools-84.2.1+computecanada-py3-none-any.whl (from torch)
+Requirement already satisfied: sympy>=1.13.3 in /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v4/Compiler/gcccore/scipy-stack/2026a/lib/python3.11/site-packages (from torch) (1.14.0+computecanada)
+Processing /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/generic/jinja2-3.1.6+computecanada-py3-none-any.whl (from torch)
+Processing /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/generic/fsspec-2026.9.0+computecanada-py3-none-any.whl (from torch)
+Processing /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/generic/aiohttp-3.14.5+computecanada-cp311-cp311-linux_x86_64.whl (from torch_geometric)
+Requirement already satisfied: numpy in /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v4/Compiler/gcccore/scipy-stack/2026a/lib/python3.11/site-packages (from torch_geometric) (2.4.2+computecanada)
+Requirement already satisfied: psutil>=5.8.0 in /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v4/Compiler/gcccore/ipykernel/2026a/lib/python3.11/site-packages (from torch_geometric) (7.2.2+computecanada)
+Requirement already satisfied: pyparsing in /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v4/Compiler/gcccore/python/3.11.5/lib/python3.11/site-packages (from torch_geometric) (3.1.1)
+Requirement already satisfied: requests in /home/memoozd/.local/lib/python3.11/site-packages (from torch_geometric) (2.32.5+computecanada)
+Processing /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/generic/xxhash-3.5.0+computecanada-cp311-cp311-linux_x86_64.whl (from torch_geometric)
+INFO: pip is looking at multiple versions of networkx to determine which version is compatible with other requirements. This could take a while.
+Processing /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/generic/networkx-3.6.1+computecanada-py3-none-any.whl
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v4/Compiler/gcccore/scipy-stack/2026a/lib/python3.11/site-packages (from sympy>=1.13.3->torch) (1.3.0+computecanada)
+Processing /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/generic/aiohappyeyeballs-2.7.1+computecanada-py3-none-any.whl (from aiohttp->torch_geometric)
+Processing /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/generic/aiosignal-1.4.0+computecanada-py3-none-any.whl (from aiohttp->torch_geometric)
+Processing /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/generic/attrs-26.1.0+computecanada-py3-none-any.whl (from aiohttp->torch_geometric)
+Processing /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/generic/frozenlist-1.8.0+computecanada-cp311-cp311-linux_x86_64.whl (from aiohttp->torch_geometric)
+Processing /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/generic/multidict-7.2.1+computecanada-cp311-cp311-linux_x86_64.whl (from aiohttp->torch_geometric)
+Processing /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/generic/propcache-0.5.4+computecanada-py3-none-any.whl (from aiohttp->torch_geometric)
+Processing /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/gentoo2023/x86-64-v3/yarl-1.25.1+computecanada-cp311-cp311-linux_x86_64.whl (from aiohttp->torch_geometric)
+Processing /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/generic/markupsafe-3.0.3+computecanada-cp311-cp311-linux_x86_64.whl (from jinja2->torch)
+Requirement already satisfied: charset-normalizer<4,>=2 in /home/memoozd/.local/lib/python3.11/site-packages (from requests->torch_geometric) (3.4.4+computecanada)
+Requirement already satisfied: idna<4,>=2.5 in /home/memoozd/.local/lib/python3.11/site-packages (from requests->torch_geometric) (3.11+computecanada)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /home/memoozd/.local/lib/python3.11/site-packages (from requests->torch_geometric) (2.6.3+computecanada)
+Requirement already satisfied: certifi>=2017.4.17 in /home/memoozd/.local/lib/python3.11/site-packages (from requests->torch_geometric) (2026.1.4+computecanada)
+Installing collected packages: xxhash, tqdm, setuptools, propcache, networkx, multidict, MarkupSafe, fsspec, frozenlist, attrs, aiohappyeyeballs, yarl, jinja2, aiosignal, torch, aiohttp, torch_geometric
+  Attempting uninstall: setuptools
+    Found existing installation: setuptools 65.5.0
+    Uninstalling setuptools-65.5.0:
+      Successfully uninstalled setuptools-65.5.0
+Successfully installed MarkupSafe-3.0.3+computecanada aiohappyeyeballs-2.7.1+computecanada aiohttp-3.14.5+computecanada aiosignal-1.4.0+computecanada attrs-26.1.0+computecanada frozenlist-1.8.0+computecanada fsspec-2026.9.0+computecanada jinja2-3.1.6+computecanada multidict-7.2.1+computecanada networkx-3.6.1+computecanada propcache-0.5.4+computecanada setuptools-84.2.1+computecanada torch-2.14.1+computecanada torch_geometric-2.8.1+computecanada tqdm-4.70.1+computecanada xxhash-3.5.0+computecanada yarl-1.25.1+computecanada
+/scratch/memoozd/rrl/noise-external-dnar-20261130/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/scratch/memoozd/rrl/noise-external-dnar-20261130/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/scratch/memoozd/rrl/noise-external-dnar-20261130/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/scratch/memoozd/rrl/noise-external-dnar-20261130/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Generate samples for train:   0%|          | 0/128 [00:00<?, ?it/s]Generate samples for train:   0%|          | 0/128 [00:00<?, ?it/s]Generate samples for train:   0%|          | 0/128 [00:00<?, ?it/s]Generate samples for train:   0%|          | 0/128 [00:00<?, ?it/s]Generate samples for train: 100%|██████████| 128/128 [00:00<00:00, 1844.33it/s]
+Generate samples for train: 100%|██████████| 128/128 [00:00<00:00, 1837.66it/s]
+Generate samples for val:   0%|          | 0/32 [00:00<?, ?it/s]Generate samples for val:   0%|          | 0/32 [00:00<?, ?it/s]Generate samples for train: 100%|██████████| 128/128 [00:00<00:00, 1637.30it/s]
+Generate samples for val:   0%|          | 0/32 [00:00<?, ?it/s]Generate samples for train: 100%|██████████| 128/128 [00:00<00:00, 1631.04it/s]
+Generate samples for val:   0%|          | 0/32 [00:00<?, ?it/s]Generate samples for val: 100%|██████████| 32/32 [00:00<00:00, 2863.19it/s]
+Generate samples for test:   0%|          | 0/32 [00:00<?, ?it/s]Generate samples for val: 100%|██████████| 32/32 [00:00<00:00, 2807.67it/s]
+Generate samples for test:   0%|          | 0/32 [00:00<?, ?it/s]Generate samples for val: 100%|██████████| 32/32 [00:00<00:00, 2336.86it/s]
+Generate samples for test:   0%|          | 0/32 [00:00<?, ?it/s]Generate samples for val: 100%|██████████| 32/32 [00:00<00:00, 2371.25it/s]
+Generate samples for test:   0%|          | 0/32 [00:00<?, ?it/s]Generate samples for test: 100%|██████████| 32/32 [00:00<00:00, 470.18it/s]
+Generate samples for test: 100%|██████████| 32/32 [00:00<00:00, 489.29it/s]
+Generate samples for test: 100%|██████████| 32/32 [00:00<00:00, 410.09it/s]
+Generate samples for test: 100%|██████████| 32/32 [00:00<00:00, 453.89it/s]
+mis noise30 40 1 {'node_mask_accuracy': 0.453125, 'node_mask_accuracy_graph_level': 0.0, 'valid': 0.0, 'maximal': 0.0, 'mean_size_fraction': 0.544921875, 'n': 32.0}
+mis fixed 40 1 {'node_mask_accuracy': 0.453125, 'node_mask_accuracy_graph_level': 0.0, 'valid': 0.0, 'maximal': 0.0, 'mean_size_fraction': 0.544921875, 'n': 32.0}
+bfs fixed 40 1 {'pointer_accuracy': 0.31640625, 'pointer_accuracy_graph_level': 0.0}
+bfs noise30 40 1 {'pointer_accuracy': 0.31640625, 'pointer_accuracy_graph_level': 0.0}
+mis fixed 40 40 {'node_mask_accuracy': 0.697265625, 'node_mask_accuracy_graph_level': 0.0, 'valid': 1.0, 'maximal': 0.0, 'mean_size_fraction': 0.0, 'n': 32.0}
+mis noise30 40 40 {'node_mask_accuracy': 0.697265625, 'node_mask_accuracy_graph_level': 0.0, 'valid': 1.0, 'maximal': 0.0, 'mean_size_fraction': 0.0, 'n': 32.0}
+FINAL mis fixed 40 {'node_mask_accuracy': 0.73095703125, 'node_mask_accuracy_graph_level': 0.0, 'valid': 1.0, 'maximal': 0.0, 'mean_size_fraction': 0.0, 'n': 32.0}
+FINAL mis noise30 40 {'node_mask_accuracy': 0.73095703125, 'node_mask_accuracy_graph_level': 0.0, 'valid': 1.0, 'maximal': 0.0, 'mean_size_fraction': 0.0, 'n': 32.0}
+bfs fixed 40 40 {'pointer_accuracy': 0.232421875, 'pointer_accuracy_graph_level': 0.0}
+FINAL bfs fixed 40 {'pointer_accuracy': 0.1669921875, 'pointer_accuracy_graph_level': 0.0}
+bfs noise30 40 40 {'pointer_accuracy': 0.232421875, 'pointer_accuracy_graph_level': 0.0}
+FINAL bfs noise30 40 {'pointer_accuracy': 0.1669921875, 'pointer_accuracy_graph_level': 0.0}
+
+scontrol show job 2982137
+JobId=2982137 JobName=dnar-external
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2295231 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:11:29 TimeLimit=01:00:00 TimeMin=N/A
+   SubmitTime=2026-11-30T14:02:36 EligibleTime=2026-11-30T14:02:36
+   AccrueTime=2026-11-30T14:02:36
+   StartTime=2026-11-30T14:03:06 EndTime=2026-11-30T14:14:35 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T14:03:06 Scheduler=Backfill
+   Partition=compute AllocNode:Sid=tri-login06:1552515
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri1082
+   BatchHost=tri1082
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/noise-external-dnar-20261130/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/noise-external-dnar-20261130 --output=/scratch/memoozd/rrl/noise-external-dnar-20261130/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/noise-external-dnar-20261130 --output=/scratch/memoozd/rrl/noise-external-dnar-20261130/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/noise-external-dnar-20261130
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/noise-external-dnar-20261130 --output=/scratch/memoozd/rrl/noise-external-dnar-20261130/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/noise-external-dnar-20261130/2982137.log
+   TresPerTask=cpu=192
+
+sacct -j 2982137
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2982137      dnar-exte+ def-zhiji+   00:11:29                         00:00:00   00:00:00      0:0 
+2982137.bat+      batch def-zhiji+   00:11:29                         00:00:00   00:00:00      0:0 
+2982137.ext+     extern def-zhiji+   00:11:29                         00:00:00   00:00:00      0:0 
+

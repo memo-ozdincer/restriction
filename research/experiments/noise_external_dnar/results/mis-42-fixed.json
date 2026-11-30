@@ -1,0 +1,118 @@
+{
+  "config": {
+    "algorithm": "mis",
+    "batch_size": 32,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0,
+    "num_iterations": 1000,
+    "eval_each": 250,
+    "stepwise_training": true,
+    "processor_upper_t": 3.0,
+    "processor_lower_t": 0.01,
+    "use_noise": true,
+    "num_samples": {
+      "train": 10000,
+      "val": 320,
+      "test": 320
+    },
+    "problem_size": {
+      "train": 16,
+      "val": 16,
+      "test": 64
+    },
+    "edge_weights": false,
+    "generate_random_numbers": true,
+    "h": 128,
+    "temp_on_eval": 0.0,
+    "num_node_states": 2,
+    "num_edge_states": 1,
+    "output_type": "node_mask",
+    "output_idx": 0,
+    "models_directory": "models",
+    "tensorboard_logs": true
+  },
+  "algorithm": "mis",
+  "seed": 42,
+  "mode": "fixed",
+  "pilot": false,
+  "initial_hash": "df96d579395aed99a0c711b34826a48595615a70fa10525df15c4955a30cbd87",
+  "steps": 1000,
+  "noise_calls": 0,
+  "node_steps": 7668480,
+  "edge_steps": 48230400,
+  "eval": {
+    "node_mask_accuracy": 1.0,
+    "node_mask_accuracy_graph_level": 1.0,
+    "valid": 1.0,
+    "maximal": 1.0,
+    "mean_size_fraction": 0.277001953125,
+    "n": 320.0
+  },
+  "history": [
+    {
+      "step": 1,
+      "val": {
+        "node_mask_accuracy": 0.6318359375,
+        "node_mask_accuracy_graph_level": 0.0,
+        "valid": 0.759375,
+        "maximal": 0.009375,
+        "mean_size_fraction": 0.11640625,
+        "n": 320.0
+      },
+      "mean_loss": 2.212538076831636
+    },
+    {
+      "step": 251,
+      "val": {
+        "node_mask_accuracy": 0.99921875,
+        "node_mask_accuracy_graph_level": 0.9875,
+        "valid": 1.0,
+        "maximal": 0.9875,
+        "mean_size_fraction": 0.3220703125,
+        "n": 320.0
+      },
+      "mean_loss": 0.21973337311703192
+    },
+    {
+      "step": 501,
+      "val": {
+        "node_mask_accuracy": 1.0,
+        "node_mask_accuracy_graph_level": 1.0,
+        "valid": 1.0,
+        "maximal": 1.0,
+        "mean_size_fraction": 0.3228515625,
+        "n": 320.0
+      },
+      "mean_loss": 0.11048589608342273
+    },
+    {
+      "step": 751,
+      "val": {
+        "node_mask_accuracy": 1.0,
+        "node_mask_accuracy_graph_level": 1.0,
+        "valid": 1.0,
+        "maximal": 1.0,
+        "mean_size_fraction": 0.3228515625,
+        "n": 320.0
+      },
+      "mean_loss": 0.07378652229367257
+    },
+    {
+      "step": 1000,
+      "val": {
+        "node_mask_accuracy": 1.0,
+        "node_mask_accuracy_graph_level": 1.0,
+        "valid": 1.0,
+        "maximal": 1.0,
+        "mean_size_fraction": 0.3228515625,
+        "n": 320.0
+      },
+      "mean_loss": 0.055448957238271486
+    }
+  ],
+  "seconds": 298.11006903648376,
+  "versions": {
+    "torch": "2.14.1",
+    "numpy": "2.4.2"
+  }
+}

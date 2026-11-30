@@ -1,0 +1,94 @@
+{
+  "config": {
+    "algorithm": "bfs",
+    "batch_size": 32,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0,
+    "num_iterations": 1000,
+    "eval_each": 250,
+    "stepwise_training": true,
+    "processor_upper_t": 3.0,
+    "processor_lower_t": 0.01,
+    "use_noise": true,
+    "num_samples": {
+      "train": 10000,
+      "val": 320,
+      "test": 320
+    },
+    "problem_size": {
+      "train": 16,
+      "val": 16,
+      "test": 64
+    },
+    "edge_weights": false,
+    "generate_random_numbers": false,
+    "h": 128,
+    "temp_on_eval": 0.0,
+    "num_node_states": 1,
+    "num_edge_states": 2,
+    "output_type": "pointer",
+    "output_idx": 0,
+    "models_directory": "models",
+    "tensorboard_logs": true
+  },
+  "algorithm": "bfs",
+  "seed": 42,
+  "mode": "noise30",
+  "pilot": false,
+  "initial_hash": "550732cf7bcb3a3e80e4d6893899f2f4d1034fcda37fa1b3d89c8614ae99a4f2",
+  "steps": 1000,
+  "noise_calls": 15000,
+  "node_steps": 7668480,
+  "edge_steps": 47980410,
+  "eval": {
+    "pointer_accuracy": 1.0,
+    "pointer_accuracy_graph_level": 1.0
+  },
+  "history": [
+    {
+      "step": 1,
+      "val": {
+        "pointer_accuracy": 0.078515625,
+        "pointer_accuracy_graph_level": 0.0
+      },
+      "mean_loss": 5.985869171797511
+    },
+    {
+      "step": 251,
+      "val": {
+        "pointer_accuracy": 1.0,
+        "pointer_accuracy_graph_level": 1.0
+      },
+      "mean_loss": 0.6151077524919839
+    },
+    {
+      "step": 501,
+      "val": {
+        "pointer_accuracy": 1.0,
+        "pointer_accuracy_graph_level": 1.0
+      },
+      "mean_loss": 0.3097641337361198
+    },
+    {
+      "step": 751,
+      "val": {
+        "pointer_accuracy": 1.0,
+        "pointer_accuracy_graph_level": 1.0
+      },
+      "mean_loss": 0.2069295302111645
+    },
+    {
+      "step": 1000,
+      "val": {
+        "pointer_accuracy": 1.0,
+        "pointer_accuracy_graph_level": 1.0
+      },
+      "mean_loss": 0.15549049082952748
+    }
+  ],
+  "seconds": 504.7486011981964,
+  "versions": {
+    "torch": "2.14.1",
+    "numpy": "2.4.2"
+  }
+}

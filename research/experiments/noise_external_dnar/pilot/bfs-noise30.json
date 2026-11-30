@@ -1,0 +1,70 @@
+{
+  "config": {
+    "algorithm": "bfs",
+    "batch_size": 32,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0,
+    "num_iterations": 40,
+    "eval_each": 250,
+    "stepwise_training": true,
+    "processor_upper_t": 3.0,
+    "processor_lower_t": 0.01,
+    "use_noise": true,
+    "num_samples": {
+      "train": 128,
+      "val": 32,
+      "test": 32
+    },
+    "problem_size": {
+      "train": 16,
+      "val": 16,
+      "test": 64
+    },
+    "edge_weights": false,
+    "generate_random_numbers": false,
+    "h": 32,
+    "temp_on_eval": 0.0,
+    "num_node_states": 1,
+    "num_edge_states": 2,
+    "output_type": "pointer",
+    "output_idx": 0,
+    "models_directory": "models",
+    "tensorboard_logs": true
+  },
+  "algorithm": "bfs",
+  "seed": 40,
+  "mode": "noise30",
+  "pilot": true,
+  "initial_hash": "53cb94e299f3f8b1972a18d658e71ae99de31040a41cb4597b1e6c714aa87f81",
+  "steps": 40,
+  "noise_calls": 600,
+  "node_steps": 307200,
+  "edge_steps": 1957200,
+  "eval": {
+    "pointer_accuracy": 0.1669921875,
+    "pointer_accuracy_graph_level": 0.0
+  },
+  "history": [
+    {
+      "step": 1,
+      "val": {
+        "pointer_accuracy": 0.31640625,
+        "pointer_accuracy_graph_level": 0.0
+      },
+      "mean_loss": 4.989069162346282
+    },
+    {
+      "step": 40,
+      "val": {
+        "pointer_accuracy": 0.232421875,
+        "pointer_accuracy_graph_level": 0.0
+      },
+      "mean_loss": 4.74884830467141
+    }
+  ],
+  "seconds": 10.555542230606079,
+  "versions": {
+    "torch": "2.14.1",
+    "numpy": "2.4.2"
+  }
+}

@@ -180,3 +180,65 @@ RL learning rate and reset optimizer are part of the comparison;
 lower learning rates or other controls could also mitigate damage.
 No claim that this applies to all attention architectures.
 
+
+## 5. Actual published DNAR implementation
+
+[Official-source experiment](experiments/noise_external_dnar/RESULTS.md).
+Unmodified authors' Apache-licensed source at pinned revision
+12f3f0bd0a70568386e43b2d841422f28ed53698; Alliance offline PyTorch
+2.14.1 / PyG2.8.1 environment archived as an installed-version list.
+Run the exact authors' h128, train16/test64, 10k training / 320 validation
+/ 320 test instances, batch32, AdamW, 1000 iterations, original
+teacher-forced intermediate labels and Gumbel attention. Three paired
+seeds per algorithm, final checkpoint rather than validation selection.
+Only change: training-only independent .3 Gaussian on continuous node
+and edge features immediately before hard discrete projection. Original
+Gumbel RNG unchanged; compared initial hashes, configs and node/edge
+step counts exactly. Four reduced pilot runs checked execution first.
+
+| Task | Ordinary exact graph accuracy | Added-noise exact graph accuracy |
+|---|---:|---:|
+| BFS (3 × 320 graphs) | 100% | 100% |
+| Randomized maximal independent set (3 × 320 graphs) | 100% | 100% |
+
+All MIS outputs also independently checked feasible and maximal, mean
+selected fraction 27.30% in both arms. This is imitation of a randomized
+**maximal** independent set algorithm, not learning an optimal
+maximum independent set solver. Added Gaussian perturbation is redundant
+at the observed ceiling. Because intermediate states are teacher-forced,
+the perturbation does not propagate through recurrent hidden states as
+it does in our terminal-only processor; direct equality of feedback
+regimes is not claimed. We did not reproduce the 2023 no-hint paper or
+verify the official model on additional adversarial graph distributions.
+Wrapper records final and intermediate metrics but did not serialize
+weights; exact source/config/dependency and seed records permit replay.
+Remote tar included AppleDouble sidecars, retained in the raw manifest;
+filtered source-code manifest verifies every actual code file.
+
+## Overall conclusion
+
+The user's skepticism is supported. The NAND capability can already be
+learned reliably under a simpler architecture without noise. Official
+DNAR demonstrates that imposed discrete representations plus supervised
+transitions can reach a ceiling. The strong legal-action interface
+also removes the original combinatorial bottleneck. Generic explicit
+regularization explains much, but not all, of the competent-fork
+noise advantage. Most compelling surviving results are the large
+noise gain in GRU execution and in mixed-operation composition even
+without own-state recurrence. The latter is an interesting positive
+case after controlling for a more direct architecture, but does not
+establish that no alternative architectural or consistency method
+could reproduce it. Attention results show preservation rather than
+new long-range arithmetic. NP-hard optimization results are negative
+at the tested sizes and task distributions. The project should not
+claim that this is a universal bottleneck or new algorithmic discovery.
+
+## Operational completion
+
+652 full new training records (240 architecture, 304 regularizer
+suffixes, 48 combinatorial, 48 attention including forks, 12 external
+DNAR) plus 240 frozen architecture stress cases and four external
+qualification pilots. All jobs completed, no pending work. The
+reports include per-seed results, exact source and artifact hashes,
+paired task and compute audits, negative outcomes, and restored
+compressed evidence where appropriate.

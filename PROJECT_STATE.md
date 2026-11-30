@@ -2564,7 +2564,7 @@ Boolean DAG execution by 15+5D under bounded 1e-5 update error;
 binary32 corollary conditional on stated numerical approximation bounds.
 All jobs exit0, no pending work. See [next-cycle report](research/NOISE_NEXT_CYCLE_2026-11-30.md).
 
-## Stronger baseline cycle (2026-11-30; external DNAR final evaluation pending)
+## Stronger baseline cycle (2026-11-30; complete)
 
 240 architecture training endpoints plus 240 frozen stress records:
 NAND full long-battery pass (six seeds) tanh RL 0→5, GRU RL 0→6,
@@ -2584,4 +2584,11 @@ Standard PyTorch recurrent relative attention addition 32 endpoints
 fails; noise protects native competence against ordinary RL
 collapse but does not beat frozen deep arithmetic. Published
 DNAR pinned official implementation (supervised state transitions,
-not terminal RL) full 12-run comparison 2982137 in progress.
+not terminal RL) full 12-run comparison 2982137 complete: BFS and randomized
+maximal independent set each 100% exact on original test64, all 3
+paired seeds per arm, with and without Gaussian pre-bottleneck
+noise. Original hints, discrete states and Gumbel attention retained;
+not equal-supervision terminal RL and not maximum independent set
+optimization. 652 full new training records, 240 frozen architecture
+stress records, four external qualification pilots. All jobs exit0;
+no pending work. See [stronger-baseline report](research/NOISE_STRONGER_BASELINES_2026-11-30.md).
