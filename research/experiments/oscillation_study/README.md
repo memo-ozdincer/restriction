@@ -72,3 +72,36 @@ All 12 staged sources/checkpoints/historical reference hashes verified.
 Four unit tests passed, local smoke all new arms passed. 29 runs:
 exact seed45 reproduction plus 7 paired conditions x4 source checkpoints
 with a new RNG stream. See [registered design](../oscillation_replication/README.md).
+
+## Training reproduction result (job 2978495)
+
+Completed exit 0 in 16s, tri0076, 192 CPUs. Retrieved all 29
+run JSONs and checksum verified. Historical seed45 replan+interruption
+rerun matches every saved weight exactly (max abs delta 0) and
+matches training wins. Fresh offset1000 training shows:
+
+| Condition | Late alternations main | Late alternations stress | Familiar12 solve | Longer12 solve | Very long18 solve |
+|---|---:|---:|---:|---:|---:|
+| Ordinary12 | 0.0% | 0.0% | 100.0% | 84.7% | 46.9% |
+| Same-goal interruption | 0.0% | 0.0% | 100.0% | 89.1% | 45.8% |
+| Reset after alternate goal | 0.0% | 0.0% | 95.8% | 84.4% | 42.0% |
+| Replan | 47.9% | 46.2% | 99.9% | 87.1% | 16.6% |
+| Replan + interruption | 40.4% | 38.4% | 98.4% | 87.7% | 25.5% |
+| Jitter switch boundary (replan) | 51.7% | 49.5% | 97.3% | 67.1% | 29.4% |
+| Jitter switch boundary + interruption | 20.1% | 16.1% | 99.7% | 81.9% | 26.4% |
+
+Each bank: 4 seeds x256 boards, nested policy-board observations.
+Late criterion unchanged, ticks61–120. 12 ticks is the *training*
+compute for these two-segment arms (reset pays for 12 but reads fresh
+six). All true-goal fixed controls zero late switching, all four
+replan seeds positive. Changing the internal observation and retaining
+state is supported as the causal difference in this controlled setup;
+interruption alone insufficient, varying boundary without varying
+final readout fails to eliminate. Does not establish a universal
+necessary or sufficient condition for recurrent oscillation.
+At update0 all arms zero. By updates100/200/300, pure replan
+25.0/49.7/47.9%, interruption16.8/52.4/40.4%; controls remain zero.
+The policies can solve familiar boards well at the trained readout
+despite pathological longer computation. Hypothesis for next targeted
+test: variable final readout time at exactly matched mean active budget
+might suppress phase-specific dynamics unlike switch-boundary jitter.

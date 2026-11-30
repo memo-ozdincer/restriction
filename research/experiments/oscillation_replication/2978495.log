@@ -1,0 +1,100 @@
+tri0076
+2026-11-30T04:20:51-05:00
+3.11.5 (main, Oct 28 2026, 12:48:11) [GCC 12.3.1 20230526] 2.4.2
+137194fedf18793d4a680664fef62d8d241cffa6a2358981d54109380a858ce8  run.py
+18e08ab2c05b449b09c1712c4c6986494e74419a73290ea324996149a257f6a8  base.py
+691dea36bf46b1d2450a37c1a65d22e467ff9d67b191946ce6d901049434adf8  prior_train.py
+eaa69ea8ac544a256576fede32641adc9c5eee381038f13a2ae2227516f5159a  test_run.py
+d09add426de9012cea6fa71be2c60470eb9c572eec416407ed1ab6f0386303f7  audit.py
+533ae2116819cc59111baf5abb1cee66f3965126f8e1eb292d617db1cc859974  README.md
+c2b71769d90d44ac95a7888dbe515ee1f5d31726224da6db81cb8a0a2ac48133  sweep.sbatch
+50163acbe3ee7c022650719b33039ba7bbd1f44f24888c7b325a2a3696b8f52b  checkpoints/hidden_noise-42.json
+3ad8975dcd89bc2b5f142af45cdb1c52e5ac25c08f6b2d7682cb3cbdaee9d953  checkpoints/hidden_noise-43.json
+3d0f90619d1bc4e045e15758ed78c2c0f58b80e18f48f152e91183d4502a881b  checkpoints/hidden_noise-44.json
+674a85caf241268a48eb549055913a82041d625194501804d809eec00ce0e74c  checkpoints/hidden_noise-45.json
+41ad67fa7eb66545508ca7b06d28800346bcd4f3f5553cc92654bffc93e163d6  historical/replan_interrupt-45.json
+test_historical_gradient (test_run.Test.test_historical_gradient) ... ok
+test_jitter_compute (test_run.Test.test_jitter_compute) ... ok
+test_metrics (test_run.Test.test_metrics) ... ok
+test_trace_matches_base (test_run.Test.test_trace_matches_base) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.403s
+
+OK
+replan 45 1000 0.09375 0.08203125
+jitter_interrupt 43 1000 0.5546875 0.47265625
+jitter_replan 44 1000 0.17578125 0.19140625
+replan 42 1000 0.41015625 0.421875
+replan_interrupt 45 0 0.9921875 0.984375
+ordinary12 42 1000 0.0 0.0
+reset 45 1000 0.0 0.0
+reset 43 1000 0.0 0.0
+same_interrupt 44 1000 0.0 0.0
+jitter_replan 42 1000 0.2265625 0.1328125
+ordinary12 44 1000 0.0 0.0
+reset 44 1000 0.0 0.0
+replan 43 1000 0.42578125 0.38671875
+jitter_interrupt 45 1000 0.0 0.0
+ordinary12 45 1000 0.0 0.0
+jitter_interrupt 44 1000 0.0 0.0
+jitter_replan 45 1000 0.0 0.0
+replan 44 1000 0.1171875 0.14453125
+replan_interrupt 45 1000 0.19921875 0.1953125
+same_interrupt 45 1000 0.0 0.0
+reset 42 1000 0.0 0.0
+jitter_interrupt 42 1000 0.17578125 0.125
+replan_interrupt 43 1000 0.3046875 0.2890625
+ordinary12 43 1000 0.0 0.0
+same_interrupt 43 1000 0.0 0.0
+replan_interrupt 44 1000 0.02734375 0.0234375
+jitter_replan 43 1000 0.08984375 0.0546875
+replan_interrupt 42 1000 0.81640625 0.8359375
+same_interrupt 42 1000 0.0 0.0
+jitter_interrupt {'strong_reversal_fraction': 0.24609375, 'repeated_reversal_fraction': 0.1826171875, 'mean_hysteresis_crossings': 0.5615234375, 'mean_correct': 0.4989061877131462, 'late_persistent_fraction': 0.201171875} {'strong_reversal_fraction': 0.201171875, 'repeated_reversal_fraction': 0.1494140625, 'mean_hysteresis_crossings': 0.458984375, 'mean_correct': 0.4986090809106827, 'late_persistent_fraction': 0.1611328125}
+jitter_replan {'strong_reversal_fraction': 0.177734375, 'repeated_reversal_fraction': 0.123046875, 'mean_hysteresis_crossings': 0.396484375, 'mean_correct': 0.49736642092466354, 'late_persistent_fraction': 0.5166015625} {'strong_reversal_fraction': 0.1396484375, 'repeated_reversal_fraction': 0.0947265625, 'mean_hysteresis_crossings': 0.298828125, 'mean_correct': 0.49724336713552475, 'late_persistent_fraction': 0.4951171875}
+ordinary12 {'strong_reversal_fraction': 0.0, 'repeated_reversal_fraction': 0.0, 'mean_hysteresis_crossings': 0.0, 'mean_correct': 0.5405151098966599, 'late_persistent_fraction': 0.0} {'strong_reversal_fraction': 0.0, 'repeated_reversal_fraction': 0.0, 'mean_hysteresis_crossings': 0.0, 'mean_correct': 0.5364607721567154, 'late_persistent_fraction': 0.0}
+replan {'strong_reversal_fraction': 0.4912109375, 'repeated_reversal_fraction': 0.26171875, 'mean_hysteresis_crossings': 0.9912109375, 'mean_correct': 0.5011724233627319, 'late_persistent_fraction': 0.478515625} {'strong_reversal_fraction': 0.46875, 'repeated_reversal_fraction': 0.2587890625, 'mean_hysteresis_crossings': 0.9072265625, 'mean_correct': 0.500072680413723, 'late_persistent_fraction': 0.4619140625}
+replan_interrupt {'strong_reversal_fraction': 0.419921875, 'repeated_reversal_fraction': 0.3369140625, 'mean_hysteresis_crossings': 0.99609375, 'mean_correct': 0.5028293058276176, 'late_persistent_fraction': 0.404296875} {'strong_reversal_fraction': 0.3974609375, 'repeated_reversal_fraction': 0.3359375, 'mean_hysteresis_crossings': 0.9833984375, 'mean_correct': 0.5023405998945236, 'late_persistent_fraction': 0.3837890625}
+reset {'strong_reversal_fraction': 0.0, 'repeated_reversal_fraction': 0.0, 'mean_hysteresis_crossings': 0.0, 'mean_correct': 0.5004007965326309, 'late_persistent_fraction': 0.0} {'strong_reversal_fraction': 0.0, 'repeated_reversal_fraction': 0.0, 'mean_hysteresis_crossings': 0.0, 'mean_correct': 0.5007709562778473, 'late_persistent_fraction': 0.0}
+same_interrupt {'strong_reversal_fraction': 0.0, 'repeated_reversal_fraction': 0.0, 'mean_hysteresis_crossings': 0.0, 'mean_correct': 0.5712398141622543, 'late_persistent_fraction': 0.0} {'strong_reversal_fraction': 0.0, 'repeated_reversal_fraction': 0.0, 'mean_hysteresis_crossings': 0.0, 'mean_correct': 0.5695021450519562, 'late_persistent_fraction': 0.0}
+Audited 29 rows, historical comparisons 1
+
+scontrol show job 2978495
+JobId=2978495 JobName=oscillation-repro
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12375538 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:16 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-11-30T04:20:46 EligibleTime=2026-11-30T04:20:46
+   AccrueTime=2026-11-30T04:20:46
+   StartTime=2026-11-30T04:20:47 EndTime=2026-11-30T04:21:03 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T04:20:47 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login02:4140818
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0076
+   BatchHost=tri0076
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/oscillation-reproduction-20261130-dc480c1/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/oscillation-reproduction-20261130-dc480c1 --output=/scratch/memoozd/rrl/oscillation-reproduction-20261130-dc480c1/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/oscillation-reproduction-20261130-dc480c1 --output=/scratch/memoozd/rrl/oscillation-reproduction-20261130-dc480c1/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/oscillation-reproduction-20261130-dc480c1
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/oscillation-reproduction-20261130-dc480c1 --output=/scratch/memoozd/rrl/oscillation-reproduction-20261130-dc480c1/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/oscillation-reproduction-20261130-dc480c1/2978495.log
+   TresPerTask=cpu=192
+
+sacct -j 2978495
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2978495      oscillati+ def-zhiji+   00:00:16                         00:00:00   00:00:00      0:0 
+2978495.bat+      batch def-zhiji+   00:00:16                         00:00:00   00:00:00      0:0 
+2978495.ext+     extern def-zhiji+   00:00:16                         00:00:00   00:00:00      0:0 
+
