@@ -17,3 +17,8 @@ objective; these are explicit alternative interventions. Archived
 fixed/noise/logit arms reused only with verified matching metadata.
 Separate frozen weight geometry, transplant and checkpoint-selection
 audits, and preservation/specialization training in progress.
+
+Expanded shared node before submission (all source ready): 21 additional
+training arms + three frozen controls for full-adder depth specialization,
+including mixed thinking depth, optimizer and displacement controls.
+Total 53 training endpoints plus three frozen and corridor continuations.
