@@ -2463,3 +2463,12 @@ hybrid specialization similarly retains long32 (98.36%), unlike full or random
 coordinate updates. Direct-long corridor learning can also be fragile; rarity
 weighting, entropy and temperature controls generally do not replicate noise.
 See [consolidated fragility report](research/FRAGILITY_RESEARCH_2026-11-30.md).
+
+Dense acquisition job 2981114 completed 24 continuations (four seeds):
+ordinary seed42 briefly reaches ~87.5% on fresh long32; noise+Adam42
+29 diagnostic high-state entries/28 losses; current-only noise42 21/21;
+skip-zero noise42 15/15. Momentum-free zero-gradient steps cannot move
+weights yet discovery/destruction still occurs on nonzero gradients.
+Native-only and latent checkpoint selection fails separate-seed confirmation;
+fixed portfolios fail matched final-repeat inference. See consolidated report
+and acquisition/selector RESULTS.md. No outstanding jobs in this panel.
