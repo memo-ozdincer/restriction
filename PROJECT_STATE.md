@@ -2337,3 +2337,29 @@ restart curricula, multi-policy roll-in and cross-model prefix
 training; exact matched native state-only comparison not found,
 no firstness claim. See [cross-domain synthesis](research/experiments/peer_exposure_synthesis/README.md)
 and [literature review](research/PEER_EXPOSURE_PRIOR_ART.md).
+
+## Aggressive internal-noise follow-up (2026-11-30)
+
+132 completed CPU training records + eight local full-addition qualification
+records, broad frozen audits; jobs 2978483, 2978499 (Sokoban startup error,
+other panels complete), 2978506 (corrected Sokoban), 2978523 done.
+Original corridor result reproduced exactly; all-tick independent noise
+outperforms shared and behavior-matched clean-Jacobian control on depth
+extrapolation, clipped and preactivation also help. Exact historical
+optimizer replay: five momentum-only zero-gradient steps erase selected
+corridor long32 capability 98.2%→25.0%; no restart needed. Five-bit
+carry-only model at 256 bits/512 ticks: noise .3 512/512 vs ordinary
+364/512; full carry chain 432/512 vs258. Frozen causal diagnostics
+identify fast internal generate/kill transmission and overwrite.
+Actual push-Sokoban/sliding tile/Lights Out negative or mixed, not
+universal method. Full-word addition: one of four curriculum learners
+qualified; from exact selected seed43 checkpoint, three paired noise .3
+continuations yield 1536/1536 uniform 32-bit full sums vs ordinary1/1536
+and logit1345/1536, with native performance retained. Frozen 256-bit
+uniform whole-word exact99.04%, sampled/greedy192/192 (three policies
+on shared 64-word bank), ordinary0/192, logit57/192; train max width5,
+six ticks, eval512/1024. Full propagation stress has remaining
+schedule-dependent failures. No population estimate for selected base,
+no proof of unlimited arithmetic, no LLM result. See
+[research synthesis](research/NOISE_EXTRAPOLATION_RESULTS_2026-11-30.md)
+and [full addition](research/experiments/noise_addition_selected/RESULTS.md).
