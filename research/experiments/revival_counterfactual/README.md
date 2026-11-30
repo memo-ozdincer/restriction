@@ -89,3 +89,107 @@ if useful archived routes are preferable to already-successful new
 strategies. A direct timing panel compares fixed identical failure bank
 early vs delayed, with matched total rollout budget and final native
 specialization; see PLAN.md.
+
+Of the six rare-endpoint examples, three retain **all** old loop-erased
+prefix moves in the completed trajectory:
+
+| Seed,index | Retained old prefix | Mature q | Mature root success | Upper bound successful paths through endpoint by old depth |
+|---|---:|---:|---:|---:|
+|42,120|8/8|12.82%|98.87%|2.15e-11|
+|42,131|10/10|95.47%|96.26%|7.10e-6|
+|44,79|12/12|35.35%|97.99%|4.55e-5|
+
+The especially compelling 42,131 example has 51 raw prefix steps,
+10 productive loop-erased steps, and 13 steps in the entire repaired
+loop-erased route. It has reliable late continuation from the
+archived endpoint and near-absent ordinary access by its historical
+time. Yet the same root is solved with 96.26% probability through
+other routes. This is distinct executable solution diversity, not
+evidence that revival is necessary for this already-solved root.
+Training to restore the alternate route could help elsewhere or
+interfere with the successful new route; neither follows merely
+from its existence.
+
+Important: "any earlier/equal arrival" is through the original archived
+depth only, where enough horizon remains to complete the archived
+continuation. It does not bound arrivals after that time, when
+insufficient time might remain.
+
+## Causal timing panel (job 2980953)
+
+A fixed failure bank permits a direct, modest intervention on **when** to
+revive, independently of the prefix-credit rule. All arms reconstruct the
+same 600-update common learner on the cluster, byte-match its previously
+saved weights, and match its prior optimizer digest. Each proceeds for
+three 300-update blocks A/B/C. Ordinary is an independently matched
+comparison, not the ordinary model from the earlier audit. Early uses
+revival in A; late uses revival in B. C is always ordinary. No evaluation
+outcome is used to select bank entries. All branches produce native
+terminal-verifiable trajectories under the original horizon. The source
+bank captures up to eight uniformly sampled failures from 32 rollouts for
+each of 38 training roots, then samples a uniform historical depth within
+each failure. Across four seeds, 582 saved snapshots, 176,634 actual
+capture moves (51,027/42,467/41,118/42,022), 311,296 padded source slots;
+this capture is shared. The source is historical and reused, not new
+rollouts or a hidden solved trace. Each arm schedules 58,982,400 padded
+post-fork slots (four seeds); each revival block has the same 2,910 source
+groups, 93,120 fresh suffix proposals, and 3,056,736 historical prefix
+moves. The early/late source choices and block-local task schedule match.
+Actual move counts differ because of terminal stopping.
+
+| Arm | A barrier | B barrier | C barrier | C control | C moderate | Actual post-fork moves |
+|---|---:|---:|---:|---:|---:|---:|
+| Ordinary | 2.85% | 1.40% | 2.36% | 20.75% | 13.95% | 30,451,441 |
+| Early suffix | 0.40% | 4.64% | 2.38% | 25.72% | 11.98% | 28,555,776 |
+| Late suffix | 2.85% | 6.85% | 6.47% | 21.13% | 15.66% | 29,133,400 |
+| Early full | 4.49% | 6.00% | 7.83% | 29.86% | 15.39% | 28,172,934 |
+| Late full | 2.85% | 3.67% | 3.73% | 20.14% | 16.00% | 29,509,311 |
+
+Final root probabilities by seed, each cell barrier/control/moderate (%):
+
+| Arm | 42 | 43 | 44 | 45 |
+|---|---|---|---|---|
+| Ordinary | 0.09/24.99/11.93 | 0.41/24.79/24.45 | 0.16/24.94/9.19 | 8.79/8.27/10.24 |
+| Early suffix | 0.00/25.00/10.39 | 0.14/24.60/17.36 | 0.92/49.76/10.13 | 8.47/3.53/10.02 |
+| Late suffix | 0.00/25.00/15.02 | 0.02/24.29/20.06 | 1.00/24.98/17.37 | 24.87/10.23/10.17 |
+| Early full | 18.83/25.00/14.50 | 0.06/49.35/22.79 | 0.38/0.00/14.25 | 12.06/45.08/10.02 |
+| Late full | 0.00/25.00/12.01 | 0.33/24.22/21.83 | 2.30/24.96/20.11 | 12.28/6.36/10.05 |
+
+Same 300 ordinary updates since revival (early B vs late C): suffix
+4.64% vs 6.47%; full 6.00% vs 3.73%. Equal total schedule (early C vs
+late C) gives 2.38% vs 6.47% and 7.83% vs 3.73%, respectively. Thus late
+beats early with suffix-only credit but not with full-prefix credit,
+although the suffix gain is mostly seed 45. Equal total schedule means
+unequal post-revival consolidation (600 vs 300 updates); equal age
+comparison means unequal prior ordinary training. Neither isolates age
+from the intervening learner's changed capabilities.
+
+| Arm | A mean archive q | B mean archive q | C mean archive q | Branch wins | Unique repaired |
+|---|---:|---:|---:|---:|---:|
+| Ordinary | 2.56% | 6.48% | 8.78% | — | — |
+| Early suffix | 2.69% | 8.45% | 10.77% | 11,373 | 59 |
+| Late suffix | 2.56% | 5.54% | 8.45% | 14,201 | 69 |
+| Early full | 3.54% | 9.04% | 11.96% | 10,417 | 69 |
+| Late full | 2.56% | 2.81% | 4.98% | 10,888 | 68 |
+
+Archive q here is the mean exact continuation probability of snapshots
+with zero initial sampled successes (a diagnostic subset, never used in
+training). Common mean is 0.0227024%. Delaying suffix revival increases
+observed winning continuations from 12.21% to 15.25% (all four seeds);
+full-credit increases 11.19% to 11.69% (two seeds). The newly available
+terminal outcomes are genuine: maturation can enrich repair opportunity,
+without any repair labels or supplied suffix. More winning branches does
+not guarantee more durable root learning. Neither timing nor source-bank
+revision is a universal improvement; this is a four-seed discriminating
+pilot, not a significant superiority claim. Early-versus-late full
+credit points in the opposite direction from suffix-only credit.
+
+Trillium def-zhijing job 2980953, node tri0061, 192 allocated CPUs, 76 s,
+exit 0. All 14 staged input checksums and 64 output checksums verified.
+Independent direct-transition recurrence verified all 20 final policies'
+root and archival probabilities from raw saved weights, maximum absolute
+error <4.04e-8 (local vs cluster arithmetic), see `verify_timing.py` and
+`verification.txt`. `timing_summary.json` and `timing_results` retain
+per-seed exact results and model checkpoints. Initial local smoke tested
+one block update for integration only after cross-platform byte equality
+failed; actual experiment preserves strict equality, documented D-173.
