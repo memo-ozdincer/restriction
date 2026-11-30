@@ -52,3 +52,7 @@ No treatment run executed yet. Default 1600-update continuation per arm,
 checkpoint.npz, checkpoint.json, test_run.py, audit.py, README.md,
 sweep.sbatch. Checkpoint reconstruction from original seed43 record:
 `python make_checkpoint.py --source ../noise_addition_curriculum/qualification/fixed-43.json`.
+
+Submission 2978523, def-zhijing/compute (another session occupied debug),
+192 CPUs, 20-minute limit. Source 0532d34, nine staged hashes verified.
+Remote /scratch/memoozd/rrl/noise-addition-selected-20261130-0532d34.
