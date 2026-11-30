@@ -42,3 +42,9 @@ of only weights and moments (RNG unused after restoration). Keep original
 source checksums, update indices and state/parameter hashes in metadata.
 No new reward-bearing training in this experiment. The copied corridor
 and marker probe files are exact versions from the prior panels.
+
+## Submission
+Job 2978534, def-zhijing/debug, 192 CPUs, 15-minute request. Source
+d520eca, all 66 source and compact capture fixture hashes verified.
+Remote /scratch/memoozd/rrl/snapshot-coast-20261130-d520eca.
+Four local tests pass; no new reward-bearing training.
