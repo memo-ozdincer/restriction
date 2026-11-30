@@ -51,3 +51,33 @@ comparisons are separate, not pooled as identical samples.
 Live Trillium login tri-login02, def-zhijing association valid and no
 active jobs at initial check. Other sessions have related snapshot and
 peer research; no unrelated files touched. Unique job directories.
+
+## Related research (primary sources checked during council)
+
+- [Go-Explore](https://arxiv.org/abs/2004.12919) establishes remembering
+  states, returning, then exploring, including later robustification.
+  Prioritized state archives are not novel in themselves.
+- [Prioritized Level Replay](https://proceedings.mlr.press/v139/jiang21b.html)
+  prioritizes training contexts by learning potential and staleness;
+  generic learning-potential scheduling is established.
+- [Credit Assignment with Resets](https://arxiv.org/html/2605.25507)
+  RRPO/SRPO chooses random or model-localized failed trace prefixes,
+  generates fresh suffix groups, and masks all prefix credit. Our
+  persistent failure-bank experiment explicitly compares against this
+  kind of suffix-only policy update; no model-authored error diagnosis.
+- [Rollout Pass-Rate Control](https://arxiv.org/html/2605.05112v3)
+  targets balanced binary outcomes via replay, uses successful prefixes
+  for hard skewed groups and failed prefixes as handicaps for easy
+  skewed groups, adapts depth, and masks replayed prefix from gradient.
+  Optimizing p(1-p) or mixed success is not a novelty claim. Distinct
+  question: when a historical failed prefix is *actually completed*
+  under the same goal, should it receive retrospective verified-success
+  credit, and do unused old failures become valuable as policy changes?
+- [Reverse Curriculum Generation](https://arxiv.org/abs/1707.05300)
+  adapts native start distribution around terminal success; different
+  source from retaining failed trajectories without known solutions.
+
+Do not claim that failure reset, adaptive selection, or replay alone is
+new. Compare selective revival and full-prefix credit in a controlled
+factorial where possible. User's aim is scientific discovery, not
+priority claims.
