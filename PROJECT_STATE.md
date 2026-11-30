@@ -2516,3 +2516,23 @@ whole-output circuit learning remains poor (multiply 9.07% vs 99.96%
 frozen noise). Supervision controls fail to rescue prior sort/graph
 negative domains. No jobs outstanding. All manifests, paired budgets
 and source snapshots audited. See [systematic report](research/NOISE_SYSTEMATIC_STUDY_2026-11-30.md).
+
+## Integrity audit of noise and learned computation (2026-11-30)
+
+Jobs 2981773/2981818/2981828 complete. Bit-for-bit reproduced
+original width16 and tiny width2 NAND ordinary/noisy seed42 weights,
+forks, reward counts, evaluations. 208.65M reconstructed actual
+Gaussian draws, scale .3, all ten sampled tensor hashes match,
+independent replica/node/tick/channel and label correlations near
+zero; no noise during evaluation. Captured actual sampled RL rollout
+states/actions/rewards. Independent exhaustive 12-DAG ×256 input
+test: three tiny noise policies and original noise42 each
+307200/307200 correct internal gates, both ordinary root parity
+128/256 vs noise 256/256. Readout trajectory causal NOT64 input
+flip appears at tick65. Seed45 1024-bit prefix failure exactly
+reproduced (16 wrong bits at tick90), repaired at tick180,
+leaf decoder still nonuniversal; tiny correct every node at tick45.
+Independent minimax/set/RPS internal-gate audits strongly positive
+but imperfect. No evidence of leakage or scoring bug in tested
+paths; see [integrity audit](research/experiments/noise_integrity_audit/RESULTS.md)
+and [trajectory chart](research/experiments/noise_integrity_audit/trajectory_audit.png).
