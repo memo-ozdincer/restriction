@@ -2537,7 +2537,7 @@ but imperfect. No evidence of leakage or scoring bug in tested
 paths; see [integrity audit](research/experiments/noise_integrity_audit/RESULTS.md)
 and [trajectory chart](research/experiments/noise_integrity_audit/trajectory_audit.png).
 
-## Next-cycle compositional discovery (2026-11-30; battery in progress)
+## Next-cycle compositional discovery (2026-11-30; complete)
 
 Competent checkpoint forks completed job 2981938: 19/72 ordinary prefixes
 qualified (all primitive entries correct + native expected ≥95%, 12/36
@@ -2552,6 +2552,14 @@ shallow mixed exposure increases depth8 balanced accuracy, ordinary RL
 DAG and root-changing operator flips confirm gains. Direct noisy whole-
 output learning 2981946 at 5× compute remains 9.07% multiplication,
 3.81% popcount, identical to ordinary; no rescue from noise alone.
-Fresh 160 training endpoints complete, exhaustive battery job 2981933
-still running. Registered 20 fresh seeds × widths2/4 × four objectives,
-all artifacts verified; no seed selection. Final battery pending.
+Fresh 160 endpoints and exhaustive battery 2981933 complete. Final
+full-battery pass 22p ordinary/noise RL 2/20 vs14/20, 58p 0/20 vs15/20;
+CE 2/20 vs12/20, 0/20 vs15/20. All 56 native-competent noisy models
+pass, and every seed tested all65536 multiplication pairs, paired
+64-bit adders and every gate on two 100k-gate DAGs. Frozen timing
+2981920/2981983: 22p ordinary RL 0/3→1/3 on 8(D+1), noisy3/3
+already registered; original noise3/4→4/4, ordinary0/4. Exact rational
+certificate for actual 22p noisy seed42 proves persistent correct
+Boolean DAG execution by 15+5D under bounded 1e-5 update error;
+binary32 corollary conditional on stated numerical approximation bounds.
+All jobs exit0, no pending work. See [next-cycle report](research/NOISE_NEXT_CYCLE_2026-11-30.md).

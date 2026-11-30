@@ -23,6 +23,17 @@ for (w,m),rs in sorted(g.items()):
  def ok(r,k):return r['eval'][k]['correct']==r['eval'][k]['n']
  nt=sum(training[f'{r["seed"]}-{w}-{m}.json']['eval']['full-3']['exact']>=.99 for r in rs);muls=sum(ok(r,'mul_exhaustive') for r in rs);adds=sum(ok(r,'add_prefix') and ok(r,'add_ripple') for r in rs);dags=sum(ok(r,'dag10') and ok(r,'dag100') for r in rs);p=sum(r['passed'] for r in rs);lo,hi=wilson(p,20)
  md.append(f'| {rs[0]["parameters"]} | {m} | {nt}/20 | {muls}/20 | {adds}/20 | {dags}/20 | {p}/20 | {lo:.1f}–{hi:.1f}% |')
+md+=['','## Paired gains, native competence, and extended timing subset','','| Params | Pair | Gain / loss / both pass | Native-pass models that pass entire battery | Extended timing-battery pass (ordinary → noise) |','|---:|---|---|---|---|']
+for w in (2,4):
+ for a,b in [('fixed','noise30'),('ce','ce_noise')]:
+  A={r['seed']:r for r in g[w,a]};B={r['seed']:r for r in g[w,b]}
+  gain=sum(not A[s]['passed'] and B[s]['passed'] for s in A);loss=sum(A[s]['passed'] and not B[s]['passed'] for s in A);both=sum(A[s]['passed'] and B[s]['passed'] for s in A)
+  def conditional(z,m):
+   q=[r for r in z.values() if training[f'{r["seed"]}-{w}-{m}.json']['eval']['full-3']['exact']>=.99]
+   return f'{sum(r["passed"] for r in q)}/{len(q)}'
+  def ext(z):return sum(all(r['eval'][k]['extended_correct']==r['eval'][k]['n'] for k in ('mul_timing','add_prefix','add_ripple','dag10','dag100')) for r in z.values())
+  md.append(f'| {A[100]["parameters"]} | {a} → {b} | {gain} / {loss} / {both} | {conditional(A,a)} → {conditional(B,b)} | {ext(A)}/20 → {ext(B)}/20 |')
+md+=['','The extended timing battery includes the predetermined 32-pair multiplier subset, not all 65,536 pairs; it is not an extended exhaustive pass. Native competence is a post-training diagnostic, not a filter on primary seed counts.']
 md+=['','## Exact multiplication scores (every seed)','','| Params | Objective | Seed | Correct / 65536 | Entire battery |','|---:|---|---:|---:|---|']
 for (w,m),rs in sorted(g.items()):
  for r in sorted(rs,key=lambda r:r['seed']):md.append(f'| {r["parameters"]} | {m} | {r["seed"]} | {r["eval"]["mul_exhaustive"]["correct"]} | {r["passed"]} |')
