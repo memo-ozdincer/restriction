@@ -2493,3 +2493,26 @@ mixed and modular expression tasks mostly not competent. All paired
 forks, budgets, labels and result checksums audited. See
 [results](research/experiments/noise_composition_discovery/RESULTS.md)
 and [chart](research/experiments/noise_composition_discovery/discovery_results.png).
+
+## Systematic noise extrapolation study (2026-11-30)
+
+Completed seven jobs (2981625, 2981636, 2981645, 2981658, 2981667,
+2981674, 2981685), 1585 new training records and 508 frozen evaluation
+records. Frozen original NAND executes every gate on two 100k-gate
+DAG banks (16/16 each) and 163841-gate graph closure (16/16), 64-bit
+multiply (32/32), 1024-bit ripple add (8/8); failure boundary on
+1024-bit prefix add (24/32), 2048-bit popcount (28/32). Two-channel
+22-parameter noise RL and CE models execute all tested 64-bit
+multiplication, 1024-bit prefix addition, sorting and large shared
+DAG output banks. 109 distinct arbitrary operations (120 draws),
+all 16 binary tables, four methods, two seeds; OOD mean 43.8→47.7%
+RL, 42.0→47.7% CE, below mean majority ceiling 48.5%; native
+competent nontrivial nine-table RL slice 78.7→92.3%. Large alphabets
+mostly fail even increased width; CE width64 rescues native C8 but
+not OOD. Minimax matched 16-variable QBF 24/48→48/48, Connect
+Three optimal move 48/96→88/96, fixed-horizon 64-variable dataflow
+closure 0/48→43/48. Direct higher arity negative. Direct 5×
+whole-output circuit learning remains poor (multiply 9.07% vs 99.96%
+frozen noise). Supervision controls fail to rescue prior sort/graph
+negative domains. No jobs outstanding. All manifests, paired budgets
+and source snapshots audited. See [systematic report](research/NOISE_SYSTEMATIC_STUDY_2026-11-30.md).

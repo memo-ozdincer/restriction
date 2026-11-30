@@ -1,0 +1,75 @@
+qbf 8 fixed 42 16 16
+qbf 8 noise30 43 16 16
+qbf 8 fixed 44 16 16
+qbf 8 noise30 44 16 16
+qbf 8 noise30 42 16 16
+qbf 8 fixed 43 16 16
+flow 8 noise30 43 16 16
+flow 8 noise30 42 13 16
+flow 8 fixed 42 0 16
+flow 8 fixed 44 6 16
+flow 8 noise30 44 9 16
+flow 8 fixed 43 0 16
+qbf 12 fixed 42 16 16
+qbf 12 noise30 42 16 16
+qbf 12 noise30 44 16 16
+qbf 12 fixed 43 16 16
+qbf 12 fixed 44 8 16
+qbf 12 noise30 43 16 16
+flow 32 fixed 43 0 16
+flow 32 fixed 42 0 16
+flow 32 fixed 44 1 16
+flow 32 noise30 42 14 16
+flow 32 noise30 44 14 16
+flow 32 noise30 43 16 16
+qbf 16 fixed 44 0 16
+qbf 16 noise30 42 16 16
+qbf 16 fixed 43 16 16
+qbf 16 noise30 44 16 16
+qbf 16 fixed 42 8 16
+qbf 16 noise30 43 16 16
+flow 64 fixed 42 0 16
+flow 64 fixed 44 0 16
+flow 64 noise30 44 13 16
+flow 64 fixed 43 0 16
+flow 64 noise30 42 14 16
+flow 64 noise30 43 16 16
+
+scontrol show job 2981685
+JobId=2981685 JobName=noise-matched-semantics
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12332231 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:18 TimeLimit=00:20:00 TimeMin=N/A
+   SubmitTime=2026-11-30T13:01:34 EligibleTime=2026-11-30T13:01:34
+   AccrueTime=2026-11-30T13:01:34
+   StartTime=2026-11-30T13:01:49 EndTime=2026-11-30T13:02:07 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T13:01:49 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login06:3490366
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0650
+   BatchHost=tri0650
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/noise-matched-semantics-20261130/matched.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/noise-matched-semantics-20261130 --output=/scratch/memoozd/rrl/noise-matched-semantics-20261130/%j.log matched.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/noise-matched-semantics-20261130 --output=/scratch/memoozd/rrl/noise-matched-semantics-20261130/%j.log matched.sbatch
+   WorkDir=/scratch/memoozd/rrl/noise-matched-semantics-20261130
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/noise-matched-semantics-20261130 --output=/scratch/memoozd/rrl/noise-matched-semantics-20261130/%j.log matched.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/noise-matched-semantics-20261130/2981685.log
+   TresPerTask=cpu=192
+
+sacct -j 2981685
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2981685      noise-mat+ def-zhiji+   00:00:18                         00:00:00   00:00:00      0:0 
+2981685.bat+      batch def-zhiji+   00:00:18                         00:00:00   00:00:00      0:0 
+2981685.ext+     extern def-zhiji+   00:00:18                         00:00:00   00:00:00      0:0 
+
