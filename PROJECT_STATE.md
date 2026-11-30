@@ -2614,3 +2614,22 @@ All jobs exit0, no pending work. Main conclusion: hard search/discovery
 does not replicate dramatically stable supplied-DAG execution; native
 settling and modest easier transfer effects only. See
 [complete hard-search report](research/NOISE_HARD_SEARCH_TRANSFER_2026-11-30.md).
+
+## Simpler stability mechanisms (2026-11-30)
+
+Job 2982558 complete, 203 runs. All 19 competent table forks:
+ordinary54.72%, Gaussian78.00%, equal-variance Rademacher77.46%,
+quant25/50 59.63/62.26%, hard channel bottleneck58.61%, exact
+compute-matched randomized 4/8 horizons66.83%. Prior floor Jacobian
+71.58%, consistency71.34%. Named NAND/RPS/minimax/mixed MIN-RPS,
+3 paired seeds, 9 arms. NAND Gaussian/Rademacher both 192/192
+all-gate DAG, Jacobian190/192, consistency191/192. Mixed irregular
+Gaussian75.46%, Rademacher83.07%, Jacobian85.80%, consistency82.31%;
+minimax horizon89.64%, Gaussian95.82%, consistency98.42%.
+Rademacher weaker on RPS DAG despite comparable irregular accuracy.
+Deterministic rounding and bottleneck partial/negative. Clean inference,
+retained-interface separately named; exact baseline weight replays
+18/18, common forks/task/draw/budgets audited. Explicit penalties add
+compute and signal, not exact Hessian trace. Gaussianity unnecessary
+but no single alternative universally matches. See
+[results](research/experiments/noise_simple_stability/RESULTS.md).
