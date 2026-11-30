@@ -1,0 +1,47 @@
+PLAN.md: OK
+run.py: OK
+baseline.py: OK
+sweep.sbatch: OK
+source_commit.txt: OK
+source_dirty.txt: OK
+sliding.json: OK
+sliding 720 28 307 21
+
+scontrol show job 2978524
+JobId=2978524 JobName=peer-single-donor
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2371701 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:11 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-11-30T04:29:09 EligibleTime=2026-11-30T04:29:09
+   AccrueTime=2026-11-30T04:29:09
+   StartTime=2026-11-30T04:29:11 EndTime=2026-11-30T04:29:22 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T04:29:11 Scheduler=Main
+   Partition=compute AllocNode:Sid=tri-login02:4189959
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0048
+   BatchHost=tri0048
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/peer-single-donor-20261130-01/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --output=%j.txt sweep.sbatch --export=NONE --get-user-env --parsable --output=%j.txt sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/peer-single-donor-20261130-01
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --output=%j.txt sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/peer-single-donor-20261130-01/2978524.txt
+   TresPerTask=cpu=192
+
+sacct -j 2978524
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2978524      peer-sing+ def-zhiji+   00:00:11                         00:00:00   00:00:00      0:0 
+2978524.bat+      batch def-zhiji+   00:00:11                         00:00:00   00:00:00      0:0 
+2978524.ext+     extern def-zhiji+   00:00:11                         00:00:00   00:00:00      0:0 
+
