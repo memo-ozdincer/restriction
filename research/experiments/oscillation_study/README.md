@@ -128,3 +128,12 @@ At the training readout (12 ticks) familiar performance falls from
 99.9→87.1% and 98.4→92.2% respectively. This is consistent with
 phase-specific competence, not a superior robust computation rescued
 by trivial ensembling. See [adjacent readout audit](../oscillation_critique/adjacent_readout.json).
+
+## Readout deadline follow-up submission
+
+Job 2978505, def-zhijing/debug, 192 CPU node, requested 15min.
+Source 4278764; remote /scratch/memoozd/rrl/oscillation-readout-20261130-4278764.
+All 28 staged SHA256s verified, 3 local tests and four smoke arms pass.
+16 variable-total-duration training runs vs 16 fixed controls remeasured,
+avoiding redundant training. Exactly matched mean active ticks; padded
+15 vs prior 12 explicit. See [registered design](../oscillation_readout_jitter/README.md).
