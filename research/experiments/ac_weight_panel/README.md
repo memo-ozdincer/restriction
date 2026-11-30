@@ -80,3 +80,103 @@ The strongest contribution may be an exact mechanistic explanation of
 which weight changes unlock previously inaccessible learned capability,
 then a general algorithm motivated by that observation, not inventing
 another generic parameter perturbation method.
+
+Further novelty review: [3PO/variational parameter exploration](https://arxiv.org/abs/2608.09805),
+[PSN-GRPO](https://arxiv.org/abs/2602.02555), [ASE online activation
+steering](https://arxiv.org/abs/2610.27012), [latent rollout perturbation](https://arxiv.org/abs/2608.21595),
+[off-principal RLVR weight updates](https://arxiv.org/abs/2511.08567),
+[RLVR activation geometry and gradient projection](https://arxiv.org/abs/2609.34344),
+[rank-one trajectory extrapolation](https://arxiv.org/abs/2605.21468),
+[RLVR training linearity](https://arxiv.org/abs/2601.04537), and
+[RL-native optimization/merging](https://arxiv.org/abs/2607.19331).
+[Behavior Knowledge Merge in Reinforced Agentic Models](https://arxiv.org/abs/2601.13572)
+and [Task Arithmetic](https://arxiv.org/abs/2212.04089) overlap broad
+weight-delta transfer. These are important precedents: neither noise,
+activation steering, rollback/interpolation nor general weight merging
+alone should be presented as new. Exact action-level diagnostics can
+still reveal a distinct failure mechanism and motivate a falsifiable
+new weight-training procedure.
+
+## Completed results and adjudication
+
+### Representation and local complementary computation
+
+[Matched causal representation study](../ac_weight_repr/README.md).
+Seed45 ordinary 1.41% root success, branch 91.70%; transplanting branch
+hidden trunk into ordinary output head gives 83.57%, head-only 5.20%.
+Four matched units selected by large normalized weight delta give 44.66%,
+eight 69.09%, sixteen 85.31%; small/random controls much weaker in this
+historical example. This localizes causal change but not semantic neurons.
+
+More important seed44 root340520: two independently weak same-fork
+policies ordinary 3.11%, branch 4.13%; arithmetic midpoint 73.41%,
+statewise probability mean 48.46%, logit mean 76.59%, episode mixture
+3.62%. Exact trajectory evidence: branch strongly selects opening
+action10 (97.32% vs ordinary1.90%); ordinary strongly selects following
+three actions (97.63%,99.81%,93.24% vs branch34.32%,6.24%,2.80%).
+Both largely know the suffix. The midpoint combines mutually incomplete
+local behaviors; logit mean performs even better, so no uniquely
+weight-specific synergy. Same policy/state activations are identical;
+conditional successful first-action samples alone cannot identify hidden
+representation difference.
+
+Broad frozen audit: on 124 held-out-canonical-group nonrepresentative
+variants per seed, ordinary14.985%, branch19.137%, weight midpoint14.567%,
+donor trunk13.942%, head12.401%, probability mean16.142%, logit
+mean15.076%. Original four representatives gave midpoint9.77% vs
+ordinary3.20%. Thus local complementarity is real; broad superiority
+is not demonstrated. Train-only selection did not choose midpoint,
+which sacrifices some training performance.
+
+### Protected noise fails to consolidate
+
+[Protected perturbation experiment](../ac_weight_mechanisms/README.md),
+Trillium2978433, 16 training runs. Geometry preserves probabilities
+on verified successful training-state anchors while perturbing other
+states, but exact held-out probability after noise then ordinary
+continuation: ordinary6.26%, equal-norm isotropic6.15%, projected-null
+1.15%, protected-KL-matched isotropic0.36%. No evidence that simply
+preserving already successful behavior produces a superior RL algorithm.
+
+### Rollback and activation gain
+
+[Weight generalization](../ac_weight_generalization/README.md).
+Coherent parameter noise does not consistently beat per-step resampling.
+Historical 25% checkpoint rollback improves original representative
+barriers3.20%→7.62%, beats KL-matched random/temperature and forward
+extrapolation, but on 124 additional held-out-group variants essentially
+unchanged (14.985%→14.982%). Matched periodic rollback in new local
+ordinary training: held-out nonrep17.542% ordinary vs15.693% rollback.
+New common fork differs historical cross-platform trajectory; arms
+are exactly matched within local run. Generic activation gain also
+inferior to controls. Independent dense recurrence and replay archived.
+
+### Donor-free ordinary training and fixed merging
+
+[Merge preregistration](../ac_weight_repr/MERGE_PLAN.md), Trillium2978453.
+Eight paired blocks, five arms, ordinary terminal reward only, same
+common snapshot, task schedule and total padded primitive proposals.
+Exact held-out-group nonrepresentative mean success: full ordinary13.80%,
+full periodic optimizer reset11.12%, half-batch serial reset13.99%,
+independent endpoint midpoint11.11%, periodic synchronized midpoint
+12.07%, isolated train-selected13.47%. The proposed unconditional
+weight averaging is not a generalizable improvement. Weight-space
+complementarity does not imply ordinary weight merging consistently
+finds useful complementarity.
+
+## Scientific conclusion and next hypothesis
+
+No generalizable weight-level training improvement established in this
+panel. Stronger result is causal demonstration of complementary partial
+competencies: two policies each fail end-to-end, one knows opening,
+the other knows continuation, and a blend can execute both. This is
+not just a policy having a latent suffix; complementary components
+may be distributed across different optimization trajectories.
+The bottleneck is finding and composing useful components reliably
+without privileged gateway labels, not just perturbing weights.
+A future experiment could measure whether training-only verifier
+evidence identifies complementary behavior *in composition*, rather
+than individually high training-score checkpoints. It would need
+a new independent task-family benchmark; existing single-family
+historical roots are inadequate for a new general method claim.
+Do not claim novelty over ASE/3PO/PSN, WARP, policy merging or ISO.

@@ -2282,3 +2282,23 @@ gains mostly historical root; gradient projection negative. Do not
 assume combinations additive. See
 [combined council adjudication](research/experiments/ac_gateway_council/README.md).
 No further panel jobs running.
+
+## Weight-space alternative strand (Nov 30): initial panel complete
+
+Three independent tracks, no reward modifications. Matched same-seed
+causal representation audit: seed45 branch trunk→ordinary head raises
+historical root success 1.41%→83.57%; head-only5.20%. Seed44 ordinary
+3.11% and branch4.13% combine to midpoint73.41%, logit mean76.59%;
+one donor knows opening, other continuation. This is complementary
+local behavior, not uniquely weight synergy. Broad 124 held-out-group
+nonrep mean ordinary14.985%, midpoint14.567%, branch19.137%.
+Protected Fisher-null weight noise preserves training-success logits
+but performs worse after ordinary specialization (1.15% vs6.26%).
+Historical quarter rollback representative gain disappears in broad
+audit; periodic rollback worsens. Donor-free merge 40 paired runs:
+full ordinary13.80%, periodic12.07%, half serial13.99%, isolated
+endpoint11.11%. No generic improvement established. Direct prior art
+PSN-RLVR, 3PO, ASE, ISO and merging/rollback methods documented.
+Two cluster jobs 2978433 and 2978453 completed exit0; separate local
+exact recurrence and independent native replay verified. See
+[weight panel](research/experiments/ac_weight_panel/README.md).
