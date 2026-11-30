@@ -21,3 +21,11 @@ reuse only; later decisions independent noise) to the same node. Total
 127 training trajectories including 24 continuation forks. The initial
 remote source directory was unlaunched and is updated with the new checksum
 manifest before submission; original scripts remain pinned in Git.
+
+## Submission
+
+Job 2978501 submitted after prior debug slot cleared. def-zhijing/debug,
+192 requested CPU cores, 40min limit. Source snapshot eb1829f (all 30
+staged files verified by SHA256); original staging path remains
+/scratch/memoozd/rrl/snapshot-research-20261130-cd09479. 20 tests passed
+locally (7 reproduction, 6 Boolean, 3 retention, 4 native Sokoban).
