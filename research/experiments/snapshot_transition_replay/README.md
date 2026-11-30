@@ -52,3 +52,11 @@ Inputs are compact extracted captures and config from immutable archived
 The copied `run.py` and `corridor.py` are byte-identical to the submitted
 snapshot reproduction source. Copied mechanism diagnostic
 audit.py, portable_pulse.py, timeline.py provide frozen probes only.
+
+## Submission
+
+Job 2978522, def-zhijing/debug, 192 CPUs, 15-minute request. Staged
+snapshot 804e440 and all 12 source/fixture hashes verified. Remote
+/scratch/memoozd/rrl/snapshot-transition-20261130-804e440. Two local tests
+passed; Mac replay is a numerical diagnostic, not strict historical hash
+reproduction. Cluster strict mode is the deciding check.
