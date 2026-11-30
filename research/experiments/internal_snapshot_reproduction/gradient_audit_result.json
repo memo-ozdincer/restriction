@@ -1,0 +1,644 @@
+{
+  "config": {
+    "directory": "results",
+    "repeats": 128,
+    "batch": 24,
+    "checkpoints": [
+      100,
+      300,
+      600
+    ],
+    "modes": [
+      "fixed",
+      "independent",
+      "same"
+    ],
+    "seed": 42,
+    "out": "results/gradient_audit.json"
+  },
+  "panels": {
+    "fixed-100": {
+      "parameter_hash": "c0d184865cc292d2f716d7ef3a8375c4c596abdb12b6625e9da46f6fa8a3f90f",
+      "stats": {
+        "fixed": {
+          "trace_covariance": 0.559663093032049,
+          "mean_norm": 0.12313371126342523,
+          "mean_diff_norm": 3.777405192140514,
+          "paired_difference_trace_covariance": 5.58681652017995,
+          "paired_difference_vector_standard_error": 0.20891865417885944,
+          "zero_gradients": 12,
+          "mean_total_reward": 0.9786783854166666,
+          "mean_mixed_groups": 1.9921875,
+          "mean_reuses": 0.0,
+          "mean_paired_gradient_cosine": 0.13826282075164859
+        },
+        "independent": {
+          "trace_covariance": 5.076291854840612,
+          "mean_norm": 3.6939577779927846,
+          "mean_diff_norm": 0.0,
+          "paired_difference_trace_covariance": 0.0,
+          "paired_difference_vector_standard_error": 0.0,
+          "zero_gradients": 0,
+          "mean_total_reward": 0.8560384114583333,
+          "mean_mixed_groups": 10.8515625,
+          "mean_reuses": 0.0,
+          "mean_paired_gradient_cosine": 1.0
+        },
+        "permute": {
+          "trace_covariance": 4.68693700558841,
+          "mean_norm": 3.5887280613286654,
+          "mean_diff_norm": 0.11766145790673788,
+          "paired_difference_trace_covariance": 7.581382660379655,
+          "paired_difference_vector_standard_error": 0.24337122269121314,
+          "zero_gradients": 0,
+          "mean_total_reward": 0.8575846354166667,
+          "mean_mixed_groups": 10.9765625,
+          "mean_reuses": 0.0,
+          "mean_paired_gradient_cosine": 0.8480872922303045
+        },
+        "same": {
+          "trace_covariance": 5.35367657565539,
+          "mean_norm": 3.538423899406654,
+          "mean_diff_norm": 0.15830333136419936,
+          "paired_difference_trace_covariance": 8.466813936241145,
+          "paired_difference_vector_standard_error": 0.2571905594629864,
+          "zero_gradients": 0,
+          "mean_total_reward": 0.858642578125,
+          "mean_mixed_groups": 10.046875,
+          "mean_reuses": 57.390625,
+          "mean_paired_gradient_cosine": 0.8439683168569253
+        },
+        "root-only": {
+          "trace_covariance": 4.340948822372733,
+          "mean_norm": 3.5627979446930844,
+          "mean_diff_norm": 0.13466021844770626,
+          "paired_difference_trace_covariance": 4.8738312885304556,
+          "paired_difference_vector_standard_error": 0.19513279309650694,
+          "zero_gradients": 0,
+          "mean_total_reward": 0.8590494791666666,
+          "mean_mixed_groups": 10.1640625,
+          "mean_reuses": 30.4453125,
+          "mean_paired_gradient_cosine": 0.9205612117156515
+        },
+        "late-only": {
+          "trace_covariance": 4.729847238366666,
+          "mean_norm": 3.7766695071249177,
+          "mean_diff_norm": 0.08375148036587761,
+          "paired_difference_trace_covariance": 2.5367081290299858,
+          "paired_difference_vector_standard_error": 0.14077653305166585,
+          "zero_gradients": 0,
+          "mean_total_reward": 0.855224609375,
+          "mean_mixed_groups": 10.8125,
+          "mean_reuses": 26.390625,
+          "mean_paired_gradient_cosine": 0.8919162835850623
+        },
+        "all-shared": {
+          "trace_covariance": 8.042679654983205,
+          "mean_norm": 3.565224365659942,
+          "mean_diff_norm": 0.13016711066560382,
+          "paired_difference_trace_covariance": 9.667825379345036,
+          "paired_difference_vector_standard_error": 0.27482701063784304,
+          "zero_gradients": 0,
+          "mean_total_reward": 0.8560384114583333,
+          "mean_mixed_groups": 8.234375,
+          "mean_reuses": 139.375,
+          "mean_paired_gradient_cosine": 0.8048812638289731
+        }
+      }
+    },
+    "fixed-300": {
+      "parameter_hash": "8660afb2a0c1864eebedf7689dfa473ee2182e272c722d986e71e39c2b604473",
+      "stats": {
+        "fixed": {
+          "trace_covariance": 1.0481191502815836,
+          "mean_norm": 0.27127893530416963,
+          "mean_diff_norm": 3.678443349163673,
+          "paired_difference_trace_covariance": 5.871090579185133,
+          "paired_difference_vector_standard_error": 0.2141679134461646,
+          "zero_gradients": 102,
+          "mean_total_reward": 0.9978841145833335,
+          "mean_mixed_groups": 0.203125,
+          "mean_reuses": 0.0,
+          "mean_paired_gradient_cosine": 0.5166495318210603
+        },
+        "independent": {
+          "trace_covariance": 5.261422969848473,
+          "mean_norm": 3.94822380530875,
+          "mean_diff_norm": 0.0,
+          "paired_difference_trace_covariance": 0.0,
+          "paired_difference_vector_standard_error": 0.0,
+          "zero_gradients": 0,
+          "mean_total_reward": 0.8853352864583333,
+          "mean_mixed_groups": 9.0625,
+          "mean_reuses": 0.0,
+          "mean_paired_gradient_cosine": 1.0
+        },
+        "permute": {
+          "trace_covariance": 5.948920169750059,
+          "mean_norm": 4.028928733223526,
+          "mean_diff_norm": 0.08143918119222462,
+          "paired_difference_trace_covariance": 6.522021501815067,
+          "paired_difference_vector_standard_error": 0.22572836105135352,
+          "zero_gradients": 0,
+          "mean_total_reward": 0.8810221354166666,
+          "mean_mixed_groups": 9.1015625,
+          "mean_reuses": 0.0,
+          "mean_paired_gradient_cosine": 0.9671761798007121
+        },
+        "same": {
+          "trace_covariance": 7.463692038961766,
+          "mean_norm": 3.9400303130309613,
+          "mean_diff_norm": 0.036161469305419414,
+          "paired_difference_trace_covariance": 7.2843865127743435,
+          "paired_difference_vector_standard_error": 0.23855663820369694,
+          "zero_gradients": 0,
+          "mean_total_reward": 0.8807779947916667,
+          "mean_mixed_groups": 8.1171875,
+          "mean_reuses": 57.671875,
+          "mean_paired_gradient_cosine": 0.9311365892159019
+        },
+        "root-only": {
+          "trace_covariance": 6.76343554936969,
+          "mean_norm": 3.758601331134455,
+          "mean_diff_norm": 0.1902565746580288,
+          "paired_difference_trace_covariance": 5.692750565400895,
+          "paired_difference_vector_standard_error": 0.21089005143011014,
+          "zero_gradients": 0,
+          "mean_total_reward": 0.882080078125,
+          "mean_mixed_groups": 8.25,
+          "mean_reuses": 30.9453125,
+          "mean_paired_gradient_cosine": 0.9543739667523832
+        },
+        "late-only": {
+          "trace_covariance": 6.32120472573085,
+          "mean_norm": 4.057052283940421,
+          "mean_diff_norm": 0.11439702591844195,
+          "paired_difference_trace_covariance": 2.7843497144933,
+          "paired_difference_vector_standard_error": 0.14748807458394358,
+          "zero_gradients": 0,
+          "mean_total_reward": 0.8832194010416666,
+          "mean_mixed_groups": 8.8828125,
+          "mean_reuses": 26.328125,
+          "mean_paired_gradient_cosine": 0.9765507498214925
+        },
+        "all-shared": {
+          "trace_covariance": 10.183573769297608,
+          "mean_norm": 3.649725234230073,
+          "mean_diff_norm": 0.2989031729044255,
+          "paired_difference_trace_covariance": 11.660682534428815,
+          "paired_difference_vector_standard_error": 0.3018262452144033,
+          "zero_gradients": 0,
+          "mean_total_reward": 0.8858235677083333,
+          "mean_mixed_groups": 5.4296875,
+          "mean_reuses": 140.1015625,
+          "mean_paired_gradient_cosine": 0.8999578502869816
+        }
+      }
+    },
+    "fixed-600": {
+      "parameter_hash": "0bb759358e9c73107040a21673251b9cce3daaa0b90d63fc954ce988524a838a",
+      "stats": {
+        "fixed": {
+          "trace_covariance": 0.5727922691072498,
+          "mean_norm": 0.14206395797715005,
+          "mean_diff_norm": 4.130311006643058,
+          "paired_difference_trace_covariance": 4.977830959884605,
+          "paired_difference_vector_standard_error": 0.19720371288111813,
+          "zero_gradients": 120,
+          "mean_total_reward": 0.9993489583333334,
+          "mean_mixed_groups": 0.0625,
+          "mean_reuses": 0.0,
+          "mean_paired_gradient_cosine": 0.939930383270801
+        },
+        "independent": {
+          "trace_covariance": 4.539254409333246,
+          "mean_norm": 4.27172395632288,
+          "mean_diff_norm": 0.0,
+          "paired_difference_trace_covariance": 0.0,
+          "paired_difference_vector_standard_error": 0.0,
+          "zero_gradients": 0,
+          "mean_total_reward": 0.8994954427083333,
+          "mean_mixed_groups": 8.03125,
+          "mean_reuses": 0.0,
+          "mean_paired_gradient_cosine": 1.0
+        },
+        "permute": {
+          "trace_covariance": 6.081998963004139,
+          "mean_norm": 4.1334238315915695,
+          "mean_diff_norm": 0.13930256646286213,
+          "paired_difference_trace_covariance": 7.087016689469186,
+          "paired_difference_vector_standard_error": 0.2353026091790697,
+          "zero_gradients": 0,
+          "mean_total_reward": 0.9007975260416667,
+          "mean_mixed_groups": 7.765625,
+          "mean_reuses": 0.0,
+          "mean_paired_gradient_cosine": 0.9944287375695893
+        },
+        "same": {
+          "trace_covariance": 5.691418782370089,
+          "mean_norm": 4.614155234537599,
+          "mean_diff_norm": 0.34281276266919586,
+          "paired_difference_trace_covariance": 7.176334937194626,
+          "paired_difference_vector_standard_error": 0.23678073548503267,
+          "zero_gradients": 0,
+          "mean_total_reward": 0.9004720052083333,
+          "mean_mixed_groups": 7.2734375,
+          "mean_reuses": 56.9296875,
+          "mean_paired_gradient_cosine": 0.9957050589927186
+        },
+        "root-only": {
+          "trace_covariance": 6.207624443831791,
+          "mean_norm": 4.490677476257963,
+          "mean_diff_norm": 0.21967981845436613,
+          "paired_difference_trace_covariance": 6.067779471801304,
+          "paired_difference_vector_standard_error": 0.21772580720587004,
+          "zero_gradients": 0,
+          "mean_total_reward": 0.900634765625,
+          "mean_mixed_groups": 7.484375,
+          "mean_reuses": 30.28125,
+          "mean_paired_gradient_cosine": 0.9962717574881712
+        },
+        "late-only": {
+          "trace_covariance": 4.6894241766217135,
+          "mean_norm": 4.389294215095434,
+          "mean_diff_norm": 0.1182724222007906,
+          "paired_difference_trace_covariance": 2.3609470884147785,
+          "paired_difference_vector_standard_error": 0.13581199920566833,
+          "zero_gradients": 0,
+          "mean_total_reward": 0.8990885416666667,
+          "mean_mixed_groups": 7.8671875,
+          "mean_reuses": 26.3984375,
+          "mean_paired_gradient_cosine": 0.996622788914579
+        },
+        "all-shared": {
+          "trace_covariance": 8.80594326668534,
+          "mean_norm": 4.6132471179874655,
+          "mean_diff_norm": 0.3427729882214778,
+          "paired_difference_trace_covariance": 8.97557260286955,
+          "paired_difference_vector_standard_error": 0.2648049488961986,
+          "zero_gradients": 0,
+          "mean_total_reward": 0.8980305989583333,
+          "mean_mixed_groups": 5.0625,
+          "mean_reuses": 140.2734375,
+          "mean_paired_gradient_cosine": 0.9780256257261754
+        }
+      }
+    },
+    "independent-300": {
+      "parameter_hash": "3de50d67e3fbf2f5f794b29c1262fadba84adfc86512780709eaa0aa57f01acf",
+      "stats": {
+        "fixed": {
+          "trace_covariance": 0.6228202634620025,
+          "mean_norm": 0.8865446127114909,
+          "mean_diff_norm": 0.3266428231030198,
+          "paired_difference_trace_covariance": 0.6609615023991366,
+          "paired_difference_vector_standard_error": 0.07185931907201219,
+          "zero_gradients": 36,
+          "mean_total_reward": 0.9880371093750001,
+          "mean_mixed_groups": 1.1015625,
+          "mean_reuses": 0.0,
+          "mean_paired_gradient_cosine": 0.9397436381616756
+        },
+        "independent": {
+          "trace_covariance": 0.6073711361040783,
+          "mean_norm": 1.1999321306305304,
+          "mean_diff_norm": 0.0,
+          "paired_difference_trace_covariance": 0.0,
+          "paired_difference_vector_standard_error": 0.0,
+          "zero_gradients": 4,
+          "mean_total_reward": 0.9718424479166666,
+          "mean_mixed_groups": 2.484375,
+          "mean_reuses": 0.0,
+          "mean_paired_gradient_cosine": 1.0
+        },
+        "permute": {
+          "trace_covariance": 0.6682016131446024,
+          "mean_norm": 1.100332950823154,
+          "mean_diff_norm": 0.09983687877661436,
+          "paired_difference_trace_covariance": 0.5063701422208622,
+          "paired_difference_vector_standard_error": 0.06289687381818342,
+          "zero_gradients": 10,
+          "mean_total_reward": 0.9731445312499999,
+          "mean_mixed_groups": 2.359375,
+          "mean_reuses": 0.0,
+          "mean_paired_gradient_cosine": 0.9759781821641498
+        },
+        "same": {
+          "trace_covariance": 0.6554388604463078,
+          "mean_norm": 1.1744215952847814,
+          "mean_diff_norm": 0.026386380989559775,
+          "paired_difference_trace_covariance": 0.696090856883165,
+          "paired_difference_vector_standard_error": 0.07374421888798963,
+          "zero_gradients": 8,
+          "mean_total_reward": 0.97216796875,
+          "mean_mixed_groups": 2.390625,
+          "mean_reuses": 60.03125,
+          "mean_paired_gradient_cosine": 0.9704599694054692
+        },
+        "root-only": {
+          "trace_covariance": 0.6562179279617856,
+          "mean_norm": 1.1789959631844793,
+          "mean_diff_norm": 0.02227897388213366,
+          "paired_difference_trace_covariance": 0.6925831824289064,
+          "paired_difference_vector_standard_error": 0.07355818182041908,
+          "zero_gradients": 8,
+          "mean_total_reward": 0.971923828125,
+          "mean_mixed_groups": 2.4140625,
+          "mean_reuses": 30.9453125,
+          "mean_paired_gradient_cosine": 0.9713913007544609
+        },
+        "late-only": {
+          "trace_covariance": 0.6057564086866751,
+          "mean_norm": 1.1959501725552129,
+          "mean_diff_norm": 0.00523123360724379,
+          "paired_difference_trace_covariance": 0.0018286025197276968,
+          "paired_difference_vector_standard_error": 0.0037796768625601622,
+          "zero_gradients": 4,
+          "mean_total_reward": 0.9720865885416666,
+          "mean_mixed_groups": 2.4609375,
+          "mean_reuses": 29.1640625,
+          "mean_paired_gradient_cosine": 0.9990793287962981
+        },
+        "all-shared": {
+          "trace_covariance": 0.6713152351195504,
+          "mean_norm": 1.1497567744382815,
+          "mean_diff_norm": 0.051153006968872386,
+          "paired_difference_trace_covariance": 0.6140118797057235,
+          "paired_difference_vector_standard_error": 0.06926014590080622,
+          "zero_gradients": 14,
+          "mean_total_reward": 0.9733072916666667,
+          "mean_mixed_groups": 2.15625,
+          "mean_reuses": 141.984375,
+          "mean_paired_gradient_cosine": 0.986805033876833
+        }
+      }
+    },
+    "independent-600": {
+      "parameter_hash": "b3d872157d1b6bb300e1da48f4e295981dcf870d2f0cbfc4ab2c34393d6a6db7",
+      "stats": {
+        "fixed": {
+          "trace_covariance": 0.007671679151209976,
+          "mean_norm": 0.015478175065015202,
+          "mean_diff_norm": 0.15610767472917003,
+          "paired_difference_trace_covariance": 0.19123925403800296,
+          "paired_difference_vector_standard_error": 0.03865302927549014,
+          "zero_gradients": 122,
+          "mean_total_reward": 0.99951171875,
+          "mean_mixed_groups": 0.046875,
+          "mean_reuses": 0.0,
+          "mean_paired_gradient_cosine": 0.9177193958620432
+        },
+        "independent": {
+          "trace_covariance": 0.199769834589402,
+          "mean_norm": 0.17041989696621118,
+          "mean_diff_norm": 0.0,
+          "paired_difference_trace_covariance": 0.0,
+          "paired_difference_vector_standard_error": 0.0,
+          "zero_gradients": 99,
+          "mean_total_reward": 0.9976399739583334,
+          "mean_mixed_groups": 0.2265625,
+          "mean_reuses": 0.0,
+          "mean_paired_gradient_cosine": 1.0
+        },
+        "permute": {
+          "trace_covariance": 0.28390057078416014,
+          "mean_norm": 0.20336111012120536,
+          "mean_diff_norm": 0.033450320644508334,
+          "paired_difference_trace_covariance": 0.37012813405212724,
+          "paired_difference_vector_standard_error": 0.05377384166378895,
+          "zero_gradients": 96,
+          "mean_total_reward": 0.9973144531250001,
+          "mean_mixed_groups": 0.2578125,
+          "mean_reuses": 0.0,
+          "mean_paired_gradient_cosine": 0.8972536544497794
+        },
+        "same": {
+          "trace_covariance": 0.24261960025991236,
+          "mean_norm": 0.2091022441206077,
+          "mean_diff_norm": 0.03962059482105708,
+          "paired_difference_trace_covariance": 0.42033199315089675,
+          "paired_difference_vector_standard_error": 0.05730483135383421,
+          "zero_gradients": 99,
+          "mean_total_reward": 0.9976399739583335,
+          "mean_mixed_groups": 0.2265625,
+          "mean_reuses": 60.46875,
+          "mean_paired_gradient_cosine": 0.6644269483421684
+        },
+        "root-only": {
+          "trace_covariance": 0.205236835583809,
+          "mean_norm": 0.17804498327029447,
+          "mean_diff_norm": 0.010325631661030408,
+          "paired_difference_trace_covariance": 0.36148435876562235,
+          "paired_difference_vector_standard_error": 0.05314222946825269,
+          "zero_gradients": 103,
+          "mean_total_reward": 0.9979654947916667,
+          "mean_mixed_groups": 0.1953125,
+          "mean_reuses": 30.28125,
+          "mean_paired_gradient_cosine": 0.9959849094193932
+        },
+        "late-only": {
+          "trace_covariance": 0.23331566200576773,
+          "mean_norm": 0.20259675171426456,
+          "mean_diff_norm": 0.03259069047773441,
+          "paired_difference_trace_covariance": 0.053291628949894004,
+          "paired_difference_vector_standard_error": 0.020404432145272922,
+          "zero_gradients": 96,
+          "mean_total_reward": 0.997314453125,
+          "mean_mixed_groups": 0.2578125,
+          "mean_reuses": 30.1640625,
+          "mean_paired_gradient_cosine": 0.8581982545291803
+        },
+        "all-shared": {
+          "trace_covariance": 0.25204202028760636,
+          "mean_norm": 0.2028741423574247,
+          "mean_diff_norm": 0.03294296477272983,
+          "paired_difference_trace_covariance": 0.3714998305361593,
+          "paired_difference_vector_standard_error": 0.05387339256129824,
+          "zero_gradients": 103,
+          "mean_total_reward": 0.9978841145833335,
+          "mean_mixed_groups": 0.203125,
+          "mean_reuses": 143.8671875,
+          "mean_paired_gradient_cosine": 0.8674678788397424
+        }
+      }
+    },
+    "same-300": {
+      "parameter_hash": "f44c9c25e56821fe86904496c452d15c119ff239b3b14e7bb126fce4f9fb9aed",
+      "stats": {
+        "fixed": {
+          "trace_covariance": 0.08642932754314557,
+          "mean_norm": 0.11302686893448813,
+          "mean_diff_norm": 0.23488220330461837,
+          "paired_difference_trace_covariance": 0.24854420498993252,
+          "paired_difference_vector_standard_error": 0.044065310636416125,
+          "zero_gradients": 96,
+          "mean_total_reward": 0.9971516927083334,
+          "mean_mixed_groups": 0.2734375,
+          "mean_reuses": 0.0,
+          "mean_paired_gradient_cosine": 0.8154331147771745
+        },
+        "independent": {
+          "trace_covariance": 0.25452935325389836,
+          "mean_norm": 0.34469244617438494,
+          "mean_diff_norm": 0.0,
+          "paired_difference_trace_covariance": 0.0,
+          "paired_difference_vector_standard_error": 0.0,
+          "zero_gradients": 43,
+          "mean_total_reward": 0.9903157552083334,
+          "mean_mixed_groups": 0.921875,
+          "mean_reuses": 0.0,
+          "mean_paired_gradient_cosine": 1.0
+        },
+        "permute": {
+          "trace_covariance": 0.35244303593968346,
+          "mean_norm": 0.38953733143711505,
+          "mean_diff_norm": 0.045120006830125424,
+          "paired_difference_trace_covariance": 0.26305519008190464,
+          "paired_difference_vector_standard_error": 0.045333416731092306,
+          "zero_gradients": 48,
+          "mean_total_reward": 0.9895833333333333,
+          "mean_mixed_groups": 0.9765625,
+          "mean_reuses": 0.0,
+          "mean_paired_gradient_cosine": 0.8072685143062054
+        },
+        "same": {
+          "trace_covariance": 0.2914780569330714,
+          "mean_norm": 0.33144146671884056,
+          "mean_diff_norm": 0.01399446119174787,
+          "paired_difference_trace_covariance": 0.28650042594611413,
+          "paired_difference_vector_standard_error": 0.047310512338211014,
+          "zero_gradients": 49,
+          "mean_total_reward": 0.9903971354166667,
+          "mean_mixed_groups": 0.890625,
+          "mean_reuses": 60.9765625,
+          "mean_paired_gradient_cosine": 0.7624542374662433
+        },
+        "root-only": {
+          "trace_covariance": 0.28914261522240087,
+          "mean_norm": 0.3307258980070238,
+          "mean_diff_norm": 0.01468665547281097,
+          "paired_difference_trace_covariance": 0.2847321758927618,
+          "paired_difference_vector_standard_error": 0.04716428865319821,
+          "zero_gradients": 49,
+          "mean_total_reward": 0.9903971354166667,
+          "mean_mixed_groups": 0.890625,
+          "mean_reuses": 30.9453125,
+          "mean_paired_gradient_cosine": 0.767226050825632
+        },
+        "late-only": {
+          "trace_covariance": 0.2574304990484746,
+          "mean_norm": 0.34538325678788695,
+          "mean_diff_norm": 0.0009088813941811321,
+          "paired_difference_trace_covariance": 0.0007242044497385251,
+          "paired_difference_vector_standard_error": 0.002378622976342032,
+          "zero_gradients": 43,
+          "mean_total_reward": 0.9903157552083334,
+          "mean_mixed_groups": 0.921875,
+          "mean_reuses": 30.0078125,
+          "mean_paired_gradient_cosine": 0.989811231166445
+        },
+        "all-shared": {
+          "trace_covariance": 0.29547581253222616,
+          "mean_norm": 0.3505703829484907,
+          "mean_diff_norm": 0.009094980494127665,
+          "paired_difference_trace_covariance": 0.2631232061704822,
+          "paired_difference_vector_standard_error": 0.04533927710282655,
+          "zero_gradients": 61,
+          "mean_total_reward": 0.990966796875,
+          "mean_mixed_groups": 0.78125,
+          "mean_reuses": 143.3203125,
+          "mean_paired_gradient_cosine": 0.7962552273797556
+        }
+      }
+    },
+    "same-600": {
+      "parameter_hash": "8bd143383d5fed58923da73157a424f5d16d334b11d76c2ade9da33a857bc73d",
+      "stats": {
+        "fixed": {
+          "trace_covariance": 0.02317993841027899,
+          "mean_norm": 0.04372419671416744,
+          "mean_diff_norm": 0.1245920248542047,
+          "paired_difference_trace_covariance": 0.1057457414450054,
+          "paired_difference_vector_standard_error": 0.028742626968304492,
+          "zero_gradients": 111,
+          "mean_total_reward": 0.99853515625,
+          "mean_mixed_groups": 0.140625,
+          "mean_reuses": 0.0,
+          "mean_paired_gradient_cosine": 0.7566739277350986
+        },
+        "independent": {
+          "trace_covariance": 0.10922190630425188,
+          "mean_norm": 0.16733501492956204,
+          "mean_diff_norm": 0.0,
+          "paired_difference_trace_covariance": 0.0,
+          "paired_difference_vector_standard_error": 0.0,
+          "zero_gradients": 90,
+          "mean_total_reward": 0.9958496093750001,
+          "mean_mixed_groups": 0.3984375,
+          "mean_reuses": 0.0,
+          "mean_paired_gradient_cosine": 1.0
+        },
+        "permute": {
+          "trace_covariance": 0.1250826728835357,
+          "mean_norm": 0.19878124022225874,
+          "mean_diff_norm": 0.031713491383132585,
+          "paired_difference_trace_covariance": 0.1206317303634773,
+          "paired_difference_vector_standard_error": 0.03069911062986461,
+          "zero_gradients": 85,
+          "mean_total_reward": 0.9954427083333334,
+          "mean_mixed_groups": 0.4375,
+          "mean_reuses": 0.0,
+          "mean_paired_gradient_cosine": 0.8829985543425825
+        },
+        "same": {
+          "trace_covariance": 0.11094169459519104,
+          "mean_norm": 0.17522956787793506,
+          "mean_diff_norm": 0.009488262960031866,
+          "paired_difference_trace_covariance": 0.12065278928230191,
+          "paired_difference_vector_standard_error": 0.030701790115040258,
+          "zero_gradients": 88,
+          "mean_total_reward": 0.9959309895833334,
+          "mean_mixed_groups": 0.390625,
+          "mean_reuses": 60.3203125,
+          "mean_paired_gradient_cosine": 0.8406465883503784
+        },
+        "root-only": {
+          "trace_covariance": 0.10965166566877545,
+          "mean_norm": 0.17182581424645654,
+          "mean_diff_norm": 0.006854812778952653,
+          "paired_difference_trace_covariance": 0.11799153211187963,
+          "paired_difference_vector_standard_error": 0.030361305054691895,
+          "zero_gradients": 89,
+          "mean_total_reward": 0.99609375,
+          "mean_mixed_groups": 0.375,
+          "mean_reuses": 30.28125,
+          "mean_paired_gradient_cosine": 0.8466894915014308
+        },
+        "late-only": {
+          "trace_covariance": 0.10875727094460291,
+          "mean_norm": 0.17062969654233193,
+          "mean_diff_norm": 0.004019693853775125,
+          "paired_difference_trace_covariance": 0.0008131300382849216,
+          "paired_difference_vector_standard_error": 0.0025204321899430166,
+          "zero_gradients": 88,
+          "mean_total_reward": 0.9956868489583334,
+          "mean_mixed_groups": 0.4140625,
+          "mean_reuses": 30.046875,
+          "mean_paired_gradient_cosine": 0.991413307028948
+        },
+        "all-shared": {
+          "trace_covariance": 0.09077072131262676,
+          "mean_norm": 0.1746276322757239,
+          "mean_diff_norm": 0.008166283142450196,
+          "paired_difference_trace_covariance": 0.10821883991196478,
+          "paired_difference_vector_standard_error": 0.029076789485983915,
+          "zero_gradients": 85,
+          "mean_total_reward": 0.9960123697916667,
+          "mean_mixed_groups": 0.375,
+          "mean_reuses": 143.6796875,
+          "mean_paired_gradient_cosine": 0.9421917493333485
+        }
+      }
+    }
+  }
+}

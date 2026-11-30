@@ -5,7 +5,7 @@ from collections import deque
 import numpy as np
 
 HERE=Path(__file__).resolve().parent
-sys.path.insert(0,str(HERE.parent/'internal_snapshot_exposure'))
+sys.path.append(str(HERE.parent/'internal_snapshot_exposure'))
 import corridor
 
 MODES=('fixed','independent','same','same-switch')

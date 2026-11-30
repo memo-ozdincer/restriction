@@ -59,3 +59,46 @@ fresh population estimate. Retain negative results and identify structural
 limits (e.g. finite receptive fields) before interpretation. All
 held-out evaluation uses clean ordinary computation unless explicitly
 labeled frozen diagnostic. No pre-specified beautiful algorithm.
+
+## Results through strict transition replay
+
+The [127-run panel](experiments/snapshot_research_panel/README.md) and
+[per-update exact replay](experiments/snapshot_transition_replay/RESULTS.md)
+completed on Trillium. Independent noise also discovers near-perfect
+long-path computations; native snapshot superiority is not generally
+established. Exact reproduction matches all twelve original modes/seeds,
+and fresh banks validate acquired and lost skills rather than selected
+historical boards. Among 1,491 captured states, 40 (24 trajectories)
+have >=90% fresh long18; only same-reuse seed42@600 has portable local
+regenerative signal under the prespecified signature. A separate
+high-capture phase sweep confirms only this one has strong local-pulse
+separation over 1..32 continuation ticks. Many others maintain a useful
+distributed state; high performance alone does not imply same algorithm.
+
+The mechanism is a coherent self-sustaining localized goal mark,
+with a nonlinear amplitude threshold and spatial boundary condition.
+Frozen intervention to transplant a single-node mark learned across
+other boards changes decisions on new goal-absent boards; opposite
+placement reverses decisions, matched random direction does not.
+Natural tanh-range clipping rules out an apparent ordinary-control pulse
+advantage outside the normal activation support. Old branch information
+causes stale-plan failures. Small momentum-only weight drift can preserve
+the mark but send it across the current-position boundary into both
+branches: near-perfect first choice, chance second choice. Diagnostic
+current-position clamp restores success, not an unassisted policy.
+See [mechanism](experiments/snapshot_path_mechanism/README.md),
+[timeline](experiments/snapshot_path_mechanism/TIMELINE.md),
+[retention diagnosis](experiments/snapshot_path_mechanism/RETENTION.md).
+
+Strict acquisition replay: after nonzero gradient update586, updates
+587–597 have exactly zero current gradient, yet optimizer momentum
+moves the parameters. The portable-mark signature appears at592;
+long18 success jumps ~46%→99.8% at593. The historical full state hashes,
+including Adam and all random streams, match exactly.
+Independent-noise seed42's different procedure is also a genuine
+fresh-bank extrapolator, but is lost during continuation. Starting
+same42@600 and continuing 20 updates drops fresh 99.87%→24.95%.
+This establishes immediate capability emergence/destruction under
+zero-current-gradient updates, not that all earlier training gradients
+were irrelevant. Useful algorithms can be extremely sensitive to
+optimizer dynamics despite unchanged native reward.

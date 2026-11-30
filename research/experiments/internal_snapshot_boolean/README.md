@@ -65,3 +65,32 @@ distinguish lack of any learned XOR rule from failure to extrapolate it.
 The generator balances answers, but short expressions can repeat across
 splits because their support is finite; deeper and skewed structures are
 disjoint by depth/shape. Exact gradient tests verify full donor gradients.
+
+## Completed panel and frozen replay
+
+Fixed/independent/same/same-switch mean exact success (%):
+
+| split / ticks | fixed | independent | same | same-switch |
+|---|---:|---:|---:|---:|
+| native 6 | 82.81 | 82.53 | 82.44 | 82.77 |
+| deeper 12 | 69.30 | 67.30 | 67.93 | 69.12 |
+| depth-six 18 | 61.94 | 59.28 | 58.56 | 61.32 |
+| skewed 18 | 79.08 | 75.76 | 79.87 | 79.86 |
+| short XOR 6 | 55.85 | 55.86 | 55.85 | 55.85 |
+| skewed XOR 18 | 50.59 | 49.80 | 50.00 | 50.00 |
+
+Same reuse's tiny skewed gain relative to fixed (+0.78 points mean) is
+consistent across seeds (+0.78,+0.78,+0.007,+1.56 points), but the other
+splits provide negative evidence against broadly superior computation.
+No exceptional policy discovered. All 480 saved-weight replay panels
+match sampled counts, probability roundoff ≤2.99e−8.
+
+Post-hoc independent bank of 1,024 short mixed expressions and exhaustive
+depth-one XOR truth-table evaluation clarify the limitation. Every arm
+in seeds42,43,45 computes OR instead of XOR, while seed44 in every arm
+computes constant zero for depth-one XOR. Root XOR success in the fresh
+mixed bank is 63.13% for each arm (AND ~88–89%, OR ~93–94%). Thus the
+required primitive XOR procedure remains unlearned, and long mixed skew
+performance can be explained by partial composition/short circuiting.
+This is a useful negative test, not an impossibility result for symbolic
+learning. Exact replay and diagnostic: replay.py, replay.json.

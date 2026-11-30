@@ -1,0 +1,71 @@
+tri0144
+2026-11-30T04:22:49-05:00
+3.11.5 (main, Oct 28 2026, 12:48:11) [GCC 12.3.1 20230526] 2.4.2
+6f55d9767657b6bd64d882fecc8e629d7058e9cd51aab03bf053791a7a01cf67  run.py
+e6a88559676953efebec631307ecb67acbb2c94f535764e096ce3b35283eccbc  test_run.py
+b1beec4b5d524aa974c9bc201273898b152dedd09affab9e6ce14042e1375707  audit.py
+7be7391b01e123fd7e977fd33cf8f35ccc01731d1f0bb7bbd3f063bf06671079  README.md
+b6784ea8bd46597f045da2fe67a0c4fe30c35bd8deda49c80abfdee8895e27dc  sweep.sbatch
+test_gradient_shared_donor (test_run.Tests.test_gradient_shared_donor) ... ok
+test_matched_compute (test_run.Tests.test_matched_compute) ... ok
+test_permutation_invariance (test_run.Tests.test_permutation_invariance) ... ok
+test_receptive_field (test_run.Tests.test_receptive_field) ... ok
+test_schedule (test_run.Tests.test_schedule) ... ok
+test_truth_compiler_balance (test_run.Tests.test_truth_compiler_balance) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.267s
+
+OK
+{"mode": "same-switch", "seed": 44, "seconds": 12.973750829696655, "native": {"wins": 100, "total": 128, "exact_mean_success": 0.78017258644104}, "deeper12": {"wins": 92, "total": 128, "exact_mean_success": 0.7186456918716431}, "skew18": {"wins": 97, "total": 128, "exact_mean_success": 0.7576903700828552}}
+{"mode": "same-switch", "seed": 43, "seconds": 12.977302074432373, "native": {"wins": 108, "total": 128, "exact_mean_success": 0.8435894250869751}, "deeper12": {"wins": 86, "total": 128, "exact_mean_success": 0.671593427658081}, "skew18": {"wins": 103, "total": 128, "exact_mean_success": 0.8045578002929688}}
+{"mode": "fixed", "seed": 42, "seconds": 13.011442184448242, "native": {"wins": 108, "total": 128, "exact_mean_success": 0.843475341796875}, "deeper12": {"wins": 87, "total": 128, "exact_mean_success": 0.6795545220375061}, "skew18": {"wins": 103, "total": 128, "exact_mean_success": 0.8044620752334595}}
+{"mode": "independent", "seed": 45, "seconds": 13.069193601608276, "native": {"wins": 108, "total": 128, "exact_mean_success": 0.8434615135192871}, "deeper12": {"wins": 89, "total": 128, "exact_mean_success": 0.6972482800483704}, "skew18": {"wins": 103, "total": 128, "exact_mean_success": 0.8044572472572327}}
+{"mode": "same", "seed": 43, "seconds": 13.070114612579346, "native": {"wins": 108, "total": 128, "exact_mean_success": 0.8435823917388916}, "deeper12": {"wins": 85, "total": 128, "exact_mean_success": 0.6640592813491821}, "skew18": {"wins": 104, "total": 128, "exact_mean_success": 0.8123601675033569}}
+{"mode": "same", "seed": 44, "seconds": 13.065968751907349, "native": {"wins": 98, "total": 128, "exact_mean_success": 0.767029881477356}, "deeper12": {"wins": 88, "total": 128, "exact_mean_success": 0.6874501705169678}, "skew18": {"wins": 97, "total": 128, "exact_mean_success": 0.7577098608016968}}
+{"mode": "fixed", "seed": 43, "seconds": 13.179039716720581, "native": {"wins": 108, "total": 128, "exact_mean_success": 0.8435748815536499}, "deeper12": {"wins": 88, "total": 128, "exact_mean_success": 0.6874109506607056}, "skew18": {"wins": 103, "total": 128, "exact_mean_success": 0.804543137550354}}
+{"mode": "same-switch", "seed": 45, "seconds": 13.250316143035889, "native": {"wins": 108, "total": 128, "exact_mean_success": 0.8434563875198364}, "deeper12": {"wins": 88, "total": 128, "exact_mean_success": 0.6873378753662109}, "skew18": {"wins": 104, "total": 128, "exact_mean_success": 0.8122496604919434}}
+{"mode": "independent", "seed": 42, "seconds": 13.280433416366577, "native": {"wins": 108, "total": 128, "exact_mean_success": 0.8435258865356445}, "deeper12": {"wins": 86, "total": 128, "exact_mean_success": 0.671768307685852}, "skew18": {"wins": 103, "total": 128, "exact_mean_success": 0.8045002222061157}}
+{"mode": "same", "seed": 45, "seconds": 13.338270425796509, "native": {"wins": 108, "total": 128, "exact_mean_success": 0.8434685468673706}, "deeper12": {"wins": 88, "total": 128, "exact_mean_success": 0.6873235702514648}, "skew18": {"wins": 104, "total": 128, "exact_mean_success": 0.8122588396072388}}
+{"mode": "independent", "seed": 43, "seconds": 13.347330331802368, "native": {"wins": 108, "total": 128, "exact_mean_success": 0.8435907959938049}, "deeper12": {"wins": 86, "total": 128, "exact_mean_success": 0.6718038320541382}, "skew18": {"wins": 103, "total": 128, "exact_mean_success": 0.804555356502533}}
+{"mode": "same", "seed": 42, "seconds": 13.359401226043701, "native": {"wins": 108, "total": 128, "exact_mean_success": 0.8433842658996582}, "deeper12": {"wins": 87, "total": 128, "exact_mean_success": 0.6784652471542358}, "skew18": {"wins": 104, "total": 128, "exact_mean_success": 0.8123066425323486}}
+{"mode": "same-switch", "seed": 42, "seconds": 13.362933874130249, "native": {"wins": 108, "total": 128, "exact_mean_success": 0.8434564471244812}, "deeper12": {"wins": 88, "total": 128, "exact_mean_success": 0.6873713731765747}, "skew18": {"wins": 105, "total": 128, "exact_mean_success": 0.8200922012329102}}
+{"mode": "fixed", "seed": 45, "seconds": 13.427682161331177, "native": {"wins": 108, "total": 128, "exact_mean_success": 0.8434562683105469}, "deeper12": {"wins": 89, "total": 128, "exact_mean_success": 0.6951346397399902}, "skew18": {"wins": 102, "total": 128, "exact_mean_success": 0.796648383140564}}
+{"mode": "fixed", "seed": 44, "seconds": 13.449099063873291, "native": {"wins": 100, "total": 128, "exact_mean_success": 0.7817410826683044}, "deeper12": {"wins": 91, "total": 128, "exact_mean_success": 0.7098838090896606}, "skew18": {"wins": 97, "total": 128, "exact_mean_success": 0.757641077041626}}
+{"mode": "independent", "seed": 44, "seconds": 13.511429786682129, "native": {"wins": 99, "total": 128, "exact_mean_success": 0.7704344391822815}, "deeper12": {"wins": 84, "total": 128, "exact_mean_success": 0.6510083675384521}, "skew18": {"wins": 81, "total": 128, "exact_mean_success": 0.616702675819397}}
+Paired task, common fork, pre-switch and exact compute verified
+same6
+fixed 82.81% [84.35, 84.36, 78.17, 84.35]
+independent 82.53% [84.35, 84.36, 77.04, 84.35]
+same 82.44% [84.34, 84.36, 76.7, 84.35]
+same-switch 82.77% [84.35, 84.36, 78.02, 84.35]
+deeper6
+fixed 67.85% [67.37, 66.19, 70.28, 67.55]
+independent 67.61% [66.24, 66.37, 70.46, 67.36]
+same 66.93% [65.69, 66.25, 68.8, 66.99]
+same-switch 68.28% [68.73, 66.3, 71.07, 67.0]
+deeper12
+fixed 69.30% [67.96, 68.74, 70.99, 69.51]
+independent 67.30% [67.18, 67.18, 65.1, 69.72]
+same 67.93% [67.85, 66.41, 68.75, 68.73]
+same-switch 69.12% [68.74, 67.16, 71.86, 68.73]
+deep18
+fixed 61.94% [60.93, 58.59, 67.18, 61.08]
+independent 59.28% [57.81, 58.59, 59.0, 61.7]
+same 58.56% [54.69, 57.81, 64.69, 57.06]
+same-switch 61.32% [63.27, 57.81, 67.14, 57.07]
+skew18
+fixed 79.08% [80.45, 80.45, 75.76, 79.66]
+independent 75.76% [80.45, 80.46, 61.67, 80.45]
+same 79.87% [81.23, 81.24, 75.77, 81.23]
+same-switch 79.86% [82.01, 80.46, 75.77, 81.22]
+xor_short6
+fixed 55.85% [57.81, 57.81, 50.0, 57.81]
+independent 55.86% [57.81, 57.81, 50.0, 57.81]
+same 55.85% [57.81, 57.81, 50.0, 57.81]
+same-switch 55.85% [57.81, 57.81, 50.0, 57.81]
+xor_skew18
+fixed 50.59% [52.34, 50.0, 50.0, 50.0]
+independent 49.80% [50.0, 49.22, 50.0, 50.0]
+same 50.00% [50.0, 50.0, 50.0, 50.0]
+same-switch 50.00% [50.0, 50.0, 50.0, 50.0]

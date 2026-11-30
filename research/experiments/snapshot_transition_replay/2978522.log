@@ -1,0 +1,46 @@
+test_capture_restoration (test_replay.Tests.test_capture_restoration) ... ok
+test_zero_step (test_replay.Tests.test_zero_step) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.073s
+
+OK
+
+scontrol show job 2978522
+JobId=2978522 JobName=snapshot-transition-replay
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12371701 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:15 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-11-30T04:28:27 EligibleTime=2026-11-30T04:28:27
+   AccrueTime=2026-11-30T04:28:27
+   StartTime=2026-11-30T04:28:28 EndTime=2026-11-30T04:28:43 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T04:28:28 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login02:4185922
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0027
+   BatchHost=tri0027
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/snapshot-transition-20261130-804e440/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/snapshot-transition-20261130-804e440 --output=/scratch/memoozd/rrl/snapshot-transition-20261130-804e440/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/snapshot-transition-20261130-804e440 --output=/scratch/memoozd/rrl/snapshot-transition-20261130-804e440/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/snapshot-transition-20261130-804e440
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/snapshot-transition-20261130-804e440 --output=/scratch/memoozd/rrl/snapshot-transition-20261130-804e440/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/snapshot-transition-20261130-804e440/2978522.log
+   TresPerTask=cpu=192
+
+sacct -j 2978522
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2978522      snapshot-+ def-zhiji+   00:00:15                         00:00:00   00:00:00      0:0 
+2978522.bat+      batch def-zhiji+   00:00:15                         00:00:00   00:00:00      0:0 
+2978522.ext+     extern def-zhiji+   00:00:15                         00:00:00   00:00:00      0:0 
+

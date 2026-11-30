@@ -55,3 +55,64 @@ shared noisy donor, matched rollout compute. Ordinary-only seed42 smoke
 competent but extra inference can degrade behavior. Smoke elapsed ~22s
 on local CPU. No treatment smoke used for protocol selection, no full
 training submitted in this implementation session.
+
+## Frozen diagnostic registered after panel outcome
+
+The same-observation arm improves long two-box root performance at native
+six ticks by 48 wins over ordinary (894 vs 846 of 1,024) and 27 over
+independent noise, whereas extended computation generally harms all arms.
+Before any further training, check whether the native improvement survives
+fresh disjoint 4–6-push one/two-box boards, and whether a difference in
+the first push's exact feasible/shortest-path probability explains it.
+For each board and legal first action, offline bounded BFS tests whether
+the successor admits a solution within the remaining five pushes or on
+a shortest solution; these labels are never supplied during training or
+inference. Analyze all four seeds/all modes, native and 18 ticks, no seed
+selection. Re-evaluate all 256 archived panels with reloaded weights.
+
+### Results and interpretation
+
+All 256 archived panels matched sampled counts after independent weight
+reload and native primitive replay. Original banks, aggregate wins / 1024:
+
+| split and ticks | fixed | independent | same | same-switch |
+|---|---:|---:|---:|---:|
+| short one-box 6 | 1014 | 1011 | 1015 | 1014 |
+| short two-box 6 | 996 | 1005 | 1004 | 1001 |
+| long one-box 6 | 926 | 909 | 928 | 918 |
+| long two-box 6 | 846 | 867 | 894 | 843 |
+| long one-box 12 | 410 | 202 | 297 | 183 |
+| long one-box 18 | 330 | 172 | 310 | 206 |
+| long one-box 32 | 386 | 150 | 315 | 280 |
+| long two-box 12 | 388 | 323 | 280 | 237 |
+| long two-box 18 | 279 | 284 | 365 | 253 |
+| long two-box 32 | 327 | 247 | 293 | 242 |
+
+Native long2 reuse beats fixed all four paired seeds (+22,+10,+1,+15
+sampled wins), independent three of four (+20,+2,-4,+9), but switches
+lose the gain. No generally competent extra-computation algorithm.
+
+Independent fresh board banks (same matched 4 rollouts per board/seed):
+
+| split and ticks | fixed | independent | same | same-switch |
+|---|---:|---:|---:|---:|
+| fresh long1 6 | 899 | 855 | 891 | 868 |
+| fresh long2 6 | 874 | 862 | 895 | 864 |
+| fresh long1 18 | 277 | 185 | 250 | 160 |
+| fresh long2 18 | 296 | 269 | 343 | 253 |
+
+Fresh long2 first-push mass on a shortest solution at six ticks
+93.56/92.91/94.23/93.44% and mass on actions admitting a completion
+within five remaining pushes 96.84/96.20/96.99/96.97% (fixed/independent/
+same/switch). These small first-decision differences are consistent with
+modestly improved native long2 competence but do not establish the
+mechanism or explain all full-trajectory gains. Unlike the corridor,
+additional inference compute destroys performance in all arms. Only
+four training seeds; sampled trials within seed/board not independent
+training replicates. Fresh banks independently generated but same
+geometry/difficulty distribution. First-action reuse only, not full
+snapshot intervention.
+
+Reproducible frozen analysis in replay.py and replay.json; no additional
+training. The two-box native advantage is modest and worth retaining as
+an observation, not evidence of general-purpose algorithmic transfer.
