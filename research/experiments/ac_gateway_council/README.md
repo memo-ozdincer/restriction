@@ -46,3 +46,10 @@ No policy or intervention selected using this audit, and no claim of
 cross-cyclic-family generalization. Predictions: if a method improves
 only historical root340520 or a subset of seed/representations, it will
 not show broad paired improvements on this larger frozen state set.
+
+Full-state frozen audit submitted 2978428, def-zhijing debug, 192 allocated
+CPUs requested, 24 independent workers, unique directory
+/scratch/memoozd/rrl/ac-gateway-full-audit-20261130. Exact 81 input
+hashes verified before submission, 76 saved policies (19 arms ×4)
+including historical ordinary, branch, shape, common and all council
+final variants. No fitting, policy changes, rollout or new reward.
