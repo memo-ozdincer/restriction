@@ -32,3 +32,7 @@ each family. 66 training records, unless direct256 gate unexpectedly
 qualifies. Four seeds per new domain, three suffix streams for selected
 addition; not independent initializations. Trillium CPU base stack,
 192 cores, def-zhijing. No additional scale to polish known significance.
+
+Submission 2981028, def-zhijing/debug, 192 CPUs, 40-minute limit.
+Snapshot 6ecb0eb, all 27 staged hashes verified, 17 local unit tests
+passed. Remote /scratch/memoozd/rrl/noise-generalization-20261130-6ecb0eb.
