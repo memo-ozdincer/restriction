@@ -1,0 +1,73 @@
+{
+  "source_sha256": "4d87b3befcb7976005834bc7080b8f60800ad1c54428b0bee7cc14fda43e2c4f",
+  "source_fork_hash": "7832908e00782813abbf9b806eb574913b6940529bb93d42a7b36d4d690dc4ab",
+  "source_config": {
+    "mode": "fixed",
+    "seed": 43,
+    "out": "/tmp/addition-curriculum-43.json",
+    "updates": 2401,
+    "prefix": 2400,
+    "batch": 24,
+    "groups": 16,
+    "channels": 16,
+    "lr": 0.003,
+    "eval_n": 512
+  },
+  "checkpoint_sha256": "637b0a799b31684df6785f6e93c8fddaafdc80f553f0f218c2430cc20a12c09e",
+  "training_update": 2400,
+  "keys": [
+    "self",
+    "near",
+    "obs",
+    "bias",
+    "sum",
+    "sum_b",
+    "carry",
+    "carry_b"
+  ],
+  "rng_states": [
+    {
+      "bit_generator": "PCG64",
+      "state": {
+        "state": 182567403594472296574869695219518380673,
+        "inc": 10190808282642869639437156522511007341
+      },
+      "has_uint32": 0,
+      "uinteger": 367606862
+    },
+    {
+      "bit_generator": "PCG64",
+      "state": {
+        "state": 158781753703465289403907948019463780455,
+        "inc": 4284450031655787140074519884368450641
+      },
+      "has_uint32": 0,
+      "uinteger": 0
+    },
+    {
+      "bit_generator": "PCG64",
+      "state": {
+        "state": 131513472102220908742732330308799624038,
+        "inc": 104498073754111186396536789670543005575
+      },
+      "has_uint32": 1,
+      "uinteger": 1382608482
+    }
+  ],
+  "qualification_native": {
+    "exact": 0.9718644337385354,
+    "sampled": 496,
+    "n": 512,
+    "greedy": 499,
+    "mean_bit_accuracy": 0.9936949059640435,
+    "per_bit_exact": [
+      0.9996174733387306,
+      0.9995571804465726,
+      0.9995068752905354,
+      0.9944081614958122,
+      0.9754173561027528,
+      0.9936623891098577
+    ],
+    "carry_exact": 0.9936623891098577
+  }
+}
