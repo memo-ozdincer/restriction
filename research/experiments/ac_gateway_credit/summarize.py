@@ -3,8 +3,9 @@ import json, pathlib, collections, argparse
 a=argparse.ArgumentParser()
 a.add_argument('--prior',type=pathlib.Path,required=True)
 a.add_argument('--results',type=pathlib.Path,required=True)
+a.add_argument('--arms',nargs='+',default=['ordinary','std','positive','episode'])
 args=a.parse_args(); d=args.results; prior=args.prior
-arms=['ordinary','std','positive','episode']
+arms=args.arms
 states={}
 oldjson=json.loads((prior/'bank.json').read_text())
 bj=json.loads((d/'bank.json').read_text())
@@ -16,8 +17,8 @@ for seed in [42,43,44,45]:
     old=json.loads((prior/f'seed{seed}.json').read_text())
     for k in ['initial','middle','common','common_log','fork']:
         assert x[k]==old[k],(seed,k)
-    assert x['arms']['ordinary']==old['arms']['ordinary'],seed
-    record['comparison'].append({'seed':seed,'exact_common_and_ordinary':True})
+    assert x['arms'][arms[0]]==old['arms'][arms[0]],seed
+    record['comparison'].append({'seed':seed,'exact_common_and_control':True})
     for arm in arms:
         q=x['arms'][arm]
         counters=q['totals']

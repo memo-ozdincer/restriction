@@ -1,0 +1,87 @@
+tri0007
+2026-11-30T03:53:36-05:00
+5529e5d25750e5144ef23a418f654998a03ce9cac91fa52f10efbceb897b550d  graph.py
+35eb26a88fa3152707fe5bf52e69a7be19537115928eacded88a74a6d6ea5f67  run.py
+8d7dedf7236205f5494809c074b0138a21ebc7859d18c23cea0108a4d547fb3d  test_credit.py
+91156cce1b22fe5d2a4cf9b8b0983cefd560eb399ee99d39cac024d16ed1aa01  PLAN.md
+3d07ca4a1495da118122d9158facb4e9afd09a5c9c11ddd6c8a4b839f913c2d0  sweep.sbatch
+3.11.5 (main, Oct 28 2026, 12:48:11) [GCC 12.3.1 20230526]
+2.4.2
+test_masks (test_credit.TestCredit.test_masks) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.256s
+
+OK
+barrier candidate count 400 canonical families 13
+matched pairs 13
+completed (42, 44.55559696099954)
+completed (43, 44.50685829500435)
+completed (44, 45.30221375002293)
+completed (45, 55.401124355965294)
+2272bd91480f7cfafed032335495d72f859aaa9030d42fd1aea5ef120862d56c  results/bank.json
+82895bbdc8d4e63d22e0e5b08b55516fdfb0a01d663d545a081c94c981336e53  results/seed42-common.npz
+758acf533b1aa0dc912cf96f6f534f9ada2e547eec42b636d5615d9cad226ab3  results/seed42-episode.npz
+3845e54d3b8c1bf8d3ff03fd11affb408e2db872fded6149b51a9290085b109b  results/seed42.json
+a9ecad4ec7df40f8c6a11c99eb19f22cee1a53e96499b90d8cf1e154da41981e  results/seed42-ordinary.npz
+b10501e6a6404cbf0d2a92969b82613e9101d895961f50fc13ad98662b5f1d3d  results/seed42-positive.npz
+f4e891794fb2439119ccb5c95f26529b3cb9a2f1336a51122f4e7d143169acb9  results/seed42-std.npz
+e87fef99a7ca3a571b6c9c20860f12b5ec7103714fa14c92aadebfafbef81862  results/seed43-common.npz
+136674bfa909812da48e4cb68a4ba2b28c73c4dbeded53521971e1798d3fb1b0  results/seed43-episode.npz
+a5b282a1f20cdd92e1dbef0fd6087cd33a97b6ad5d4c66d67e7bdd2c1f91edf3  results/seed43.json
+1429367e721b197576b35f5c325334b18a7491261e816c7e88d06a53d96c6547  results/seed43-ordinary.npz
+3a0c3637eedb735a6d6c8e784f219ca18325c61c8a0fe825cfa9c8eac4c844b2  results/seed43-positive.npz
+ea812f0999fd5b4a2048a0202446f7d806db1ff6ec065738910e5fb7dabd1fc4  results/seed43-std.npz
+50abcf8493395aecc5a116a2acca8c89dc850fb78c336fa834c17bb18bab529e  results/seed44-common.npz
+f46d9420cc951761ccbbab306a43499e7da8488c5cdced6275314e346ecb4380  results/seed44-episode.npz
+34909dbd3bd1acd994dfe80cb9b70060c419dd1bab5b9078f78b7cbc76d4affa  results/seed44.json
+6a0c2ef028245ee2aa36ba1c5c72c621478258b352d37876dad89ab777c0c3e6  results/seed44-ordinary.npz
+a0e2d6fd943fab33c6d0fb23603b2cb561ebd83964fe3ecbdb8fa19490830064  results/seed44-positive.npz
+f0f2bd75d16c4790a9d7774ffcb05939e1ff7e376e9a054cc0d51b352267ad4f  results/seed44-std.npz
+12c86a70a39b6dc2821b171c5ec282c29e299d3aaf641b48d6ea211b49d060ba  results/seed45-common.npz
+3729d6dba2b0264e63c8c72534fadecc57e1a3103aa200f4b96a471f75fa0559  results/seed45-episode.npz
+11e93fbd7c838ebbdc665e12bcf11e439d0609f330d6a2fd6ecbed516b14d9ed  results/seed45.json
+710cce77bf791124443d585b043dbdbb2672f6c4535101d6a4c0d5573a64b986  results/seed45-ordinary.npz
+b2db10a0887883bf554d8602b27bcde3f5f33dd5dca4ca45d51ac1f59011bb70  results/seed45-positive.npz
+06c0fdf5c1b71f1485d6bceaad87bbdb74f2100778f5df803e1e917e7742b35e  results/seed45-std.npz
+5ad79df5089a2ad3f3fc8ebfdb3c46ceb61063640cc69588a11b4dbea098b958  results/uniform.json
+2026-11-30T03:54:40-05:00
+
+scontrol show job 2978371
+JobId=2978371 JobName=ac-gateway-credit
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12403548 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:10 TimeLimit=00:20:00 TimeMin=N/A
+   SubmitTime=2026-11-30T03:53:29 EligibleTime=2026-11-30T03:53:29
+   AccrueTime=2026-11-30T03:53:29
+   StartTime=2026-11-30T03:53:30 EndTime=2026-11-30T03:54:40 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T03:53:30 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login02:4004427
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0007
+   BatchHost=tri0007
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/ac-gateway-credit-20261130-01/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/ac-gateway-credit-20261130-01 --output=/scratch/memoozd/rrl/ac-gateway-credit-20261130-01/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/ac-gateway-credit-20261130-01 --output=/scratch/memoozd/rrl/ac-gateway-credit-20261130-01/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/ac-gateway-credit-20261130-01
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/ac-gateway-credit-20261130-01 --output=/scratch/memoozd/rrl/ac-gateway-credit-20261130-01/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/ac-gateway-credit-20261130-01/2978371.log
+   TresPerTask=cpu=192
+
+sacct -j 2978371
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2978371      ac-gatewa+ def-zhiji+   00:01:10                         00:00:00   00:00:00      0:0 
+2978371.bat+      batch def-zhiji+   00:01:10                         00:00:00   00:00:00      0:0 
+2978371.ext+     extern def-zhiji+   00:01:10                         00:00:00   00:00:00      0:0 
+
