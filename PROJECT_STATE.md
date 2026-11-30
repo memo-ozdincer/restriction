@@ -2390,3 +2390,19 @@ or broad generalization claim. See
 [strict replay](research/experiments/snapshot_transition_replay/RESULTS.md).
 Bulk 71-run capture archive retained locally/cluster; compact metrics,
 final policies, checksum manifest and selected fixtures published.
+
+## Failed-trajectory revival council (Nov 30) complete
+
+Five jobs 2978528,2978530,2978548,2978531,2978559 all exit0.
+Across AC/CNOT/sliding/Sokoban uniform suffix revival→ordinary improves
+mean native heldout; adaptive full best AC25.91% vs14.99%, controls
+degrade; uniform full CNOT H12 94.61% vs77.43% (all4 vs suffix90.86%),
+uniform suffix sliding45.21% vs25.49%, Sokoban68.61% vs65.12%.
+Adaptive ranking and retirement not universally useful. AC fixed
+bank 550 initially zero-hit points: repeat common repairs3, final
+ordinary73, uniform full117, adaptive full162; maturation beyond
+immediate retry luck. Puzzle actual chronology246 run-specific keys
+later repaired after all-fail fresh group. All full paths independently
+verified, native root-only evaluation; no supplied repairs or progress
+labels. See [combined report](research/experiments/failure_revival_council/README.md).
+No outstanding council jobs.
