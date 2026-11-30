@@ -2447,3 +2447,19 @@ finite-prefix improvement, long matched-suffix all chance; S3 and simple
 Boolean automaton did not qualify. 108 direct, 1152 sort, 1296 Dyck
 frozen replay panels match; NAND remote audit passed, frozen stretch
 exact recursive verifier. See [panel](research/experiments/noise_generalization_panel/README.md).
+
+## Learned computation fragility, transport and preservation (2026-11-30)
+
+Follow-up to snapshot-reuse mechanism findings, keeping all three original
+threads (direct full-task learning, alternative exploration, conversion and
+preservation). Job 2981079 completed 62 trained endpoints, six frozen controls,
+and corridor continuation panel. Historical Adam drift of 0.453% relative L2
+can destroy long corridor performance while matched random perturbations do not;
+noise-trained arithmetic backbones transfer to ordinary readouts. Four/32-tick
+mixed-depth training on unchanged short goals improves native four-tick execution
+85.58→91.01%, retaining 96.48% long256 vs 99.03% frozen and 32.29% ordinary;
+active work 4.5x ordinary despite matched padded compute/proposals. Readout-only
+hybrid specialization similarly retains long32 (98.36%), unlike full or random
+coordinate updates. Direct-long corridor learning can also be fragile; rarity
+weighting, entropy and temperature controls generally do not replicate noise.
+See [consolidated fragility report](research/FRAGILITY_RESEARCH_2026-11-30.md).
