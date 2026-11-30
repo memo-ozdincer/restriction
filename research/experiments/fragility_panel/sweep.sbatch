@@ -14,7 +14,7 @@ date --iso-8601=seconds
 python -c 'import sys,numpy;print(sys.version,numpy.__version__)'
 sha256sum -c source.sha256
 pids=()
-for d in fragility_full_corridor fragility_exploration_compare noise_efficiency_preservation; do
+for d in fragility_full_corridor fragility_exploration_compare noise_efficiency_preservation fragility_readout_transfer; do
  (cd "$d" && bash sweep.sbatch > parent-run.log 2>&1) &
  pids+=("$!")
 done

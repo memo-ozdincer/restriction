@@ -22,3 +22,8 @@ Expanded shared node before submission (all source ready): 21 additional
 training arms + three frozen controls for full-adder depth specialization,
 including mixed thinking depth, optimizer and displacement controls.
 Total 53 training endpoints plus three frozen and corridor continuations.
+
+Added 9 hybrid transplant specialization runs + three frozen hybrids
+(readout-only, full, random coordinate mask; all same terminal reward).
+Final total 62 training endpoints + six frozen controls plus corridor
+continuations, source hashes fixed before submission.
