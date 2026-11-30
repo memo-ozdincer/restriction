@@ -14,7 +14,7 @@ date --iso-8601=seconds
 python -c 'import sys,numpy; print(sys.version,numpy.__version__)'
 sha256sum -c source.sha256
 pids=()
-for item in internal_snapshot_reproduction internal_snapshot_boolean snapshot_exact_retention; do
+for item in internal_snapshot_reproduction internal_snapshot_boolean snapshot_exact_retention internal_snapshot_sokoban; do
   (cd "$item" && bash sweep.sbatch > parent-run.log 2>&1) &
   pids+=("$!")
 done

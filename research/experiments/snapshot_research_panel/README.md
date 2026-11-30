@@ -15,3 +15,9 @@ First submission attempt was rejected by the site wrapper (exit 64): a
 concurrent research job 2978499 was already running in debug. No snapshot
 job was created; do not cancel or alter the concurrent job. Wait for the
 existing slot, then submit the already-checksummed isolated snapshot.
+
+Before submission, added 16 native push-Sokoban transfer runs (first-push
+reuse only; later decisions independent noise) to the same node. Total
+127 training trajectories including 24 continuation forks. The initial
+remote source directory was unlaunched and is updated with the new checksum
+manifest before submission; original scripts remain pinned in Git.
