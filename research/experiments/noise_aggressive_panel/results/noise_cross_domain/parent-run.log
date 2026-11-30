@@ -1,0 +1,45 @@
+tri0013
+2026-11-30T04:16:39-05:00
+2.4.2 3.11.5 (main, Oct 28 2026, 12:48:11) [GCC 12.3.1 20230526]
+e19796b2d493ac54497940e1cf6bbba002aae6ec388bf97152a451599875b08e  run.py
+0b73577c7bbacb0fa2c3b7b3f2e734f80cb9c4f0c1fe107744f84b3611a7dbba  test_run.py
+3088985e267d50164fb36872aa3cc293dc7f2588501f11b21ed8c7de7c0d904c  audit.py
+898088a0ce33ca9b5e38d706b914482ebe1a6f7b1ea482271c93acc5ec1db51a  sweep.sbatch
+084757d9f991e1967b3f56e8b1a8d3385911986efbab0b29972b1e2abf386bae  README.md
+test_balanced_no_label_leak (test_run.Tests.test_balanced_no_label_leak) ... ok
+test_bptt_finite_difference (test_run.Tests.test_bptt_finite_difference) ... ok
+test_compute_and_paired_rng (test_run.Tests.test_compute_and_paired_rng) ... ok
+test_locality (test_run.Tests.test_locality) ... ok
+test_terminal_success (test_run.Tests.test_terminal_success) ... ok
+test_verifier (test_run.Tests.test_verifier) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.311s
+
+OK
+noise03 44 8.09 {'5-balanced': 0.998, '8-balanced': 1.0, '16-balanced': 1.0, '32-balanced': 0.893}
+fixed 42 8.09 {'5-balanced': 0.999, '8-balanced': 1.0, '16-balanced': 1.0, '32-balanced': 0.783}
+fixed 43 8.1 {'5-balanced': 0.999, '8-balanced': 1.0, '16-balanced': 0.906, '32-balanced': 0.693}
+logit 44 8.13 {'5-balanced': 1.0, '8-balanced': 0.996, '16-balanced': 1.0, '32-balanced': 0.867}
+logit 42 8.12 {'5-balanced': 1.0, '8-balanced': 1.0, '16-balanced': 1.0, '32-balanced': 0.762}
+logit 43 8.14 {'5-balanced': 1.0, '8-balanced': 1.0, '16-balanced': 0.896, '32-balanced': 0.697}
+noise03 42 8.14 {'5-balanced': 0.997, '8-balanced': 1.0, '16-balanced': 1.0, '32-balanced': 0.812}
+logit 45 8.14 {'5-balanced': 0.956, '8-balanced': 0.859, '16-balanced': 0.662, '32-balanced': 0.586}
+noise30 45 8.15 {'5-balanced': 0.998, '8-balanced': 0.99, '16-balanced': 0.996, '32-balanced': 0.995}
+noise30 42 8.18 {'5-balanced': 0.999, '8-balanced': 0.945, '16-balanced': 0.974, '32-balanced': 0.985}
+noise30 44 8.2 {'5-balanced': 0.999, '8-balanced': 0.999, '16-balanced': 1.0, '32-balanced': 1.0}
+noise03 43 8.24 {'5-balanced': 0.999, '8-balanced': 1.0, '16-balanced': 1.0, '32-balanced': 0.778}
+fixed 45 8.24 {'5-balanced': 0.998, '8-balanced': 1.0, '16-balanced': 0.832, '32-balanced': 0.663}
+noise10 42 8.28 {'5-balanced': 0.999, '8-balanced': 0.945, '16-balanced': 1.0, '32-balanced': 0.804}
+fixed 44 8.27 {'5-balanced': 0.998, '8-balanced': 0.914, '16-balanced': 0.952, '32-balanced': 0.882}
+noise10 44 8.26 {'5-balanced': 0.998, '8-balanced': 0.998, '16-balanced': 1.0, '32-balanced': 1.0}
+noise30 43 8.25 {'5-balanced': 0.999, '8-balanced': 1.0, '16-balanced': 1.0, '32-balanced': 0.999}
+noise03 45 8.27 {'5-balanced': 0.993, '8-balanced': 1.0, '16-balanced': 0.861, '32-balanced': 0.677}
+noise10 45 8.26 {'5-balanced': 0.999, '8-balanced': 1.0, '16-balanced': 1.0, '32-balanced': 0.839}
+noise10 43 8.26 {'5-balanced': 0.999, '8-balanced': 0.964, '16-balanced': 0.946, '32-balanced': 0.84}
+fixed {'5-balanced/6': 0.9986, '8-balanced/12': 0.9691, '16-balanced/24': 0.8405, '32-balanced/48': 0.755, '32-propagate/64': 0.6163}
+noise03 {'5-balanced/6': 0.9968, '8-balanced/12': 0.9709, '16-balanced/24': 0.8651, '32-balanced/48': 0.7898, '32-propagate/64': 0.6116}
+noise10 {'5-balanced/6': 0.9989, '8-balanced/12': 0.9993, '16-balanced/24': 0.9479, '32-balanced/48': 0.8706, '32-propagate/64': 0.6731}
+noise30 {'5-balanced/6': 0.9987, '8-balanced/12': 0.9994, '16-balanced/24': 0.9994, '32-balanced/48': 0.995, '32-propagate/64': 0.8796}
+logit {'5-balanced/6': 0.9891, '8-balanced/12': 0.9448, '16-balanced/24': 0.8078, '32-balanced/48': 0.7278, '32-propagate/64': 0.5171}
+verified 20 runs, paired forks, exact arithmetic, training budgets; max probability discrepancy 0.0

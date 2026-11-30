@@ -1,0 +1,64 @@
+tri0013
+2026-11-30T04:16:37-05:00
+3.11.5 (main, Oct 28 2026, 12:48:11) [GCC 12.3.1 20230526] 2.4.2
+noise_localization/README.md: OK
+noise_localization/base.py: OK
+noise_localization/run.py: OK
+noise_localization/test_run.py: OK
+noise_localization/audit.py: OK
+noise_localization/sweep.sbatch: OK
+noise_retention/README.md: OK
+noise_retention/corridor.py: OK
+noise_retention/run.py: OK
+noise_retention/test_run.py: OK
+noise_retention/sweep.sbatch: OK
+noise_retention/reference/hidden_noise-42.json: OK
+noise_retention/reference/hidden_noise-43.json: OK
+noise_retention/reference/hidden_noise-44.json: OK
+noise_retention/reference/hidden_noise-45.json: OK
+noise_cross_domain/README.md: OK
+noise_cross_domain/run.py: OK
+noise_cross_domain/test_run.py: OK
+noise_cross_domain/audit.py: OK
+noise_cross_domain/sweep.sbatch: OK
+README.md: OK
+sweep.sbatch: OK
+
+scontrol show job 2978483
+JobId=2978483 JobName=noise-aggressive
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12377456 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:50 TimeLimit=00:30:00 TimeMin=N/A
+   SubmitTime=2026-11-30T04:16:32 EligibleTime=2026-11-30T04:16:32
+   AccrueTime=2026-11-30T04:16:32
+   StartTime=2026-11-30T04:16:33 EndTime=2026-11-30T04:17:23 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T04:16:33 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login02:4120617
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0013
+   BatchHost=tri0013
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/noise-aggressive-20261130-a30b5bd/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/noise-aggressive-20261130-a30b5bd --output=/scratch/memoozd/rrl/noise-aggressive-20261130-a30b5bd/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/noise-aggressive-20261130-a30b5bd --output=/scratch/memoozd/rrl/noise-aggressive-20261130-a30b5bd/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/noise-aggressive-20261130-a30b5bd
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/noise-aggressive-20261130-a30b5bd --output=/scratch/memoozd/rrl/noise-aggressive-20261130-a30b5bd/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/noise-aggressive-20261130-a30b5bd/2978483.log
+   TresPerTask=cpu=192
+
+sacct -j 2978483
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2978483      noise-agg+ def-zhiji+   00:00:50                         00:00:00   00:00:00      0:0 
+2978483.bat+      batch def-zhiji+   00:00:50                         00:00:00   00:00:00      0:0 
+2978483.ext+     extern def-zhiji+   00:00:50                         00:00:00   00:00:00      0:0 
+
