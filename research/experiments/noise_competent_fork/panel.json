@@ -1,0 +1,1356 @@
+{
+  "prior_sha256": "933287771e967e1452c5a0da07700ed23f900c213ec887fdd410f5a41cb9afce",
+  "predictor": {
+    "n": 39,
+    "alpha": 4,
+    "mean": [
+      3.5128205128205128,
+      0.6410256410256411,
+      0.6577635327635328,
+      0.5491452991452992,
+      0.9094714158134789,
+      0.23076923076923078
+    ],
+    "sd": [
+      0.4998356074261009,
+      0.47969966497101824,
+      0.24301780670635645,
+      0.34986665587600146,
+      0.0562398230775769,
+      0.42132504423474304
+    ],
+    "beta": [
+      -0.00856969812025725,
+      -0.0045679169365615765,
+      -0.003733216531832297,
+      -0.010961410263651477,
+      0.021171628879795432,
+      0.0015142402337695415
+    ],
+    "intercept": 0.05879328877497942,
+    "cutoff": 0.05477435323959761,
+    "prior_mse": 0.01162351563583816
+  },
+  "tables": [
+    {
+      "id": 0,
+      "family": "iid",
+      "operation": [
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "properties": {
+        "cardinality": 3,
+        "commutative": false,
+        "associativity": 0.2962962962962963,
+        "idempotence": 0.0,
+        "output_entropy": 0.9910760598382222,
+        "identity": [],
+        "sha256": "b837565e5851fc25ddb0cea2476c4dff39f5efac022464e9b0f0a39e76838591"
+      },
+      "predicted_gain": -0.011359258809389587,
+      "predicted_group": "low"
+    },
+    {
+      "id": 1,
+      "family": "iid",
+      "operation": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "properties": {
+        "cardinality": 3,
+        "commutative": false,
+        "associativity": 0.25925925925925924,
+        "idempotence": 0.0,
+        "output_entropy": 1.5304930567574824,
+        "identity": [],
+        "sha256": "223a2d1e867a4c9f01d9e91959533e7f6ac93a0d1ef15b94cc3e6df13b6658e4"
+      },
+      "predicted_gain": 0.1173294151217352,
+      "predicted_group": "high"
+    },
+    {
+      "id": 2,
+      "family": "iid",
+      "operation": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "properties": {
+        "cardinality": 3,
+        "commutative": true,
+        "associativity": 0.9259259259259259,
+        "idempotence": 0.3333333333333333,
+        "output_entropy": 1.5304930567574824,
+        "identity": [
+          1
+        ],
+        "sha256": "5a2f4c75d2469644142b5486309963b45d2d3a723a656063f0ffcae359f66b0f"
+      },
+      "predicted_gain": 0.09071627132681279,
+      "predicted_group": "high"
+    },
+    {
+      "id": 3,
+      "family": "iid",
+      "operation": [
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "properties": {
+        "cardinality": 3,
+        "commutative": false,
+        "associativity": 0.25925925925925924,
+        "idempotence": 0.0,
+        "output_entropy": 1.5304930567574826,
+        "identity": [],
+        "sha256": "41f930c7fb89f16e2dff4a5e9e60a4346d8016a2cd4e838c3fa4afd0505d2f66"
+      },
+      "predicted_gain": 0.11732941512173523,
+      "predicted_group": "high"
+    },
+    {
+      "id": 4,
+      "family": "iid",
+      "operation": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "properties": {
+        "cardinality": 3,
+        "commutative": false,
+        "associativity": 0.2962962962962963,
+        "idempotence": 0.0,
+        "output_entropy": 1.5304930567574824,
+        "identity": [],
+        "sha256": "e8d01001cf9ca5f6f4ea5b216fc2164889b62218ea0fabb550b307cc8b54b6d0"
+      },
+      "predicted_gain": 0.11676045566633272,
+      "predicted_group": "high"
+    },
+    {
+      "id": 5,
+      "family": "iid",
+      "operation": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          2
+        ]
+      ],
+      "properties": {
+        "cardinality": 3,
+        "commutative": false,
+        "associativity": 0.2962962962962963,
+        "idempotence": 0.3333333333333333,
+        "output_entropy": 1.584962500721156,
+        "identity": [],
+        "sha256": "f26dbf5b4e3038ff546825f056f8ccac21b6db411bc0faf49e5c810e973d670d"
+      },
+      "predicted_gain": 0.11925435726626607,
+      "predicted_group": "high"
+    },
+    {
+      "id": 6,
+      "family": "comm",
+      "operation": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "properties": {
+        "cardinality": 3,
+        "commutative": true,
+        "associativity": 0.8518518518518519,
+        "idempotence": 0.3333333333333333,
+        "output_entropy": 0.9910760598382222,
+        "identity": [],
+        "sha256": "b373e2cfaa3d11cdec128da662822793c2d98aaa471e81f25a0340dd7c6499bf"
+      },
+      "predicted_gain": -0.03985951955001365,
+      "predicted_group": "low"
+    },
+    {
+      "id": 7,
+      "family": "comm",
+      "operation": [
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "properties": {
+        "cardinality": 3,
+        "commutative": true,
+        "associativity": 0.3333333333333333,
+        "idempotence": 0.3333333333333333,
+        "output_entropy": 1.584962500721156,
+        "identity": [],
+        "sha256": "cea18f11d0fe336d0b53e5cb2011f9de7fccb9b51e96543c2b6479f52bd0c0e5"
+      },
+      "predicted_gain": 0.10916294601420129,
+      "predicted_group": "high"
+    },
+    {
+      "id": 8,
+      "family": "comm",
+      "operation": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "properties": {
+        "cardinality": 3,
+        "commutative": true,
+        "associativity": 0.3333333333333333,
+        "idempotence": 0.0,
+        "output_entropy": 1.5304930567574826,
+        "identity": [],
+        "sha256": "90893ecf64e7c73b3cbdcc81f06957fc1dc743a64232cb53df1be5c07c478b5d"
+      },
+      "predicted_gain": 0.10666904441426797,
+      "predicted_group": "high"
+    },
+    {
+      "id": 9,
+      "family": "comm",
+      "operation": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "properties": {
+        "cardinality": 3,
+        "commutative": true,
+        "associativity": 0.3333333333333333,
+        "idempotence": 0.0,
+        "output_entropy": 1.4355205042826666,
+        "identity": [],
+        "sha256": "9932f9e883ecf9ad4fbe10ea033d11a683e1443423f5de25e8e72aa3ed0f9e2d"
+      },
+      "predicted_gain": 0.0841116233919466,
+      "predicted_group": "high"
+    },
+    {
+      "id": 10,
+      "family": "comm",
+      "operation": [
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          2
+        ]
+      ],
+      "properties": {
+        "cardinality": 3,
+        "commutative": true,
+        "associativity": 1.0,
+        "idempotence": 0.3333333333333333,
+        "output_entropy": 0.9910760598382222,
+        "identity": [],
+        "sha256": "da7c0f3966f3c3b057080625be6a059ddb7dde33b67446377a3447892f1b3617"
+      },
+      "predicted_gain": -0.04213535737162353,
+      "predicted_group": "low"
+    },
+    {
+      "id": 11,
+      "family": "comm",
+      "operation": [
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "properties": {
+        "cardinality": 3,
+        "commutative": true,
+        "associativity": 0.6296296296296297,
+        "idempotence": 0.6666666666666666,
+        "output_entropy": 1.5304930567574824,
+        "identity": [],
+        "sha256": "d9f5bc84716e6c8f9425c294a9f918e2f91707e1430d44936d4cf98774148f87"
+      },
+      "predicted_gain": 0.08123053454519882,
+      "predicted_group": "high"
+    },
+    {
+      "id": 12,
+      "family": "idem",
+      "operation": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ]
+      ],
+      "properties": {
+        "cardinality": 3,
+        "commutative": true,
+        "associativity": 0.7777777777777778,
+        "idempotence": 1.0,
+        "output_entropy": 1.3516441151533924,
+        "identity": [],
+        "sha256": "9a0acf847d0db73b7cb1e87ab6a14e191d9edb1b94d3dbf02493c8187f953e67"
+      },
+      "predicted_gain": 0.026031944581421752,
+      "predicted_group": "low"
+    },
+    {
+      "id": 13,
+      "family": "idem",
+      "operation": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ]
+      ],
+      "properties": {
+        "cardinality": 3,
+        "commutative": true,
+        "associativity": 0.8518518518518519,
+        "idempotence": 1.0,
+        "output_entropy": 1.584962500721156,
+        "identity": [
+          1
+        ],
+        "sha256": "bb128e685ab1add49d9ec31dc91f9869f3148f02dd98ac757bee957139835a80"
+      },
+      "predicted_gain": 0.0839046747246264,
+      "predicted_group": "high"
+    },
+    {
+      "id": 14,
+      "family": "idem",
+      "operation": [
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "properties": {
+        "cardinality": 3,
+        "commutative": true,
+        "associativity": 1.0,
+        "idempotence": 1.0,
+        "output_entropy": 0.9864267287308425,
+        "identity": [],
+        "sha256": "31bbc83e66e2bf7d4647b9d86bd2848589633e4ecec9010178357691f2e49794"
+      },
+      "predicted_gain": -0.06412647822059117,
+      "predicted_group": "low"
+    },
+    {
+      "id": 15,
+      "family": "idem",
+      "operation": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "properties": {
+        "cardinality": 3,
+        "commutative": true,
+        "associativity": 0.6296296296296297,
+        "idempotence": 1.0,
+        "output_entropy": 1.3516441151533922,
+        "identity": [],
+        "sha256": "4e335b6f5e9b83ff8eaf116dfd1187add552aae52a291c6f78e9639b15839c8a"
+      },
+      "predicted_gain": 0.028307782403031556,
+      "predicted_group": "low"
+    },
+    {
+      "id": 16,
+      "family": "idem",
+      "operation": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "properties": {
+        "cardinality": 3,
+        "commutative": true,
+        "associativity": 0.3333333333333333,
+        "idempotence": 1.0,
+        "output_entropy": 1.584962500721156,
+        "identity": [],
+        "sha256": "5bbaef9c3eaf2d30aefce2ea596d4ae8730d3eff5c8fa2d2fb1a98af0b0b1772"
+      },
+      "predicted_gain": 0.08827611178835196,
+      "predicted_group": "high"
+    },
+    {
+      "id": 17,
+      "family": "idem",
+      "operation": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          2
+        ]
+      ],
+      "properties": {
+        "cardinality": 3,
+        "commutative": true,
+        "associativity": 0.7777777777777778,
+        "idempotence": 1.0,
+        "output_entropy": 1.584962500721156,
+        "identity": [],
+        "sha256": "bf94a6d4c24dab438b261552bc8f54445a3cae87a8680494dcadc56dc787a6a8"
+      },
+      "predicted_gain": 0.0814485983235223,
+      "predicted_group": "high"
+    },
+    {
+      "id": 18,
+      "family": "iid",
+      "operation": [
+        [
+          0,
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          0,
+          2
+        ]
+      ],
+      "properties": {
+        "cardinality": 4,
+        "commutative": false,
+        "associativity": 0.265625,
+        "idempotence": 0.25,
+        "output_entropy": 1.936278124459133,
+        "identity": [],
+        "sha256": "115b032cda95b0000ef7f0d82582bb7f6487d1c25da931ed071f85fd2f95178d"
+      },
+      "predicted_gain": 0.09319721424549281,
+      "predicted_group": "high"
+    },
+    {
+      "id": 19,
+      "family": "iid",
+      "operation": [
+        [
+          3,
+          3,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          0
+        ]
+      ],
+      "properties": {
+        "cardinality": 4,
+        "commutative": false,
+        "associativity": 0.34375,
+        "idempotence": 0.25,
+        "output_entropy": 1.9772170014624826,
+        "identity": [],
+        "sha256": "8fc05acfec2b784a27d533ada86b926740e660aa335f24fb169199a52b79b3e4"
+      },
+      "predicted_gain": 0.09970283919687463,
+      "predicted_group": "high"
+    },
+    {
+      "id": 20,
+      "family": "iid",
+      "operation": [
+        [
+          3,
+          2,
+          1,
+          3
+        ],
+        [
+          3,
+          0,
+          3,
+          0
+        ],
+        [
+          3,
+          3,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          0,
+          3
+        ]
+      ],
+      "properties": {
+        "cardinality": 4,
+        "commutative": false,
+        "associativity": 0.453125,
+        "idempotence": 0.25,
+        "output_entropy": 1.6225562489182659,
+        "identity": [],
+        "sha256": "e3aab8b0f0c81dc5869c5e4015f5ebd33315c3eddb26cf1c5be009af81530efd"
+      },
+      "predicted_gain": 0.03126614562970047,
+      "predicted_group": "low"
+    },
+    {
+      "id": 21,
+      "family": "iid",
+      "operation": [
+        [
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          0,
+          0,
+          3
+        ],
+        [
+          3,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          2,
+          3
+        ]
+      ],
+      "properties": {
+        "cardinality": 4,
+        "commutative": false,
+        "associativity": 0.25,
+        "idempotence": 0.5,
+        "output_entropy": 1.882856063692049,
+        "identity": [],
+        "sha256": "79c8b4384dd9030f4563fe73e988ab183d9f940aeb0a22c08b59db6f91f262ee"
+      },
+      "predicted_gain": 0.07554924374666518,
+      "predicted_group": "high"
+    },
+    {
+      "id": 22,
+      "family": "iid",
+      "operation": [
+        [
+          3,
+          2,
+          1,
+          3
+        ],
+        [
+          2,
+          1,
+          0,
+          3
+        ],
+        [
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          1,
+          3
+        ]
+      ],
+      "properties": {
+        "cardinality": 4,
+        "commutative": false,
+        "associativity": 0.359375,
+        "idempotence": 0.5,
+        "output_entropy": 1.882856063692049,
+        "identity": [],
+        "sha256": "9c29b02e3736dd9168963ffd29b5e8074ac95cdc0c35f672607c9e0ee18e912e"
+      },
+      "predicted_gain": 0.07386903535492975,
+      "predicted_group": "high"
+    },
+    {
+      "id": 23,
+      "family": "iid",
+      "operation": [
+        [
+          1,
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          3,
+          1
+        ],
+        [
+          2,
+          2,
+          3,
+          0
+        ]
+      ],
+      "properties": {
+        "cardinality": 4,
+        "commutative": false,
+        "associativity": 0.296875,
+        "idempotence": 0.25,
+        "output_entropy": 1.9544340029249647,
+        "identity": [],
+        "sha256": "a52da96911b2e64c2716de1389035225f2f5109adf92e9dcc7a2389eb440e675"
+      },
+      "predicted_gain": 0.09613456873504322,
+      "predicted_group": "high"
+    },
+    {
+      "id": 24,
+      "family": "comm",
+      "operation": [
+        [
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          3,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "properties": {
+        "cardinality": 4,
+        "commutative": true,
+        "associativity": 0.625,
+        "idempotence": 0.25,
+        "output_entropy": 1.6493974703476992,
+        "identity": [],
+        "sha256": "5975068318c3e8f86fbf7e336dfa5b5ba730a7aa2e2d319687995b1ed0b6b916"
+      },
+      "predicted_gain": 0.02415559045782026,
+      "predicted_group": "low"
+    },
+    {
+      "id": 25,
+      "family": "comm",
+      "operation": [
+        [
+          0,
+          2,
+          3,
+          1
+        ],
+        [
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          3,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          2,
+          0
+        ]
+      ],
+      "properties": {
+        "cardinality": 4,
+        "commutative": true,
+        "associativity": 0.5,
+        "idempotence": 0.25,
+        "output_entropy": 1.9772170014624826,
+        "identity": [],
+        "sha256": "1cee1970d5cd10b6301b47aa0299170eaabc71d13fd1a47115ffe224a1dd84fd"
+      },
+      "predicted_gain": 0.08778008969773315,
+      "predicted_group": "high"
+    },
+    {
+      "id": 26,
+      "family": "comm",
+      "operation": [
+        [
+          2,
+          3,
+          2,
+          0
+        ],
+        [
+          3,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          2,
+          0
+        ]
+      ],
+      "properties": {
+        "cardinality": 4,
+        "commutative": true,
+        "associativity": 0.8125,
+        "idempotence": 0.25,
+        "output_entropy": 1.1994602933016414,
+        "identity": [],
+        "sha256": "c17c86a7a583a7954d715f5deb49f508770718c7863db49b419583b0dc201d2e"
+      },
+      "predicted_gain": -0.06341478188799363,
+      "predicted_group": "low"
+    },
+    {
+      "id": 27,
+      "family": "comm",
+      "operation": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          3
+        ]
+      ],
+      "properties": {
+        "cardinality": 4,
+        "commutative": true,
+        "associativity": 0.78125,
+        "idempotence": 0.5,
+        "output_entropy": 1.8828560636920488,
+        "identity": [
+          0
+        ],
+        "sha256": "36379c59aae4709347ec654aa5ca451fe928cf6207f2c88c37a06b90b4b797af"
+      },
+      "predicted_gain": 0.061459775073482686,
+      "predicted_group": "high"
+    },
+    {
+      "id": 28,
+      "family": "comm",
+      "operation": [
+        [
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          3
+        ]
+      ],
+      "properties": {
+        "cardinality": 4,
+        "commutative": true,
+        "associativity": 0.59375,
+        "idempotence": 0.5,
+        "output_entropy": 1.764097655573916,
+        "identity": [],
+        "sha256": "418eab5f71f012f3d07c5ef51c618d4c89d65108f4e4b4d32eeb4f61cc9564b6"
+      },
+      "predicted_gain": 0.03839267992161856,
+      "predicted_group": "low"
+    },
+    {
+      "id": 29,
+      "family": "comm",
+      "operation": [
+        [
+          3,
+          0,
+          3,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          2,
+          0
+        ]
+      ],
+      "properties": {
+        "cardinality": 4,
+        "commutative": true,
+        "associativity": 0.3125,
+        "idempotence": 0.0,
+        "output_entropy": 1.936278124459133,
+        "identity": [],
+        "sha256": "544832dde22105402f8a98db068b6b5ff666b453dd52d5f7d495826e195b7dc6"
+      },
+      "predicted_gain": 0.09078723597278024,
+      "predicted_group": "high"
+    },
+    {
+      "id": 30,
+      "family": "idem",
+      "operation": [
+        [
+          0,
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          2,
+          3
+        ],
+        [
+          3,
+          2,
+          3,
+          3
+        ]
+      ],
+      "properties": {
+        "cardinality": 4,
+        "commutative": true,
+        "associativity": 0.71875,
+        "idempotence": 1.0,
+        "output_entropy": 1.7489992230622806,
+        "identity": [],
+        "sha256": "1915dbd0e46c377e6bb83c68511b519d17e400036f78d52e5ef434226283d9ce"
+      },
+      "predicted_gain": 0.017965393833824617,
+      "predicted_group": "low"
+    },
+    {
+      "id": 31,
+      "family": "idem",
+      "operation": [
+        [
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          3
+        ]
+      ],
+      "properties": {
+        "cardinality": 4,
+        "commutative": true,
+        "associativity": 0.625,
+        "idempotence": 1.0,
+        "output_entropy": 1.8231924110430977,
+        "identity": [],
+        "sha256": "0d67038f91b491f4f0cf8e2d34e38248be2b472dda06e26bbeb6fd7855aa50c0"
+      },
+      "predicted_gain": 0.033370682544403424,
+      "predicted_group": "low"
+    },
+    {
+      "id": 32,
+      "family": "idem",
+      "operation": [
+        [
+          0,
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          3
+        ],
+        [
+          1,
+          1,
+          3,
+          3
+        ]
+      ],
+      "properties": {
+        "cardinality": 4,
+        "commutative": true,
+        "associativity": 0.5625,
+        "idempotence": 1.0,
+        "output_entropy": 1.7489992230622806,
+        "identity": [],
+        "sha256": "69ad1bb86f7255d3b5eedfdb1d4b07daf8269ea1e5594bcecfb4faea782d1c89"
+      },
+      "predicted_gain": 0.02036569153630379,
+      "predicted_group": "low"
+    },
+    {
+      "id": 33,
+      "family": "idem",
+      "operation": [
+        [
+          0,
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          0,
+          3,
+          3
+        ]
+      ],
+      "properties": {
+        "cardinality": 4,
+        "commutative": true,
+        "associativity": 0.71875,
+        "idempotence": 1.0,
+        "output_entropy": 1.9544340029249647,
+        "identity": [],
+        "sha256": "25207731606613e88243ec168a3c204f8e0c1e192813d210062381c4473f601a"
+      },
+      "predicted_gain": 0.05663362463760664,
+      "predicted_group": "high"
+    },
+    {
+      "id": 34,
+      "family": "idem",
+      "operation": [
+        [
+          0,
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          3
+        ],
+        [
+          1,
+          1,
+          3,
+          3
+        ]
+      ],
+      "properties": {
+        "cardinality": 4,
+        "commutative": true,
+        "associativity": 0.59375,
+        "idempotence": 1.0,
+        "output_entropy": 1.8231924110430977,
+        "identity": [],
+        "sha256": "e1c2762780104b15a2b6676f5189678a37912d1156a5f6a205c25130a81c2650"
+      },
+      "predicted_gain": 0.033850742084899264,
+      "predicted_group": "low"
+    },
+    {
+      "id": 35,
+      "family": "idem",
+      "operation": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          3
+        ]
+      ],
+      "properties": {
+        "cardinality": 4,
+        "commutative": true,
+        "associativity": 0.6875,
+        "idempotence": 1.0,
+        "output_entropy": 1.5435644431995963,
+        "identity": [],
+        "sha256": "247882326ff01c7a43a5ee36a72888ba22a9d35f3a2333288571cfb170878ed0"
+      },
+      "predicted_gain": -0.02022277742946161,
+      "predicted_group": "low"
+    }
+  ]
+}

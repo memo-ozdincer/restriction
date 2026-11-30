@@ -27,11 +27,11 @@ md+=['','## Exact multiplication scores (every seed)','','| Params | Objective |
 for (w,m),rs in sorted(g.items()):
  for r in sorted(rs,key=lambda r:r['seed']):md.append(f'| {r["parameters"]} | {m} | {r["seed"]} | {r["eval"]["mul_exhaustive"]["correct"]} | {r["passed"]} |')
 md+=['','## Timing and failure recovery','', 'Registered = 2(D+1). Extended = 4(D+1). First persistent correctness means first tick after the last observed failure in the finite window, not guaranteed forever. Relapses count correct→incorrect transitions. Exhaustive scoring only at registered horizon; timing on predeclared multiplier subset and all other cases.','',
-'| Params | Objective | Bank | Registered all-case models | Extended all-case models | Median first persistent tick (settled cases) | Relapses | Final wrong gates |','|---:|---|---|---:|---:|---:|---:|---:|']
+'| Params | Objective | Bank | Depth | Registered all-case models | Extended all-case models | Median first persistent tick (settled cases) | Median tick/(D+1) | Relapses | Final wrong gates / total |','|---:|---|---|---:|---:|---:|---:|---:|---:|---:|']
 for (w,m),rs in sorted(g.items()):
  for k in ('mul_timing','add_prefix','add_ripple','dag10','dag100'):
   a=[r['eval'][k] for r in rs];settled=[t for x in a for t in x['first_persistent_correct'] if t>0];med=np.median(settled) if settled else float('nan')
-  md.append(f'| {rs[0]["parameters"]} | {m} | {k} | {sum(x["correct"]==x["n"] for x in a)}/20 | {sum(x["extended_correct"]==x["n"] for x in a)}/20 | {med:.1f} | {sum(sum(x["relapses"]) for x in a)} | {sum(x["final_gate_errors"] for x in a)} |')
+  md.append(f'| {rs[0]["parameters"]} | {m} | {k} | {a[0]["depth"]} | {sum(x["correct"]==x["n"] for x in a)}/20 | {sum(x["extended_correct"]==x["n"] for x in a)}/20 | {med:.1f} | {med/(a[0]["depth"]+1):.3f} | {sum(sum(x["relapses"]) for x in a)} | {sum(x["final_gate_errors"] for x in a)}/{sum(x["n"]*x["gates"] for x in a)} |')
 md+=['','All exhaustive rates, per-case timing records, gate errors, and paired task hashes are present in raw JSON. Argmax of the two logits is used for greedy classification, with tie assigned class zero. No sampling of outputs is required.']
 (R/'RESULTS.md').write_text('\n'.join(md)+'\n')
 print('\n'.join(md[:14]))

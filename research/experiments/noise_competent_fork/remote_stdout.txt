@@ -1,0 +1,138 @@
+test_fork (test_run.Tests.test_fork) ... ok
+test_primitive (test_run.Tests.test_primitive) ... ok
+test_rollout (test_run.Tests.test_rollout) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.336s
+
+OK
+2 137 qualification False 7 9 0.566
+25 137 qualification False 13 16 0.781
+26 271 qualification False 14 16 1.0
+12 271 qualification True 9 9 1.0
+9 271 qualification True 9 9 1.0
+15 137 qualification False 8 9 0.937
+27 137 qualification False 14 16 0.486
+31 137 qualification False 14 16 0.676
+17 271 qualification True 9 9 1.0
+16 137 qualification False 9 9 0.496
+30 271 qualification False 14 16 0.871
+2 271 qualification False 8 9 0.473
+9 137 qualification False 9 9 0.851
+31 271 qualification False 14 16 0.734
+14 137 qualification False 7 9 1.0
+15 271 qualification False 8 9 0.953
+6 137 qualification False 8 9 0.496
+7 271 qualification True 9 9 1.0
+24 137 qualification False 14 16 0.937
+34 137 qualification False 15 16 0.741
+32 137 qualification False 13 16 0.852
+24 271 qualification False 14 16 0.812
+29 137 qualification True 16 16 1.0
+27 271 qualification False 15 16 0.624
+28 137 qualification False 15 16 0.594
+13 137 qualification True 9 9 1.0
+33 137 qualification False 15 16 0.983
+28 271 qualification False 15 16 0.43
+32 271 qualification True 16 16 0.951
+6 271 qualification False 8 9 0.504
+25 271 qualification False 14 16 0.18
+14 271 qualification True 9 9 1.0
+8 137 qualification False 8 9 0.621
+26 137 qualification False 11 16 1.0
+30 137 qualification False 14 16 0.996
+11 137 qualification True 9 9 1.0
+35 137 qualification False 13 16 0.914
+7 137 qualification True 9 9 1.0
+35 271 qualification False 15 16 0.914
+33 271 qualification False 15 16 0.965
+17 137 qualification True 9 9 1.0
+29 271 qualification True 16 16 1.0
+16 271 qualification False 9 9 0.519
+13 271 qualification True 9 9 1.0
+11 271 qualification True 9 9 1.0
+10 271 qualification False 8 9 0.434
+34 271 qualification False 14 16 0.324
+12 137 qualification False 8 9 0.883
+8 271 qualification False 8 9 0.512
+10 137 qualification False 8 9 0.434
+4 137 qualification False 9 9 0.915
+19 271 qualification False 16 16 0.552
+3 137 qualification True 9 9 1.0
+22 271 qualification False 14 16 0.73
+5 271 qualification True 9 9 0.999
+21 271 qualification False 14 16 0.512
+19 137 qualification False 15 16 0.62
+21 137 qualification False 15 16 0.941
+5 137 qualification True 9 9 1.0
+20 271 qualification False 9 16 0.637
+0 271 qualification True 9 9 1.0
+18 271 qualification False 15 16 0.705
+23 137 qualification False 14 16 0.824
+22 137 qualification False 14 16 0.884
+0 137 qualification True 9 9 1.0
+20 137 qualification False 9 16 0.637
+3 271 qualification False 9 9 0.941
+4 271 qualification False 8 9 0.539
+1 137 qualification False 9 9 0.453
+23 271 qualification False 13 16 0.547
+18 137 qualification False 14 16 0.781
+1 271 qualification False 9 9 0.453
+9 271 ood 0.507 0.456 0.452
+12 271 ood 0.986 1.0 1.0
+17 271 ood 0.328 0.447 0.529
+7 271 ood 0.304 0.311 0.313
+32 271 ood 0.244 0.249 0.31
+14 271 ood 1.0 1.0 1.0
+11 271 ood 0.415 0.38 0.401
+29 271 ood 0.563 0.702 0.68
+13 271 ood 0.46 0.343 0.828
+13 137 ood 0.739 0.328 0.999
+29 137 ood 0.446 0.448 0.952
+11 137 ood 0.742 0.289 1.0
+7 137 ood 0.412 0.31 1.0
+17 137 ood 1.0 1.0 1.0
+5 271 ood 0.588 0.558 0.735
+0 271 ood 0.891 0.828 0.859
+3 137 ood 0.578 0.41 0.889
+5 137 ood 0.564 0.494 0.945
+0 137 ood 0.844 0.844 0.93
+
+scontrol show job 2981938
+JobId=2981938 JobName=noise-competent-fork
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2325532 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:52 TimeLimit=00:20:00 TimeMin=N/A
+   SubmitTime=2026-11-30T13:33:00 EligibleTime=2026-11-30T13:33:00
+   AccrueTime=2026-11-30T13:33:00
+   StartTime=2026-11-30T13:33:29 EndTime=2026-11-30T13:34:21 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T13:33:29 Scheduler=Backfill
+   Partition=compute AllocNode:Sid=tri-login06:3953179
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0013
+   BatchHost=tri0013
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/noise-competent-fork-20261130/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/noise-competent-fork-20261130 --output=/scratch/memoozd/rrl/noise-competent-fork-20261130/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/noise-competent-fork-20261130 --output=/scratch/memoozd/rrl/noise-competent-fork-20261130/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/noise-competent-fork-20261130
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/noise-competent-fork-20261130 --output=/scratch/memoozd/rrl/noise-competent-fork-20261130/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/noise-competent-fork-20261130/2981938.log
+   TresPerTask=cpu=192
+
+sacct -j 2981938
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2981938      noise-com+ def-zhiji+   00:00:53                         00:00:00   00:00:00      0:0 
+2981938.bat+      batch def-zhiji+   00:00:53                         00:00:00   00:00:00      0:0 
+2981938.ext+     extern def-zhiji+   00:00:53                         00:00:00   00:00:00      0:0 
+

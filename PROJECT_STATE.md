@@ -2536,3 +2536,22 @@ Independent minimax/set/RPS internal-gate audits strongly positive
 but imperfect. No evidence of leakage or scoring bug in tested
 paths; see [integrity audit](research/experiments/noise_integrity_audit/RESULTS.md)
 and [trajectory chart](research/experiments/noise_integrity_audit/trajectory_audit.png).
+
+## Next-cycle compositional discovery (2026-11-30; battery in progress)
+
+Competent checkpoint forks completed job 2981938: 19/72 ordinary prefixes
+qualified (all primitive entries correct + native expected ≥95%, 12/36
+operations). Identical checkpoint, optimizer, task/action RNG; frozen
+61.10%, ordinary continuation 54.72%, noise 78.00% on irregular256;
+17/19 positive, both retain all table entries in 18/19. Local clamp
+62.54→55.21 ordinary /75.26 noise. Prior-fit prospective predicted-high
+qualified tables +29.50pp vs low +3.00; Spearman .497 (12 tables).
+Mixed min/RPS jobs 2981925/2981954: homogeneous-only transfer imperfect;
+shallow mixed exposure increases depth8 balanced accuracy, ordinary RL
+55.54 vs noisy 74.68%, CE 71.68 vs noisy CE 92.04%; structured all-reachable
+DAG and root-changing operator flips confirm gains. Direct noisy whole-
+output learning 2981946 at 5× compute remains 9.07% multiplication,
+3.81% popcount, identical to ordinary; no rescue from noise alone.
+Fresh 160 training endpoints complete, exhaustive battery job 2981933
+still running. Registered 20 fresh seeds × widths2/4 × four objectives,
+all artifacts verified; no seed selection. Final battery pending.
