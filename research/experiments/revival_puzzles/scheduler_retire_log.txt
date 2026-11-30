@@ -1,0 +1,60 @@
+tri0013
+2026-11-30T04:35:46-05:00
+base.py: OK
+run.py: OK
+retire.py: OK
+test_retire.py: OK
+PLAN_RETIRE.md: OK
+sweep_retire.sbatch: OK
+source_commit_retire.txt: OK
+source_dirty_retire.txt: OK
+test_retirement (test_retire.Tests.test_retirement) ... sliding 720 28 307 21
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.093s
+
+OK
+sliding 720 28 307 21
+sokoban 1365 16 83 20
+db831968b329d0fa668aaef1f85f2fc3d0f3ed4e3b75fcb7d9b6a89d6df3d1dc  results/sliding.json
+d4b92c0cd3075fa08e0fdd2b989021769585d3aa12a4ba65a492220a0bf525aa  results/sokoban.json
+
+scontrol show job 2978559
+JobId=2978559 JobName=revival-puzzle-retire
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12368631 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:23 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-11-30T04:35:23 EligibleTime=2026-11-30T04:35:23
+   AccrueTime=2026-11-30T04:35:23
+   StartTime=2026-11-30T04:35:31 EndTime=2026-11-30T04:35:54 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T04:35:31 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login02:34777
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0013
+   BatchHost=tri0013
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/revival-puzzle-retire-20261130-01/sweep_retire.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/revival-puzzle-retire-20261130-01 --output=/scratch/memoozd/rrl/revival-puzzle-retire-20261130-01/%j.log sweep_retire.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/revival-puzzle-retire-20261130-01 --output=/scratch/memoozd/rrl/revival-puzzle-retire-20261130-01/%j.log sweep_retire.sbatch
+   WorkDir=/scratch/memoozd/rrl/revival-puzzle-retire-20261130-01
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/revival-puzzle-retire-20261130-01 --output=/scratch/memoozd/rrl/revival-puzzle-retire-20261130-01/%j.log sweep_retire.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/revival-puzzle-retire-20261130-01/2978559.log
+   TresPerTask=cpu=192
+
+sacct -j 2978559
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2978559      revival-p+ def-zhiji+   00:00:23                        00:04.918  01:06.320      0:0 
+2978559.bat+      batch def-zhiji+   00:00:23          0    488204K  00:04.918  01:06.320      0:0 
+2978559.ext+     extern def-zhiji+   00:00:23                         00:00:00   00:00:00      0:0 
+
