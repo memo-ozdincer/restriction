@@ -54,3 +54,7 @@ continuations, 500 updates each. No extra seeds or optimization schedule
 tuning. Main observation is whether high computational states are encountered
 at all, when first, and whether lost with optimizer motion; ordinary competence
 and fresh confirmation are necessary to interpret transient gains.
+
+Submission 2981114, def-zhijing/debug, 192 CPUs. Source 41b5081,
+eight remote source hashes verified; four unit tests passed. Remote
+/scratch/memoozd/rrl/fragility-acquisition-20261130-41b5081.
