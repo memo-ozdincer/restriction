@@ -47,3 +47,29 @@ budget and interpret null result accordingly. See qualification.json.
 Three tests passed (exhaustive independent verifier and mass 2×2/2×3/3×3,
 finite differences, budget/behavior matched control). Reproduce qualification
 with `OPENBLAS_NUM_THREADS=1 python run.py --mode fixed --seed 42 --out qualification.json`.
+
+## Frozen exhaustive audit after cross-domain panel
+
+`exhaustive_audit.py` enumerates **every unique solvable configuration** of
+2×2, 2×3, 2×4, 2×5, 3×3, then computes exact joint independent-Bernoulli
+success and scalar-replayed greedy success for all 12 final policies at
+6/18/32 ticks. No new optimization, checkpoint selection or intervention.
+The original evaluation reports exact *conditional probability* on each
+of 256 sampled boards, averaged over a finite bank; the full-state audit
+removes that finite-bank sampling variation. Each solvable configuration
+has equally many generating witnesses because the toggle map is linear.
+
+Example: seed43, six ticks, exhaustive uniform exact success and number
+of distinct configurations solved greedily:
+- 2×2: fixed 37.48% (6/16), hidden 57.46% (8/16), matched 80.29% (14/16).
+- 2×3: fixed 12.50% (2/16), hidden 73.51% (12/16), matched 74.56% (12/16).
+- 2×5: hidden 5.01%, not the original finite-bank 6.94%; longer inference
+  declines to 3.14% (18 ticks) and 2.12% (32 ticks).
+
+Thus the native improvement of the exceptional seed is not a sampling
+artifact, but the strongest training geometry has only 16 distinct
+solvable configurations. It does not establish a generalizable Lights Out
+algorithm. The behavior-matched arm performs better on native geometries
+and generally retains competence longer. Larger geometries remain mostly
+near floor. Reproduce from this directory:
+`OPENBLAS_NUM_THREADS=1 python exhaustive_audit.py`.
