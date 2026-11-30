@@ -176,3 +176,34 @@ or periodic synchronization eliminates the useful complementarity in
 comparison to unsynchronized endpoint means. This resembles existing
 checkpoint/model averaging and population training; establish the actual
 mechanistic complementarity and retained gains before novelty claims.
+
+### Broader frozen check (all 400 barrier roots)
+
+A separately motivated exact recurrence expands the same seven fixed
+checkpoint combinations to all barrier states, no coefficient tuning.
+Four held-out simple-canonical groups contain 128 roots including 4
+original reps, nine train groups contain 272 including 9 reps. All are
+one cyclic-conjugacy family. Mean exact success across four seeds (%):
+
+| Policy | Four test reps | 124 test-group nonreps | 263 train-group nonreps | All400 |
+|---|---:|---:|---:|---:|
+| Ordinary | 3.202 | 14.985 | 13.995 | 14.938 |
+| Branch | 8.384 | 19.137 | 18.145 | 18.940 |
+| Weight midpoint | 9.773 | 14.567 | 14.544 | 14.965 |
+| Branch trunk | 7.437 | 13.942 | 13.419 | 13.967 |
+| Branch head | 6.320 | 12.401 | 11.914 | 12.592 |
+| Probability mean | 12.609 | 16.142 | 15.770 | 16.328 |
+| Logit mean | 8.233 | 15.076 | 14.915 | 15.364 |
+
+The dramatic local complementary effect is real but does not establish
+broad transfer. Midpoint gains over ordinary on the original test reps
+vanish on the much larger held-out-group nonrep bank. Full data:
+[merge_frozen_broad.json](merge_frozen_broad.json).
+
+## Donor-free training-loop result
+
+Follow-up executed all five controls, eight paired blocks, under
+[MERGE_PLAN](MERGE_PLAN.md). No generic gain. Exact 124 held-out-group
+nonrep success: ordinary full 13.80%, full optimizer-reset control
+11.12%, sequential half-batch 13.99%, isolated endpoint weight mean
+11.11%, periodic mean 12.07%. See [complete merge study](MERGE_RESULTS.md).

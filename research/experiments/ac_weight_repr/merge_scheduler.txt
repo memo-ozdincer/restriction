@@ -1,0 +1,96 @@
+tri0282
+2026-11-30T04:07:48-05:00
+3.11.5 (main, Oct 28 2026, 12:48:11) [GCC 12.3.1 20230526]
+2.4.2 1.17.0
+f0c12ef6cd5d577ec918623c2dbeff15bc9388b900186318595b856ceed4b0d0  merge_loop.py
+d99579d1da391d12d8d94bd5635c3d0bfa361b2172b735f1e53579dc4445da22  MERGE_PLAN.md
+c535c7ca7932448f7c27fe1a28024c94ab88627b3af5dde42c0bfe6bfcd9e6e9  merge_sweep.sbatch
+5529e5d25750e5144ef23a418f654998a03ce9cac91fa52f10efbceb897b550d  native/graph.py
+ea446890d0df320534ec6bd50a1b5f01e59eba5ce656430300ffe52e5ce003f7  native/run.py
+8c5c3579836cf28cc909a389856a4b6c06f498fe38365ec64d445bc8211fb239  checkpoints/bank.json
+82895bbdc8d4e63d22e0e5b08b55516fdfb0a01d663d545a081c94c981336e53  checkpoints/seed42-common.npz
+e87fef99a7ca3a571b6c9c20860f12b5ec7103714fa14c92aadebfafbef81862  checkpoints/seed43-common.npz
+50abcf8493395aecc5a116a2acca8c89dc850fb78c336fa834c17bb18bab529e  checkpoints/seed44-common.npz
+12c86a70a39b6dc2821b171c5ec282c29e299d3aaf641b48d6ea211b49d060ba  checkpoints/seed45-common.npz
+barrier candidate count 400 canonical families 13
+matched pairs 13
+44 20261201 half_serial_reset 124553 11.18
+43 20261201 full_reset 141348 11.42
+44 20261201 full 140233 11.46
+44 20261201 full_reset 135697 11.47
+44 20261201 periodic_reset 135501 11.47
+42 20261130 periodic_reset 109883 11.63
+44 20261130 full 138794 11.63
+43 20261130 full_reset 144841 11.65
+43 20261130 half_serial_reset 139046 11.68
+44 20261130 periodic_reset 134250 11.68
+42 20261130 full_reset 119512 11.69
+42 20261201 half_serial_reset 103067 11.69
+43 20261201 half_serial_reset 139903 11.7
+44 20261130 full_reset 140726 11.75
+42 20261201 full_reset 115446 11.8
+43 20261201 full 143427 11.83
+42 20261201 periodic_reset 103781 11.84
+43 20261201 periodic_reset 134818 11.87
+44 20261130 half_serial_reset 144723 11.91
+43 20261130 full 143177 11.95
+42 20261130 full 125405 11.96
+42 20261130 half_serial_reset 115246 11.96
+43 20261130 periodic_reset 143383 12.05
+42 20261201 full 117666 12.11
+42 20261201 isolated_reset 99289 12.94
+44 20261201 isolated_reset 134530 12.95
+43 20261130 isolated_reset 138030 13.07
+44 20261130 isolated_reset 133743 13.18
+45 20261201 half_serial_reset 167014 13.27
+43 20261201 isolated_reset 135467 13.34
+45 20261130 full_reset 169973 13.53
+42 20261130 isolated_reset 117541 13.6
+45 20261130 full 172205 13.66
+45 20261130 periodic_reset 179823 14.15
+45 20261201 full_reset 186570 14.39
+45 20261201 full 179920 14.41
+45 20261201 periodic_reset 177495 14.45
+45 20261130 half_serial_reset 185235 14.47
+45 20261201 isolated_reset 170290 15.43
+45 20261130 isolated_reset 172377 15.61
+2026-11-30T04:08:12-05:00
+
+scontrol show job 2978453
+JobId=2978453 JobName=ac-merge-weight
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12377840 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:27 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-11-30T04:07:44 EligibleTime=2026-11-30T04:07:44
+   AccrueTime=2026-11-30T04:07:44
+   StartTime=2026-11-30T04:07:45 EndTime=2026-11-30T04:08:12 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T04:07:45 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login02:4078736
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0282
+   BatchHost=tri0282
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/ac-merge-weight-20261130/merge_sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/ac-merge-weight-20261130 --output=/scratch/memoozd/rrl/ac-merge-weight-20261130/%j.log merge_sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/ac-merge-weight-20261130 --output=/scratch/memoozd/rrl/ac-merge-weight-20261130/%j.log merge_sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/ac-merge-weight-20261130
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/ac-merge-weight-20261130 --output=/scratch/memoozd/rrl/ac-merge-weight-20261130/%j.log merge_sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/ac-merge-weight-20261130/2978453.log
+   TresPerTask=cpu=192
+
+sacct -j 2978453
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2978453      ac-merge-+ def-zhiji+   00:00:27                         00:00:00   00:00:00      0:0 
+2978453.bat+      batch def-zhiji+   00:00:27                         00:00:00   00:00:00      0:0 
+2978453.ext+     extern def-zhiji+   00:00:27                         00:00:00   00:00:00      0:0 
+
