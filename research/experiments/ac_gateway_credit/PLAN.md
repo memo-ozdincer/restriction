@@ -38,3 +38,16 @@ distribution, alongside control and moderate competence. Diagnostic
 entry/finish frequencies. Exact finite-graph recurrence for a previously
 identified gateway only if any meaningful change observed; no optimization
 against this test diagnostic. Report failure and individual differences.
+
+## Post-result diagnostic (no training)
+
+All three credit variants improve aggregate held-out barrier hit counts,
+but are inconsistent across seeds and lose ordinary moderate competence.
+Most notably, every credit variant's largest gain occurs at the same
+previously identified test root 340520, albeit with a **different seed**.
+This motivates evaluating exact 64-step Markov-chain hitting
+probabilities for every saved policy on all held-out roots, for both
+terminal success and entry into the independently certified low-cap
+component. Compare the conditional success probability, not just sampled
+counts. This is retrospective explanation, not a criterion for selecting
+training recipes. No additional training runs.
