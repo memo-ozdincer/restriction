@@ -5,3 +5,7 @@ cross-host roundoff difference. Corrected test tolerance only,
 learner, task, seed, reward unchanged. See ../noise_dyck/README.md
 and DECISIONS.md. No training started in original Dyck subjob.
 Retry exactly 16 registered runs. Archive original failure in parent.
+
+Job 2981052 accepted def-zhijing/compute, 192 CPUs, 20min;
+debug parent still running. Source a48978a, five hashes verified.
+Remote /scratch/memoozd/rrl/noise-dyck-retry-20261130-a48978a.
