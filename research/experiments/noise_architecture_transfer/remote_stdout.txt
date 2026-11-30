@@ -1,0 +1,239 @@
+test_grad (test_cells.Test.test_grad) ... ok
+test_sign_ste (test_cells.Test.test_sign_ste) ... ok
+test_tanh_identity (test_cells.Test.test_tanh_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.125s
+
+OK
+nand tanh 222 ce 18.11 [('full-3', 1.0), ('irregular-256', 0.844), ('dag100', 0.906)]
+nand tanh 223 ce 18.16 [('full-3', 1.0), ('irregular-256', 0.75), ('dag100', 0.902)]
+nand tanh 225 ce 18.26 [('full-3', 1.0), ('irregular-256', 0.75), ('dag100', 0.916)]
+nand tanh 221 fixed 18.44 [('full-3', 0.57), ('irregular-256', 0.469), ('dag100', 0.553)]
+nand tanh 224 ce 18.38 [('full-3', 1.0), ('irregular-256', 0.875), ('dag100', 0.969)]
+nand tanh 222 fixed 18.47 [('full-3', 1.0), ('irregular-256', 0.781), ('dag100', 0.918)]
+nand tanh 223 ce_noise 18.42 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand tanh 224 fixed 18.5 [('full-3', 1.0), ('irregular-256', 0.766), ('dag100', 0.895)]
+nand tanh 221 ce 18.43 [('full-3', 1.0), ('irregular-256', 0.688), ('dag100', 0.617)]
+nand tanh 225 noise30 18.44 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand tanh 225 ce_noise 18.44 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand tanh 221 ce_noise 18.5 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand tanh 226 ce 18.44 [('full-3', 1.0), ('irregular-256', 0.859), ('dag100', 0.982)]
+nand tanh 223 fixed 18.56 [('full-3', 1.0), ('irregular-256', 0.688), ('dag100', 0.902)]
+nand tanh 222 ce_noise 18.65 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand tanh 225 fixed 18.61 [('full-3', 1.0), ('irregular-256', 0.781), ('dag100', 0.922)]
+nand tanh 226 ce_noise 18.62 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand tanh 222 noise30 18.65 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand tanh 221 noise30 18.74 [('full-3', 0.57), ('irregular-256', 0.469), ('dag100', 0.553)]
+nand tanh 224 ce_noise 18.71 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand tanh 223 noise30 18.85 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand sign 222 noise30 18.89 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand sign 223 noise30 18.86 [('full-3', 1.0), ('irregular-256', 0.906), ('dag100', 0.902)]
+nand tanh 226 fixed 18.96 [('full-3', 1.0), ('irregular-256', 0.953), ('dag100', 0.984)]
+nand sign 223 ce 18.94 [('full-3', 1.0), ('irregular-256', 0.875), ('dag100', 0.85)]
+nand sign 222 ce 18.97 [('full-3', 1.0), ('irregular-256', 0.703), ('dag100', 0.873)]
+nand sign 225 fixed 18.98 [('full-3', 1.0), ('irregular-256', 0.891), ('dag100', 0.912)]
+nand sign 225 ce 18.99 [('full-3', 1.0), ('irregular-256', 0.719), ('dag100', 0.893)]
+nand tanh 224 noise30 19.07 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand tanh 226 noise30 19.1 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand sign 226 ce_noise 19.15 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand sign 222 fixed 19.17 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand sign 224 ce_noise 19.13 [('full-3', 1.0), ('irregular-256', 0.891), ('dag100', 0.938)]
+nand sign 225 ce_noise 19.18 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand sign 222 ce_noise 19.18 [('full-3', 1.0), ('irregular-256', 0.891), ('dag100', 0.961)]
+nand sign 223 ce_noise 19.22 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand sign 223 fixed 19.28 [('full-3', 1.0), ('irregular-256', 0.906), ('dag100', 0.904)]
+nand sign 226 ce 19.31 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand sign 221 noise30 19.37 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand sign 224 fixed 19.37 [('full-3', 1.0), ('irregular-256', 0.953), ('dag100', 0.992)]
+nand sign 224 noise30 19.34 [('full-3', 1.0), ('irregular-256', 0.938), ('dag100', 0.959)]
+nand sign 224 ce 19.4 [('full-3', 1.0), ('irregular-256', 0.75), ('dag100', 0.922)]
+nand sign 226 noise30 19.36 [('full-3', 1.0), ('irregular-256', 0.734), ('dag100', 0.916)]
+nand sign 225 noise30 19.39 [('full-3', 1.0), ('irregular-256', 0.906), ('dag100', 0.961)]
+nand sign 221 ce 19.39 [('full-3', 1.0), ('irregular-256', 0.797), ('dag100', 0.955)]
+nand sign 226 fixed 19.42 [('full-3', 1.0), ('irregular-256', 0.75), ('dag100', 0.898)]
+nand sign 221 fixed 19.48 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand sign 221 ce_noise 19.54 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand lstm 225 ce_noise 20.39 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand lstm 225 noise30 20.5 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand lstm 223 fixed 20.67 [('full-3', 1.0), ('irregular-256', 0.734), ('dag100', 0.844)]
+nand lstm 224 noise30 20.58 [('full-3', 1.0), ('irregular-256', 0.609), ('dag100', 0.518)]
+nand lstm 222 fixed 20.72 [('full-3', 1.0), ('irregular-256', 0.703), ('dag100', 0.865)]
+nand lstm 222 ce 20.75 [('full-3', 1.0), ('irregular-256', 0.703), ('dag100', 0.893)]
+nand lstm 226 ce 20.83 [('full-3', 1.0), ('irregular-256', 0.719), ('dag100', 0.861)]
+nand lstm 223 ce 20.95 [('full-3', 1.0), ('irregular-256', 0.625), ('dag100', 0.854)]
+nand lstm 225 ce 20.85 [('full-3', 1.0), ('irregular-256', 0.672), ('dag100', 0.895)]
+nand lstm 222 ce_noise 21.02 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand lstm 223 ce_noise 21.06 [('full-3', 1.0), ('irregular-256', 0.438), ('dag100', 0.738)]
+nand lstm 223 noise30 21.11 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand lstm 222 noise30 21.12 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand lstm 224 ce_noise 21.07 [('full-3', 1.0), ('irregular-256', 0.609), ('dag100', 0.5)]
+nand lstm 225 fixed 21.08 [('full-3', 1.0), ('irregular-256', 0.703), ('dag100', 0.885)]
+nand lstm 226 fixed 21.2 [('full-3', 1.0), ('irregular-256', 0.641), ('dag100', 0.588)]
+nand lstm 226 noise30 21.09 [('full-3', 1.0), ('irregular-256', 0.812), ('dag100', 0.822)]
+nand lstm 221 ce 21.21 [('full-3', 1.0), ('irregular-256', 0.703), ('dag100', 0.877)]
+nand lstm 221 noise30 21.27 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand lstm 224 ce 21.16 [('full-3', 1.0), ('irregular-256', 0.5), ('dag100', 0.477)]
+nand lstm 221 fixed 21.2 [('full-3', 1.0), ('irregular-256', 0.75), ('dag100', 0.877)]
+nand lstm 221 ce_noise 21.42 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand lstm 224 fixed 21.32 [('full-3', 1.0), ('irregular-256', 0.578), ('dag100', 0.49)]
+nand lstm 226 ce_noise 21.32 [('full-3', 1.0), ('irregular-256', 0.625), ('dag100', 0.834)]
+nand gru 223 fixed 27.26 [('full-3', 1.0), ('irregular-256', 0.797), ('dag100', 0.934)]
+nand gru 222 noise30 27.8 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand gru 224 ce 27.97 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand gru 225 ce 27.94 [('full-3', 1.0), ('irregular-256', 0.75), ('dag100', 0.801)]
+nand gru 222 fixed 27.89 [('full-3', 1.0), ('irregular-256', 0.922), ('dag100', 0.977)]
+nand gru 225 fixed 28.05 [('full-3', 1.0), ('irregular-256', 0.734), ('dag100', 0.803)]
+nand gru 226 fixed 28.05 [('full-3', 1.0), ('irregular-256', 0.922), ('dag100', 0.977)]
+nand gru 226 ce 28.06 [('full-3', 1.0), ('irregular-256', 0.906), ('dag100', 0.938)]
+nand gru 223 noise30 28.09 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand gru 223 ce 28.1 [('full-3', 1.0), ('irregular-256', 0.828), ('dag100', 0.959)]
+nand gru 225 noise30 28.25 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand gru 221 ce_noise 28.12 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand gru 224 fixed 28.23 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand gru 226 ce_noise 28.2 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand gru 222 ce_noise 28.18 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand gru 222 ce 28.3 [('full-3', 1.0), ('irregular-256', 0.938), ('dag100', 0.992)]
+nand gru 226 noise30 28.26 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand gru 223 ce_noise 28.36 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand gru 221 noise30 28.31 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand gru 225 ce_noise 28.41 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand gru 224 noise30 28.57 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand gru 224 ce_noise 28.52 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand gru 221 ce 28.58 [('full-3', 1.0), ('irregular-256', 0.75), ('dag100', 0.855)]
+nand gru 221 fixed 28.73 [('full-3', 1.0), ('irregular-256', 0.734), ('dag100', 0.883)]
+mixed_min_rps tanh 222 ce 25.31 [('mixed-d8-balanced', 0.734), ('flip-d8', 0.785)]
+mixed_min_rps tanh 221 fixed 26.14 [('mixed-d8-balanced', 0.754), ('flip-d8', 0.582)]
+mixed_min_rps tanh 221 noise30 26.11 [('mixed-d8-balanced', 0.773), ('flip-d8', 0.652)]
+mixed_min_rps tanh 221 ce 25.6 [('mixed-d8-balanced', 0.701), ('flip-d8', 0.961)]
+mixed_min_rps tanh 225 ce 25.6 [('mixed-d8-balanced', 0.85), ('flip-d8', 0.844)]
+mixed_min_rps tanh 222 ce_noise 25.74 [('mixed-d8-balanced', 0.996), ('flip-d8', 0.992)]
+mixed_min_rps tanh 222 fixed 25.76 [('mixed-d8-balanced', 0.691), ('flip-d8', 0.727)]
+mixed_min_rps tanh 225 fixed 25.65 [('mixed-d8-balanced', 0.594), ('flip-d8', 0.605)]
+mixed_min_rps tanh 225 noise30 25.66 [('mixed-d8-balanced', 0.881), ('flip-d8', 0.957)]
+mixed_min_rps tanh 223 fixed 25.93 [('mixed-d8-balanced', 0.363), ('flip-d8', 0.496)]
+mixed_min_rps tanh 226 ce 25.64 [('mixed-d8-balanced', 0.463), ('flip-d8', 0.723)]
+mixed_min_rps tanh 226 fixed 25.63 [('mixed-d8-balanced', 0.711), ('flip-d8', 0.668)]
+mixed_min_rps tanh 223 ce 25.93 [('mixed-d8-balanced', 0.717), ('flip-d8', 0.68)]
+mixed_min_rps tanh 222 noise30 26.01 [('mixed-d8-balanced', 0.984), ('flip-d8', 0.938)]
+mixed_min_rps tanh 224 noise30 25.94 [('mixed-d8-balanced', 0.938), ('flip-d8', 0.902)]
+mixed_min_rps tanh 225 ce_noise 25.87 [('mixed-d8-balanced', 1.0), ('flip-d8', 1.0)]
+mixed_min_rps tanh 224 fixed 25.98 [('mixed-d8-balanced', 0.6), ('flip-d8', 0.488)]
+mixed_min_rps tanh 224 ce 25.92 [('mixed-d8-balanced', 0.189), ('flip-d8', 0.02)]
+mixed_min_rps tanh 223 noise30 26.04 [('mixed-d8-balanced', 0.748), ('flip-d8', 0.828)]
+mixed_min_rps tanh 223 ce_noise 26.0 [('mixed-d8-balanced', 0.994), ('flip-d8', 0.988)]
+mixed_min_rps tanh 226 ce_noise 25.84 [('mixed-d8-balanced', 0.498), ('flip-d8', 0.809)]
+mixed_min_rps tanh 224 ce_noise 26.17 [('mixed-d8-balanced', 0.949), ('flip-d8', 0.898)]
+mixed_min_rps tanh 221 ce_noise 26.36 [('mixed-d8-balanced', 0.998), ('flip-d8', 1.0)]
+mixed_min_rps tanh 226 noise30 26.29 [('mixed-d8-balanced', 0.916), ('flip-d8', 0.867)]
+mixed_min_rps lstm 221 fixed 30.12 [('mixed-d8-balanced', 0.438), ('flip-d8', 0.543)]
+mixed_min_rps lstm 221 noise30 30.12 [('mixed-d8-balanced', 0.555), ('flip-d8', 0.566)]
+mixed_min_rps lstm 222 noise30 30.21 [('mixed-d8-balanced', 0.916), ('flip-d8', 0.973)]
+mixed_min_rps lstm 221 ce_noise 30.58 [('mixed-d8-balanced', 0.818), ('flip-d8', 0.719)]
+mixed_min_rps lstm 221 ce 30.58 [('mixed-d8-balanced', 0.506), ('flip-d8', 0.504)]
+mixed_min_rps lstm 226 ce 29.58 [('mixed-d8-balanced', 0.363), ('flip-d8', 0.496)]
+mixed_min_rps lstm 225 ce_noise 29.84 [('mixed-d8-balanced', 0.9), ('flip-d8', 0.863)]
+mixed_min_rps lstm 222 ce 30.4 [('mixed-d8-balanced', 0.357), ('flip-d8', 0.586)]
+mixed_min_rps lstm 223 ce 30.13 [('mixed-d8-balanced', 0.564), ('flip-d8', 0.594)]
+mixed_min_rps lstm 225 ce 30.01 [('mixed-d8-balanced', 0.379), ('flip-d8', 0.57)]
+mixed_min_rps lstm 223 fixed 30.52 [('mixed-d8-balanced', 0.49), ('flip-d8', 0.609)]
+mixed_min_rps lstm 226 ce_noise 29.98 [('mixed-d8-balanced', 0.379), ('flip-d8', 0.508)]
+mixed_min_rps lstm 222 fixed 30.85 [('mixed-d8-balanced', 0.465), ('flip-d8', 0.566)]
+mixed_min_rps lstm 224 ce 30.12 [('mixed-d8-balanced', 0.361), ('flip-d8', 0.496)]
+mixed_min_rps lstm 225 noise30 30.09 [('mixed-d8-balanced', 0.777), ('flip-d8', 0.727)]
+mixed_min_rps lstm 225 fixed 30.19 [('mixed-d8-balanced', 0.518), ('flip-d8', 0.656)]
+mixed_min_rps lstm 222 ce_noise 30.62 [('mixed-d8-balanced', 0.787), ('flip-d8', 0.906)]
+mixed_min_rps lstm 223 noise30 30.29 [('mixed-d8-balanced', 0.824), ('flip-d8', 0.75)]
+mixed_min_rps lstm 226 fixed 30.11 [('mixed-d8-balanced', 0.361), ('flip-d8', 0.496)]
+mixed_min_rps lstm 224 ce_noise 30.22 [('mixed-d8-balanced', 0.973), ('flip-d8', 0.957)]
+mixed_min_rps lstm 224 fixed 30.31 [('mixed-d8-balanced', 0.361), ('flip-d8', 0.5)]
+mixed_min_rps lstm 226 noise30 30.21 [('mixed-d8-balanced', 0.715), ('flip-d8', 0.742)]
+mixed_min_rps lstm 224 noise30 30.58 [('mixed-d8-balanced', 0.609), ('flip-d8', 0.801)]
+mixed_min_rps lstm 223 ce_noise 31.03 [('mixed-d8-balanced', 0.953), ('flip-d8', 0.992)]
+mixed_min_rps sign 221 fixed 26.85 [('mixed-d8-balanced', 0.434), ('flip-d8', 0.613)]
+mixed_min_rps sign 221 noise30 27.1 [('mixed-d8-balanced', 0.797), ('flip-d8', 0.93)]
+mixed_min_rps sign 223 fixed 26.35 [('mixed-d8-balanced', 0.365), ('flip-d8', 0.5)]
+mixed_min_rps sign 221 ce 26.94 [('mixed-d8-balanced', 0.377), ('flip-d8', 0.508)]
+mixed_min_rps sign 222 fixed 26.8 [('mixed-d8-balanced', 0.871), ('flip-d8', 0.77)]
+mixed_min_rps sign 223 ce 26.4 [('mixed-d8-balanced', 0.967), ('flip-d8', 0.938)]
+mixed_min_rps sign 224 ce 26.41 [('mixed-d8-balanced', 0.477), ('flip-d8', 0.656)]
+mixed_min_rps sign 226 fixed 26.29 [('mixed-d8-balanced', 0.391), ('flip-d8', 0.434)]
+mixed_min_rps sign 224 fixed 26.47 [('mixed-d8-balanced', 0.756), ('flip-d8', 0.656)]
+mixed_min_rps sign 225 fixed 26.38 [('mixed-d8-balanced', 0.605), ('flip-d8', 0.707)]
+mixed_min_rps sign 221 ce_noise 27.11 [('mixed-d8-balanced', 0.932), ('flip-d8', 0.992)]
+mixed_min_rps sign 222 noise30 26.98 [('mixed-d8-balanced', 0.98), ('flip-d8', 0.922)]
+mixed_min_rps sign 222 ce_noise 26.99 [('mixed-d8-balanced', 1.0), ('flip-d8', 0.988)]
+mixed_min_rps sign 226 ce 26.51 [('mixed-d8-balanced', 0.973), ('flip-d8', 0.965)]
+mixed_min_rps sign 222 ce 27.06 [('mixed-d8-balanced', 0.994), ('flip-d8', 0.984)]
+mixed_min_rps sign 226 noise30 26.66 [('mixed-d8-balanced', 0.711), ('flip-d8', 0.703)]
+mixed_min_rps sign 225 noise30 26.8 [('mixed-d8-balanced', 0.881), ('flip-d8', 0.879)]
+mixed_min_rps sign 223 ce_noise 26.9 [('mixed-d8-balanced', 0.994), ('flip-d8', 0.957)]
+mixed_min_rps sign 226 ce_noise 26.73 [('mixed-d8-balanced', 1.0), ('flip-d8', 1.0)]
+mixed_min_rps sign 224 ce_noise 26.91 [('mixed-d8-balanced', 0.908), ('flip-d8', 1.0)]
+mixed_min_rps sign 225 ce 26.86 [('mixed-d8-balanced', 0.391), ('flip-d8', 0.496)]
+mixed_min_rps sign 223 noise30 27.08 [('mixed-d8-balanced', 0.371), ('flip-d8', 0.492)]
+mixed_min_rps sign 225 ce_noise 26.86 [('mixed-d8-balanced', 0.373), ('flip-d8', 0.492)]
+mixed_min_rps sign 224 noise30 27.03 [('mixed-d8-balanced', 0.932), ('flip-d8', 0.832)]
+mixed_min_rps gru 226 fixed 39.68 [('mixed-d8-balanced', 0.506), ('flip-d8', 0.695)]
+mixed_min_rps gru 225 fixed 39.76 [('mixed-d8-balanced', 0.975), ('flip-d8', 0.957)]
+mixed_min_rps gru 221 fixed 40.02 [('mixed-d8-balanced', 0.646), ('flip-d8', 0.969)]
+mixed_min_rps gru 226 ce 39.83 [('mixed-d8-balanced', 0.428), ('flip-d8', 0.621)]
+mixed_min_rps gru 223 fixed 39.99 [('mixed-d8-balanced', 0.848), ('flip-d8', 0.984)]
+mixed_min_rps gru 224 fixed 40.01 [('mixed-d8-balanced', 0.682), ('flip-d8', 0.82)]
+mixed_min_rps gru 221 ce 40.19 [('mixed-d8-balanced', 0.623), ('flip-d8', 0.918)]
+mixed_min_rps gru 224 ce_noise 40.07 [('mixed-d8-balanced', 0.996), ('flip-d8', 1.0)]
+mixed_min_rps gru 223 ce_noise 40.15 [('mixed-d8-balanced', 1.0), ('flip-d8', 1.0)]
+mixed_min_rps gru 222 ce 40.25 [('mixed-d8-balanced', 0.641), ('flip-d8', 0.746)]
+mixed_min_rps gru 221 noise30 40.36 [('mixed-d8-balanced', 0.975), ('flip-d8', 0.973)]
+mixed_min_rps gru 221 ce_noise 40.35 [('mixed-d8-balanced', 1.0), ('flip-d8', 1.0)]
+mixed_min_rps gru 224 ce 40.16 [('mixed-d8-balanced', 0.684), ('flip-d8', 0.887)]
+mixed_min_rps gru 226 noise30 40.12 [('mixed-d8-balanced', 0.998), ('flip-d8', 0.996)]
+mixed_min_rps gru 222 noise30 40.3 [('mixed-d8-balanced', 0.99), ('flip-d8', 0.938)]
+mixed_min_rps gru 226 ce_noise 40.14 [('mixed-d8-balanced', 1.0), ('flip-d8', 1.0)]
+mixed_min_rps gru 225 ce 40.24 [('mixed-d8-balanced', 0.594), ('flip-d8', 0.676)]
+mixed_min_rps gru 225 noise30 40.24 [('mixed-d8-balanced', 0.992), ('flip-d8', 0.996)]
+mixed_min_rps gru 223 ce 40.4 [('mixed-d8-balanced', 0.73), ('flip-d8', 0.844)]
+mixed_min_rps gru 222 fixed 40.55 [('mixed-d8-balanced', 0.82), ('flip-d8', 0.855)]
+mixed_min_rps gru 225 ce_noise 40.35 [('mixed-d8-balanced', 1.0), ('flip-d8', 1.0)]
+mixed_min_rps gru 224 noise30 40.39 [('mixed-d8-balanced', 0.709), ('flip-d8', 0.984)]
+mixed_min_rps gru 223 noise30 40.57 [('mixed-d8-balanced', 1.0), ('flip-d8', 1.0)]
+mixed_min_rps gru 222 ce_noise 40.72 [('mixed-d8-balanced', 1.0), ('flip-d8', 1.0)]
+
+scontrol show job 2982131
+JobId=2982131 JobName=noise-arch-transfer
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2295231 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:07 TimeLimit=00:30:00 TimeMin=N/A
+   SubmitTime=2026-11-30T14:01:51 EligibleTime=2026-11-30T14:01:51
+   AccrueTime=2026-11-30T14:01:51
+   StartTime=2026-11-30T14:02:55 EndTime=2026-11-30T14:04:02 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T14:02:55 Scheduler=Main
+   Partition=compute AllocNode:Sid=tri-login06:1540291
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0369
+   BatchHost=tri0369
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/noise-architecture-transfer-20261130/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/noise-architecture-transfer-20261130 --output=/scratch/memoozd/rrl/noise-architecture-transfer-20261130/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/noise-architecture-transfer-20261130 --output=/scratch/memoozd/rrl/noise-architecture-transfer-20261130/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/noise-architecture-transfer-20261130
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/noise-architecture-transfer-20261130 --output=/scratch/memoozd/rrl/noise-architecture-transfer-20261130/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/noise-architecture-transfer-20261130/2982131.log
+   TresPerTask=cpu=192
+
+sacct -j 2982131
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2982131      noise-arc+ def-zhiji+   00:01:07                         00:00:00   00:00:00      0:0 
+2982131.bat+      batch def-zhiji+   00:01:07                         00:00:00   00:00:00      0:0 
+2982131.ext+     extern def-zhiji+   00:01:07                         00:00:00   00:00:00      0:0 
+

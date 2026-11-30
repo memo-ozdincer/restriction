@@ -1,0 +1,95 @@
+test_grad (test_cells.Test.test_grad) ... ok
+test_sign_ste (test_cells.Test.test_sign_ste) ... ok
+test_tanh_identity (test_cells.Test.test_tanh_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.163s
+
+OK
+nand stateless 222 ce 17.67 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand stateless 223 noise30 17.69 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand stateless 225 ce 17.72 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand stateless 223 fixed 17.77 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand stateless 222 noise30 17.82 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand stateless 225 ce_noise 17.85 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand stateless 225 fixed 17.85 [('full-3', 0.672), ('irregular-256', 0.469), ('dag100', 0.518)]
+nand stateless 223 ce_noise 17.9 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand stateless 226 ce_noise 17.94 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand stateless 224 ce 17.99 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand stateless 225 noise30 17.91 [('full-3', 1.0), ('irregular-256', 0.406), ('dag100', 0.369)]
+nand stateless 221 ce 17.96 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand stateless 221 fixed 18.0 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand stateless 224 fixed 17.96 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand stateless 226 ce 17.94 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand stateless 223 ce 18.04 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand stateless 224 noise30 18.09 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand stateless 226 fixed 18.08 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand stateless 221 noise30 18.08 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand stateless 224 ce_noise 18.11 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand stateless 221 ce_noise 18.1 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand stateless 222 fixed 18.12 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand stateless 226 noise30 18.1 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+nand stateless 222 ce_noise 18.2 [('full-3', 1.0), ('irregular-256', 1.0), ('dag100', 1.0)]
+mixed_min_rps stateless 226 ce_noise 24.69 [('mixed-d8-balanced', 1.0), ('flip-d8', 0.996)]
+mixed_min_rps stateless 222 fixed 24.82 [('mixed-d8-balanced', 0.307), ('flip-d8', 0.5)]
+mixed_min_rps stateless 226 fixed 24.82 [('mixed-d8-balanced', 0.996), ('flip-d8', 0.988)]
+mixed_min_rps stateless 224 ce 24.84 [('mixed-d8-balanced', 0.998), ('flip-d8', 0.992)]
+mixed_min_rps stateless 225 ce_noise 24.93 [('mixed-d8-balanced', 1.0), ('flip-d8', 1.0)]
+mixed_min_rps stateless 225 ce 24.97 [('mixed-d8-balanced', 0.988), ('flip-d8', 0.988)]
+mixed_min_rps stateless 225 fixed 24.87 [('mixed-d8-balanced', 0.363), ('flip-d8', 0.496)]
+mixed_min_rps stateless 224 ce_noise 25.04 [('mixed-d8-balanced', 1.0), ('flip-d8', 1.0)]
+mixed_min_rps stateless 226 ce 25.03 [('mixed-d8-balanced', 0.992), ('flip-d8', 0.992)]
+mixed_min_rps stateless 223 fixed 25.12 [('mixed-d8-balanced', 0.465), ('flip-d8', 0.496)]
+mixed_min_rps stateless 223 noise30 25.14 [('mixed-d8-balanced', 0.691), ('flip-d8', 0.5)]
+mixed_min_rps stateless 226 noise30 25.04 [('mixed-d8-balanced', 1.0), ('flip-d8', 1.0)]
+mixed_min_rps stateless 221 ce_noise 25.06 [('mixed-d8-balanced', 1.0), ('flip-d8', 1.0)]
+mixed_min_rps stateless 222 ce_noise 25.08 [('mixed-d8-balanced', 1.0), ('flip-d8', 1.0)]
+mixed_min_rps stateless 221 fixed 25.1 [('mixed-d8-balanced', 0.955), ('flip-d8', 0.902)]
+mixed_min_rps stateless 223 ce_noise 25.11 [('mixed-d8-balanced', 1.0), ('flip-d8', 1.0)]
+mixed_min_rps stateless 225 noise30 25.18 [('mixed-d8-balanced', 0.422), ('flip-d8', 0.5)]
+mixed_min_rps stateless 224 fixed 25.1 [('mixed-d8-balanced', 0.305), ('flip-d8', 0.5)]
+mixed_min_rps stateless 224 noise30 25.23 [('mixed-d8-balanced', 0.604), ('flip-d8', 0.473)]
+mixed_min_rps stateless 221 noise30 25.12 [('mixed-d8-balanced', 1.0), ('flip-d8', 1.0)]
+mixed_min_rps stateless 222 ce 25.26 [('mixed-d8-balanced', 1.0), ('flip-d8', 1.0)]
+mixed_min_rps stateless 222 noise30 25.17 [('mixed-d8-balanced', 0.451), ('flip-d8', 0.594)]
+mixed_min_rps stateless 223 ce 25.24 [('mixed-d8-balanced', 0.998), ('flip-d8', 0.984)]
+mixed_min_rps stateless 221 ce 25.36 [('mixed-d8-balanced', 0.971), ('flip-d8', 1.0)]
+
+scontrol show job 2982139
+JobId=2982139 JobName=noise-stateless
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2295231 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:31 TimeLimit=00:20:00 TimeMin=N/A
+   SubmitTime=2026-11-30T14:03:46 EligibleTime=2026-11-30T14:03:46
+   AccrueTime=2026-11-30T14:03:46
+   StartTime=2026-11-30T14:03:55 EndTime=2026-11-30T14:04:26 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T14:03:55 Scheduler=Main
+   Partition=compute AllocNode:Sid=tri-login06:1571134
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0270
+   BatchHost=tri0270
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/noise-stateless-transfer-20261130/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/noise-stateless-transfer-20261130 --output=/scratch/memoozd/rrl/noise-stateless-transfer-20261130/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/noise-stateless-transfer-20261130 --output=/scratch/memoozd/rrl/noise-stateless-transfer-20261130/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/noise-stateless-transfer-20261130
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/noise-stateless-transfer-20261130 --output=/scratch/memoozd/rrl/noise-stateless-transfer-20261130/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/noise-stateless-transfer-20261130/2982139.log
+   TresPerTask=cpu=192
+
+sacct -j 2982139
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2982139      noise-sta+ def-zhiji+   00:00:31                         00:00:00   00:00:00      0:0 
+2982139.bat+      batch def-zhiji+   00:00:31                         00:00:00   00:00:00      0:0 
+2982139.ext+     extern def-zhiji+   00:00:31                         00:00:00   00:00:00      0:0 
+
