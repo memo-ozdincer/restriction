@@ -2472,3 +2472,24 @@ weights yet discovery/destruction still occurs on nonzero gradients.
 Native-only and latent checkpoint selection fails separate-seed confirmation;
 fixed portfolios fail matched final-repeat inference. See consolidated report
 and acquisition/selector RESULTS.md. No outstanding jobs in this panel.
+
+## Expanded computation discovery: 15 new domains (2026-11-30)
+
+Trillium jobs 2981485 and 2981520 completed 90 matched training records
+(45 paired seeds). Five clear compositional wins on irregular 256-leaf
+expressions: three-valued min/max 49.47→97.90%, five-valued min/max
+52.65→88.75%, set algebra 67.41→97.39%, cyclic tournament evaluation
+71.93→98.05%, bounded min-plus 42.00→78.19%. Frozen min/max on
+alternating 1024-leaf game trees 57.72→99.98% at matched ticks, and
+irregular 1024-leaf 48.96→97.90%. On fully enumerated actual Connect Three
+game trees 66.19→95.41%; tic-tac-toe 59.89→72.62%. These evaluate supplied
+payoff trees, not board-to-move agents. Six successful domains also
+generalize to shared DAGs; frozen NAND policies execute supplied
+multi-output arithmetic circuits (32-bit addition, 8-bit multiplication,
+64-bit population count) with 256/256 whole-word greedy correctness each
+versus 0/256, 0/256, 24/256 ordinary. No arithmetic-circuit retraining.
+Graph distance mod three partial gain, nearest and reachability negative;
+mixed and modular expression tasks mostly not competent. All paired
+forks, budgets, labels and result checksums audited. See
+[results](research/experiments/noise_composition_discovery/RESULTS.md)
+and [chart](research/experiments/noise_composition_discovery/discovery_results.png).
