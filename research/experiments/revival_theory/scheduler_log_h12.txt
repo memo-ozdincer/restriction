@@ -1,0 +1,72 @@
+99f94b60dcf03d70db936a3dbea74a122e4db0e00f73b70c9919004197e72fb1  run_h12.py
+a23bf5bb5b95481d6b541fb60a0e400c7df48f362b1737ce5fb0283d6e22ce60  PLAN_H12.md
+fa24b6514c93b80212d3bd8399eab90fac0cdd66f2fcd761e1b21c02462b10d5  sweep_h12.sbatch
+graph 20160 distance counts [1, 12, 96, 542, 2058, 5316, 7530, 4058, 541, 6] train 56 test 20091
+44 ordinary {'active': 922952, 'padded': 1843200, 'hits': 153436, 'root_hits': 153436, 'mixed': 134, 'unique_revived': 0, 'unique_repaired': 0, 'zero_then_repaired': 0} seconds 5.422485754999798
+45 ordinary {'active': 915238, 'padded': 1843200, 'hits': 153473, 'root_hits': 153473, 'mixed': 118, 'unique_revived': 0, 'unique_repaired': 0, 'zero_then_repaired': 0} seconds 5.441685888974462
+43 ordinary {'active': 935020, 'padded': 1843200, 'hits': 153499, 'root_hits': 153499, 'mixed': 94, 'unique_revived': 0, 'unique_repaired': 0, 'zero_then_repaired': 0} seconds 5.4643022660166025
+42 ordinary {'active': 961332, 'padded': 1843200, 'hits': 153477, 'root_hits': 153477, 'mixed': 114, 'unique_revived': 0, 'unique_repaired': 0, 'zero_then_repaired': 0} seconds 5.5364032199722715
+44 uniform {'restored': 76800, 'prefix_moves': 463424, 'branch_hits': 37028, 'branch_mixed': 425, 'branch_groups': 2400, 'active': 807583, 'padded': 1843200, 'hits': 113458, 'root_hits': 76430, 'mixed': 588, 'unique_revived': 2101, 'unique_repaired': 1115, 'zero_then_repaired': 3} seconds 8.457076866994612
+43 uniform {'restored': 76800, 'prefix_moves': 458688, 'branch_hits': 34679, 'branch_mixed': 402, 'branch_groups': 2400, 'active': 813773, 'padded': 1843200, 'hits': 111164, 'root_hits': 76485, 'mixed': 537, 'unique_revived': 2103, 'unique_repaired': 1069, 'zero_then_repaired': 4} seconds 8.472529128019232
+45 uniform {'restored': 76800, 'prefix_moves': 454912, 'branch_hits': 38892, 'branch_mixed': 363, 'branch_groups': 2400, 'active': 803348, 'padded': 1843200, 'hits': 115385, 'root_hits': 76493, 'mixed': 492, 'unique_revived': 2096, 'unique_repaired': 1129, 'zero_then_repaired': 2} seconds 8.478419425955508
+42 uniform {'restored': 76800, 'prefix_moves': 467840, 'branch_hits': 34451, 'branch_mixed': 414, 'branch_groups': 2400, 'active': 824451, 'padded': 1843200, 'hits': 110851, 'root_hits': 76400, 'mixed': 578, 'unique_revived': 2087, 'unique_repaired': 1044, 'zero_then_repaired': 7} seconds 8.595646094996482
+44 uniform-full {'restored': 76800, 'prefix_moves': 463424, 'branch_hits': 31810, 'branch_mixed': 1023, 'branch_groups': 2400, 'prefix_gradient_tokens': 80931, 'prefix_unique_tokens': 4394, 'active': 890695, 'padded': 1843200, 'hits': 101797, 'root_hits': 69987, 'mixed': 2161, 'unique_revived': 2115, 'unique_repaired': 1207, 'zero_then_repaired': 6} seconds 11.579663751006592
+45 uniform-full {'restored': 76800, 'prefix_moves': 454912, 'branch_hits': 32649, 'branch_mixed': 1058, 'branch_groups': 2400, 'prefix_gradient_tokens': 85663, 'prefix_unique_tokens': 4528, 'active': 890858, 'padded': 1843200, 'hits': 103550, 'root_hits': 70901, 'mixed': 2199, 'unique_revived': 2094, 'unique_repaired': 1233, 'zero_then_repaired': 13} seconds 11.610592612996697
+43 uniform-full {'restored': 76800, 'prefix_moves': 458688, 'branch_hits': 31392, 'branch_mixed': 1049, 'branch_groups': 2400, 'prefix_gradient_tokens': 85040, 'prefix_unique_tokens': 4498, 'active': 893699, 'padded': 1843200, 'hits': 102655, 'root_hits': 71263, 'mixed': 2179, 'unique_revived': 2120, 'unique_repaired': 1218, 'zero_then_repaired': 9} seconds 11.63063037500251
+42 uniform-full {'restored': 76800, 'prefix_moves': 467840, 'branch_hits': 30365, 'branch_mixed': 987, 'branch_groups': 2400, 'prefix_gradient_tokens': 78245, 'prefix_unique_tokens': 4147, 'active': 885554, 'padded': 1843200, 'hits': 101569, 'root_hits': 71204, 'mixed': 2086, 'unique_revived': 2098, 'unique_repaired': 1158, 'zero_then_repaired': 9} seconds 11.711537502007559
+44 mixed {'restored': 76800, 'prefix_moves': 448832, 'branch_hits': 39237, 'branch_mixed': 454, 'branch_groups': 2400, 'active': 815900, 'padded': 1843200, 'hits': 115644, 'root_hits': 76407, 'mixed': 617, 'unique_revived': 2176, 'unique_repaired': 1181, 'zero_then_repaired': 1} seconds 14.692907094024122
+45 mixed {'restored': 76800, 'prefix_moves': 456224, 'branch_hits': 40175, 'branch_mixed': 460, 'branch_groups': 2400, 'active': 807336, 'padded': 1843200, 'hits': 116635, 'root_hits': 76460, 'mixed': 597, 'unique_revived': 2200, 'unique_repaired': 1232, 'zero_then_repaired': 2} seconds 14.705183360958472
+43 mixed {'restored': 76800, 'prefix_moves': 459264, 'branch_hits': 36404, 'branch_mixed': 403, 'branch_groups': 2400, 'active': 816341, 'padded': 1843200, 'hits': 112928, 'root_hits': 76524, 'mixed': 534, 'unique_revived': 2230, 'unique_repaired': 1137, 'zero_then_repaired': 0} seconds 14.718875285005197
+42 mixed {'restored': 76800, 'prefix_moves': 456928, 'branch_hits': 35736, 'branch_mixed': 420, 'branch_groups': 2400, 'active': 835815, 'padded': 1843200, 'hits': 112118, 'root_hits': 76382, 'mixed': 584, 'unique_revived': 2210, 'unique_repaired': 1112, 'zero_then_repaired': 2} seconds 14.841272083984222
+44 mixed-full {'restored': 76800, 'prefix_moves': 452032, 'branch_hits': 32257, 'branch_mixed': 1159, 'branch_groups': 2400, 'prefix_gradient_tokens': 91161, 'prefix_unique_tokens': 5032, 'active': 911210, 'padded': 1843200, 'hits': 101365, 'root_hits': 69108, 'mixed': 2364, 'unique_revived': 1947, 'unique_repaired': 1069, 'zero_then_repaired': 1} seconds 17.878819609002676
+45 mixed-full {'restored': 76800, 'prefix_moves': 458112, 'branch_hits': 32896, 'branch_mixed': 1272, 'branch_groups': 2400, 'active': 918414, 'padded': 1843200, 'hits': 101305, 'root_hits': 68409, 'mixed': 2559, 'prefix_gradient_tokens': 107081, 'prefix_unique_tokens': 5801, 'unique_revived': 1892, 'unique_repaired': 1069, 'zero_then_repaired': 0} seconds 17.902492153982166
+43 mixed-full {'restored': 76800, 'prefix_moves': 460096, 'branch_hits': 31546, 'branch_mixed': 1120, 'branch_groups': 2400, 'prefix_gradient_tokens': 91577, 'prefix_unique_tokens': 4910, 'active': 906346, 'padded': 1843200, 'hits': 101611, 'root_hits': 70065, 'mixed': 2305, 'unique_revived': 2013, 'unique_repaired': 1085, 'zero_then_repaired': 1} seconds 17.90709242603043
+42 mixed-full {'restored': 76800, 'prefix_moves': 455744, 'branch_hits': 30707, 'branch_mixed': 1233, 'branch_groups': 2400, 'prefix_gradient_tokens': 93300, 'prefix_unique_tokens': 5256, 'active': 920603, 'padded': 1843200, 'hits': 100033, 'root_hits': 69326, 'mixed': 2532, 'unique_revived': 1923, 'unique_repaired': 1032, 'zero_then_repaired': 4} seconds 18.00760580599308
+44 drift {'restored': 76800, 'prefix_moves': 446304, 'branch_hits': 40885, 'branch_mixed': 349, 'branch_groups': 2400, 'active': 797518, 'padded': 1843200, 'hits': 117283, 'root_hits': 76398, 'mixed': 516, 'unique_revived': 1396, 'unique_repaired': 775, 'zero_then_repaired': 10} seconds 21.06258146802429
+45 drift {'restored': 76800, 'prefix_moves': 457056, 'branch_hits': 40536, 'branch_mixed': 332, 'branch_groups': 2400, 'active': 795531, 'padded': 1843200, 'hits': 117122, 'root_hits': 76586, 'mixed': 447, 'unique_revived': 1439, 'unique_repaired': 796, 'zero_then_repaired': 13} seconds 21.071465321001597
+43 drift {'restored': 76800, 'prefix_moves': 464736, 'branch_hits': 40222, 'branch_mixed': 319, 'branch_groups': 2400, 'active': 787862, 'padded': 1843200, 'hits': 116674, 'root_hits': 76452, 'mixed': 455, 'unique_revived': 1406, 'unique_repaired': 751, 'zero_then_repaired': 12} seconds 21.09524145600153
+42 drift {'restored': 76800, 'prefix_moves': 466240, 'branch_hits': 40189, 'branch_mixed': 266, 'branch_groups': 2400, 'active': 791901, 'padded': 1843200, 'hits': 116645, 'root_hits': 76456, 'mixed': 420, 'unique_revived': 1419, 'unique_repaired': 747, 'zero_then_repaired': 5} seconds 21.20077797700651
+7a721848f1f61d490263011e64866be10dd46778f4bc556dc70f2f3296882758  results/metadata.json
+f9942a7fd7b5219b8e75f98e308af10bc25c0ee8e6ed1dbadb2fb27c2f0d571d  results/seed42.json
+672d188dd815f6bd4bd87bd63c7ddf7380ca328dd80f8276afc3b435ddbd06a5  results/seed43.json
+099b4f2ee34b48f90abde8a94b15c8c2aba067d9bd765d0fee4c5f8519cea59f  results/seed44.json
+f3aa5fd0f7607268c99d95afe3492b6510d0f5ffbfacae62437d244d2c81aec9  results/seed45.json
+
+scontrol show job 2978548
+JobId=2978548 JobName=revival-cnot-h12
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12368631 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:29 TimeLimit=00:20:00 TimeMin=N/A
+   SubmitTime=2026-11-30T04:33:47 EligibleTime=2026-11-30T04:33:47
+   AccrueTime=2026-11-30T04:33:47
+   StartTime=2026-11-30T04:33:48 EndTime=2026-11-30T04:34:17 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T04:33:48 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login02:27071
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0027
+   BatchHost=tri0027
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/revival-cnot-h12-20261130/sweep_h12.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/revival-cnot-h12-20261130 --output=/scratch/memoozd/rrl/revival-cnot-h12-20261130/%j.out sweep_h12.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/revival-cnot-h12-20261130 --output=/scratch/memoozd/rrl/revival-cnot-h12-20261130/%j.out sweep_h12.sbatch
+   WorkDir=/scratch/memoozd/rrl/revival-cnot-h12-20261130
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/revival-cnot-h12-20261130 --output=/scratch/memoozd/rrl/revival-cnot-h12-20261130/%j.out sweep_h12.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/revival-cnot-h12-20261130/2978548.out
+   TresPerTask=cpu=192
+
+sacct -j 2978548
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2978548      revival-c+ def-zhiji+   00:00:29                         00:00:00   00:00:00      0:0 
+2978548.bat+      batch def-zhiji+   00:00:29                         00:00:00   00:00:00      0:0 
+2978548.ext+     extern def-zhiji+   00:00:29                         00:00:00   00:00:00      0:0 
+
