@@ -1,0 +1,76 @@
+tri0027
+2026-11-30T04:29:15-05:00
+2.4.2 3.11.5 (main, Oct 28 2026, 12:48:11) [GCC 12.3.1 20230526]
+59b38e4a6fe5b43d02bc1c2a7f408bdb66d0c612102535e8ae3cc52e0b119d66  run.py
+7c582643da9917d6b0ff43ac691e5e727dd4ea07c971b9e8c7d24c979d0c3fd3  base.py
+5292eedfc203be31d71b06413c2f1798bf1b33527240e9c8ff7c8825c61e26f5  make_checkpoint.py
+637b0a799b31684df6785f6e93c8fddaafdc80f553f0f218c2430cc20a12c09e  checkpoint.npz
+cae62d627191f8e5ec5c5c6ffd793cfecdc7afa555a7f5e7ce95121f8f17776d  checkpoint.json
+0af4172b4bbe2b1a27097c3c1e78354592c68499da1bd0e0321b72fd069f08c2  test_run.py
+7baaddee13bdb6c5f66bd003730a3cbc9b9b0c743c033a65cb2a721d3ae86ca0  audit.py
+7ce39116d63186858331d9d9adb655be09c7519e20c67ac3a6344c0c9107211e  sweep.sbatch
+81cc7519b94f2cf994e93d5c96c0d2cd6f8ae4604a6c81989ffa83c12b559e5d  README.md
+test_checkpoint_exact (test_run.Tests.test_checkpoint_exact) ... ok
+test_matched_update_stream (test_run.Tests.test_matched_update_stream) ... ok
+test_streams (test_run.Tests.test_streams) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.185s
+
+OK
+fixed 1 29.7 {'5-random/6': 0.9885, '8-random/12': 0.176, '16-random/32': 0.0117, '32-random/64': 0.0}
+noise10 1 29.7 {'5-random/6': 0.9912, '8-random/12': 0.3246, '16-random/32': 0.0177, '32-random/64': 0.0}
+noise10 0 29.7 {'5-random/6': 0.9956, '8-random/12': 0.8093, '16-random/32': 0.1188, '32-random/64': 0.0078}
+logit 1 29.7 {'5-random/6': 0.9697, '8-random/12': 0.9859, '16-random/32': 0.9551, '32-random/64': 0.8691}
+fixed 0 29.7 {'5-random/6': 0.9881, '8-random/12': 0.1991, '16-random/32': 0.0136, '32-random/64': 0.0}
+logit 0 29.7 {'5-random/6': 0.9862, '8-random/12': 0.9922, '16-random/32': 0.9492, '32-random/64': 0.8848}
+noise30 2 29.8 {'5-random/6': 0.9878, '8-random/12': 0.9997, '16-random/32': 0.9994, '32-random/64': 0.9989}
+noise30 1 29.8 {'5-random/6': 0.995, '8-random/12': 0.9997, '16-random/32': 0.9994, '32-random/64': 0.9988}
+fixed 2 29.8 {'5-random/6': 0.9895, '8-random/12': 0.3219, '16-random/32': 0.0253, '32-random/64': 0.0019}
+logit 2 29.9 {'5-random/6': 0.9898, '8-random/12': 0.9863, '16-random/32': 0.957, '32-random/64': 0.873}
+noise10 2 29.9 {'5-random/6': 0.988, '8-random/12': 0.2759, '16-random/32': 0.0235, '32-random/64': 0.0}
+noise30 0 29.9 {'5-random/6': 0.986, '8-random/12': 0.9997, '16-random/32': 0.9993, '32-random/64': 0.9986}
+fixed {'5-random/6': [0.9881, 0.9885, 0.9895], '8-random/12': [0.1991, 0.176, 0.3219], '16-random/32': [0.0136, 0.0117, 0.0253], '32-random/64': [0.0, 0.0, 0.0019]}
+noise10 {'5-random/6': [0.9956, 0.9912, 0.988], '8-random/12': [0.8093, 0.3246, 0.2759], '16-random/32': [0.1188, 0.0177, 0.0235], '32-random/64': [0.0078, 0.0, 0.0]}
+noise30 {'5-random/6': [0.986, 0.995, 0.9878], '8-random/12': [0.9997, 0.9997, 0.9997], '16-random/32': [0.9993, 0.9994, 0.9994], '32-random/64': [0.9986, 0.9988, 0.9989]}
+logit {'5-random/6': [0.9862, 0.9697, 0.9898], '8-random/12': [0.9922, 0.9859, 0.9863], '16-random/32': [0.9492, 0.9551, 0.957], '32-random/64': [0.8848, 0.8691, 0.873]}
+Exact fork, paired task/noise streams, node-tick counts and replay passed; maxdiff 0.0
+
+scontrol show job 2978523
+JobId=2978523 JobName=noise-addition-selected
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2371701 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:39 TimeLimit=00:20:00 TimeMin=N/A
+   SubmitTime=2026-11-30T04:28:50 EligibleTime=2026-11-30T04:28:50
+   AccrueTime=2026-11-30T04:28:50
+   StartTime=2026-11-30T04:29:11 EndTime=2026-11-30T04:29:50 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T04:29:11 Scheduler=Main
+   Partition=compute AllocNode:Sid=tri-login02:4188210
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0027
+   BatchHost=tri0027
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/noise-addition-selected-20261130-0532d34/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --partition=compute --time=00:20:00 --chdir=/scratch/memoozd/rrl/noise-addition-selected-20261130-0532d34 --output=/scratch/memoozd/rrl/noise-addition-selected-20261130-0532d34/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --partition=compute --time=00:20:00 --chdir=/scratch/memoozd/rrl/noise-addition-selected-20261130-0532d34 --output=/scratch/memoozd/rrl/noise-addition-selected-20261130-0532d34/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/noise-addition-selected-20261130-0532d34
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --partition=compute --time=00:20:00 --chdir=/scratch/memoozd/rrl/noise-addition-selected-20261130-0532d34 --output=/scratch/memoozd/rrl/noise-addition-selected-20261130-0532d34/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/noise-addition-selected-20261130-0532d34/2978523.log
+   TresPerTask=cpu=192
+
+sacct -j 2978523
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+2978523      noise-add+ def-zhiji+   00:00:39                         00:00:00   00:00:00      0:0 
+2978523.bat+      batch def-zhiji+   00:00:39                         00:00:00   00:00:00      0:0 
+2978523.ext+     extern def-zhiji+   00:00:39                         00:00:00   00:00:00      0:0 
+
