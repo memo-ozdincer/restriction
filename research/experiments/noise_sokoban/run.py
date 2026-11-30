@@ -177,10 +177,10 @@ def main(a):
         g,w=rollout(P,batch,a.groups,6,mode,act,noise);wins+=w;adam(P,m,v,g,t)
         if t%100==0 or t==a.updates:history.append([t,wins])
     results={}
-    for name,banks in evaluations.items():
+    for name,evalbank in evaluations.items():
         results[name]={}
         for ticks in (6,12,18,32):
-            rr=rollout(P,banks,4,ticks,'fixed',np.random.default_rng(901),np.random.default_rng(902),False)
+            rr=rollout(P,evalbank,4,ticks,'fixed',np.random.default_rng(901),np.random.default_rng(902),False)
             results[name][str(ticks)]=[int(rr.sum()),len(rr)]
     out={'config':vars(a),'weights':{k:w.tolist() for k,w in P.items()},'history':history,'train_sha256':hashlib.sha256(repr(list(map(key,trainbank))).encode()).hexdigest(),'eval_sha256':{k:hashlib.sha256(repr(list(map(key,b))).encode()).hexdigest() for k,b in evaluations.items()},'results':results,'attempts':a.updates*a.batch*a.groups,'padded_ticks':a.updates*a.batch*a.groups*H*6,'seconds':time.time()-t0}
     Path(a.out).parent.mkdir(parents=True,exist_ok=True);Path(a.out).write_text(json.dumps(out,indent=2)+'\n');print(a.mode,a.seed,results,flush=True)

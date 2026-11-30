@@ -1,4 +1,5 @@
-import unittest
+import unittest, subprocess, tempfile, sys, json
+from pathlib import Path
 import numpy as np
 import run
 class Tests(unittest.TestCase):
@@ -36,4 +37,16 @@ class Tests(unittest.TestCase):
             g,w=run.rollout(run.init(42),run.bank(1,4,2,1,3),4,6,k,np.random.default_rng(2),np.random.default_rng(3))
             self.assertTrue(0<=w<=16)
             self.assertTrue(all(np.all(np.isfinite(v)) for v in g.values()))
+    def test_cli_all_modes(self):
+        with tempfile.TemporaryDirectory() as d:
+            for mode in ('fixed','noise','logit'):
+                path=Path(d)/f'{mode}.json'
+                subprocess.run([sys.executable,str(Path(run.__file__)), '--mode',mode,'--seed','42','--updates','2','--batch','2','--groups','4','--eval','4','--out',str(path)],check=True,capture_output=True,text=True)
+                result=json.loads(path.read_text())
+                self.assertEqual(result['config']['mode'],mode)
+                self.assertEqual(result['attempts'],16)
+                self.assertEqual(set(result['results']),{'same1','same2','long1','long2'})
+                for e in result['results'].values():
+                    self.assertEqual(set(e),{'6','12','18','32'})
+                    self.assertTrue(all(0<=w<=n==16 for w,n in e.values()))
 if __name__=='__main__':unittest.main()
