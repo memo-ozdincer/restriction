@@ -2633,3 +2633,33 @@ retained-interface separately named; exact baseline weight replays
 compute and signal, not exact Hessian trace. Gaussianity unnecessary
 but no single alternative universally matches. See
 [results](research/experiments/noise_simple_stability/RESULTS.md).
+
+## Looped Transformer council (2026-12-02)
+
+Three independent CPU pilots and targeted follow-ups on terminal-reward
+learned computation without supplied dependency masks. Serialized RPS /
+subtraction expressions: 16 endpoints, all four prefixes fail native
+qualification despite CE perfect primitive tables; 16-leaf chance, at
+most2/64 changed-answer same-multiset pairs. Six syntax-marker CE prefixes:
+closing marker improves length-matched inert native4 71→84/128, raw85/128;
+no qualified forks. Global 2421p noncommuting commands: 0/4 RL, 3/4 CE
+qualify; matched noisy RL preserves native97.85% vs ordinary90.44%,
+modest six/eight-command gains, 16/32 chance. Random depth eliminates late
+loss without improving correctness. Frozen 32-command external chunk
+schedule (predicted intermediate symbols, not oracle) 97→252/288,
+noise96→229 versus ordinary104→148; local skill already exists but
+self-orchestration fails. In-context pointer routing 10224p: static memory
+CE3/3 qualified vs global0/3; RL0/6. Static CE fork 15-hop frozen30.86%,
+ordinary RL22.92%, noisy RL42.71%, ordinary CE17.58%, noisy CE55.21%;
+11-hop noisy RL mainly preserves; noisy CE88.67%; no reliable 31-hop.
+Matched noise-throughout/delayed pure RL acquisition all6 fail. See
+[council summary](research/experiments/ut_council/RESULTS.md), exact
+registered pilot reports, archived weights and independent audits.
+
+User redirected toward genuinely competent published baselines rather
+than new synthetic architecture trials. [Published extension plan](research/experiments/ut_council/PUBLISHED_PLAN.md):
+Kohli looped compositional reasoning, Bansal released progressive prefix
+sum checkpoint, Fan official adaptive loop length generalization. STARS
+already at reported arithmetic loop-depth ceiling; smaller-model/novel
+axis possible but not dispatched. Published comparisons in progress;
+no claim of surpassing published results until baseline verified.
