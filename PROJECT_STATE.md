@@ -2683,3 +2683,23 @@ of paper's large-budget accuracy. [Combined published results and curves](resear
 User identified Saunshi et al. ICLR2025 as especially insightful; [note](research/experiments/ut_council/SAUNSHI_LATENT_THOUGHTS_NOTE.md): parameter vs
 computational depth, logarithmic p-hop construction, soft weight tying vs
 state stability; potential next experiments documented, not launched.
+
+## Saunshi follow-up council (2026-12-02)
+
+Trillium auth expired (keyboard-interactive/hostbased denied); user asked
+to reconnect, no remote job submitted. 28 local CPU endpoints completed
+using isolated Torch2.15.0, no active training. Soft cosine sharing fork
+of three qualified static-memory pointer checkpoints (10,224 hard vs
+35,856 periodic untied): 24 identical-work CE/RL continuations,
+15-hop CE frozen30.86%, hard16.67, free30.73, soft.1 31.51, soft10 34.11;
+11-hop soft10 82.81 vs frozen74.74, counterfactual74.53 vs64.64. RL hard
+40.49% at15 hops, free16.15, soft.1 11.33, soft10 20.96; no soft RL
+superiority. Frozen phase diagnostic seed44 soft.1 RL periodic 27/256
+vs block3 alone repeated172/256; posthoc selected standout only, all
+blocks and seeds reported. P-hop paired CE 8964p first-hop94→100/128,
+p2–4 chance, no native qualified; no logarithmic-depth claim. Symbolic
+F5 equations single seed tied/untied CE800 updates D0 only54/43 of128,
+D1–3 chance. Oracle distractor removal eval-only D0 tied121/128,
+untied76, still arithmetic composition chance. Full larger acquisition
+panels ready unsubmitted; not scaling blindly after failure. See
+[Saunshi council summary](research/experiments/saunshi_council/RESULTS.md).
