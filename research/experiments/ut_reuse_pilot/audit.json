@@ -1,0 +1,2993 @@
+{
+  "records": 8,
+  "max_abs_expected": 0.014726102352142334,
+  "discrepancies": [
+    [
+      "ce-102.json",
+      "frozen",
+      {
+        "width": 32,
+        "ticks": 128,
+        "greedy": 28,
+        "reported": 27,
+        "pair_both": 8,
+        "pair_reported": 6,
+        "expected": 0.2784636914730072,
+        "abs_difference": 0.005421876907348633
+      }
+    ],
+    [
+      "ce-102.json",
+      "fixed",
+      {
+        "width": 32,
+        "ticks": 128,
+        "greedy": 31,
+        "reported": 32,
+        "pair_both": 9,
+        "pair_reported": 10,
+        "expected": 0.3360288143157959,
+        "abs_difference": 0.005664795637130737
+      }
+    ],
+    [
+      "ce-103.json",
+      "frozen",
+      {
+        "width": 32,
+        "ticks": 128,
+        "greedy": 33,
+        "reported": 35,
+        "pair_both": 9,
+        "pair_reported": 10,
+        "expected": 0.3506905138492584,
+        "abs_difference": 0.014726102352142334
+      }
+    ]
+  ],
+  "rows": [
+    {
+      "file": "ce-100.json",
+      "qualified": false,
+      "replay": {
+        "prefix": [
+          {
+            "width": 1,
+            "greedy": 6,
+            "reported": 6,
+            "expected": 0.9972245693206787,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 2,
+            "greedy": 12,
+            "reported": 12,
+            "expected": 0.9872042536735535,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 3,
+            "greedy": 19,
+            "reported": 19,
+            "expected": 0.8359507918357849,
+            "abs_difference": 1.1920928955078125e-07
+          },
+          {
+            "width": 4,
+            "greedy": 29,
+            "reported": 29,
+            "expected": 0.5843623280525208,
+            "abs_difference": 1.7881393432617188e-07
+          }
+        ]
+      }
+    },
+    {
+      "file": "ce-101.json",
+      "qualified": true,
+      "replay": {
+        "frozen": [
+          {
+            "width": 1,
+            "greedy": 6,
+            "reported": 6,
+            "expected": 0.9998876452445984,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 2,
+            "greedy": 12,
+            "reported": 12,
+            "expected": 0.9998525977134705,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 3,
+            "greedy": 24,
+            "reported": 24,
+            "expected": 0.9998077750205994,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 4,
+            "greedy": 48,
+            "reported": 48,
+            "expected": 0.9996679425239563,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 6,
+            "ticks": 6,
+            "greedy": 55,
+            "reported": 55,
+            "pair_both": 20,
+            "pair_reported": 20,
+            "expected": 0.5421335101127625,
+            "abs_difference": 1.1920928955078125e-07
+          },
+          {
+            "width": 6,
+            "ticks": 12,
+            "greedy": 60,
+            "reported": 60,
+            "pair_both": 28,
+            "pair_reported": 28,
+            "expected": 0.6155990958213806,
+            "abs_difference": 1.1920928955078125e-07
+          },
+          {
+            "width": 6,
+            "ticks": 24,
+            "greedy": 55,
+            "reported": 55,
+            "pair_both": 15,
+            "pair_reported": 15,
+            "expected": 0.5473225712776184,
+            "abs_difference": 2.0265579223632812e-06
+          },
+          {
+            "width": 8,
+            "ticks": 6,
+            "greedy": 39,
+            "reported": 39,
+            "pair_both": 11,
+            "pair_reported": 11,
+            "expected": 0.4019289016723633,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 8,
+            "ticks": 16,
+            "greedy": 43,
+            "reported": 43,
+            "pair_both": 16,
+            "pair_reported": 16,
+            "expected": 0.4359239637851715,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 8,
+            "ticks": 32,
+            "greedy": 39,
+            "reported": 39,
+            "pair_both": 7,
+            "pair_reported": 7,
+            "expected": 0.40957531332969666,
+            "abs_difference": 1.1920928955078125e-07
+          },
+          {
+            "width": 16,
+            "ticks": 6,
+            "greedy": 33,
+            "reported": 33,
+            "pair_both": 6,
+            "pair_reported": 6,
+            "expected": 0.3550412654876709,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 16,
+            "ticks": 32,
+            "greedy": 29,
+            "reported": 29,
+            "pair_both": 3,
+            "pair_reported": 3,
+            "expected": 0.30620789527893066,
+            "abs_difference": 1.430511474609375e-06
+          },
+          {
+            "width": 16,
+            "ticks": 64,
+            "greedy": 28,
+            "reported": 28,
+            "pair_both": 2,
+            "pair_reported": 2,
+            "expected": 0.2884734570980072,
+            "abs_difference": 1.5914440155029297e-05
+          },
+          {
+            "width": 32,
+            "ticks": 6,
+            "greedy": 31,
+            "reported": 31,
+            "pair_both": 9,
+            "pair_reported": 9,
+            "expected": 0.3240751624107361,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 32,
+            "ticks": 64,
+            "greedy": 35,
+            "reported": 35,
+            "pair_both": 1,
+            "pair_reported": 1,
+            "expected": 0.3658563792705536,
+            "abs_difference": 8.344650268554688e-07
+          },
+          {
+            "width": 32,
+            "ticks": 128,
+            "greedy": 35,
+            "reported": 35,
+            "pair_both": 1,
+            "pair_reported": 1,
+            "expected": 0.3622727394104004,
+            "abs_difference": 4.559755325317383e-06
+          },
+          {
+            "component_width": 3,
+            "parts": 96,
+            "parts_reported": 96,
+            "greedy": 63,
+            "reported": 63,
+            "joint_and_parts": 63,
+            "joint_and_parts_reported": 63,
+            "expected": 0.6240069270133972,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "component_width": 4,
+            "parts": 83,
+            "parts_reported": 83,
+            "greedy": 44,
+            "reported": 44,
+            "joint_and_parts": 41,
+            "joint_and_parts_reported": 41,
+            "expected": 0.46792545914649963,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "component_width": 8,
+            "parts": 17,
+            "parts_reported": 17,
+            "greedy": 39,
+            "reported": 39,
+            "joint_and_parts": 9,
+            "joint_and_parts_reported": 9,
+            "expected": 0.41112223267555237,
+            "abs_difference": 4.172325134277344e-07
+          }
+        ],
+        "fixed": [
+          {
+            "width": 1,
+            "greedy": 6,
+            "reported": 6,
+            "expected": 0.9999447464942932,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 2,
+            "greedy": 12,
+            "reported": 12,
+            "expected": 0.9999289512634277,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 3,
+            "greedy": 24,
+            "reported": 24,
+            "expected": 0.9999122619628906,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 4,
+            "greedy": 47,
+            "reported": 47,
+            "expected": 0.9789872765541077,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 6,
+            "ticks": 6,
+            "greedy": 45,
+            "reported": 45,
+            "pair_both": 24,
+            "pair_reported": 24,
+            "expected": 0.4779066741466522,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 6,
+            "ticks": 12,
+            "greedy": 72,
+            "reported": 72,
+            "pair_both": 60,
+            "pair_reported": 60,
+            "expected": 0.7309324145317078,
+            "abs_difference": 2.384185791015625e-07
+          },
+          {
+            "width": 6,
+            "ticks": 24,
+            "greedy": 38,
+            "reported": 38,
+            "pair_both": 14,
+            "pair_reported": 14,
+            "expected": 0.3932361304759979,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 8,
+            "ticks": 6,
+            "greedy": 36,
+            "reported": 36,
+            "pair_both": 5,
+            "pair_reported": 5,
+            "expected": 0.3729647099971771,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 8,
+            "ticks": 16,
+            "greedy": 44,
+            "reported": 44,
+            "pair_both": 13,
+            "pair_reported": 13,
+            "expected": 0.47599950432777405,
+            "abs_difference": 2.980232238769531e-07
+          },
+          {
+            "width": 8,
+            "ticks": 32,
+            "greedy": 41,
+            "reported": 41,
+            "pair_both": 8,
+            "pair_reported": 8,
+            "expected": 0.4251502454280853,
+            "abs_difference": 9.5367431640625e-07
+          },
+          {
+            "width": 16,
+            "ticks": 6,
+            "greedy": 33,
+            "reported": 33,
+            "pair_both": 7,
+            "pair_reported": 7,
+            "expected": 0.3532561957836151,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 16,
+            "ticks": 32,
+            "greedy": 36,
+            "reported": 36,
+            "pair_both": 9,
+            "pair_reported": 9,
+            "expected": 0.39488014578819275,
+            "abs_difference": 1.4603137969970703e-06
+          },
+          {
+            "width": 16,
+            "ticks": 64,
+            "greedy": 33,
+            "reported": 33,
+            "pair_both": 9,
+            "pair_reported": 9,
+            "expected": 0.3439274728298187,
+            "abs_difference": 4.172325134277344e-07
+          },
+          {
+            "width": 32,
+            "ticks": 6,
+            "greedy": 33,
+            "reported": 33,
+            "pair_both": 9,
+            "pair_reported": 9,
+            "expected": 0.34859880805015564,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 32,
+            "ticks": 64,
+            "greedy": 34,
+            "reported": 34,
+            "pair_both": 8,
+            "pair_reported": 8,
+            "expected": 0.3687661588191986,
+            "abs_difference": 6.109476089477539e-06
+          },
+          {
+            "width": 32,
+            "ticks": 128,
+            "greedy": 38,
+            "reported": 38,
+            "pair_both": 11,
+            "pair_reported": 11,
+            "expected": 0.3747868239879608,
+            "abs_difference": 0.0013248324394226074
+          },
+          {
+            "component_width": 3,
+            "parts": 96,
+            "parts_reported": 96,
+            "greedy": 70,
+            "reported": 70,
+            "joint_and_parts": 70,
+            "joint_and_parts_reported": 70,
+            "expected": 0.7284731864929199,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "component_width": 4,
+            "parts": 92,
+            "parts_reported": 92,
+            "greedy": 45,
+            "reported": 45,
+            "joint_and_parts": 44,
+            "joint_and_parts_reported": 44,
+            "expected": 0.4665084779262543,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "component_width": 8,
+            "parts": 20,
+            "parts_reported": 20,
+            "greedy": 37,
+            "reported": 37,
+            "joint_and_parts": 9,
+            "joint_and_parts_reported": 9,
+            "expected": 0.3785884380340576,
+            "abs_difference": 5.0961971282958984e-06
+          }
+        ],
+        "noise": [
+          {
+            "width": 1,
+            "greedy": 6,
+            "reported": 6,
+            "expected": 0.9999668002128601,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 2,
+            "greedy": 12,
+            "reported": 12,
+            "expected": 0.99996018409729,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 3,
+            "greedy": 24,
+            "reported": 24,
+            "expected": 0.9999597668647766,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 4,
+            "greedy": 48,
+            "reported": 48,
+            "expected": 0.9999068379402161,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 6,
+            "ticks": 6,
+            "greedy": 50,
+            "reported": 50,
+            "pair_both": 25,
+            "pair_reported": 25,
+            "expected": 0.5096646547317505,
+            "abs_difference": 1.1920928955078125e-07
+          },
+          {
+            "width": 6,
+            "ticks": 12,
+            "greedy": 86,
+            "reported": 86,
+            "pair_both": 76,
+            "pair_reported": 76,
+            "expected": 0.8924662470817566,
+            "abs_difference": 2.384185791015625e-07
+          },
+          {
+            "width": 6,
+            "ticks": 24,
+            "greedy": 55,
+            "reported": 55,
+            "pair_both": 19,
+            "pair_reported": 19,
+            "expected": 0.5715731978416443,
+            "abs_difference": 1.7881393432617188e-07
+          },
+          {
+            "width": 8,
+            "ticks": 6,
+            "greedy": 39,
+            "reported": 39,
+            "pair_both": 4,
+            "pair_reported": 4,
+            "expected": 0.40465402603149414,
+            "abs_difference": 8.940696716308594e-08
+          },
+          {
+            "width": 8,
+            "ticks": 16,
+            "greedy": 65,
+            "reported": 65,
+            "pair_both": 28,
+            "pair_reported": 28,
+            "expected": 0.6762576103210449,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 8,
+            "ticks": 32,
+            "greedy": 53,
+            "reported": 53,
+            "pair_both": 18,
+            "pair_reported": 18,
+            "expected": 0.5671042203903198,
+            "abs_difference": 3.5762786865234375e-07
+          },
+          {
+            "width": 16,
+            "ticks": 6,
+            "greedy": 37,
+            "reported": 37,
+            "pair_both": 6,
+            "pair_reported": 6,
+            "expected": 0.38710546493530273,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 16,
+            "ticks": 32,
+            "greedy": 37,
+            "reported": 37,
+            "pair_both": 7,
+            "pair_reported": 7,
+            "expected": 0.39310336112976074,
+            "abs_difference": 3.8743019104003906e-07
+          },
+          {
+            "width": 16,
+            "ticks": 64,
+            "greedy": 39,
+            "reported": 39,
+            "pair_both": 11,
+            "pair_reported": 11,
+            "expected": 0.41007086634635925,
+            "abs_difference": 2.7477741241455078e-05
+          },
+          {
+            "width": 32,
+            "ticks": 6,
+            "greedy": 31,
+            "reported": 31,
+            "pair_both": 11,
+            "pair_reported": 11,
+            "expected": 0.3261817991733551,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 32,
+            "ticks": 64,
+            "greedy": 36,
+            "reported": 36,
+            "pair_both": 10,
+            "pair_reported": 10,
+            "expected": 0.3658296763896942,
+            "abs_difference": 6.854534149169922e-07
+          },
+          {
+            "width": 32,
+            "ticks": 128,
+            "greedy": 34,
+            "reported": 34,
+            "pair_both": 10,
+            "pair_reported": 10,
+            "expected": 0.34083250164985657,
+            "abs_difference": 0.0004824697971343994
+          },
+          {
+            "component_width": 3,
+            "parts": 96,
+            "parts_reported": 96,
+            "greedy": 86,
+            "reported": 86,
+            "joint_and_parts": 86,
+            "joint_and_parts_reported": 86,
+            "expected": 0.8941603302955627,
+            "abs_difference": 0.0
+          },
+          {
+            "component_width": 4,
+            "parts": 96,
+            "parts_reported": 96,
+            "greedy": 50,
+            "reported": 50,
+            "joint_and_parts": 50,
+            "joint_and_parts_reported": 50,
+            "expected": 0.5251975655555725,
+            "abs_difference": 0.0
+          },
+          {
+            "component_width": 8,
+            "parts": 46,
+            "parts_reported": 46,
+            "greedy": 38,
+            "reported": 38,
+            "joint_and_parts": 21,
+            "joint_and_parts_reported": 21,
+            "expected": 0.39017513394355774,
+            "abs_difference": 6.854534149169922e-07
+          }
+        ],
+        "horizon": [
+          {
+            "width": 1,
+            "greedy": 5,
+            "reported": 5,
+            "expected": 0.8330890536308289,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 2,
+            "greedy": 12,
+            "reported": 12,
+            "expected": 0.9998190999031067,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 3,
+            "greedy": 24,
+            "reported": 24,
+            "expected": 0.9990057945251465,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 4,
+            "greedy": 45,
+            "reported": 45,
+            "expected": 0.9310293197631836,
+            "abs_difference": 1.7881393432617188e-07
+          },
+          {
+            "width": 6,
+            "ticks": 6,
+            "greedy": 58,
+            "reported": 58,
+            "pair_both": 34,
+            "pair_reported": 34,
+            "expected": 0.5918514132499695,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 6,
+            "ticks": 12,
+            "greedy": 70,
+            "reported": 70,
+            "pair_both": 59,
+            "pair_reported": 59,
+            "expected": 0.7302699089050293,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 6,
+            "ticks": 24,
+            "greedy": 77,
+            "reported": 77,
+            "pair_both": 55,
+            "pair_reported": 55,
+            "expected": 0.7944724559783936,
+            "abs_difference": 1.7881393432617188e-07
+          },
+          {
+            "width": 8,
+            "ticks": 6,
+            "greedy": 43,
+            "reported": 43,
+            "pair_both": 7,
+            "pair_reported": 7,
+            "expected": 0.43900755047798157,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 8,
+            "ticks": 16,
+            "greedy": 60,
+            "reported": 60,
+            "pair_both": 22,
+            "pair_reported": 22,
+            "expected": 0.6141499876976013,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 8,
+            "ticks": 32,
+            "greedy": 59,
+            "reported": 59,
+            "pair_both": 30,
+            "pair_reported": 30,
+            "expected": 0.612153172492981,
+            "abs_difference": 1.1920928955078125e-07
+          },
+          {
+            "width": 16,
+            "ticks": 6,
+            "greedy": 34,
+            "reported": 34,
+            "pair_both": 10,
+            "pair_reported": 10,
+            "expected": 0.3516836166381836,
+            "abs_difference": 1.1920928955078125e-07
+          },
+          {
+            "width": 16,
+            "ticks": 32,
+            "greedy": 36,
+            "reported": 36,
+            "pair_both": 8,
+            "pair_reported": 8,
+            "expected": 0.38017475605010986,
+            "abs_difference": 8.940696716308594e-08
+          },
+          {
+            "width": 16,
+            "ticks": 64,
+            "greedy": 38,
+            "reported": 38,
+            "pair_both": 8,
+            "pair_reported": 8,
+            "expected": 0.39834311604499817,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 32,
+            "ticks": 6,
+            "greedy": 28,
+            "reported": 28,
+            "pair_both": 8,
+            "pair_reported": 8,
+            "expected": 0.30424922704696655,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 32,
+            "ticks": 64,
+            "greedy": 33,
+            "reported": 33,
+            "pair_both": 7,
+            "pair_reported": 7,
+            "expected": 0.33805033564567566,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 32,
+            "ticks": 128,
+            "greedy": 32,
+            "reported": 32,
+            "pair_both": 7,
+            "pair_reported": 7,
+            "expected": 0.3404751718044281,
+            "abs_difference": 1.1920928955078125e-07
+          },
+          {
+            "component_width": 3,
+            "parts": 96,
+            "parts_reported": 96,
+            "greedy": 75,
+            "reported": 75,
+            "joint_and_parts": 75,
+            "joint_and_parts_reported": 75,
+            "expected": 0.776386559009552,
+            "abs_difference": 1.7881393432617188e-07
+          },
+          {
+            "component_width": 4,
+            "parts": 93,
+            "parts_reported": 93,
+            "greedy": 50,
+            "reported": 50,
+            "joint_and_parts": 49,
+            "joint_and_parts_reported": 49,
+            "expected": 0.529049277305603,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "component_width": 8,
+            "parts": 29,
+            "parts_reported": 29,
+            "greedy": 36,
+            "reported": 36,
+            "joint_and_parts": 14,
+            "joint_and_parts_reported": 14,
+            "expected": 0.36245954036712646,
+            "abs_difference": 1.1026859283447266e-06
+          }
+        ],
+        "both": [
+          {
+            "width": 1,
+            "greedy": 6,
+            "reported": 6,
+            "expected": 0.9999645352363586,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 2,
+            "greedy": 12,
+            "reported": 12,
+            "expected": 0.9999179840087891,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 3,
+            "greedy": 24,
+            "reported": 24,
+            "expected": 0.9999551773071289,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 4,
+            "greedy": 48,
+            "reported": 48,
+            "expected": 0.9999432563781738,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 6,
+            "ticks": 6,
+            "greedy": 67,
+            "reported": 67,
+            "pair_both": 42,
+            "pair_reported": 42,
+            "expected": 0.6858088374137878,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 6,
+            "ticks": 12,
+            "greedy": 78,
+            "reported": 78,
+            "pair_both": 79,
+            "pair_reported": 79,
+            "expected": 0.8231291770935059,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 6,
+            "ticks": 24,
+            "greedy": 53,
+            "reported": 53,
+            "pair_both": 33,
+            "pair_reported": 33,
+            "expected": 0.5445606112480164,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 8,
+            "ticks": 6,
+            "greedy": 40,
+            "reported": 40,
+            "pair_both": 10,
+            "pair_reported": 10,
+            "expected": 0.4170897901058197,
+            "abs_difference": 8.940696716308594e-08
+          },
+          {
+            "width": 8,
+            "ticks": 16,
+            "greedy": 62,
+            "reported": 62,
+            "pair_both": 33,
+            "pair_reported": 33,
+            "expected": 0.638460636138916,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 8,
+            "ticks": 32,
+            "greedy": 52,
+            "reported": 52,
+            "pair_both": 20,
+            "pair_reported": 20,
+            "expected": 0.534755289554596,
+            "abs_difference": 5.960464477539062e-07
+          },
+          {
+            "width": 16,
+            "ticks": 6,
+            "greedy": 38,
+            "reported": 38,
+            "pair_both": 4,
+            "pair_reported": 4,
+            "expected": 0.3939730226993561,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 16,
+            "ticks": 32,
+            "greedy": 36,
+            "reported": 36,
+            "pair_both": 4,
+            "pair_reported": 4,
+            "expected": 0.37783798575401306,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 16,
+            "ticks": 64,
+            "greedy": 37,
+            "reported": 37,
+            "pair_both": 4,
+            "pair_reported": 4,
+            "expected": 0.3772315979003906,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 32,
+            "ticks": 6,
+            "greedy": 34,
+            "reported": 34,
+            "pair_both": 7,
+            "pair_reported": 7,
+            "expected": 0.34632787108421326,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 32,
+            "ticks": 64,
+            "greedy": 30,
+            "reported": 30,
+            "pair_both": 1,
+            "pair_reported": 1,
+            "expected": 0.3235083520412445,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 32,
+            "ticks": 128,
+            "greedy": 30,
+            "reported": 30,
+            "pair_both": 1,
+            "pair_reported": 1,
+            "expected": 0.3237052261829376,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "component_width": 3,
+            "parts": 96,
+            "parts_reported": 96,
+            "greedy": 85,
+            "reported": 85,
+            "joint_and_parts": 85,
+            "joint_and_parts_reported": 85,
+            "expected": 0.8789235949516296,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "component_width": 4,
+            "parts": 96,
+            "parts_reported": 96,
+            "greedy": 55,
+            "reported": 55,
+            "joint_and_parts": 55,
+            "joint_and_parts_reported": 55,
+            "expected": 0.5634765028953552,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "component_width": 8,
+            "parts": 32,
+            "parts_reported": 32,
+            "greedy": 28,
+            "reported": 28,
+            "joint_and_parts": 15,
+            "joint_and_parts_reported": 15,
+            "expected": 0.2814059555530548,
+            "abs_difference": 2.9802322387695312e-08
+          }
+        ]
+      }
+    },
+    {
+      "file": "ce-102.json",
+      "qualified": true,
+      "replay": {
+        "frozen": [
+          {
+            "width": 1,
+            "greedy": 6,
+            "reported": 6,
+            "expected": 0.9997296929359436,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 2,
+            "greedy": 12,
+            "reported": 12,
+            "expected": 0.9994918704032898,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 3,
+            "greedy": 24,
+            "reported": 24,
+            "expected": 0.9987668991088867,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 4,
+            "greedy": 47,
+            "reported": 47,
+            "expected": 0.9849840998649597,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 6,
+            "ticks": 6,
+            "greedy": 36,
+            "reported": 36,
+            "pair_both": 19,
+            "pair_reported": 19,
+            "expected": 0.36910977959632874,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 6,
+            "ticks": 12,
+            "greedy": 31,
+            "reported": 31,
+            "pair_both": 17,
+            "pair_reported": 17,
+            "expected": 0.3068796992301941,
+            "abs_difference": 5.364418029785156e-07
+          },
+          {
+            "width": 6,
+            "ticks": 24,
+            "greedy": 29,
+            "reported": 29,
+            "pair_both": 13,
+            "pair_reported": 13,
+            "expected": 0.2957526445388794,
+            "abs_difference": 2.384185791015625e-07
+          },
+          {
+            "width": 8,
+            "ticks": 6,
+            "greedy": 37,
+            "reported": 37,
+            "pair_both": 12,
+            "pair_reported": 12,
+            "expected": 0.3654153347015381,
+            "abs_difference": 1.4901161193847656e-07
+          },
+          {
+            "width": 8,
+            "ticks": 16,
+            "greedy": 32,
+            "reported": 32,
+            "pair_both": 4,
+            "pair_reported": 4,
+            "expected": 0.32641682028770447,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 8,
+            "ticks": 32,
+            "greedy": 40,
+            "reported": 40,
+            "pair_both": 5,
+            "pair_reported": 5,
+            "expected": 0.4012678861618042,
+            "abs_difference": 6.258487701416016e-07
+          },
+          {
+            "width": 16,
+            "ticks": 6,
+            "greedy": 33,
+            "reported": 33,
+            "pair_both": 9,
+            "pair_reported": 9,
+            "expected": 0.35596486926078796,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 16,
+            "ticks": 32,
+            "greedy": 29,
+            "reported": 29,
+            "pair_both": 10,
+            "pair_reported": 10,
+            "expected": 0.3289429545402527,
+            "abs_difference": 2.905726432800293e-05
+          },
+          {
+            "width": 16,
+            "ticks": 64,
+            "greedy": 33,
+            "reported": 33,
+            "pair_both": 13,
+            "pair_reported": 14,
+            "expected": 0.35151156783103943,
+            "abs_difference": 0.0005105137825012207
+          },
+          {
+            "width": 32,
+            "ticks": 6,
+            "greedy": 33,
+            "reported": 33,
+            "pair_both": 5,
+            "pair_reported": 5,
+            "expected": 0.34011760354042053,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 32,
+            "ticks": 64,
+            "greedy": 31,
+            "reported": 31,
+            "pair_both": 9,
+            "pair_reported": 9,
+            "expected": 0.3280811905860901,
+            "abs_difference": 1.4185905456542969e-05
+          },
+          {
+            "width": 32,
+            "ticks": 128,
+            "greedy": 28,
+            "reported": 27,
+            "pair_both": 8,
+            "pair_reported": 6,
+            "expected": 0.2784636914730072,
+            "abs_difference": 0.005421876907348633
+          },
+          {
+            "component_width": 3,
+            "parts": 96,
+            "parts_reported": 96,
+            "greedy": 27,
+            "reported": 27,
+            "joint_and_parts": 27,
+            "joint_and_parts_reported": 27,
+            "expected": 0.2902810275554657,
+            "abs_difference": 2.980232238769531e-07
+          },
+          {
+            "component_width": 4,
+            "parts": 48,
+            "parts_reported": 48,
+            "greedy": 35,
+            "reported": 35,
+            "joint_and_parts": 22,
+            "joint_and_parts_reported": 22,
+            "expected": 0.363080233335495,
+            "abs_difference": 2.980232238769531e-07
+          },
+          {
+            "component_width": 8,
+            "parts": 12,
+            "parts_reported": 12,
+            "greedy": 27,
+            "reported": 27,
+            "joint_and_parts": 6,
+            "joint_and_parts_reported": 6,
+            "expected": 0.27091073989868164,
+            "abs_difference": 7.539987564086914e-06
+          }
+        ],
+        "fixed": [
+          {
+            "width": 1,
+            "greedy": 6,
+            "reported": 6,
+            "expected": 0.9993646144866943,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 2,
+            "greedy": 12,
+            "reported": 12,
+            "expected": 0.9613216519355774,
+            "abs_difference": 8.344650268554688e-07
+          },
+          {
+            "width": 3,
+            "greedy": 20,
+            "reported": 20,
+            "expected": 0.8273776173591614,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 4,
+            "greedy": 39,
+            "reported": 39,
+            "expected": 0.806943416595459,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 6,
+            "ticks": 6,
+            "greedy": 32,
+            "reported": 32,
+            "pair_both": 12,
+            "pair_reported": 12,
+            "expected": 0.3584912121295929,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 6,
+            "ticks": 12,
+            "greedy": 26,
+            "reported": 26,
+            "pair_both": 8,
+            "pair_reported": 8,
+            "expected": 0.257739394903183,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 6,
+            "ticks": 24,
+            "greedy": 34,
+            "reported": 34,
+            "pair_both": 14,
+            "pair_reported": 14,
+            "expected": 0.34098970890045166,
+            "abs_difference": 2.1457672119140625e-06
+          },
+          {
+            "width": 8,
+            "ticks": 6,
+            "greedy": 35,
+            "reported": 35,
+            "pair_both": 2,
+            "pair_reported": 2,
+            "expected": 0.3663874566555023,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 8,
+            "ticks": 16,
+            "greedy": 31,
+            "reported": 31,
+            "pair_both": 2,
+            "pair_reported": 2,
+            "expected": 0.31900903582572937,
+            "abs_difference": 1.4901161193847656e-07
+          },
+          {
+            "width": 8,
+            "ticks": 32,
+            "greedy": 34,
+            "reported": 34,
+            "pair_both": 12,
+            "pair_reported": 12,
+            "expected": 0.345528244972229,
+            "abs_difference": 3.24249267578125e-05
+          },
+          {
+            "width": 16,
+            "ticks": 6,
+            "greedy": 32,
+            "reported": 32,
+            "pair_both": 6,
+            "pair_reported": 6,
+            "expected": 0.32550719380378723,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 16,
+            "ticks": 32,
+            "greedy": 35,
+            "reported": 35,
+            "pair_both": 2,
+            "pair_reported": 2,
+            "expected": 0.36401572823524475,
+            "abs_difference": 4.887580871582031e-06
+          },
+          {
+            "width": 16,
+            "ticks": 64,
+            "greedy": 29,
+            "reported": 29,
+            "pair_both": 10,
+            "pair_reported": 10,
+            "expected": 0.3071350157260895,
+            "abs_difference": 0.0009165406227111816
+          },
+          {
+            "width": 32,
+            "ticks": 6,
+            "greedy": 39,
+            "reported": 39,
+            "pair_both": 3,
+            "pair_reported": 3,
+            "expected": 0.3806612491607666,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 32,
+            "ticks": 64,
+            "greedy": 29,
+            "reported": 29,
+            "pair_both": 3,
+            "pair_reported": 3,
+            "expected": 0.2912048101425171,
+            "abs_difference": 6.625056266784668e-05
+          },
+          {
+            "width": 32,
+            "ticks": 128,
+            "greedy": 31,
+            "reported": 32,
+            "pair_both": 9,
+            "pair_reported": 10,
+            "expected": 0.3360288143157959,
+            "abs_difference": 0.005664795637130737
+          },
+          {
+            "component_width": 3,
+            "parts": 64,
+            "parts_reported": 64,
+            "greedy": 35,
+            "reported": 35,
+            "joint_and_parts": 27,
+            "joint_and_parts_reported": 27,
+            "expected": 0.3352513313293457,
+            "abs_difference": 0.0
+          },
+          {
+            "component_width": 4,
+            "parts": 31,
+            "parts_reported": 31,
+            "greedy": 39,
+            "reported": 39,
+            "joint_and_parts": 14,
+            "joint_and_parts_reported": 14,
+            "expected": 0.40138840675354004,
+            "abs_difference": 1.1920928955078125e-07
+          },
+          {
+            "component_width": 8,
+            "parts": 9,
+            "parts_reported": 9,
+            "greedy": 24,
+            "reported": 24,
+            "joint_and_parts": 4,
+            "joint_and_parts_reported": 4,
+            "expected": 0.2527593672275543,
+            "abs_difference": 3.814697265625e-06
+          }
+        ],
+        "noise": [
+          {
+            "width": 1,
+            "greedy": 6,
+            "reported": 6,
+            "expected": 0.999947726726532,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 2,
+            "greedy": 12,
+            "reported": 12,
+            "expected": 0.9999454617500305,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 3,
+            "greedy": 24,
+            "reported": 24,
+            "expected": 0.9979035258293152,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 4,
+            "greedy": 46,
+            "reported": 46,
+            "expected": 0.9474451541900635,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 6,
+            "ticks": 6,
+            "greedy": 37,
+            "reported": 37,
+            "pair_both": 26,
+            "pair_reported": 26,
+            "expected": 0.4003814160823822,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 6,
+            "ticks": 12,
+            "greedy": 37,
+            "reported": 37,
+            "pair_both": 13,
+            "pair_reported": 13,
+            "expected": 0.3872462213039398,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 6,
+            "ticks": 24,
+            "greedy": 36,
+            "reported": 36,
+            "pair_both": 14,
+            "pair_reported": 14,
+            "expected": 0.367459774017334,
+            "abs_difference": 2.6226043701171875e-06
+          },
+          {
+            "width": 8,
+            "ticks": 6,
+            "greedy": 31,
+            "reported": 31,
+            "pair_both": 8,
+            "pair_reported": 8,
+            "expected": 0.3360631763935089,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 8,
+            "ticks": 16,
+            "greedy": 45,
+            "reported": 45,
+            "pair_both": 13,
+            "pair_reported": 13,
+            "expected": 0.46800994873046875,
+            "abs_difference": 1.4901161193847656e-07
+          },
+          {
+            "width": 8,
+            "ticks": 32,
+            "greedy": 45,
+            "reported": 45,
+            "pair_both": 15,
+            "pair_reported": 15,
+            "expected": 0.4565778076648712,
+            "abs_difference": 1.2189149856567383e-05
+          },
+          {
+            "width": 16,
+            "ticks": 6,
+            "greedy": 30,
+            "reported": 30,
+            "pair_both": 5,
+            "pair_reported": 5,
+            "expected": 0.3170972466468811,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 16,
+            "ticks": 32,
+            "greedy": 33,
+            "reported": 33,
+            "pair_both": 12,
+            "pair_reported": 12,
+            "expected": 0.33888599276542664,
+            "abs_difference": 4.172325134277344e-07
+          },
+          {
+            "width": 16,
+            "ticks": 64,
+            "greedy": 32,
+            "reported": 32,
+            "pair_both": 9,
+            "pair_reported": 9,
+            "expected": 0.32924312353134155,
+            "abs_difference": 2.2649765014648438e-06
+          },
+          {
+            "width": 32,
+            "ticks": 6,
+            "greedy": 34,
+            "reported": 34,
+            "pair_both": 7,
+            "pair_reported": 7,
+            "expected": 0.3583211898803711,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 32,
+            "ticks": 64,
+            "greedy": 35,
+            "reported": 35,
+            "pair_both": 12,
+            "pair_reported": 12,
+            "expected": 0.3697013556957245,
+            "abs_difference": 0.00011211633682250977
+          },
+          {
+            "width": 32,
+            "ticks": 128,
+            "greedy": 26,
+            "reported": 26,
+            "pair_both": 3,
+            "pair_reported": 3,
+            "expected": 0.2878718078136444,
+            "abs_difference": 0.004902839660644531
+          },
+          {
+            "component_width": 3,
+            "parts": 96,
+            "parts_reported": 96,
+            "greedy": 49,
+            "reported": 49,
+            "joint_and_parts": 49,
+            "joint_and_parts_reported": 49,
+            "expected": 0.49856486916542053,
+            "abs_difference": 8.940696716308594e-08
+          },
+          {
+            "component_width": 4,
+            "parts": 57,
+            "parts_reported": 57,
+            "greedy": 40,
+            "reported": 40,
+            "joint_and_parts": 24,
+            "joint_and_parts_reported": 24,
+            "expected": 0.4075687825679779,
+            "abs_difference": 3.2782554626464844e-07
+          },
+          {
+            "component_width": 8,
+            "parts": 9,
+            "parts_reported": 9,
+            "greedy": 26,
+            "reported": 26,
+            "joint_and_parts": 4,
+            "joint_and_parts_reported": 4,
+            "expected": 0.26895949244499207,
+            "abs_difference": 7.152557373046875e-07
+          }
+        ],
+        "horizon": [
+          {
+            "width": 1,
+            "greedy": 6,
+            "reported": 6,
+            "expected": 0.9999074935913086,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 2,
+            "greedy": 11,
+            "reported": 11,
+            "expected": 0.9160119891166687,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 3,
+            "greedy": 20,
+            "reported": 20,
+            "expected": 0.8228263854980469,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 4,
+            "greedy": 33,
+            "reported": 33,
+            "expected": 0.678880512714386,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 6,
+            "ticks": 6,
+            "greedy": 46,
+            "reported": 46,
+            "pair_both": 20,
+            "pair_reported": 20,
+            "expected": 0.45515239238739014,
+            "abs_difference": 2.682209014892578e-07
+          },
+          {
+            "width": 6,
+            "ticks": 12,
+            "greedy": 49,
+            "reported": 49,
+            "pair_both": 12,
+            "pair_reported": 12,
+            "expected": 0.5026522278785706,
+            "abs_difference": 1.1920928955078125e-07
+          },
+          {
+            "width": 6,
+            "ticks": 24,
+            "greedy": 44,
+            "reported": 44,
+            "pair_both": 14,
+            "pair_reported": 14,
+            "expected": 0.45902058482170105,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 8,
+            "ticks": 6,
+            "greedy": 27,
+            "reported": 27,
+            "pair_both": 5,
+            "pair_reported": 5,
+            "expected": 0.29490968585014343,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 8,
+            "ticks": 16,
+            "greedy": 35,
+            "reported": 35,
+            "pair_both": 10,
+            "pair_reported": 10,
+            "expected": 0.35177937150001526,
+            "abs_difference": 5.364418029785156e-07
+          },
+          {
+            "width": 8,
+            "ticks": 32,
+            "greedy": 31,
+            "reported": 31,
+            "pair_both": 8,
+            "pair_reported": 8,
+            "expected": 0.3194095194339752,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 16,
+            "ticks": 6,
+            "greedy": 30,
+            "reported": 30,
+            "pair_both": 9,
+            "pair_reported": 9,
+            "expected": 0.3132818043231964,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 16,
+            "ticks": 32,
+            "greedy": 30,
+            "reported": 30,
+            "pair_both": 9,
+            "pair_reported": 9,
+            "expected": 0.30899330973625183,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 16,
+            "ticks": 64,
+            "greedy": 30,
+            "reported": 30,
+            "pair_both": 8,
+            "pair_reported": 8,
+            "expected": 0.3061157166957855,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 32,
+            "ticks": 6,
+            "greedy": 29,
+            "reported": 29,
+            "pair_both": 11,
+            "pair_reported": 11,
+            "expected": 0.3039141297340393,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 32,
+            "ticks": 64,
+            "greedy": 30,
+            "reported": 30,
+            "pair_both": 2,
+            "pair_reported": 2,
+            "expected": 0.30684617161750793,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 32,
+            "ticks": 128,
+            "greedy": 30,
+            "reported": 30,
+            "pair_both": 2,
+            "pair_reported": 2,
+            "expected": 0.3071812093257904,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "component_width": 3,
+            "parts": 69,
+            "parts_reported": 69,
+            "greedy": 32,
+            "reported": 32,
+            "joint_and_parts": 25,
+            "joint_and_parts_reported": 25,
+            "expected": 0.3422934114933014,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "component_width": 4,
+            "parts": 43,
+            "parts_reported": 43,
+            "greedy": 40,
+            "reported": 40,
+            "joint_and_parts": 22,
+            "joint_and_parts_reported": 22,
+            "expected": 0.409160852432251,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "component_width": 8,
+            "parts": 9,
+            "parts_reported": 9,
+            "greedy": 31,
+            "reported": 31,
+            "joint_and_parts": 8,
+            "joint_and_parts_reported": 8,
+            "expected": 0.32496920228004456,
+            "abs_difference": 2.9802322387695312e-08
+          }
+        ],
+        "both": [
+          {
+            "width": 1,
+            "greedy": 6,
+            "reported": 6,
+            "expected": 0.9998992085456848,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 2,
+            "greedy": 11,
+            "reported": 11,
+            "expected": 0.9166513085365295,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 3,
+            "greedy": 24,
+            "reported": 24,
+            "expected": 0.9888880252838135,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 4,
+            "greedy": 36,
+            "reported": 36,
+            "expected": 0.7444015145301819,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 6,
+            "ticks": 6,
+            "greedy": 41,
+            "reported": 41,
+            "pair_both": 17,
+            "pair_reported": 17,
+            "expected": 0.4319182336330414,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 6,
+            "ticks": 12,
+            "greedy": 45,
+            "reported": 45,
+            "pair_both": 16,
+            "pair_reported": 16,
+            "expected": 0.4624835252761841,
+            "abs_difference": 8.940696716308594e-08
+          },
+          {
+            "width": 6,
+            "ticks": 24,
+            "greedy": 51,
+            "reported": 51,
+            "pair_both": 13,
+            "pair_reported": 13,
+            "expected": 0.5329026579856873,
+            "abs_difference": 2.2590160369873047e-05
+          },
+          {
+            "width": 8,
+            "ticks": 6,
+            "greedy": 41,
+            "reported": 41,
+            "pair_both": 8,
+            "pair_reported": 8,
+            "expected": 0.4200291335582733,
+            "abs_difference": 1.7881393432617188e-07
+          },
+          {
+            "width": 8,
+            "ticks": 16,
+            "greedy": 36,
+            "reported": 36,
+            "pair_both": 13,
+            "pair_reported": 13,
+            "expected": 0.36903905868530273,
+            "abs_difference": 8.940696716308594e-08
+          },
+          {
+            "width": 8,
+            "ticks": 32,
+            "greedy": 39,
+            "reported": 39,
+            "pair_both": 12,
+            "pair_reported": 12,
+            "expected": 0.4100554883480072,
+            "abs_difference": 8.940696716308594e-07
+          },
+          {
+            "width": 16,
+            "ticks": 6,
+            "greedy": 32,
+            "reported": 32,
+            "pair_both": 9,
+            "pair_reported": 9,
+            "expected": 0.346126914024353,
+            "abs_difference": 2.086162567138672e-07
+          },
+          {
+            "width": 16,
+            "ticks": 32,
+            "greedy": 27,
+            "reported": 27,
+            "pair_both": 13,
+            "pair_reported": 13,
+            "expected": 0.28469356894493103,
+            "abs_difference": 1.0192394256591797e-05
+          },
+          {
+            "width": 16,
+            "ticks": 64,
+            "greedy": 27,
+            "reported": 27,
+            "pair_both": 11,
+            "pair_reported": 11,
+            "expected": 0.2803246080875397,
+            "abs_difference": 1.6570091247558594e-05
+          },
+          {
+            "width": 32,
+            "ticks": 6,
+            "greedy": 33,
+            "reported": 33,
+            "pair_both": 16,
+            "pair_reported": 16,
+            "expected": 0.34087976813316345,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 32,
+            "ticks": 64,
+            "greedy": 32,
+            "reported": 32,
+            "pair_both": 14,
+            "pair_reported": 14,
+            "expected": 0.33502745628356934,
+            "abs_difference": 8.940696716308594e-08
+          },
+          {
+            "width": 32,
+            "ticks": 128,
+            "greedy": 33,
+            "reported": 33,
+            "pair_both": 14,
+            "pair_reported": 15,
+            "expected": 0.3438229262828827,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "component_width": 3,
+            "parts": 96,
+            "parts_reported": 96,
+            "greedy": 44,
+            "reported": 44,
+            "joint_and_parts": 44,
+            "joint_and_parts_reported": 44,
+            "expected": 0.45783695578575134,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "component_width": 4,
+            "parts": 51,
+            "parts_reported": 51,
+            "greedy": 38,
+            "reported": 38,
+            "joint_and_parts": 26,
+            "joint_and_parts_reported": 26,
+            "expected": 0.39770546555519104,
+            "abs_difference": 0.0
+          },
+          {
+            "component_width": 8,
+            "parts": 11,
+            "parts_reported": 11,
+            "greedy": 40,
+            "reported": 40,
+            "joint_and_parts": 4,
+            "joint_and_parts_reported": 4,
+            "expected": 0.4170221984386444,
+            "abs_difference": 3.2454729080200195e-05
+          }
+        ]
+      }
+    },
+    {
+      "file": "ce-103.json",
+      "qualified": true,
+      "replay": {
+        "frozen": [
+          {
+            "width": 1,
+            "greedy": 6,
+            "reported": 6,
+            "expected": 0.9996016621589661,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 2,
+            "greedy": 12,
+            "reported": 12,
+            "expected": 0.998248815536499,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 3,
+            "greedy": 24,
+            "reported": 24,
+            "expected": 0.9965576529502869,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 4,
+            "greedy": 47,
+            "reported": 47,
+            "expected": 0.9578208327293396,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 6,
+            "ticks": 6,
+            "greedy": 54,
+            "reported": 54,
+            "pair_both": 10,
+            "pair_reported": 10,
+            "expected": 0.5540617108345032,
+            "abs_difference": 1.1920928955078125e-07
+          },
+          {
+            "width": 6,
+            "ticks": 12,
+            "greedy": 40,
+            "reported": 40,
+            "pair_both": 13,
+            "pair_reported": 13,
+            "expected": 0.42188453674316406,
+            "abs_difference": 4.76837158203125e-07
+          },
+          {
+            "width": 6,
+            "ticks": 24,
+            "greedy": 37,
+            "reported": 37,
+            "pair_both": 16,
+            "pair_reported": 16,
+            "expected": 0.3592628240585327,
+            "abs_difference": 2.115964889526367e-06
+          },
+          {
+            "width": 8,
+            "ticks": 6,
+            "greedy": 33,
+            "reported": 33,
+            "pair_both": 9,
+            "pair_reported": 9,
+            "expected": 0.3605664074420929,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 8,
+            "ticks": 16,
+            "greedy": 38,
+            "reported": 38,
+            "pair_both": 22,
+            "pair_reported": 22,
+            "expected": 0.38253578543663025,
+            "abs_difference": 4.76837158203125e-07
+          },
+          {
+            "width": 8,
+            "ticks": 32,
+            "greedy": 38,
+            "reported": 38,
+            "pair_both": 8,
+            "pair_reported": 8,
+            "expected": 0.4001336097717285,
+            "abs_difference": 1.3500452041625977e-05
+          },
+          {
+            "width": 16,
+            "ticks": 6,
+            "greedy": 29,
+            "reported": 29,
+            "pair_both": 3,
+            "pair_reported": 3,
+            "expected": 0.29773274064064026,
+            "abs_difference": 8.940696716308594e-08
+          },
+          {
+            "width": 16,
+            "ticks": 32,
+            "greedy": 40,
+            "reported": 40,
+            "pair_both": 5,
+            "pair_reported": 5,
+            "expected": 0.40542110800743103,
+            "abs_difference": 0.00016301870346069336
+          },
+          {
+            "width": 16,
+            "ticks": 64,
+            "greedy": 36,
+            "reported": 36,
+            "pair_both": 9,
+            "pair_reported": 9,
+            "expected": 0.3613053560256958,
+            "abs_difference": 0.0019359886646270752
+          },
+          {
+            "width": 32,
+            "ticks": 6,
+            "greedy": 30,
+            "reported": 30,
+            "pair_both": 1,
+            "pair_reported": 1,
+            "expected": 0.3069719970226288,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 32,
+            "ticks": 64,
+            "greedy": 35,
+            "reported": 35,
+            "pair_both": 11,
+            "pair_reported": 11,
+            "expected": 0.35158371925354004,
+            "abs_difference": 2.3931264877319336e-05
+          },
+          {
+            "width": 32,
+            "ticks": 128,
+            "greedy": 33,
+            "reported": 35,
+            "pair_both": 9,
+            "pair_reported": 10,
+            "expected": 0.3506905138492584,
+            "abs_difference": 0.014726102352142334
+          },
+          {
+            "component_width": 3,
+            "parts": 96,
+            "parts_reported": 96,
+            "greedy": 42,
+            "reported": 42,
+            "joint_and_parts": 42,
+            "joint_and_parts_reported": 42,
+            "expected": 0.45842769742012024,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "component_width": 4,
+            "parts": 61,
+            "parts_reported": 61,
+            "greedy": 38,
+            "reported": 38,
+            "joint_and_parts": 22,
+            "joint_and_parts_reported": 22,
+            "expected": 0.38070401549339294,
+            "abs_difference": 8.940696716308594e-08
+          },
+          {
+            "component_width": 8,
+            "parts": 9,
+            "parts_reported": 9,
+            "greedy": 34,
+            "reported": 34,
+            "joint_and_parts": 5,
+            "joint_and_parts_reported": 5,
+            "expected": 0.351982980966568,
+            "abs_difference": 3.546476364135742e-06
+          }
+        ],
+        "fixed": [
+          {
+            "width": 1,
+            "greedy": 6,
+            "reported": 6,
+            "expected": 0.999932587146759,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 2,
+            "greedy": 12,
+            "reported": 12,
+            "expected": 0.9996318817138672,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 3,
+            "greedy": 21,
+            "reported": 21,
+            "expected": 0.874143123626709,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 4,
+            "greedy": 40,
+            "reported": 40,
+            "expected": 0.8352320790290833,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 6,
+            "ticks": 6,
+            "greedy": 57,
+            "reported": 57,
+            "pair_both": 23,
+            "pair_reported": 23,
+            "expected": 0.5901055932044983,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 6,
+            "ticks": 12,
+            "greedy": 48,
+            "reported": 48,
+            "pair_both": 28,
+            "pair_reported": 28,
+            "expected": 0.49063435196876526,
+            "abs_difference": 4.76837158203125e-07
+          },
+          {
+            "width": 6,
+            "ticks": 24,
+            "greedy": 49,
+            "reported": 49,
+            "pair_both": 20,
+            "pair_reported": 20,
+            "expected": 0.5042313933372498,
+            "abs_difference": 9.5367431640625e-06
+          },
+          {
+            "width": 8,
+            "ticks": 6,
+            "greedy": 37,
+            "reported": 37,
+            "pair_both": 4,
+            "pair_reported": 4,
+            "expected": 0.3873478174209595,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 8,
+            "ticks": 16,
+            "greedy": 40,
+            "reported": 40,
+            "pair_both": 18,
+            "pair_reported": 18,
+            "expected": 0.41194209456443787,
+            "abs_difference": 5.364418029785156e-07
+          },
+          {
+            "width": 8,
+            "ticks": 32,
+            "greedy": 45,
+            "reported": 45,
+            "pair_both": 10,
+            "pair_reported": 10,
+            "expected": 0.46179184317588806,
+            "abs_difference": 0.0001552104949951172
+          },
+          {
+            "width": 16,
+            "ticks": 6,
+            "greedy": 27,
+            "reported": 27,
+            "pair_both": 4,
+            "pair_reported": 4,
+            "expected": 0.2825556695461273,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 16,
+            "ticks": 32,
+            "greedy": 36,
+            "reported": 36,
+            "pair_both": 11,
+            "pair_reported": 11,
+            "expected": 0.3734699487686157,
+            "abs_difference": 1.6182661056518555e-05
+          },
+          {
+            "width": 16,
+            "ticks": 64,
+            "greedy": 33,
+            "reported": 33,
+            "pair_both": 9,
+            "pair_reported": 9,
+            "expected": 0.3433065712451935,
+            "abs_difference": 0.0004687011241912842
+          },
+          {
+            "width": 32,
+            "ticks": 6,
+            "greedy": 34,
+            "reported": 34,
+            "pair_both": 3,
+            "pair_reported": 3,
+            "expected": 0.3619067668914795,
+            "abs_difference": 8.940696716308594e-08
+          },
+          {
+            "width": 32,
+            "ticks": 64,
+            "greedy": 35,
+            "reported": 35,
+            "pair_both": 0,
+            "pair_reported": 0,
+            "expected": 0.3645857870578766,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 32,
+            "ticks": 128,
+            "greedy": 34,
+            "reported": 34,
+            "pair_both": 0,
+            "pair_reported": 0,
+            "expected": 0.35420140624046326,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "component_width": 3,
+            "parts": 72,
+            "parts_reported": 72,
+            "greedy": 48,
+            "reported": 48,
+            "joint_and_parts": 39,
+            "joint_and_parts_reported": 39,
+            "expected": 0.4947514832019806,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "component_width": 4,
+            "parts": 39,
+            "parts_reported": 39,
+            "greedy": 32,
+            "reported": 32,
+            "joint_and_parts": 11,
+            "joint_and_parts_reported": 11,
+            "expected": 0.3348733186721802,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "component_width": 8,
+            "parts": 7,
+            "parts_reported": 7,
+            "greedy": 37,
+            "reported": 37,
+            "joint_and_parts": 2,
+            "joint_and_parts_reported": 2,
+            "expected": 0.38944244384765625,
+            "abs_difference": 5.677342414855957e-05
+          }
+        ],
+        "noise": [
+          {
+            "width": 1,
+            "greedy": 6,
+            "reported": 6,
+            "expected": 0.9999791979789734,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 2,
+            "greedy": 12,
+            "reported": 12,
+            "expected": 0.9999234080314636,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 3,
+            "greedy": 24,
+            "reported": 24,
+            "expected": 0.9996216893196106,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 4,
+            "greedy": 45,
+            "reported": 45,
+            "expected": 0.9330776333808899,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 6,
+            "ticks": 6,
+            "greedy": 51,
+            "reported": 51,
+            "pair_both": 12,
+            "pair_reported": 12,
+            "expected": 0.5324310660362244,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 6,
+            "ticks": 12,
+            "greedy": 47,
+            "reported": 47,
+            "pair_both": 10,
+            "pair_reported": 10,
+            "expected": 0.4781378507614136,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 6,
+            "ticks": 24,
+            "greedy": 40,
+            "reported": 40,
+            "pair_both": 14,
+            "pair_reported": 14,
+            "expected": 0.39811572432518005,
+            "abs_difference": 6.556510925292969e-07
+          },
+          {
+            "width": 8,
+            "ticks": 6,
+            "greedy": 32,
+            "reported": 32,
+            "pair_both": 4,
+            "pair_reported": 4,
+            "expected": 0.3451937139034271,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 8,
+            "ticks": 16,
+            "greedy": 35,
+            "reported": 35,
+            "pair_both": 8,
+            "pair_reported": 8,
+            "expected": 0.3600829839706421,
+            "abs_difference": 1.4901161193847656e-07
+          },
+          {
+            "width": 8,
+            "ticks": 32,
+            "greedy": 28,
+            "reported": 28,
+            "pair_both": 5,
+            "pair_reported": 5,
+            "expected": 0.2958640158176422,
+            "abs_difference": 2.384185791015625e-06
+          },
+          {
+            "width": 16,
+            "ticks": 6,
+            "greedy": 30,
+            "reported": 30,
+            "pair_both": 3,
+            "pair_reported": 3,
+            "expected": 0.2974559962749481,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 16,
+            "ticks": 32,
+            "greedy": 28,
+            "reported": 28,
+            "pair_both": 3,
+            "pair_reported": 3,
+            "expected": 0.2920239269733429,
+            "abs_difference": 1.1920928955078125e-07
+          },
+          {
+            "width": 16,
+            "ticks": 64,
+            "greedy": 28,
+            "reported": 28,
+            "pair_both": 6,
+            "pair_reported": 6,
+            "expected": 0.30374717712402344,
+            "abs_difference": 5.8710575103759766e-06
+          },
+          {
+            "width": 32,
+            "ticks": 6,
+            "greedy": 35,
+            "reported": 35,
+            "pair_both": 0,
+            "pair_reported": 0,
+            "expected": 0.36293351650238037,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 32,
+            "ticks": 64,
+            "greedy": 33,
+            "reported": 33,
+            "pair_both": 2,
+            "pair_reported": 2,
+            "expected": 0.34924641251564026,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 32,
+            "ticks": 128,
+            "greedy": 36,
+            "reported": 36,
+            "pair_both": 3,
+            "pair_reported": 3,
+            "expected": 0.37503159046173096,
+            "abs_difference": 5.8084726333618164e-05
+          },
+          {
+            "component_width": 3,
+            "parts": 96,
+            "parts_reported": 96,
+            "greedy": 37,
+            "reported": 37,
+            "joint_and_parts": 37,
+            "joint_and_parts_reported": 37,
+            "expected": 0.3928159177303314,
+            "abs_difference": 0.0
+          },
+          {
+            "component_width": 4,
+            "parts": 64,
+            "parts_reported": 64,
+            "greedy": 23,
+            "reported": 23,
+            "joint_and_parts": 16,
+            "joint_and_parts_reported": 16,
+            "expected": 0.24769549071788788,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "component_width": 8,
+            "parts": 8,
+            "parts_reported": 8,
+            "greedy": 32,
+            "reported": 32,
+            "joint_and_parts": 5,
+            "joint_and_parts_reported": 5,
+            "expected": 0.3320125341415405,
+            "abs_difference": 2.9802322387695312e-06
+          }
+        ],
+        "horizon": [
+          {
+            "width": 1,
+            "greedy": 6,
+            "reported": 6,
+            "expected": 0.9999281764030457,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 2,
+            "greedy": 10,
+            "reported": 10,
+            "expected": 0.8710713982582092,
+            "abs_difference": 1.1920928955078125e-07
+          },
+          {
+            "width": 3,
+            "greedy": 20,
+            "reported": 20,
+            "expected": 0.7951099276542664,
+            "abs_difference": 1.7881393432617188e-07
+          },
+          {
+            "width": 4,
+            "greedy": 35,
+            "reported": 35,
+            "expected": 0.7329347729682922,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 6,
+            "ticks": 6,
+            "greedy": 59,
+            "reported": 59,
+            "pair_both": 14,
+            "pair_reported": 14,
+            "expected": 0.6306943297386169,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 6,
+            "ticks": 12,
+            "greedy": 49,
+            "reported": 49,
+            "pair_both": 26,
+            "pair_reported": 26,
+            "expected": 0.52213054895401,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 6,
+            "ticks": 24,
+            "greedy": 47,
+            "reported": 47,
+            "pair_both": 23,
+            "pair_reported": 23,
+            "expected": 0.480520635843277,
+            "abs_difference": 8.046627044677734e-07
+          },
+          {
+            "width": 8,
+            "ticks": 6,
+            "greedy": 33,
+            "reported": 33,
+            "pair_both": 2,
+            "pair_reported": 2,
+            "expected": 0.3400760591030121,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 8,
+            "ticks": 16,
+            "greedy": 44,
+            "reported": 44,
+            "pair_both": 13,
+            "pair_reported": 13,
+            "expected": 0.45679107308387756,
+            "abs_difference": 2.384185791015625e-07
+          },
+          {
+            "width": 8,
+            "ticks": 32,
+            "greedy": 43,
+            "reported": 43,
+            "pair_both": 5,
+            "pair_reported": 5,
+            "expected": 0.4233401119709015,
+            "abs_difference": 1.4901161193847656e-07
+          },
+          {
+            "width": 16,
+            "ticks": 6,
+            "greedy": 29,
+            "reported": 29,
+            "pair_both": 3,
+            "pair_reported": 3,
+            "expected": 0.279763787984848,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 16,
+            "ticks": 32,
+            "greedy": 35,
+            "reported": 35,
+            "pair_both": 12,
+            "pair_reported": 12,
+            "expected": 0.3509085178375244,
+            "abs_difference": 4.1425228118896484e-06
+          },
+          {
+            "width": 16,
+            "ticks": 64,
+            "greedy": 38,
+            "reported": 38,
+            "pair_both": 8,
+            "pair_reported": 8,
+            "expected": 0.37622299790382385,
+            "abs_difference": 1.2308359146118164e-05
+          },
+          {
+            "width": 32,
+            "ticks": 6,
+            "greedy": 35,
+            "reported": 35,
+            "pair_both": 0,
+            "pair_reported": 0,
+            "expected": 0.3605945110321045,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 32,
+            "ticks": 64,
+            "greedy": 35,
+            "reported": 35,
+            "pair_both": 6,
+            "pair_reported": 6,
+            "expected": 0.3484680950641632,
+            "abs_difference": 2.384185791015625e-07
+          },
+          {
+            "width": 32,
+            "ticks": 128,
+            "greedy": 36,
+            "reported": 36,
+            "pair_both": 7,
+            "pair_reported": 7,
+            "expected": 0.35868704319000244,
+            "abs_difference": 3.337860107421875e-06
+          },
+          {
+            "component_width": 3,
+            "parts": 69,
+            "parts_reported": 69,
+            "greedy": 48,
+            "reported": 48,
+            "joint_and_parts": 40,
+            "joint_and_parts_reported": 40,
+            "expected": 0.5051551461219788,
+            "abs_difference": 8.940696716308594e-07
+          },
+          {
+            "component_width": 4,
+            "parts": 57,
+            "parts_reported": 57,
+            "greedy": 35,
+            "reported": 35,
+            "joint_and_parts": 30,
+            "joint_and_parts_reported": 30,
+            "expected": 0.3610495626926422,
+            "abs_difference": 0.0
+          },
+          {
+            "component_width": 8,
+            "parts": 20,
+            "parts_reported": 20,
+            "greedy": 38,
+            "reported": 38,
+            "joint_and_parts": 8,
+            "joint_and_parts_reported": 8,
+            "expected": 0.39771637320518494,
+            "abs_difference": 7.152557373046875e-07
+          }
+        ],
+        "both": [
+          {
+            "width": 1,
+            "greedy": 6,
+            "reported": 6,
+            "expected": 0.9990465044975281,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 2,
+            "greedy": 12,
+            "reported": 12,
+            "expected": 0.9997226595878601,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 3,
+            "greedy": 22,
+            "reported": 22,
+            "expected": 0.9131363034248352,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 4,
+            "greedy": 35,
+            "reported": 35,
+            "expected": 0.7265518307685852,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 6,
+            "ticks": 6,
+            "greedy": 45,
+            "reported": 45,
+            "pair_both": 11,
+            "pair_reported": 11,
+            "expected": 0.4743882715702057,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 6,
+            "ticks": 12,
+            "greedy": 51,
+            "reported": 51,
+            "pair_both": 13,
+            "pair_reported": 13,
+            "expected": 0.5386814475059509,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 6,
+            "ticks": 24,
+            "greedy": 49,
+            "reported": 49,
+            "pair_both": 17,
+            "pair_reported": 17,
+            "expected": 0.507811427116394,
+            "abs_difference": 5.960464477539062e-07
+          },
+          {
+            "width": 8,
+            "ticks": 6,
+            "greedy": 35,
+            "reported": 35,
+            "pair_both": 1,
+            "pair_reported": 1,
+            "expected": 0.37377098202705383,
+            "abs_difference": 1.1920928955078125e-07
+          },
+          {
+            "width": 8,
+            "ticks": 16,
+            "greedy": 43,
+            "reported": 43,
+            "pair_both": 7,
+            "pair_reported": 7,
+            "expected": 0.4444448947906494,
+            "abs_difference": 8.940696716308594e-08
+          },
+          {
+            "width": 8,
+            "ticks": 32,
+            "greedy": 41,
+            "reported": 41,
+            "pair_both": 9,
+            "pair_reported": 9,
+            "expected": 0.4242876470088959,
+            "abs_difference": 9.5367431640625e-07
+          },
+          {
+            "width": 16,
+            "ticks": 6,
+            "greedy": 26,
+            "reported": 26,
+            "pair_both": 2,
+            "pair_reported": 2,
+            "expected": 0.29670360684394836,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 16,
+            "ticks": 32,
+            "greedy": 30,
+            "reported": 30,
+            "pair_both": 4,
+            "pair_reported": 4,
+            "expected": 0.31511402130126953,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 16,
+            "ticks": 64,
+            "greedy": 29,
+            "reported": 29,
+            "pair_both": 2,
+            "pair_reported": 2,
+            "expected": 0.31239137053489685,
+            "abs_difference": 2.4437904357910156e-06
+          },
+          {
+            "width": 32,
+            "ticks": 6,
+            "greedy": 35,
+            "reported": 35,
+            "pair_both": 1,
+            "pair_reported": 1,
+            "expected": 0.36494219303131104,
+            "abs_difference": 2.9802322387695312e-08
+          },
+          {
+            "width": 32,
+            "ticks": 64,
+            "greedy": 35,
+            "reported": 35,
+            "pair_both": 0,
+            "pair_reported": 0,
+            "expected": 0.3646203577518463,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 32,
+            "ticks": 128,
+            "greedy": 35,
+            "reported": 35,
+            "pair_both": 0,
+            "pair_reported": 0,
+            "expected": 0.36462125182151794,
+            "abs_difference": 0.0
+          },
+          {
+            "component_width": 3,
+            "parts": 76,
+            "parts_reported": 76,
+            "greedy": 48,
+            "reported": 48,
+            "joint_and_parts": 42,
+            "joint_and_parts_reported": 42,
+            "expected": 0.5067645311355591,
+            "abs_difference": 1.7881393432617188e-07
+          },
+          {
+            "component_width": 4,
+            "parts": 45,
+            "parts_reported": 45,
+            "greedy": 44,
+            "reported": 44,
+            "joint_and_parts": 20,
+            "joint_and_parts_reported": 20,
+            "expected": 0.455000638961792,
+            "abs_difference": 0.0
+          },
+          {
+            "component_width": 8,
+            "parts": 15,
+            "parts_reported": 15,
+            "greedy": 36,
+            "reported": 36,
+            "joint_and_parts": 5,
+            "joint_and_parts_reported": 5,
+            "expected": 0.37351086735725403,
+            "abs_difference": 1.7881393432617188e-07
+          }
+        ]
+      }
+    },
+    {
+      "file": "rl-100.json",
+      "qualified": false,
+      "replay": {
+        "prefix": [
+          {
+            "width": 1,
+            "greedy": 6,
+            "reported": 6,
+            "expected": 0.9997245669364929,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 2,
+            "greedy": 7,
+            "reported": 7,
+            "expected": 0.5832650661468506,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 3,
+            "greedy": 12,
+            "reported": 12,
+            "expected": 0.499897837638855,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 4,
+            "greedy": 19,
+            "reported": 19,
+            "expected": 0.3958822190761566,
+            "abs_difference": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "file": "rl-101.json",
+      "qualified": false,
+      "replay": {
+        "prefix": [
+          {
+            "width": 1,
+            "greedy": 4,
+            "reported": 4,
+            "expected": 0.6512287259101868,
+            "abs_difference": 1.7881393432617188e-06
+          },
+          {
+            "width": 2,
+            "greedy": 5,
+            "reported": 5,
+            "expected": 0.4166981875896454,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 3,
+            "greedy": 10,
+            "reported": 10,
+            "expected": 0.4166146218776703,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 4,
+            "greedy": 17,
+            "reported": 17,
+            "expected": 0.35415396094322205,
+            "abs_difference": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "file": "rl-102.json",
+      "qualified": false,
+      "replay": {
+        "prefix": [
+          {
+            "width": 1,
+            "greedy": 4,
+            "reported": 4,
+            "expected": 0.6666058301925659,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 2,
+            "greedy": 5,
+            "reported": 5,
+            "expected": 0.4166441261768341,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 3,
+            "greedy": 10,
+            "reported": 10,
+            "expected": 0.41665396094322205,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 4,
+            "greedy": 17,
+            "reported": 17,
+            "expected": 0.3541606366634369,
+            "abs_difference": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "file": "rl-103.json",
+      "qualified": false,
+      "replay": {
+        "prefix": [
+          {
+            "width": 1,
+            "greedy": 5,
+            "reported": 5,
+            "expected": 0.8331286907196045,
+            "abs_difference": 5.960464477539063e-08
+          },
+          {
+            "width": 2,
+            "greedy": 5,
+            "reported": 5,
+            "expected": 0.41669532656669617,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 3,
+            "greedy": 11,
+            "reported": 11,
+            "expected": 0.4583059847354889,
+            "abs_difference": 0.0
+          },
+          {
+            "width": 4,
+            "greedy": 17,
+            "reported": 17,
+            "expected": 0.3541790544986725,
+            "abs_difference": 0.0
+          }
+        ]
+      }
+    }
+  ]
+}

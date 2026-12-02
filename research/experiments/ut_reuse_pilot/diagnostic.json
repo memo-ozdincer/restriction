@@ -1,0 +1,1001 @@
+[
+  {
+    "file": "ce-101.json",
+    "frozen": {
+      "16": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 28,
+          "expected": 0.28848937153816223,
+          "pair_both_correct": 2,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 192,
+            "attention_pair_ticks_per_word": 384
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 144,
+            "attention_pair_ticks_per_word": 432
+          },
+          "4": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 120,
+            "attention_pair_ticks_per_word": 600
+          }
+        }
+      },
+      "32": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 35,
+          "expected": 0.3622681796550751,
+          "pair_both_correct": 1,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 384,
+            "attention_pair_ticks_per_word": 768
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 288,
+            "attention_pair_ticks_per_word": 864
+          },
+          "4": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 240,
+            "attention_pair_ticks_per_word": 1200
+          }
+        }
+      }
+    },
+    "fixed": {
+      "16": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 33,
+          "expected": 0.3439270555973053,
+          "pair_both_correct": 9,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 192,
+            "attention_pair_ticks_per_word": 384
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 144,
+            "attention_pair_ticks_per_word": 432
+          },
+          "4": {
+            "n": 96,
+            "greedy": 86,
+            "all_chunks_correct": 86,
+            "node_ticks_per_word": 120,
+            "attention_pair_ticks_per_word": 600
+          }
+        }
+      },
+      "32": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 38,
+          "expected": 0.3761116564273834,
+          "pair_both_correct": 11,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 384,
+            "attention_pair_ticks_per_word": 768
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 288,
+            "attention_pair_ticks_per_word": 864
+          },
+          "4": {
+            "n": 96,
+            "greedy": 75,
+            "all_chunks_correct": 75,
+            "node_ticks_per_word": 240,
+            "attention_pair_ticks_per_word": 1200
+          }
+        }
+      }
+    },
+    "noise": {
+      "16": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 39,
+          "expected": 0.4100983440876007,
+          "pair_both_correct": 11,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 192,
+            "attention_pair_ticks_per_word": 384
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 144,
+            "attention_pair_ticks_per_word": 432
+          },
+          "4": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 120,
+            "attention_pair_ticks_per_word": 600
+          }
+        }
+      },
+      "32": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 34,
+          "expected": 0.34035003185272217,
+          "pair_both_correct": 10,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 384,
+            "attention_pair_ticks_per_word": 768
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 288,
+            "attention_pair_ticks_per_word": 864
+          },
+          "4": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 240,
+            "attention_pair_ticks_per_word": 1200
+          }
+        }
+      }
+    },
+    "horizon": {
+      "16": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 38,
+          "expected": 0.3983430862426758,
+          "pair_both_correct": 8,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 24,
+            "all_chunks_correct": 2,
+            "node_ticks_per_word": 192,
+            "attention_pair_ticks_per_word": 384
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 144,
+            "attention_pair_ticks_per_word": 432
+          },
+          "4": {
+            "n": 96,
+            "greedy": 68,
+            "all_chunks_correct": 68,
+            "node_ticks_per_word": 120,
+            "attention_pair_ticks_per_word": 600
+          }
+        }
+      },
+      "32": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 32,
+          "expected": 0.34047529101371765,
+          "pair_both_correct": 7,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 35,
+            "all_chunks_correct": 0,
+            "node_ticks_per_word": 384,
+            "attention_pair_ticks_per_word": 768
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 288,
+            "attention_pair_ticks_per_word": 864
+          },
+          "4": {
+            "n": 96,
+            "greedy": 52,
+            "all_chunks_correct": 49,
+            "node_ticks_per_word": 240,
+            "attention_pair_ticks_per_word": 1200
+          }
+        }
+      }
+    },
+    "both": {
+      "16": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 37,
+          "expected": 0.37723156809806824,
+          "pair_both_correct": 4,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 192,
+            "attention_pair_ticks_per_word": 384
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 144,
+            "attention_pair_ticks_per_word": 432
+          },
+          "4": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 120,
+            "attention_pair_ticks_per_word": 600
+          }
+        }
+      },
+      "32": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 30,
+          "expected": 0.32370519638061523,
+          "pair_both_correct": 1,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 384,
+            "attention_pair_ticks_per_word": 768
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 288,
+            "attention_pair_ticks_per_word": 864
+          },
+          "4": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 240,
+            "attention_pair_ticks_per_word": 1200
+          }
+        }
+      }
+    }
+  },
+  {
+    "file": "ce-102.json",
+    "frozen": {
+      "16": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 33,
+          "expected": 0.3510010540485382,
+          "pair_both_correct": 14,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 192,
+            "attention_pair_ticks_per_word": 384
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 144,
+            "attention_pair_ticks_per_word": 432
+          },
+          "4": {
+            "n": 96,
+            "greedy": 90,
+            "all_chunks_correct": 90,
+            "node_ticks_per_word": 120,
+            "attention_pair_ticks_per_word": 600
+          }
+        }
+      },
+      "32": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 27,
+          "expected": 0.28388556838035583,
+          "pair_both_correct": 6,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 384,
+            "attention_pair_ticks_per_word": 768
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 288,
+            "attention_pair_ticks_per_word": 864
+          },
+          "4": {
+            "n": 96,
+            "greedy": 75,
+            "all_chunks_correct": 75,
+            "node_ticks_per_word": 240,
+            "attention_pair_ticks_per_word": 1200
+          }
+        }
+      }
+    },
+    "fixed": {
+      "16": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 29,
+          "expected": 0.30805155634880066,
+          "pair_both_correct": 10,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 192,
+            "attention_pair_ticks_per_word": 384
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 144,
+            "attention_pair_ticks_per_word": 432
+          },
+          "4": {
+            "n": 96,
+            "greedy": 52,
+            "all_chunks_correct": 43,
+            "node_ticks_per_word": 120,
+            "attention_pair_ticks_per_word": 600
+          }
+        }
+      },
+      "32": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 32,
+          "expected": 0.34169360995292664,
+          "pair_both_correct": 10,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 384,
+            "attention_pair_ticks_per_word": 768
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 288,
+            "attention_pair_ticks_per_word": 864
+          },
+          "4": {
+            "n": 96,
+            "greedy": 40,
+            "all_chunks_correct": 22,
+            "node_ticks_per_word": 240,
+            "attention_pair_ticks_per_word": 1200
+          }
+        }
+      }
+    },
+    "noise": {
+      "16": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 32,
+          "expected": 0.3292408585548401,
+          "pair_both_correct": 9,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 192,
+            "attention_pair_ticks_per_word": 384
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 144,
+            "attention_pair_ticks_per_word": 432
+          },
+          "4": {
+            "n": 96,
+            "greedy": 84,
+            "all_chunks_correct": 84,
+            "node_ticks_per_word": 120,
+            "attention_pair_ticks_per_word": 600
+          }
+        }
+      },
+      "32": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 26,
+          "expected": 0.29277464747428894,
+          "pair_both_correct": 3,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 384,
+            "attention_pair_ticks_per_word": 768
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 288,
+            "attention_pair_ticks_per_word": 864
+          },
+          "4": {
+            "n": 96,
+            "greedy": 71,
+            "all_chunks_correct": 71,
+            "node_ticks_per_word": 240,
+            "attention_pair_ticks_per_word": 1200
+          }
+        }
+      }
+    },
+    "horizon": {
+      "16": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 30,
+          "expected": 0.3061157166957855,
+          "pair_both_correct": 8,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 192,
+            "attention_pair_ticks_per_word": 384
+          },
+          "2": {
+            "n": 96,
+            "greedy": 51,
+            "all_chunks_correct": 45,
+            "node_ticks_per_word": 144,
+            "attention_pair_ticks_per_word": 432
+          },
+          "4": {
+            "n": 96,
+            "greedy": 36,
+            "all_chunks_correct": 24,
+            "node_ticks_per_word": 120,
+            "attention_pair_ticks_per_word": 600
+          }
+        }
+      },
+      "32": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 30,
+          "expected": 0.3071812391281128,
+          "pair_both_correct": 2,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 384,
+            "attention_pair_ticks_per_word": 768
+          },
+          "2": {
+            "n": 96,
+            "greedy": 36,
+            "all_chunks_correct": 23,
+            "node_ticks_per_word": 288,
+            "attention_pair_ticks_per_word": 864
+          },
+          "4": {
+            "n": 96,
+            "greedy": 33,
+            "all_chunks_correct": 7,
+            "node_ticks_per_word": 240,
+            "attention_pair_ticks_per_word": 1200
+          }
+        }
+      }
+    },
+    "both": {
+      "16": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 27,
+          "expected": 0.2803080379962921,
+          "pair_both_correct": 11,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 192,
+            "attention_pair_ticks_per_word": 384
+          },
+          "2": {
+            "n": 96,
+            "greedy": 51,
+            "all_chunks_correct": 45,
+            "node_ticks_per_word": 144,
+            "attention_pair_ticks_per_word": 432
+          },
+          "4": {
+            "n": 96,
+            "greedy": 38,
+            "all_chunks_correct": 30,
+            "node_ticks_per_word": 120,
+            "attention_pair_ticks_per_word": 600
+          }
+        }
+      },
+      "32": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 33,
+          "expected": 0.3438228666782379,
+          "pair_both_correct": 15,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 384,
+            "attention_pair_ticks_per_word": 768
+          },
+          "2": {
+            "n": 96,
+            "greedy": 36,
+            "all_chunks_correct": 23,
+            "node_ticks_per_word": 288,
+            "attention_pair_ticks_per_word": 864
+          },
+          "4": {
+            "n": 96,
+            "greedy": 34,
+            "all_chunks_correct": 11,
+            "node_ticks_per_word": 240,
+            "attention_pair_ticks_per_word": 1200
+          }
+        }
+      }
+    }
+  },
+  {
+    "file": "ce-103.json",
+    "frozen": {
+      "16": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 36,
+          "expected": 0.3593693673610687,
+          "pair_both_correct": 9,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 192,
+            "attention_pair_ticks_per_word": 384
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 144,
+            "attention_pair_ticks_per_word": 432
+          },
+          "4": {
+            "n": 96,
+            "greedy": 89,
+            "all_chunks_correct": 89,
+            "node_ticks_per_word": 120,
+            "attention_pair_ticks_per_word": 600
+          }
+        }
+      },
+      "32": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 35,
+          "expected": 0.36541661620140076,
+          "pair_both_correct": 10,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 384,
+            "attention_pair_ticks_per_word": 768
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 288,
+            "attention_pair_ticks_per_word": 864
+          },
+          "4": {
+            "n": 96,
+            "greedy": 81,
+            "all_chunks_correct": 81,
+            "node_ticks_per_word": 240,
+            "attention_pair_ticks_per_word": 1200
+          }
+        }
+      }
+    },
+    "fixed": {
+      "16": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 33,
+          "expected": 0.34377527236938477,
+          "pair_both_correct": 9,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 192,
+            "attention_pair_ticks_per_word": 384
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 144,
+            "attention_pair_ticks_per_word": 432
+          },
+          "4": {
+            "n": 96,
+            "greedy": 55,
+            "all_chunks_correct": 48,
+            "node_ticks_per_word": 120,
+            "attention_pair_ticks_per_word": 600
+          }
+        }
+      },
+      "32": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 34,
+          "expected": 0.35420146584510803,
+          "pair_both_correct": 0,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 384,
+            "attention_pair_ticks_per_word": 768
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 288,
+            "attention_pair_ticks_per_word": 864
+          },
+          "4": {
+            "n": 96,
+            "greedy": 33,
+            "all_chunks_correct": 18,
+            "node_ticks_per_word": 240,
+            "attention_pair_ticks_per_word": 1200
+          }
+        }
+      }
+    },
+    "noise": {
+      "16": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 28,
+          "expected": 0.3037530481815338,
+          "pair_both_correct": 6,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 192,
+            "attention_pair_ticks_per_word": 384
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 144,
+            "attention_pair_ticks_per_word": 432
+          },
+          "4": {
+            "n": 96,
+            "greedy": 81,
+            "all_chunks_correct": 81,
+            "node_ticks_per_word": 120,
+            "attention_pair_ticks_per_word": 600
+          }
+        }
+      },
+      "32": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 36,
+          "expected": 0.37497350573539734,
+          "pair_both_correct": 3,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 384,
+            "attention_pair_ticks_per_word": 768
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 288,
+            "attention_pair_ticks_per_word": 864
+          },
+          "4": {
+            "n": 96,
+            "greedy": 62,
+            "all_chunks_correct": 59,
+            "node_ticks_per_word": 240,
+            "attention_pair_ticks_per_word": 1200
+          }
+        }
+      }
+    },
+    "horizon": {
+      "16": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 38,
+          "expected": 0.37621068954467773,
+          "pair_both_correct": 8,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 192,
+            "attention_pair_ticks_per_word": 384
+          },
+          "2": {
+            "n": 96,
+            "greedy": 43,
+            "all_chunks_correct": 19,
+            "node_ticks_per_word": 144,
+            "attention_pair_ticks_per_word": 432
+          },
+          "4": {
+            "n": 96,
+            "greedy": 40,
+            "all_chunks_correct": 32,
+            "node_ticks_per_word": 120,
+            "attention_pair_ticks_per_word": 600
+          }
+        }
+      },
+      "32": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 36,
+          "expected": 0.358683705329895,
+          "pair_both_correct": 7,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 384,
+            "attention_pair_ticks_per_word": 768
+          },
+          "2": {
+            "n": 96,
+            "greedy": 31,
+            "all_chunks_correct": 1,
+            "node_ticks_per_word": 288,
+            "attention_pair_ticks_per_word": 864
+          },
+          "4": {
+            "n": 96,
+            "greedy": 32,
+            "all_chunks_correct": 9,
+            "node_ticks_per_word": 240,
+            "attention_pair_ticks_per_word": 1200
+          }
+        }
+      }
+    },
+    "both": {
+      "16": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 29,
+          "expected": 0.31238892674446106,
+          "pair_both_correct": 2,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 192,
+            "attention_pair_ticks_per_word": 384
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 144,
+            "attention_pair_ticks_per_word": 432
+          },
+          "4": {
+            "n": 96,
+            "greedy": 49,
+            "all_chunks_correct": 27,
+            "node_ticks_per_word": 120,
+            "attention_pair_ticks_per_word": 600
+          }
+        }
+      },
+      "32": {
+        "native_direct": {
+          "n": 96,
+          "greedy": 35,
+          "expected": 0.36462125182151794,
+          "pair_both_correct": 0,
+          "pair_n": 96
+        },
+        "chunks": {
+          "1": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 384,
+            "attention_pair_ticks_per_word": 768
+          },
+          "2": {
+            "n": 96,
+            "greedy": 96,
+            "all_chunks_correct": 96,
+            "node_ticks_per_word": 288,
+            "attention_pair_ticks_per_word": 864
+          },
+          "4": {
+            "n": 96,
+            "greedy": 31,
+            "all_chunks_correct": 7,
+            "node_ticks_per_word": 240,
+            "attention_pair_ticks_per_word": 1200
+          }
+        }
+      }
+    }
+  }
+]
