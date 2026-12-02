@@ -2703,3 +2703,33 @@ D1–3 chance. Oracle distractor removal eval-only D0 tied121/128,
 untied76, still arithmetic composition chance. Full larger acquisition
 panels ready unsubmitted; not scaling blindly after failure. See
 [Saunshi council summary](research/experiments/saunshi_council/RESULTS.md).
+
+## Latent block reuse and temporal averaging (2026-12-02; complete)
+
+Trillium auth restored. Three completed CPU jobs3003240/3003510/3003576
+(36s/35s/46s), no active jobs. Fresh replicated old weak-soft RL seed44
+normal50/512, block3 repeated330/512, deterministic all-block mean400/512
+(389 all15); mean across18 old periodic endpoints26.33→38.81%. New
+24 matched phase forks: random offsets/IID do not improve RL; free cyclic
+RL default15.62→47.20% after mean compression (10,224p, same block calls),
+vs hard-tie22.79%. Independent averaging controls (split2): hard final24.09,
+phase mean47.14, independent4×150 mean44.86, temporal mean4 53.45,
+phase matrix-only57.88%. 48 frozen learned scheduler endpoints: RL-source
+global30.97/dynamic28.06 vs native-select31.14, mean39.71; scheduler not
+superior. Exact tied trajectory replay every50 steps: fresh split3 15-hop
+RL frozen30.14, final22.85, oracle-best measured individual46.94,
+fixed mean12 55.47 (every hop54.04%, rewired both86.12%). Mean12 exceeds
+every captured individual on all three seeds (224 vs207,184 vs179,
+444 vs335 /512). Frozen nonbijective functions novel distribution mean12
+93.16% 11-hop vs final66.15, frozen82.16; long-tail path exact77.73 vs34.18
+and56.38. Named historical NAND/RPS/minimax/mix ordinary mean4 fails to match
+noise (fresh irregular256 mean4 80.67/74.47/42.71/50.84 vs noise99.97/96.48/
+98.95/79.29), so averaging not universal explanation of prior robustness.
+Independent 360+240+228 pointer/phase panels exact, 36 named variants replay
+all integer scores matched. No OOD-derived training signal or selection.
+Averaging is established SWA/model soups, not novel as a method; conditional
+new computational reuse evidence. Full [phase](research/experiments/latent_block_schedule_20261202/RESULTS.md),
+[controls](research/experiments/latent_block_schedule_20261202/followup/RESULTS.md),
+[trajectory synthesis](research/experiments/latent_block_schedule_20261202/trajectory/RESULTS.md)
+and saved compact weights, logs, plots. Larger acquisition-failed p-hop/iGSM
+panels not launched blindly.
