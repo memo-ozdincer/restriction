@@ -1,0 +1,6328 @@
+{
+  "records": 16,
+  "max_probability_error": 1.7583370208740234e-06,
+  "replay_probability_errors": {
+    "rl-42-fixed": 2.9802322387695312e-08,
+    "rl-42-noise": 0.0,
+    "rl-42-horizon": 0.0,
+    "rl-42-horizon_noise": 0.0,
+    "rl-43-fixed": 0.0,
+    "rl-43-noise": 1.7583370208740234e-06,
+    "rl-43-horizon": 0.0,
+    "rl-43-horizon_noise": 0.0,
+    "ce-42-fixed": 3.8743019104003906e-07,
+    "ce-42-noise": 1.1324882507324219e-06,
+    "ce-42-horizon": 2.9802322387695312e-08,
+    "ce-42-horizon_noise": 2.9802322387695312e-08,
+    "ce-43-fixed": 5.960464477539063e-08,
+    "ce-43-noise": 5.960464477539063e-08,
+    "ce-43-horizon": 1.4901161193847656e-07,
+    "ce-43-horizon_noise": 1.7881393432617188e-07
+  },
+  "rows": [
+    {
+      "prefix": "rl",
+      "seed": 42,
+      "mode": "fixed",
+      "qualifies": false,
+      "fork": {
+        "4-4": {
+          "n": 64,
+          "greedy": 28,
+          "expected": 0.43743082880973816,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.343741238117218
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34375277161598206
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 11,
+          "expected": 0.6109021902084351
+        }
+      },
+      "counts": {
+        "prefix": {
+          "attempts": 76800,
+          "wins": 38360,
+          "mixed": 646,
+          "updates": 1200,
+          "token_ticks": 1827840,
+          "pair_ticks": 11679744,
+          "bank_sha256": "1ab4f1be9f4270702d06f0ca6342292079fa27b0c1708a2ee0d1f0c207c8fa53"
+        },
+        "suffix": {
+          "attempts": 76800,
+          "wins": 38152,
+          "mixed": 30,
+          "updates": 1200,
+          "token_ticks": 1826816,
+          "pair_ticks": 11671552,
+          "bank_sha256": "7a0890424b21b9b909b040a5cbdfe280d04935b01e3171dd529d7e591f1ab2d9"
+        }
+      },
+      "eval": {
+        "2-4": {
+          "n": 64,
+          "greedy": 35,
+          "expected": 0.5468519926071167,
+          "pair_a": {
+            "n": 64,
+            "greedy": 28,
+            "expected": 0.4374578595161438
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 36,
+            "expected": 0.5624373555183411
+          },
+          "pair_both": 0
+        },
+        "2-8": {
+          "n": 64,
+          "greedy": 35,
+          "expected": 0.5468515157699585,
+          "pair_a": {
+            "n": 64,
+            "greedy": 28,
+            "expected": 0.43745315074920654
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 36,
+            "expected": 0.562430739402771
+          },
+          "pair_both": 0
+        },
+        "3-4": {
+          "n": 64,
+          "greedy": 26,
+          "expected": 0.40626075863838196,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281329274177551
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3437465727329254
+          },
+          "pair_both": 0
+        },
+        "3-8": {
+          "n": 64,
+          "greedy": 26,
+          "expected": 0.40626150369644165,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32813382148742676
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34374624490737915
+          },
+          "pair_both": 0
+        },
+        "3-6": {
+          "n": 64,
+          "greedy": 26,
+          "expected": 0.4062615633010864,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32813358306884766
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3437463939189911
+          },
+          "pair_both": 0
+        },
+        "3-12": {
+          "n": 64,
+          "greedy": 26,
+          "expected": 0.40626147389411926,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32813382148742676
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34374603629112244
+          },
+          "pair_both": 0
+        },
+        "4-4": {
+          "n": 64,
+          "greedy": 28,
+          "expected": 0.4374742805957794,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34375622868537903
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34373122453689575
+          },
+          "pair_both": 0
+        },
+        "4-8": {
+          "n": 64,
+          "greedy": 28,
+          "expected": 0.4374721944332123,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34375712275505066
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34372925758361816
+          },
+          "pair_both": 0
+        },
+        "4-16": {
+          "n": 64,
+          "greedy": 28,
+          "expected": 0.43747228384017944,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3437572121620178
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34372884035110474
+          },
+          "pair_both": 0
+        },
+        "8-4": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.45308956503868103,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281428813934326
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.312488853931427
+          },
+          "pair_both": 0
+        },
+        "8-8": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.45308923721313477,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281436562538147
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.31248876452445984
+          },
+          "pair_both": 0
+        },
+        "8-16": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.4530899226665497,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281438946723938
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.3124889135360718
+          },
+          "pair_both": 0
+        },
+        "8-32": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.4530901312828064,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281438946723938
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.3124889135360718
+          },
+          "pair_both": 0
+        },
+        "16-4": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.3125116527080536,
+          "pair_a": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.2187654674053192
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593611419200897
+          },
+          "pair_both": 0
+        },
+        "16-8": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31251266598701477,
+          "pair_a": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.218765988945961
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35936063528060913
+          },
+          "pair_both": 0
+        },
+        "16-32": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31251296401023865,
+          "pair_a": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.21876657009124756
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593621850013733
+          },
+          "pair_both": 0
+        },
+        "16-64": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31251248717308044,
+          "pair_a": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.21876657009124756
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593621850013733
+          },
+          "pair_both": 0
+        },
+        "32-4": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.23438823223114014,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26564687490463257
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34374290704727173
+          },
+          "pair_both": 0
+        },
+        "32-8": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.23438921570777893,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26564842462539673
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.343742311000824
+          },
+          "pair_both": 0
+        },
+        "32-64": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.23438963294029236,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26564928889274597
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3437422513961792
+          },
+          "pair_both": 0
+        },
+        "32-128": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.234389528632164,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26564928889274597
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3437422513961792
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 11,
+          "expected": 0.6110664010047913
+        }
+      },
+      "parameters": 5207,
+      "seconds": 17.83075475692749
+    },
+    {
+      "prefix": "rl",
+      "seed": 42,
+      "mode": "noise",
+      "qualifies": false,
+      "fork": {
+        "4-4": {
+          "n": 64,
+          "greedy": 28,
+          "expected": 0.43743082880973816,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.343741238117218
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34375277161598206
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 11,
+          "expected": 0.6109021902084351
+        }
+      },
+      "counts": {
+        "prefix": {
+          "attempts": 76800,
+          "wins": 38360,
+          "mixed": 646,
+          "updates": 1200,
+          "token_ticks": 1827840,
+          "pair_ticks": 11679744,
+          "bank_sha256": "1ab4f1be9f4270702d06f0ca6342292079fa27b0c1708a2ee0d1f0c207c8fa53"
+        },
+        "suffix": {
+          "attempts": 76800,
+          "wins": 41772,
+          "mixed": 128,
+          "updates": 1200,
+          "token_ticks": 1826816,
+          "pair_ticks": 11671552,
+          "bank_sha256": "7a0890424b21b9b909b040a5cbdfe280d04935b01e3171dd529d7e591f1ab2d9"
+        }
+      },
+      "eval": {
+        "2-4": {
+          "n": 64,
+          "greedy": 43,
+          "expected": 0.6718322038650513,
+          "pair_a": {
+            "n": 64,
+            "greedy": 18,
+            "expected": 0.28130605816841125
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.3905695080757141
+          },
+          "pair_both": 0
+        },
+        "2-8": {
+          "n": 64,
+          "greedy": 43,
+          "expected": 0.671832799911499,
+          "pair_a": {
+            "n": 64,
+            "greedy": 18,
+            "expected": 0.28131815791130066
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.39056941866874695
+          },
+          "pair_both": 0
+        },
+        "3-4": {
+          "n": 64,
+          "greedy": 38,
+          "expected": 0.5936887860298157,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35936108231544495
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34375280141830444
+          },
+          "pair_both": 0
+        },
+        "3-8": {
+          "n": 64,
+          "greedy": 38,
+          "expected": 0.5936866402626038,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593566417694092
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34375450015068054
+          },
+          "pair_both": 0
+        },
+        "3-6": {
+          "n": 64,
+          "greedy": 38,
+          "expected": 0.5936866998672485,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593572974205017
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34375429153442383
+          },
+          "pair_both": 0
+        },
+        "3-12": {
+          "n": 64,
+          "greedy": 38,
+          "expected": 0.5936867594718933,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593565821647644
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34375447034835815
+          },
+          "pair_both": 0
+        },
+        "4-4": {
+          "n": 64,
+          "greedy": 31,
+          "expected": 0.4843226671218872,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35936224460601807
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281193971633911
+          },
+          "pair_both": 0
+        },
+        "4-8": {
+          "n": 64,
+          "greedy": 31,
+          "expected": 0.4843238890171051,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35936439037323
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281193673610687
+          },
+          "pair_both": 0
+        },
+        "4-16": {
+          "n": 64,
+          "greedy": 31,
+          "expected": 0.48432397842407227,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35936447978019714
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281192481517792
+          },
+          "pair_both": 0
+        },
+        "8-4": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.4530493915081024,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.37496834993362427
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281480073928833
+          },
+          "pair_both": 0
+        },
+        "8-8": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.453044056892395,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.3749634623527527
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32815200090408325
+          },
+          "pair_both": 0
+        },
+        "8-16": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.4530440866947174,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.37496352195739746
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281518816947937
+          },
+          "pair_both": 0
+        },
+        "8-32": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.4530440866947174,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.3749634921550751
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281518816947937
+          },
+          "pair_both": 0
+        },
+        "16-4": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.3124983608722687,
+          "pair_a": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.21884271502494812
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35935091972351074
+          },
+          "pair_both": 0
+        },
+        "16-8": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31249529123306274,
+          "pair_a": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.21885044872760773
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.359352171421051
+          },
+          "pair_both": 0
+        },
+        "16-32": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.3124953508377075,
+          "pair_a": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.2188502550125122
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593522906303406
+          },
+          "pair_both": 0
+        },
+        "16-64": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.3124953508377075,
+          "pair_a": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.2188502550125122
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593522906303406
+          },
+          "pair_both": 0
+        },
+        "32-4": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.23445019125938416,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.2656657099723816
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34374648332595825
+          },
+          "pair_both": 0
+        },
+        "32-8": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.23445841670036316,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.2656656503677368
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3437480330467224
+          },
+          "pair_both": 0
+        },
+        "32-64": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.2344582974910736,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26566562056541443
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3437480330467224
+          },
+          "pair_both": 0
+        },
+        "32-128": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.2344582974910736,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26566562056541443
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3437480330467224
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 12,
+          "expected": 0.6666025519371033
+        }
+      },
+      "parameters": 5207,
+      "seconds": 17.81725811958313
+    },
+    {
+      "prefix": "rl",
+      "seed": 42,
+      "mode": "horizon",
+      "qualifies": false,
+      "fork": {
+        "4-4": {
+          "n": 64,
+          "greedy": 28,
+          "expected": 0.43743082880973816,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.343741238117218
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34375277161598206
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 11,
+          "expected": 0.6109021902084351
+        }
+      },
+      "counts": {
+        "prefix": {
+          "attempts": 76800,
+          "wins": 38360,
+          "mixed": 646,
+          "updates": 1200,
+          "token_ticks": 1827840,
+          "pair_ticks": 11679744,
+          "bank_sha256": "1ab4f1be9f4270702d06f0ca6342292079fa27b0c1708a2ee0d1f0c207c8fa53"
+        },
+        "suffix": {
+          "attempts": 76800,
+          "wins": 38154,
+          "mixed": 23,
+          "updates": 1200,
+          "token_ticks": 1826816,
+          "pair_ticks": 11671552,
+          "bank_sha256": "7a0890424b21b9b909b040a5cbdfe280d04935b01e3171dd529d7e591f1ab2d9"
+        }
+      },
+      "eval": {
+        "2-4": {
+          "n": 64,
+          "greedy": 35,
+          "expected": 0.5468505620956421,
+          "pair_a": {
+            "n": 64,
+            "greedy": 28,
+            "expected": 0.43747568130493164
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 36,
+            "expected": 0.5624659061431885
+          },
+          "pair_both": 0
+        },
+        "2-8": {
+          "n": 64,
+          "greedy": 35,
+          "expected": 0.5468288660049438,
+          "pair_a": {
+            "n": 64,
+            "greedy": 28,
+            "expected": 0.43747520446777344
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 36,
+            "expected": 0.5624654293060303
+          },
+          "pair_both": 0
+        },
+        "3-4": {
+          "n": 64,
+          "greedy": 26,
+          "expected": 0.406254380941391,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32813018560409546
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34374791383743286
+          },
+          "pair_both": 0
+        },
+        "3-8": {
+          "n": 64,
+          "greedy": 26,
+          "expected": 0.4062453508377075,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281301259994507
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34374797344207764
+          },
+          "pair_both": 0
+        },
+        "3-6": {
+          "n": 64,
+          "greedy": 26,
+          "expected": 0.40625062584877014,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281301259994507
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34374797344207764
+          },
+          "pair_both": 0
+        },
+        "3-12": {
+          "n": 64,
+          "greedy": 26,
+          "expected": 0.40624070167541504,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281301259994507
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34374797344207764
+          },
+          "pair_both": 0
+        },
+        "4-4": {
+          "n": 64,
+          "greedy": 28,
+          "expected": 0.43748587369918823,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3437536954879761
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34373927116394043
+          },
+          "pair_both": 0
+        },
+        "4-8": {
+          "n": 64,
+          "greedy": 28,
+          "expected": 0.4374832212924957,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3437535762786865
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34373942017555237
+          },
+          "pair_both": 0
+        },
+        "4-16": {
+          "n": 64,
+          "greedy": 28,
+          "expected": 0.43748292326927185,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3437535762786865
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34373942017555237
+          },
+          "pair_both": 0
+        },
+        "8-4": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.45310720801353455,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281347453594208
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.3124943971633911
+          },
+          "pair_both": 0
+        },
+        "8-8": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.45310723781585693,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281347453594208
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.3124943971633911
+          },
+          "pair_both": 0
+        },
+        "8-16": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.45310723781585693,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281347453594208
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.3124943971633911
+          },
+          "pair_both": 0
+        },
+        "8-32": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.45310723781585693,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281347453594208
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.3124943971633911
+          },
+          "pair_both": 0
+        },
+        "16-4": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31250593066215515,
+          "pair_a": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.21875762939453125
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35936805605888367
+          },
+          "pair_both": 0
+        },
+        "16-8": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31250593066215515,
+          "pair_a": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.21875762939453125
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593680262565613
+          },
+          "pair_both": 0
+        },
+        "16-32": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31250593066215515,
+          "pair_a": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.21875762939453125
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593680262565613
+          },
+          "pair_both": 0
+        },
+        "16-64": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31250593066215515,
+          "pair_a": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.21875762939453125
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593680262565613
+          },
+          "pair_both": 0
+        },
+        "32-4": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.23438191413879395,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26563602685928345
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3437463641166687
+          },
+          "pair_both": 0
+        },
+        "32-8": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.23438191413879395,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26563599705696106
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3437463641166687
+          },
+          "pair_both": 0
+        },
+        "32-64": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.23438191413879395,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26563599705696106
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3437463641166687
+          },
+          "pair_both": 0
+        },
+        "32-128": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.23438191413879395,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26563599705696106
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3437463641166687
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 11,
+          "expected": 0.611059308052063
+        }
+      },
+      "parameters": 5207,
+      "seconds": 19.643158674240112
+    },
+    {
+      "prefix": "rl",
+      "seed": 42,
+      "mode": "horizon_noise",
+      "qualifies": false,
+      "fork": {
+        "4-4": {
+          "n": 64,
+          "greedy": 28,
+          "expected": 0.43743082880973816,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.343741238117218
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34375277161598206
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 11,
+          "expected": 0.6109021902084351
+        }
+      },
+      "counts": {
+        "prefix": {
+          "attempts": 76800,
+          "wins": 38360,
+          "mixed": 646,
+          "updates": 1200,
+          "token_ticks": 1827840,
+          "pair_ticks": 11679744,
+          "bank_sha256": "1ab4f1be9f4270702d06f0ca6342292079fa27b0c1708a2ee0d1f0c207c8fa53"
+        },
+        "suffix": {
+          "attempts": 76800,
+          "wins": 40670,
+          "mixed": 160,
+          "updates": 1200,
+          "token_ticks": 1826816,
+          "pair_ticks": 11671552,
+          "bank_sha256": "7a0890424b21b9b909b040a5cbdfe280d04935b01e3171dd529d7e591f1ab2d9"
+        }
+      },
+      "eval": {
+        "2-4": {
+          "n": 64,
+          "greedy": 40,
+          "expected": 0.6249540448188782,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.3749990165233612
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.29688823223114014
+          },
+          "pair_both": 0
+        },
+        "2-8": {
+          "n": 64,
+          "greedy": 40,
+          "expected": 0.624954342842102,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.37499845027923584
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.29688888788223267
+          },
+          "pair_both": 0
+        },
+        "3-4": {
+          "n": 64,
+          "greedy": 33,
+          "expected": 0.5156056880950928,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34374290704727173
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35937410593032837
+          },
+          "pair_both": 0
+        },
+        "3-8": {
+          "n": 64,
+          "greedy": 33,
+          "expected": 0.5156059265136719,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34374332427978516
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593739867210388
+          },
+          "pair_both": 0
+        },
+        "3-6": {
+          "n": 64,
+          "greedy": 33,
+          "expected": 0.5156058669090271,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34374329447746277
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593739867210388
+          },
+          "pair_both": 0
+        },
+        "3-12": {
+          "n": 64,
+          "greedy": 33,
+          "expected": 0.5156058073043823,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34374332427978516
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593740165233612
+          },
+          "pair_both": 0
+        },
+        "4-4": {
+          "n": 64,
+          "greedy": 26,
+          "expected": 0.4062538743019104,
+          "pair_a": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.39061713218688965
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.3125057816505432
+          },
+          "pair_both": 0
+        },
+        "4-8": {
+          "n": 64,
+          "greedy": 26,
+          "expected": 0.40625298023223877,
+          "pair_a": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.390617698431015
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.3125053942203522
+          },
+          "pair_both": 0
+        },
+        "4-16": {
+          "n": 64,
+          "greedy": 26,
+          "expected": 0.40625298023223877,
+          "pair_a": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.3906176686286926
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.3125053942203522
+          },
+          "pair_both": 0
+        },
+        "8-4": {
+          "n": 64,
+          "greedy": 19,
+          "expected": 0.29689493775367737,
+          "pair_a": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.250014990568161
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 27,
+            "expected": 0.4218612313270569
+          },
+          "pair_both": 0
+        },
+        "8-8": {
+          "n": 64,
+          "greedy": 19,
+          "expected": 0.29689455032348633,
+          "pair_a": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.25001460313796997
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 27,
+            "expected": 0.42186152935028076
+          },
+          "pair_both": 0
+        },
+        "8-16": {
+          "n": 64,
+          "greedy": 19,
+          "expected": 0.29689455032348633,
+          "pair_a": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.2500145733356476
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 27,
+            "expected": 0.42186152935028076
+          },
+          "pair_both": 0
+        },
+        "8-32": {
+          "n": 64,
+          "greedy": 19,
+          "expected": 0.29689455032348633,
+          "pair_a": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.2500145733356476
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 27,
+            "expected": 0.42186152935028076
+          },
+          "pair_both": 0
+        },
+        "16-4": {
+          "n": 64,
+          "greedy": 19,
+          "expected": 0.29687732458114624,
+          "pair_a": {
+            "n": 64,
+            "greedy": 30,
+            "expected": 0.4687148928642273
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.37499791383743286
+          },
+          "pair_both": 0
+        },
+        "16-8": {
+          "n": 64,
+          "greedy": 19,
+          "expected": 0.29687726497650146,
+          "pair_a": {
+            "n": 64,
+            "greedy": 30,
+            "expected": 0.4687158167362213
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.37499797344207764
+          },
+          "pair_both": 0
+        },
+        "16-32": {
+          "n": 64,
+          "greedy": 19,
+          "expected": 0.29687726497650146,
+          "pair_a": {
+            "n": 64,
+            "greedy": 30,
+            "expected": 0.4687158167362213
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.37499797344207764
+          },
+          "pair_both": 0
+        },
+        "16-64": {
+          "n": 64,
+          "greedy": 19,
+          "expected": 0.29687726497650146,
+          "pair_a": {
+            "n": 64,
+            "greedy": 30,
+            "expected": 0.4687158167362213
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.37499797344207764
+          },
+          "pair_both": 0
+        },
+        "32-4": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.45309433341026306,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281163275241852
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593727946281433
+          },
+          "pair_both": 0
+        },
+        "32-8": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.4530951678752899,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32811659574508667
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593728840351105
+          },
+          "pair_both": 0
+        },
+        "32-64": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.45309513807296753,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32811659574508667
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593728840351105
+          },
+          "pair_both": 0
+        },
+        "32-128": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.45309513807296753,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32811659574508667
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593728840351105
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 11,
+          "expected": 0.611052393913269
+        }
+      },
+      "parameters": 5207,
+      "seconds": 19.728840589523315
+    },
+    {
+      "prefix": "rl",
+      "seed": 43,
+      "mode": "fixed",
+      "qualifies": false,
+      "fork": {
+        "4-4": {
+          "n": 64,
+          "greedy": 26,
+          "expected": 0.40622103214263916,
+          "pair_a": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.2968723177909851
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.4062211215496063
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 9,
+          "expected": 0.4997422397136688
+        }
+      },
+      "counts": {
+        "prefix": {
+          "attempts": 76800,
+          "wins": 32659,
+          "mixed": 1743,
+          "updates": 1200,
+          "token_ticks": 1849856,
+          "pair_ticks": 11947008,
+          "bank_sha256": "e0bdca24d495fa2d053616b8410469a01fe9c6f771e233401d41f3fad20a0a0f"
+        },
+        "suffix": {
+          "attempts": 76800,
+          "wins": 35928,
+          "mixed": 77,
+          "updates": 1200,
+          "token_ticks": 1850368,
+          "pair_ticks": 11958272,
+          "bank_sha256": "e67240f6ee28a55c904bd9b2262552cf93b0c45eebb8cdfd1b7af79ec3d2d018"
+        }
+      },
+      "eval": {
+        "2-4": {
+          "n": 64,
+          "greedy": 42,
+          "expected": 0.6560538411140442,
+          "pair_a": {
+            "n": 64,
+            "greedy": 0,
+            "expected": 3.5838504118146375e-05
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 0,
+            "expected": 3.255615592934191e-05
+          },
+          "pair_both": 0
+        },
+        "2-8": {
+          "n": 64,
+          "greedy": 42,
+          "expected": 0.6560513973236084,
+          "pair_a": {
+            "n": 64,
+            "greedy": 0,
+            "expected": 4.0939750761026517e-05
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 0,
+            "expected": 3.4071432310156524e-05
+          },
+          "pair_both": 0
+        },
+        "3-4": {
+          "n": 64,
+          "greedy": 35,
+          "expected": 0.5467963218688965,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593747019767761
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.328125
+          },
+          "pair_both": 0
+        },
+        "3-8": {
+          "n": 64,
+          "greedy": 35,
+          "expected": 0.5467944145202637,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593735098838806
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281249403953552
+          },
+          "pair_both": 0
+        },
+        "3-6": {
+          "n": 64,
+          "greedy": 35,
+          "expected": 0.5467944145202637,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593738079071045
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32812511920928955
+          },
+          "pair_both": 0
+        },
+        "3-12": {
+          "n": 64,
+          "greedy": 35,
+          "expected": 0.5467945337295532,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593732714653015
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32812440395355225
+          },
+          "pair_both": 0
+        },
+        "4-4": {
+          "n": 64,
+          "greedy": 23,
+          "expected": 0.35934364795684814,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34374862909317017
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.25001007318496704
+          },
+          "pair_both": 0
+        },
+        "4-8": {
+          "n": 64,
+          "greedy": 23,
+          "expected": 0.359343945980072,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34374743700027466
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.25001150369644165
+          },
+          "pair_both": 0
+        },
+        "4-16": {
+          "n": 64,
+          "greedy": 23,
+          "expected": 0.3593446612358093,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34374913573265076
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.2500103712081909
+          },
+          "pair_both": 0
+        },
+        "8-4": {
+          "n": 64,
+          "greedy": 16,
+          "expected": 0.2499999701976776,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.45311087369918823
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 15,
+            "expected": 0.23438844084739685
+          },
+          "pair_both": 0
+        },
+        "8-8": {
+          "n": 64,
+          "greedy": 16,
+          "expected": 0.25000059604644775,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.4531111717224121
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 15,
+            "expected": 0.2343882918357849
+          },
+          "pair_both": 0
+        },
+        "8-16": {
+          "n": 64,
+          "greedy": 16,
+          "expected": 0.2500016391277313,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.45311129093170166
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 15,
+            "expected": 0.2343885600566864
+          },
+          "pair_both": 0
+        },
+        "8-32": {
+          "n": 64,
+          "greedy": 16,
+          "expected": 0.25000178813934326,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.4531113803386688
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 15,
+            "expected": 0.2343887835741043
+          },
+          "pair_both": 0
+        },
+        "16-4": {
+          "n": 64,
+          "greedy": 25,
+          "expected": 0.3906191289424896,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.3125053942203522
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26563209295272827
+          },
+          "pair_both": 0
+        },
+        "16-8": {
+          "n": 64,
+          "greedy": 25,
+          "expected": 0.390619158744812,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.31250518560409546
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26563161611557007
+          },
+          "pair_both": 0
+        },
+        "16-32": {
+          "n": 64,
+          "greedy": 25,
+          "expected": 0.39061886072158813,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.31250402331352234
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26563355326652527
+          },
+          "pair_both": 0
+        },
+        "16-64": {
+          "n": 64,
+          "greedy": 25,
+          "expected": 0.39061886072158813,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.31250402331352234
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26563355326652527
+          },
+          "pair_both": 0
+        },
+        "32-4": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31250494718551636,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.4062435030937195
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.2968788743019104
+          },
+          "pair_both": 0
+        },
+        "32-8": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.3125048279762268,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.40624356269836426
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.2968788146972656
+          },
+          "pair_both": 0
+        },
+        "32-64": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31250467896461487,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.40624356269836426
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.2968788146972656
+          },
+          "pair_both": 0
+        },
+        "32-128": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31250467896461487,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.40624356269836426
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.2968788146972656
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 11,
+          "expected": 0.6109474897384644
+        }
+      },
+      "parameters": 5207,
+      "seconds": 18.02818202972412
+    },
+    {
+      "prefix": "rl",
+      "seed": 43,
+      "mode": "noise",
+      "qualifies": false,
+      "fork": {
+        "4-4": {
+          "n": 64,
+          "greedy": 26,
+          "expected": 0.40622103214263916,
+          "pair_a": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.2968723177909851
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.4062211215496063
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 9,
+          "expected": 0.4997422397136688
+        }
+      },
+      "counts": {
+        "prefix": {
+          "attempts": 76800,
+          "wins": 32659,
+          "mixed": 1743,
+          "updates": 1200,
+          "token_ticks": 1849856,
+          "pair_ticks": 11947008,
+          "bank_sha256": "e0bdca24d495fa2d053616b8410469a01fe9c6f771e233401d41f3fad20a0a0f"
+        },
+        "suffix": {
+          "attempts": 76800,
+          "wins": 36485,
+          "mixed": 396,
+          "updates": 1200,
+          "token_ticks": 1850368,
+          "pair_ticks": 11958272,
+          "bank_sha256": "e67240f6ee28a55c904bd9b2262552cf93b0c45eebb8cdfd1b7af79ec3d2d018"
+        }
+      },
+      "eval": {
+        "2-4": {
+          "n": 64,
+          "greedy": 39,
+          "expected": 0.6205322742462158,
+          "pair_a": {
+            "n": 64,
+            "greedy": 18,
+            "expected": 0.2786356806755066
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.38766539096832275
+          },
+          "pair_both": 0
+        },
+        "2-8": {
+          "n": 64,
+          "greedy": 41,
+          "expected": 0.6124602556228638,
+          "pair_a": {
+            "n": 64,
+            "greedy": 18,
+            "expected": 0.22767114639282227
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.3316023647785187
+          },
+          "pair_both": 0
+        },
+        "3-4": {
+          "n": 64,
+          "greedy": 31,
+          "expected": 0.5019283294677734,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.4037904739379883
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.31890669465065
+          },
+          "pair_both": 1
+        },
+        "3-8": {
+          "n": 64,
+          "greedy": 32,
+          "expected": 0.4991844892501831,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.39261797070503235
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.32114291191101074
+          },
+          "pair_both": 0
+        },
+        "3-6": {
+          "n": 64,
+          "greedy": 31,
+          "expected": 0.48938676714897156,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.3983551263809204
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.32680121064186096
+          },
+          "pair_both": 0
+        },
+        "3-12": {
+          "n": 64,
+          "greedy": 34,
+          "expected": 0.5293170213699341,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3634086549282074
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.340816468000412
+          },
+          "pair_both": 3
+        },
+        "4-4": {
+          "n": 64,
+          "greedy": 22,
+          "expected": 0.35416561365127563,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3557840883731842
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.29953813552856445
+          },
+          "pair_both": 1
+        },
+        "4-8": {
+          "n": 64,
+          "greedy": 24,
+          "expected": 0.37405791878700256,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3467317819595337
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.29730239510536194
+          },
+          "pair_both": 0
+        },
+        "4-16": {
+          "n": 64,
+          "greedy": 24,
+          "expected": 0.3698965609073639,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3422706425189972
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.29639795422554016
+          },
+          "pair_both": 1
+        },
+        "8-4": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.23421111702919006,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.4527483284473419
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.25036969780921936
+          },
+          "pair_both": 0
+        },
+        "8-8": {
+          "n": 64,
+          "greedy": 16,
+          "expected": 0.24329200387001038,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.4526822865009308
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.25040605664253235
+          },
+          "pair_both": 0
+        },
+        "8-16": {
+          "n": 64,
+          "greedy": 16,
+          "expected": 0.246585875749588,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.4526357650756836
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.2504352927207947
+          },
+          "pair_both": 0
+        },
+        "8-32": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.23022876679897308,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.45263102650642395
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.25043773651123047
+          },
+          "pair_both": 0
+        },
+        "16-4": {
+          "n": 64,
+          "greedy": 25,
+          "expected": 0.3903164267539978,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.31268003582954407
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26612818241119385
+          },
+          "pair_both": 0
+        },
+        "16-8": {
+          "n": 64,
+          "greedy": 25,
+          "expected": 0.390414297580719,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.3127944767475128
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.2658642530441284
+          },
+          "pair_both": 0
+        },
+        "16-32": {
+          "n": 64,
+          "greedy": 25,
+          "expected": 0.3904082477092743,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.31284406781196594
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.2658849358558655
+          },
+          "pair_both": 0
+        },
+        "16-64": {
+          "n": 64,
+          "greedy": 25,
+          "expected": 0.3904082477092743,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.31284406781196594
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.2658849358558655
+          },
+          "pair_both": 0
+        },
+        "32-4": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.313096821308136,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.40583378076553345
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.29715150594711304
+          },
+          "pair_both": 0
+        },
+        "32-8": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31276556849479675,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.40607166290283203
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.297008752822876
+          },
+          "pair_both": 0
+        },
+        "32-64": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31279581785202026,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.4060429632663727
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.29702848196029663
+          },
+          "pair_both": 0
+        },
+        "32-128": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31279581785202026,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.4060429632663727
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.29702848196029663
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 10,
+          "expected": 0.5791475772857666
+        }
+      },
+      "parameters": 5207,
+      "seconds": 18.29201912879944
+    },
+    {
+      "prefix": "rl",
+      "seed": 43,
+      "mode": "horizon",
+      "qualifies": false,
+      "fork": {
+        "4-4": {
+          "n": 64,
+          "greedy": 26,
+          "expected": 0.40622103214263916,
+          "pair_a": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.2968723177909851
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.4062211215496063
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 9,
+          "expected": 0.4997422397136688
+        }
+      },
+      "counts": {
+        "prefix": {
+          "attempts": 76800,
+          "wins": 32659,
+          "mixed": 1743,
+          "updates": 1200,
+          "token_ticks": 1849856,
+          "pair_ticks": 11947008,
+          "bank_sha256": "e0bdca24d495fa2d053616b8410469a01fe9c6f771e233401d41f3fad20a0a0f"
+        },
+        "suffix": {
+          "attempts": 76800,
+          "wins": 36526,
+          "mixed": 207,
+          "updates": 1200,
+          "token_ticks": 1850368,
+          "pair_ticks": 11958272,
+          "bank_sha256": "e67240f6ee28a55c904bd9b2262552cf93b0c45eebb8cdfd1b7af79ec3d2d018"
+        }
+      },
+      "eval": {
+        "2-4": {
+          "n": 64,
+          "greedy": 39,
+          "expected": 0.6091989278793335,
+          "pair_a": {
+            "n": 64,
+            "greedy": 8,
+            "expected": 0.12508556246757507
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.218786358833313
+          },
+          "pair_both": 0
+        },
+        "2-8": {
+          "n": 64,
+          "greedy": 39,
+          "expected": 0.6091877222061157,
+          "pair_a": {
+            "n": 64,
+            "greedy": 8,
+            "expected": 0.12508158385753632
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.21878108382225037
+          },
+          "pair_both": 0
+        },
+        "3-4": {
+          "n": 64,
+          "greedy": 32,
+          "expected": 0.4999632239341736,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35937610268592834
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32811981439590454
+          },
+          "pair_both": 0
+        },
+        "3-8": {
+          "n": 64,
+          "greedy": 32,
+          "expected": 0.49996164441108704,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35937410593032837
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32812100648880005
+          },
+          "pair_both": 0
+        },
+        "3-6": {
+          "n": 64,
+          "greedy": 32,
+          "expected": 0.4999620318412781,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35937392711639404
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32812124490737915
+          },
+          "pair_both": 0
+        },
+        "3-12": {
+          "n": 64,
+          "greedy": 32,
+          "expected": 0.4999616742134094,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35937413573265076
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281210660934448
+          },
+          "pair_both": 0
+        },
+        "4-4": {
+          "n": 64,
+          "greedy": 24,
+          "expected": 0.3749687969684601,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281536102294922
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3280799984931946
+          },
+          "pair_both": 0
+        },
+        "4-8": {
+          "n": 64,
+          "greedy": 24,
+          "expected": 0.3749701976776123,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32815223932266235
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3280826807022095
+          },
+          "pair_both": 0
+        },
+        "4-16": {
+          "n": 64,
+          "greedy": 24,
+          "expected": 0.37497031688690186,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281523585319519
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3280826210975647
+          },
+          "pair_both": 0
+        },
+        "8-4": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.2343883216381073,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.45310384035110474
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.2500078082084656
+          },
+          "pair_both": 0
+        },
+        "8-8": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.2343895584344864,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.45310333371162415
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.25000816583633423
+          },
+          "pair_both": 0
+        },
+        "8-16": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.23438957333564758,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.45310336351394653
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.250008225440979
+          },
+          "pair_both": 0
+        },
+        "8-32": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.234389528632164,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.4531034231185913
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.250008225440979
+          },
+          "pair_both": 0
+        },
+        "16-4": {
+          "n": 64,
+          "greedy": 25,
+          "expected": 0.39061450958251953,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.3124956786632538
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.2656366229057312
+          },
+          "pair_both": 0
+        },
+        "16-8": {
+          "n": 64,
+          "greedy": 25,
+          "expected": 0.39061444997787476,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.31249529123306274
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.2656369209289551
+          },
+          "pair_both": 0
+        },
+        "16-32": {
+          "n": 64,
+          "greedy": 25,
+          "expected": 0.3906145691871643,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.3124954402446747
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.2656368613243103
+          },
+          "pair_both": 0
+        },
+        "16-64": {
+          "n": 64,
+          "greedy": 25,
+          "expected": 0.3906145691871643,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.3124954402446747
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.2656368911266327
+          },
+          "pair_both": 0
+        },
+        "32-4": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.3124969005584717,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.4062345027923584
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.29688113927841187
+          },
+          "pair_both": 0
+        },
+        "32-8": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.3124968409538269,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.4062342047691345
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.29688119888305664
+          },
+          "pair_both": 0
+        },
+        "32-64": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.3124966323375702,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.4062342643737793
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.29688119888305664
+          },
+          "pair_both": 0
+        },
+        "32-128": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.3124966323375702,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.4062342643737793
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.29688119888305664
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 11,
+          "expected": 0.6109493970870972
+        }
+      },
+      "parameters": 5207,
+      "seconds": 19.784708738327026
+    },
+    {
+      "prefix": "rl",
+      "seed": 43,
+      "mode": "horizon_noise",
+      "qualifies": false,
+      "fork": {
+        "4-4": {
+          "n": 64,
+          "greedy": 26,
+          "expected": 0.40622103214263916,
+          "pair_a": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.2968723177909851
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.4062211215496063
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 9,
+          "expected": 0.4997422397136688
+        }
+      },
+      "counts": {
+        "prefix": {
+          "attempts": 76800,
+          "wins": 32659,
+          "mixed": 1743,
+          "updates": 1200,
+          "token_ticks": 1849856,
+          "pair_ticks": 11947008,
+          "bank_sha256": "e0bdca24d495fa2d053616b8410469a01fe9c6f771e233401d41f3fad20a0a0f"
+        },
+        "suffix": {
+          "attempts": 76800,
+          "wins": 36749,
+          "mixed": 1046,
+          "updates": 1200,
+          "token_ticks": 1850368,
+          "pair_ticks": 11958272,
+          "bank_sha256": "e67240f6ee28a55c904bd9b2262552cf93b0c45eebb8cdfd1b7af79ec3d2d018"
+        }
+      },
+      "eval": {
+        "2-4": {
+          "n": 64,
+          "greedy": 39,
+          "expected": 0.6092309951782227,
+          "pair_a": {
+            "n": 64,
+            "greedy": 8,
+            "expected": 0.1251450777053833
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.2188480794429779
+          },
+          "pair_both": 0
+        },
+        "2-8": {
+          "n": 64,
+          "greedy": 39,
+          "expected": 0.6092226505279541,
+          "pair_a": {
+            "n": 64,
+            "greedy": 8,
+            "expected": 0.12511879205703735
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.2188173234462738
+          },
+          "pair_both": 0
+        },
+        "3-4": {
+          "n": 64,
+          "greedy": 32,
+          "expected": 0.4999663233757019,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35940638184547424
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32811039686203003
+          },
+          "pair_both": 0
+        },
+        "3-8": {
+          "n": 64,
+          "greedy": 32,
+          "expected": 0.499963641166687,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35939791798591614
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32810863852500916
+          },
+          "pair_both": 0
+        },
+        "3-6": {
+          "n": 64,
+          "greedy": 32,
+          "expected": 0.49996334314346313,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3594032824039459
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281152844429016
+          },
+          "pair_both": 0
+        },
+        "3-12": {
+          "n": 64,
+          "greedy": 32,
+          "expected": 0.4999639391899109,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593992292881012
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281131088733673
+          },
+          "pair_both": 0
+        },
+        "4-4": {
+          "n": 64,
+          "greedy": 24,
+          "expected": 0.3749338984489441,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32818302512168884
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3280341625213623
+          },
+          "pair_both": 0
+        },
+        "4-8": {
+          "n": 64,
+          "greedy": 24,
+          "expected": 0.3749326467514038,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281816244125366
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3280348777770996
+          },
+          "pair_both": 0
+        },
+        "4-16": {
+          "n": 64,
+          "greedy": 24,
+          "expected": 0.3749328851699829,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32818007469177246
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3280353546142578
+          },
+          "pair_both": 0
+        },
+        "8-4": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.23439759016036987,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.4530928134918213
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.25001001358032227
+          },
+          "pair_both": 0
+        },
+        "8-8": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.2344009131193161,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.45309144258499146
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.2500099539756775
+          },
+          "pair_both": 0
+        },
+        "8-16": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.23440104722976685,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.45309144258499146
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.2500099837779999
+          },
+          "pair_both": 0
+        },
+        "8-32": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.23440004885196686,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.45309144258499146
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.2500099837779999
+          },
+          "pair_both": 0
+        },
+        "16-4": {
+          "n": 64,
+          "greedy": 25,
+          "expected": 0.39060699939727783,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.3124920129776001
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26564469933509827
+          },
+          "pair_both": 0
+        },
+        "16-8": {
+          "n": 64,
+          "greedy": 25,
+          "expected": 0.39060601592063904,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.31249096989631653
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26564550399780273
+          },
+          "pair_both": 0
+        },
+        "16-32": {
+          "n": 64,
+          "greedy": 25,
+          "expected": 0.39060598611831665,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.31249094009399414
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26564550399780273
+          },
+          "pair_both": 0
+        },
+        "16-64": {
+          "n": 64,
+          "greedy": 25,
+          "expected": 0.39060598611831665,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.31249094009399414
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26564550399780273
+          },
+          "pair_both": 0
+        },
+        "32-4": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31249192357063293,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.40622299909591675
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.2968859076499939
+          },
+          "pair_both": 0
+        },
+        "32-8": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31248974800109863,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.4062211811542511
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.296886682510376
+          },
+          "pair_both": 0
+        },
+        "32-64": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31248974800109863,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.4062211811542511
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.296886682510376
+          },
+          "pair_both": 0
+        },
+        "32-128": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31248974800109863,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.4062211811542511
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.296886682510376
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 11,
+          "expected": 0.6109439730644226
+        }
+      },
+      "parameters": 5207,
+      "seconds": 19.784006118774414
+    },
+    {
+      "prefix": "ce",
+      "seed": 42,
+      "mode": "fixed",
+      "qualifies": false,
+      "fork": {
+        "4-4": {
+          "n": 64,
+          "greedy": 42,
+          "expected": 0.4955252707004547,
+          "pair_a": {
+            "n": 64,
+            "greedy": 28,
+            "expected": 0.4139751195907593
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.3749804198741913
+          },
+          "pair_both": 10
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 18,
+          "expected": 0.9903708696365356
+        }
+      },
+      "counts": {
+        "prefix": {
+          "attempts": 76800,
+          "wins": 46404,
+          "mixed": 9674,
+          "updates": 1200,
+          "token_ticks": 1827840,
+          "pair_ticks": 11679744,
+          "bank_sha256": "1ab4f1be9f4270702d06f0ca6342292079fa27b0c1708a2ee0d1f0c207c8fa53"
+        },
+        "suffix": {
+          "attempts": 76800,
+          "wins": 49961,
+          "mixed": 1013,
+          "updates": 1200,
+          "token_ticks": 1826816,
+          "pair_ticks": 11671552,
+          "bank_sha256": "7a0890424b21b9b909b040a5cbdfe280d04935b01e3171dd529d7e591f1ab2d9"
+        }
+      },
+      "eval": {
+        "2-4": {
+          "n": 64,
+          "greedy": 61,
+          "expected": 0.9521217346191406,
+          "pair_a": {
+            "n": 64,
+            "greedy": 64,
+            "expected": 0.9995753765106201
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 64,
+            "expected": 0.9995547533035278
+          },
+          "pair_both": 64
+        },
+        "2-8": {
+          "n": 64,
+          "greedy": 61,
+          "expected": 0.9517853260040283,
+          "pair_a": {
+            "n": 64,
+            "greedy": 56,
+            "expected": 0.8745286464691162
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 50,
+            "expected": 0.7808831930160522
+          },
+          "pair_both": 42
+        },
+        "3-4": {
+          "n": 64,
+          "greedy": 38,
+          "expected": 0.5990099906921387,
+          "pair_a": {
+            "n": 64,
+            "greedy": 30,
+            "expected": 0.49125805497169495
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 35,
+            "expected": 0.5523372888565063
+          },
+          "pair_both": 17
+        },
+        "3-8": {
+          "n": 64,
+          "greedy": 41,
+          "expected": 0.6410691738128662,
+          "pair_a": {
+            "n": 64,
+            "greedy": 34,
+            "expected": 0.5276570320129395
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 37,
+            "expected": 0.5801575779914856
+          },
+          "pair_both": 22
+        },
+        "3-6": {
+          "n": 64,
+          "greedy": 43,
+          "expected": 0.6654292941093445,
+          "pair_a": {
+            "n": 64,
+            "greedy": 34,
+            "expected": 0.5294328927993774
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 37,
+            "expected": 0.5813189744949341
+          },
+          "pair_both": 22
+        },
+        "3-12": {
+          "n": 64,
+          "greedy": 39,
+          "expected": 0.6088722944259644,
+          "pair_a": {
+            "n": 64,
+            "greedy": 32,
+            "expected": 0.49885594844818115
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 32,
+            "expected": 0.49615800380706787
+          },
+          "pair_both": 17
+        },
+        "4-4": {
+          "n": 64,
+          "greedy": 39,
+          "expected": 0.6064274311065674,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.41319990158081055
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3271203637123108
+          },
+          "pair_both": 5
+        },
+        "4-8": {
+          "n": 64,
+          "greedy": 38,
+          "expected": 0.5928360223770142,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.4426746964454651
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3278089463710785
+          },
+          "pair_both": 6
+        },
+        "4-16": {
+          "n": 64,
+          "greedy": 37,
+          "expected": 0.5775995254516602,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.36717915534973145
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3478376865386963
+          },
+          "pair_both": 3
+        },
+        "8-4": {
+          "n": 64,
+          "greedy": 24,
+          "expected": 0.3702223598957062,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3427756428718567
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.3855803608894348
+          },
+          "pair_both": 1
+        },
+        "8-8": {
+          "n": 64,
+          "greedy": 25,
+          "expected": 0.3863915801048279,
+          "pair_a": {
+            "n": 64,
+            "greedy": 18,
+            "expected": 0.2896955609321594
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.3806530237197876
+          },
+          "pair_both": 0
+        },
+        "8-16": {
+          "n": 64,
+          "greedy": 24,
+          "expected": 0.3782520592212677,
+          "pair_a": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.2940673828125
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.3859655261039734
+          },
+          "pair_both": 0
+        },
+        "8-32": {
+          "n": 64,
+          "greedy": 23,
+          "expected": 0.3571000397205353,
+          "pair_a": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.2969956696033478
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.36451560258865356
+          },
+          "pair_both": 0
+        },
+        "16-4": {
+          "n": 64,
+          "greedy": 14,
+          "expected": 0.22304722666740417,
+          "pair_a": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.2941649556159973
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35334280133247375
+          },
+          "pair_both": 0
+        },
+        "16-8": {
+          "n": 64,
+          "greedy": 17,
+          "expected": 0.27023568749427795,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.33024343848228455
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3480338156223297
+          },
+          "pair_both": 2
+        },
+        "16-32": {
+          "n": 64,
+          "greedy": 18,
+          "expected": 0.2814278304576874,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3595768213272095
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281785547733307
+          },
+          "pair_both": 2
+        },
+        "16-64": {
+          "n": 64,
+          "greedy": 18,
+          "expected": 0.2813560664653778,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35964757204055786
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32814764976501465
+          },
+          "pair_both": 2
+        },
+        "32-4": {
+          "n": 64,
+          "greedy": 24,
+          "expected": 0.37309086322784424,
+          "pair_a": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.25021594762802124
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.3999300003051758
+          },
+          "pair_both": 0
+        },
+        "32-8": {
+          "n": 64,
+          "greedy": 25,
+          "expected": 0.38080424070358276,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.31304931640625
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.37226346135139465
+          },
+          "pair_both": 1
+        },
+        "32-64": {
+          "n": 64,
+          "greedy": 24,
+          "expected": 0.3749011754989624,
+          "pair_a": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.249997079372406
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.390702486038208
+          },
+          "pair_both": 0
+        },
+        "32-128": {
+          "n": 64,
+          "greedy": 23,
+          "expected": 0.3592771887779236,
+          "pair_a": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.25001004338264465
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.39070427417755127
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 17,
+          "expected": 0.943579375743866
+        }
+      },
+      "parameters": 5207,
+      "seconds": 17.807149410247803
+    },
+    {
+      "prefix": "ce",
+      "seed": 42,
+      "mode": "noise",
+      "qualifies": false,
+      "fork": {
+        "4-4": {
+          "n": 64,
+          "greedy": 42,
+          "expected": 0.4955252707004547,
+          "pair_a": {
+            "n": 64,
+            "greedy": 28,
+            "expected": 0.4139751195907593
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.3749804198741913
+          },
+          "pair_both": 10
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 18,
+          "expected": 0.9903708696365356
+        }
+      },
+      "counts": {
+        "prefix": {
+          "attempts": 76800,
+          "wins": 46404,
+          "mixed": 9674,
+          "updates": 1200,
+          "token_ticks": 1827840,
+          "pair_ticks": 11679744,
+          "bank_sha256": "1ab4f1be9f4270702d06f0ca6342292079fa27b0c1708a2ee0d1f0c207c8fa53"
+        },
+        "suffix": {
+          "attempts": 76800,
+          "wins": 54819,
+          "mixed": 2447,
+          "updates": 1200,
+          "token_ticks": 1826816,
+          "pair_ticks": 11671552,
+          "bank_sha256": "7a0890424b21b9b909b040a5cbdfe280d04935b01e3171dd529d7e591f1ab2d9"
+        }
+      },
+      "eval": {
+        "2-4": {
+          "n": 64,
+          "greedy": 62,
+          "expected": 0.9605444669723511,
+          "pair_a": {
+            "n": 64,
+            "greedy": 64,
+            "expected": 0.985283374786377
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 64,
+            "expected": 0.986554741859436
+          },
+          "pair_both": 64
+        },
+        "2-8": {
+          "n": 64,
+          "greedy": 62,
+          "expected": 0.9559142589569092,
+          "pair_a": {
+            "n": 64,
+            "greedy": 64,
+            "expected": 0.9712460041046143
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 64,
+            "expected": 0.9690168499946594
+          },
+          "pair_both": 64
+        },
+        "3-4": {
+          "n": 64,
+          "greedy": 45,
+          "expected": 0.7008585929870605,
+          "pair_a": {
+            "n": 64,
+            "greedy": 43,
+            "expected": 0.6642245054244995
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 39,
+            "expected": 0.6058218479156494
+          },
+          "pair_both": 23
+        },
+        "3-8": {
+          "n": 64,
+          "greedy": 39,
+          "expected": 0.6323886513710022,
+          "pair_a": {
+            "n": 64,
+            "greedy": 37,
+            "expected": 0.5900365114212036
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 37,
+            "expected": 0.587827742099762
+          },
+          "pair_both": 18
+        },
+        "3-6": {
+          "n": 64,
+          "greedy": 44,
+          "expected": 0.6701975464820862,
+          "pair_a": {
+            "n": 64,
+            "greedy": 38,
+            "expected": 0.5814953446388245
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 36,
+            "expected": 0.5542470216751099
+          },
+          "pair_both": 19
+        },
+        "3-12": {
+          "n": 64,
+          "greedy": 41,
+          "expected": 0.6364867687225342,
+          "pair_a": {
+            "n": 64,
+            "greedy": 32,
+            "expected": 0.5113694667816162
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 37,
+            "expected": 0.572562038898468
+          },
+          "pair_both": 17
+        },
+        "4-4": {
+          "n": 64,
+          "greedy": 35,
+          "expected": 0.5410996675491333,
+          "pair_a": {
+            "n": 64,
+            "greedy": 33,
+            "expected": 0.5076193809509277
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3476944863796234
+          },
+          "pair_both": 10
+        },
+        "4-8": {
+          "n": 64,
+          "greedy": 34,
+          "expected": 0.49923598766326904,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.40898099541664124
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3545255959033966
+          },
+          "pair_both": 9
+        },
+        "4-16": {
+          "n": 64,
+          "greedy": 35,
+          "expected": 0.5418866872787476,
+          "pair_a": {
+            "n": 64,
+            "greedy": 31,
+            "expected": 0.4966416358947754
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34104976058006287
+          },
+          "pair_both": 11
+        },
+        "8-4": {
+          "n": 64,
+          "greedy": 27,
+          "expected": 0.4057767987251282,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.389590859413147
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 15,
+            "expected": 0.22532479465007782
+          },
+          "pair_both": 3
+        },
+        "8-8": {
+          "n": 64,
+          "greedy": 27,
+          "expected": 0.4086705446243286,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.3179323375225067
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.39118078351020813
+          },
+          "pair_both": 3
+        },
+        "8-16": {
+          "n": 64,
+          "greedy": 26,
+          "expected": 0.4061531126499176,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.2740037441253662
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 28,
+            "expected": 0.4346727728843689
+          },
+          "pair_both": 4
+        },
+        "8-32": {
+          "n": 64,
+          "greedy": 26,
+          "expected": 0.408127099275589,
+          "pair_a": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.28974688053131104
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.4080609083175659
+          },
+          "pair_both": 3
+        },
+        "16-4": {
+          "n": 64,
+          "greedy": 26,
+          "expected": 0.38290485739707947,
+          "pair_a": {
+            "n": 64,
+            "greedy": 18,
+            "expected": 0.2811203598976135
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.3752819299697876
+          },
+          "pair_both": 1
+        },
+        "16-8": {
+          "n": 64,
+          "greedy": 18,
+          "expected": 0.27826040983200073,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32615578174591064
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.40530484914779663
+          },
+          "pair_both": 1
+        },
+        "16-32": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.3119739890098572,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.3799273371696472
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.40477412939071655
+          },
+          "pair_both": 1
+        },
+        "16-64": {
+          "n": 64,
+          "greedy": 22,
+          "expected": 0.3536537289619446,
+          "pair_a": {
+            "n": 64,
+            "greedy": 27,
+            "expected": 0.41096580028533936
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.38056686520576477
+          },
+          "pair_both": 2
+        },
+        "32-4": {
+          "n": 64,
+          "greedy": 23,
+          "expected": 0.3469282388687134,
+          "pair_a": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.37519675493240356
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.3064064383506775
+          },
+          "pair_both": 0
+        },
+        "32-8": {
+          "n": 64,
+          "greedy": 27,
+          "expected": 0.41831880807876587,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.30878782272338867
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.3823813199996948
+          },
+          "pair_both": 1
+        },
+        "32-64": {
+          "n": 64,
+          "greedy": 28,
+          "expected": 0.437858909368515,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3425602912902832
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.3916516900062561
+          },
+          "pair_both": 1
+        },
+        "32-128": {
+          "n": 64,
+          "greedy": 25,
+          "expected": 0.4039973318576813,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3321892023086548
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.368838906288147
+          },
+          "pair_both": 2
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 17,
+          "expected": 0.9394298195838928
+        }
+      },
+      "parameters": 5207,
+      "seconds": 17.985969305038452
+    },
+    {
+      "prefix": "ce",
+      "seed": 42,
+      "mode": "horizon",
+      "qualifies": false,
+      "fork": {
+        "4-4": {
+          "n": 64,
+          "greedy": 42,
+          "expected": 0.4955252707004547,
+          "pair_a": {
+            "n": 64,
+            "greedy": 28,
+            "expected": 0.4139751195907593
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.3749804198741913
+          },
+          "pair_both": 10
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 18,
+          "expected": 0.9903708696365356
+        }
+      },
+      "counts": {
+        "prefix": {
+          "attempts": 76800,
+          "wins": 46404,
+          "mixed": 9674,
+          "updates": 1200,
+          "token_ticks": 1827840,
+          "pair_ticks": 11679744,
+          "bank_sha256": "1ab4f1be9f4270702d06f0ca6342292079fa27b0c1708a2ee0d1f0c207c8fa53"
+        },
+        "suffix": {
+          "attempts": 76800,
+          "wins": 51937,
+          "mixed": 2381,
+          "updates": 1200,
+          "token_ticks": 1826816,
+          "pair_ticks": 11671552,
+          "bank_sha256": "7a0890424b21b9b909b040a5cbdfe280d04935b01e3171dd529d7e591f1ab2d9"
+        }
+      },
+      "eval": {
+        "2-4": {
+          "n": 64,
+          "greedy": 64,
+          "expected": 0.999167263507843,
+          "pair_a": {
+            "n": 64,
+            "greedy": 64,
+            "expected": 0.9995836019515991
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 64,
+            "expected": 0.9996145963668823
+          },
+          "pair_both": 64
+        },
+        "2-8": {
+          "n": 64,
+          "greedy": 64,
+          "expected": 0.9992168545722961,
+          "pair_a": {
+            "n": 64,
+            "greedy": 64,
+            "expected": 0.9995600581169128
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 64,
+            "expected": 0.999599277973175
+          },
+          "pair_both": 64
+        },
+        "3-4": {
+          "n": 64,
+          "greedy": 42,
+          "expected": 0.6623919010162354,
+          "pair_a": {
+            "n": 64,
+            "greedy": 32,
+            "expected": 0.49246424436569214
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 32,
+            "expected": 0.5137644410133362
+          },
+          "pair_both": 12
+        },
+        "3-8": {
+          "n": 64,
+          "greedy": 41,
+          "expected": 0.6368037462234497,
+          "pair_a": {
+            "n": 64,
+            "greedy": 31,
+            "expected": 0.4890359044075012
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 34,
+            "expected": 0.5266214609146118
+          },
+          "pair_both": 13
+        },
+        "3-6": {
+          "n": 64,
+          "greedy": 42,
+          "expected": 0.6553950309753418,
+          "pair_a": {
+            "n": 64,
+            "greedy": 32,
+            "expected": 0.5081806182861328
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 34,
+            "expected": 0.5281988382339478
+          },
+          "pair_both": 13
+        },
+        "3-12": {
+          "n": 64,
+          "greedy": 42,
+          "expected": 0.6480025053024292,
+          "pair_a": {
+            "n": 64,
+            "greedy": 30,
+            "expected": 0.45685142278671265
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 30,
+            "expected": 0.4666971266269684
+          },
+          "pair_both": 10
+        },
+        "4-4": {
+          "n": 64,
+          "greedy": 35,
+          "expected": 0.5494577884674072,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.41507577896118164
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.3783656060695648
+          },
+          "pair_both": 5
+        },
+        "4-8": {
+          "n": 64,
+          "greedy": 36,
+          "expected": 0.5603182315826416,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.4085986614227295
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3296600580215454
+          },
+          "pair_both": 4
+        },
+        "4-16": {
+          "n": 64,
+          "greedy": 36,
+          "expected": 0.568332850933075,
+          "pair_a": {
+            "n": 64,
+            "greedy": 27,
+            "expected": 0.42538076639175415
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3477434515953064
+          },
+          "pair_both": 2
+        },
+        "8-4": {
+          "n": 64,
+          "greedy": 30,
+          "expected": 0.46866631507873535,
+          "pair_a": {
+            "n": 64,
+            "greedy": 18,
+            "expected": 0.2795140743255615
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3589087128639221
+          },
+          "pair_both": 0
+        },
+        "8-8": {
+          "n": 64,
+          "greedy": 31,
+          "expected": 0.48393380641937256,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3520975410938263
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32639116048812866
+          },
+          "pair_both": 1
+        },
+        "8-16": {
+          "n": 64,
+          "greedy": 30,
+          "expected": 0.4671325385570526,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34376633167266846
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3282019793987274
+          },
+          "pair_both": 0
+        },
+        "8-32": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.45301610231399536,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34732958674430847
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32820188999176025
+          },
+          "pair_both": 0
+        },
+        "16-4": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31236785650253296,
+          "pair_a": {
+            "n": 64,
+            "greedy": 15,
+            "expected": 0.23491424322128296
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3573592007160187
+          },
+          "pair_both": 0
+        },
+        "16-8": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.3147476315498352,
+          "pair_a": {
+            "n": 64,
+            "greedy": 15,
+            "expected": 0.2363550364971161
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3424917161464691
+          },
+          "pair_both": 0
+        },
+        "16-32": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31256377696990967,
+          "pair_a": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.2188166379928589
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.359377384185791
+          },
+          "pair_both": 0
+        },
+        "16-64": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31256377696990967,
+          "pair_a": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.2188166379928589
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35937732458114624
+          },
+          "pair_both": 0
+        },
+        "32-4": {
+          "n": 64,
+          "greedy": 13,
+          "expected": 0.20190589129924774,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.2658124268054962
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3436422049999237
+          },
+          "pair_both": 0
+        },
+        "32-8": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.23443551361560822,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.2656688690185547
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34374159574508667
+          },
+          "pair_both": 0
+        },
+        "32-64": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.2344178706407547,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26566553115844727
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34374290704727173
+          },
+          "pair_both": 0
+        },
+        "32-128": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.2344178706407547,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26566553115844727
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34374290704727173
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 18,
+          "expected": 0.9990267157554626
+        }
+      },
+      "parameters": 5207,
+      "seconds": 19.533512115478516
+    },
+    {
+      "prefix": "ce",
+      "seed": 42,
+      "mode": "horizon_noise",
+      "qualifies": false,
+      "fork": {
+        "4-4": {
+          "n": 64,
+          "greedy": 42,
+          "expected": 0.4955252707004547,
+          "pair_a": {
+            "n": 64,
+            "greedy": 28,
+            "expected": 0.4139751195907593
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.3749804198741913
+          },
+          "pair_both": 10
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 18,
+          "expected": 0.9903708696365356
+        }
+      },
+      "counts": {
+        "prefix": {
+          "attempts": 76800,
+          "wins": 46404,
+          "mixed": 9674,
+          "updates": 1200,
+          "token_ticks": 1827840,
+          "pair_ticks": 11679744,
+          "bank_sha256": "1ab4f1be9f4270702d06f0ca6342292079fa27b0c1708a2ee0d1f0c207c8fa53"
+        },
+        "suffix": {
+          "attempts": 76800,
+          "wins": 53272,
+          "mixed": 2871,
+          "updates": 1200,
+          "token_ticks": 1826816,
+          "pair_ticks": 11671552,
+          "bank_sha256": "7a0890424b21b9b909b040a5cbdfe280d04935b01e3171dd529d7e591f1ab2d9"
+        }
+      },
+      "eval": {
+        "2-4": {
+          "n": 64,
+          "greedy": 64,
+          "expected": 0.9997465014457703,
+          "pair_a": {
+            "n": 64,
+            "greedy": 64,
+            "expected": 0.9998073577880859
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 64,
+            "expected": 0.9997763633728027
+          },
+          "pair_both": 64
+        },
+        "2-8": {
+          "n": 64,
+          "greedy": 64,
+          "expected": 0.9996843338012695,
+          "pair_a": {
+            "n": 64,
+            "greedy": 64,
+            "expected": 0.9996933937072754
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 64,
+            "expected": 0.9996392130851746
+          },
+          "pair_both": 64
+        },
+        "3-4": {
+          "n": 64,
+          "greedy": 43,
+          "expected": 0.6645932197570801,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.44961363077163696
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 37,
+            "expected": 0.5729618072509766
+          },
+          "pair_both": 13
+        },
+        "3-8": {
+          "n": 64,
+          "greedy": 43,
+          "expected": 0.6620564460754395,
+          "pair_a": {
+            "n": 64,
+            "greedy": 32,
+            "expected": 0.48633307218551636
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 36,
+            "expected": 0.5651668310165405
+          },
+          "pair_both": 14
+        },
+        "3-6": {
+          "n": 64,
+          "greedy": 41,
+          "expected": 0.6514647006988525,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.47130873799324036
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 36,
+            "expected": 0.5746826529502869
+          },
+          "pair_both": 13
+        },
+        "3-12": {
+          "n": 64,
+          "greedy": 43,
+          "expected": 0.6693122386932373,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.4616358280181885
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 35,
+            "expected": 0.5349912643432617
+          },
+          "pair_both": 12
+        },
+        "4-4": {
+          "n": 64,
+          "greedy": 42,
+          "expected": 0.6392271518707275,
+          "pair_a": {
+            "n": 64,
+            "greedy": 30,
+            "expected": 0.4627734124660492
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.31882017850875854
+          },
+          "pair_both": 4
+        },
+        "4-8": {
+          "n": 64,
+          "greedy": 40,
+          "expected": 0.6240346431732178,
+          "pair_a": {
+            "n": 64,
+            "greedy": 30,
+            "expected": 0.48030194640159607
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34552887082099915
+          },
+          "pair_both": 4
+        },
+        "4-16": {
+          "n": 64,
+          "greedy": 38,
+          "expected": 0.5975955128669739,
+          "pair_a": {
+            "n": 64,
+            "greedy": 31,
+            "expected": 0.492180734872818
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.3683217167854309
+          },
+          "pair_both": 6
+        },
+        "8-4": {
+          "n": 64,
+          "greedy": 31,
+          "expected": 0.47317594289779663,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.37213465571403503
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32444122433662415
+          },
+          "pair_both": 2
+        },
+        "8-8": {
+          "n": 64,
+          "greedy": 32,
+          "expected": 0.4894292950630188,
+          "pair_a": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.3797566592693329
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3352590799331665
+          },
+          "pair_both": 3
+        },
+        "8-16": {
+          "n": 64,
+          "greedy": 30,
+          "expected": 0.4726278483867645,
+          "pair_a": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.3891635537147522
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3529127538204193
+          },
+          "pair_both": 3
+        },
+        "8-32": {
+          "n": 64,
+          "greedy": 30,
+          "expected": 0.4699442386627197,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.4044894576072693
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3565473258495331
+          },
+          "pair_both": 3
+        },
+        "16-4": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.3159998059272766,
+          "pair_a": {
+            "n": 64,
+            "greedy": 15,
+            "expected": 0.23606139421463013
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3444141149520874
+          },
+          "pair_both": 0
+        },
+        "16-8": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31298181414604187,
+          "pair_a": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.22647127509117126
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3505533039569855
+          },
+          "pair_both": 0
+        },
+        "16-32": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31283217668533325,
+          "pair_a": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.2189227044582367
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593456447124481
+          },
+          "pair_both": 0
+        },
+        "16-64": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.3127845823764801,
+          "pair_a": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.21891498565673828
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3594455122947693
+          },
+          "pair_both": 0
+        },
+        "32-4": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.2314184159040451,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.265794575214386
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3437744677066803
+          },
+          "pair_both": 0
+        },
+        "32-8": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.23439233005046844,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.2656831741333008
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3437538743019104
+          },
+          "pair_both": 0
+        },
+        "32-64": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.2344134896993637,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26567935943603516
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3437485694885254
+          },
+          "pair_both": 0
+        },
+        "32-128": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.23441489040851593,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26567649841308594
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3437562584877014
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 18,
+          "expected": 0.999700665473938
+        }
+      },
+      "parameters": 5207,
+      "seconds": 19.77310538291931
+    },
+    {
+      "prefix": "ce",
+      "seed": 43,
+      "mode": "fixed",
+      "qualifies": false,
+      "fork": {
+        "4-4": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.4546034038066864,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.39046040177345276
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34308159351348877
+          },
+          "pair_both": 2
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 18,
+          "expected": 0.9514732360839844
+        }
+      },
+      "counts": {
+        "prefix": {
+          "attempts": 76800,
+          "wins": 41639,
+          "mixed": 11104,
+          "updates": 1200,
+          "token_ticks": 1849856,
+          "pair_ticks": 11947008,
+          "bank_sha256": "e0bdca24d495fa2d053616b8410469a01fe9c6f771e233401d41f3fad20a0a0f"
+        },
+        "suffix": {
+          "attempts": 76800,
+          "wins": 46326,
+          "mixed": 1404,
+          "updates": 1200,
+          "token_ticks": 1850368,
+          "pair_ticks": 11958272,
+          "bank_sha256": "e67240f6ee28a55c904bd9b2262552cf93b0c45eebb8cdfd1b7af79ec3d2d018"
+        }
+      },
+      "eval": {
+        "2-4": {
+          "n": 64,
+          "greedy": 50,
+          "expected": 0.7775907516479492,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.45204639434814453
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 35,
+            "expected": 0.5458842515945435
+          },
+          "pair_both": 0
+        },
+        "2-8": {
+          "n": 64,
+          "greedy": 45,
+          "expected": 0.6970930099487305,
+          "pair_a": {
+            "n": 64,
+            "greedy": 18,
+            "expected": 0.28241321444511414
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.39170506596565247
+          },
+          "pair_both": 0
+        },
+        "3-4": {
+          "n": 64,
+          "greedy": 40,
+          "expected": 0.6169224381446838,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.37215420603752136
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3314233124256134
+          },
+          "pair_both": 0
+        },
+        "3-8": {
+          "n": 64,
+          "greedy": 39,
+          "expected": 0.605721116065979,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.37775760889053345
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32898038625717163
+          },
+          "pair_both": 0
+        },
+        "3-6": {
+          "n": 64,
+          "greedy": 39,
+          "expected": 0.6149528622627258,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.37435704469680786
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3317941427230835
+          },
+          "pair_both": 0
+        },
+        "3-12": {
+          "n": 64,
+          "greedy": 33,
+          "expected": 0.5258862972259521,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.37513840198516846
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3282153904438019
+          },
+          "pair_both": 0
+        },
+        "4-4": {
+          "n": 64,
+          "greedy": 31,
+          "expected": 0.4824379086494446,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3606940507888794
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32906052470207214
+          },
+          "pair_both": 0
+        },
+        "4-8": {
+          "n": 64,
+          "greedy": 31,
+          "expected": 0.48293983936309814,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3594437837600708
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281576633453369
+          },
+          "pair_both": 0
+        },
+        "4-16": {
+          "n": 64,
+          "greedy": 31,
+          "expected": 0.4842931628227234,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.3738725185394287
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3286178708076477
+          },
+          "pair_both": 1
+        },
+        "8-4": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.45319098234176636,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.37467074394226074
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3277754783630371
+          },
+          "pair_both": 0
+        },
+        "8-8": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.4528687298297882,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.3749842047691345
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3280491232872009
+          },
+          "pair_both": 0
+        },
+        "8-16": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.45293551683425903,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.3749476671218872
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3282231092453003
+          },
+          "pair_both": 0
+        },
+        "8-32": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.4574611485004425,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.3747478425502777
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32811427116394043
+          },
+          "pair_both": 0
+        },
+        "16-4": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.3114941716194153,
+          "pair_a": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.21867585182189941
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3591727614402771
+          },
+          "pair_both": 0
+        },
+        "16-8": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31230807304382324,
+          "pair_a": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.2189604938030243
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35937994718551636
+          },
+          "pair_both": 0
+        },
+        "16-32": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.31246620416641235,
+          "pair_a": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.21883763372898102
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3592771291732788
+          },
+          "pair_both": 0
+        },
+        "16-64": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.3125648498535156,
+          "pair_a": {
+            "n": 64,
+            "greedy": 14,
+            "expected": 0.2188887596130371
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35928019881248474
+          },
+          "pair_both": 0
+        },
+        "32-4": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.23570170998573303,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26548925042152405
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3442709445953369
+          },
+          "pair_both": 0
+        },
+        "32-8": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.23575256764888763,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26558321714401245
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3436426520347595
+          },
+          "pair_both": 0
+        },
+        "32-64": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.2344549149274826,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26569265127182007
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34379512071609497
+          },
+          "pair_both": 0
+        },
+        "32-128": {
+          "n": 64,
+          "greedy": 15,
+          "expected": 0.23446375131607056,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26575449109077454
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3437420129776001
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 14,
+          "expected": 0.7748796343803406
+        }
+      },
+      "parameters": 5207,
+      "seconds": 17.924396514892578
+    },
+    {
+      "prefix": "ce",
+      "seed": 43,
+      "mode": "noise",
+      "qualifies": false,
+      "fork": {
+        "4-4": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.4546034038066864,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.39046040177345276
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34308159351348877
+          },
+          "pair_both": 2
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 18,
+          "expected": 0.9514732360839844
+        }
+      },
+      "counts": {
+        "prefix": {
+          "attempts": 76800,
+          "wins": 41639,
+          "mixed": 11104,
+          "updates": 1200,
+          "token_ticks": 1849856,
+          "pair_ticks": 11947008,
+          "bank_sha256": "e0bdca24d495fa2d053616b8410469a01fe9c6f771e233401d41f3fad20a0a0f"
+        },
+        "suffix": {
+          "attempts": 76800,
+          "wins": 49160,
+          "mixed": 2354,
+          "updates": 1200,
+          "token_ticks": 1850368,
+          "pair_ticks": 11958272,
+          "bank_sha256": "e67240f6ee28a55c904bd9b2262552cf93b0c45eebb8cdfd1b7af79ec3d2d018"
+        }
+      },
+      "eval": {
+        "2-4": {
+          "n": 64,
+          "greedy": 54,
+          "expected": 0.8527661561965942,
+          "pair_a": {
+            "n": 64,
+            "greedy": 50,
+            "expected": 0.8119611740112305
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 56,
+            "expected": 0.8923368453979492
+          },
+          "pair_both": 42
+        },
+        "2-8": {
+          "n": 64,
+          "greedy": 54,
+          "expected": 0.8427225351333618,
+          "pair_a": {
+            "n": 64,
+            "greedy": 50,
+            "expected": 0.7805793285369873
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 56,
+            "expected": 0.8742772340774536
+          },
+          "pair_both": 42
+        },
+        "3-4": {
+          "n": 64,
+          "greedy": 38,
+          "expected": 0.5975226163864136,
+          "pair_a": {
+            "n": 64,
+            "greedy": 30,
+            "expected": 0.4707548916339874
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.4026493430137634
+          },
+          "pair_both": 6
+        },
+        "3-8": {
+          "n": 64,
+          "greedy": 39,
+          "expected": 0.6069554090499878,
+          "pair_a": {
+            "n": 64,
+            "greedy": 31,
+            "expected": 0.4782355725765228
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 27,
+            "expected": 0.42114177346229553
+          },
+          "pair_both": 11
+        },
+        "3-6": {
+          "n": 64,
+          "greedy": 40,
+          "expected": 0.6262620091438293,
+          "pair_a": {
+            "n": 64,
+            "greedy": 34,
+            "expected": 0.5363050103187561
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 30,
+            "expected": 0.47342777252197266
+          },
+          "pair_both": 11
+        },
+        "3-12": {
+          "n": 64,
+          "greedy": 35,
+          "expected": 0.5454972386360168,
+          "pair_a": {
+            "n": 64,
+            "greedy": 28,
+            "expected": 0.43196406960487366
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 30,
+            "expected": 0.450969398021698
+          },
+          "pair_both": 11
+        },
+        "4-4": {
+          "n": 64,
+          "greedy": 28,
+          "expected": 0.44827353954315186,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.4500035047531128
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3184972405433655
+          },
+          "pair_both": 6
+        },
+        "4-8": {
+          "n": 64,
+          "greedy": 31,
+          "expected": 0.4840983748435974,
+          "pair_a": {
+            "n": 64,
+            "greedy": 27,
+            "expected": 0.4264713227748871
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35627490282058716
+          },
+          "pair_both": 4
+        },
+        "4-16": {
+          "n": 64,
+          "greedy": 33,
+          "expected": 0.5141732096672058,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.37540629506111145
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3527070879936218
+          },
+          "pair_both": 4
+        },
+        "8-4": {
+          "n": 64,
+          "greedy": 21,
+          "expected": 0.3264543414115906,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26574087142944336
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 27,
+            "expected": 0.42054811120033264
+          },
+          "pair_both": 0
+        },
+        "8-8": {
+          "n": 64,
+          "greedy": 24,
+          "expected": 0.3730362355709076,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.30848073959350586
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.4061650037765503
+          },
+          "pair_both": 1
+        },
+        "8-16": {
+          "n": 64,
+          "greedy": 22,
+          "expected": 0.34434616565704346,
+          "pair_a": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.391120970249176
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.40737587213516235
+          },
+          "pair_both": 6
+        },
+        "8-32": {
+          "n": 64,
+          "greedy": 23,
+          "expected": 0.3628896474838257,
+          "pair_a": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.352852463722229
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35846471786499023
+          },
+          "pair_both": 4
+        },
+        "16-4": {
+          "n": 64,
+          "greedy": 19,
+          "expected": 0.2969497740268707,
+          "pair_a": {
+            "n": 64,
+            "greedy": 30,
+            "expected": 0.46829813718795776
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.3757997453212738
+          },
+          "pair_both": 0
+        },
+        "16-8": {
+          "n": 64,
+          "greedy": 19,
+          "expected": 0.2969297170639038,
+          "pair_a": {
+            "n": 64,
+            "greedy": 30,
+            "expected": 0.4686596393585205
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.3750614523887634
+          },
+          "pair_both": 0
+        },
+        "16-32": {
+          "n": 64,
+          "greedy": 19,
+          "expected": 0.2969732880592346,
+          "pair_a": {
+            "n": 64,
+            "greedy": 30,
+            "expected": 0.46870285272598267
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.37500113248825073
+          },
+          "pair_both": 0
+        },
+        "16-64": {
+          "n": 64,
+          "greedy": 20,
+          "expected": 0.3125882148742676,
+          "pair_a": {
+            "n": 64,
+            "greedy": 30,
+            "expected": 0.4679407477378845
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593871593475342
+          },
+          "pair_both": 0
+        },
+        "32-4": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.4530799388885498,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281567692756653
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35935336351394653
+          },
+          "pair_both": 0
+        },
+        "32-8": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.4530963897705078,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32813823223114014
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593645691871643
+          },
+          "pair_both": 0
+        },
+        "32-64": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.45309728384017944,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281373381614685
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35936546325683594
+          },
+          "pair_both": 0
+        },
+        "32-128": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.45309707522392273,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3281373381614685
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593655824661255
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 15,
+          "expected": 0.8428376913070679
+        }
+      },
+      "parameters": 5207,
+      "seconds": 18.01873779296875
+    },
+    {
+      "prefix": "ce",
+      "seed": 43,
+      "mode": "horizon",
+      "qualifies": false,
+      "fork": {
+        "4-4": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.4546034038066864,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.39046040177345276
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34308159351348877
+          },
+          "pair_both": 2
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 18,
+          "expected": 0.9514732360839844
+        }
+      },
+      "counts": {
+        "prefix": {
+          "attempts": 76800,
+          "wins": 41639,
+          "mixed": 11104,
+          "updates": 1200,
+          "token_ticks": 1849856,
+          "pair_ticks": 11947008,
+          "bank_sha256": "e0bdca24d495fa2d053616b8410469a01fe9c6f771e233401d41f3fad20a0a0f"
+        },
+        "suffix": {
+          "attempts": 76800,
+          "wins": 50082,
+          "mixed": 4026,
+          "updates": 1200,
+          "token_ticks": 1850368,
+          "pair_ticks": 11958272,
+          "bank_sha256": "e67240f6ee28a55c904bd9b2262552cf93b0c45eebb8cdfd1b7af79ec3d2d018"
+        }
+      },
+      "eval": {
+        "2-4": {
+          "n": 64,
+          "greedy": 61,
+          "expected": 0.9506261944770813,
+          "pair_a": {
+            "n": 64,
+            "greedy": 50,
+            "expected": 0.7761033773422241
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 56,
+            "expected": 0.8693219423294067
+          },
+          "pair_both": 42
+        },
+        "2-8": {
+          "n": 64,
+          "greedy": 61,
+          "expected": 0.9522587656974792,
+          "pair_a": {
+            "n": 64,
+            "greedy": 50,
+            "expected": 0.7803486585617065
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 56,
+            "expected": 0.8739911317825317
+          },
+          "pair_both": 42
+        },
+        "3-4": {
+          "n": 64,
+          "greedy": 40,
+          "expected": 0.6226317882537842,
+          "pair_a": {
+            "n": 64,
+            "greedy": 28,
+            "expected": 0.4610888361930847
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 30,
+            "expected": 0.4803488254547119
+          },
+          "pair_both": 7
+        },
+        "3-8": {
+          "n": 64,
+          "greedy": 41,
+          "expected": 0.6370214223861694,
+          "pair_a": {
+            "n": 64,
+            "greedy": 27,
+            "expected": 0.4280921220779419
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.4550466537475586
+          },
+          "pair_both": 6
+        },
+        "3-6": {
+          "n": 64,
+          "greedy": 42,
+          "expected": 0.644072413444519,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.44035249948501587
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 31,
+            "expected": 0.4757290482521057
+          },
+          "pair_both": 6
+        },
+        "3-12": {
+          "n": 64,
+          "greedy": 40,
+          "expected": 0.6227636337280273,
+          "pair_a": {
+            "n": 64,
+            "greedy": 27,
+            "expected": 0.42543959617614746
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.4540906548500061
+          },
+          "pair_both": 6
+        },
+        "4-4": {
+          "n": 64,
+          "greedy": 35,
+          "expected": 0.5432300567626953,
+          "pair_a": {
+            "n": 64,
+            "greedy": 34,
+            "expected": 0.5146445035934448
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32806596159935
+          },
+          "pair_both": 6
+        },
+        "4-8": {
+          "n": 64,
+          "greedy": 35,
+          "expected": 0.5497145652770996,
+          "pair_a": {
+            "n": 64,
+            "greedy": 30,
+            "expected": 0.4738956689834595
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.36193183064460754
+          },
+          "pair_both": 5
+        },
+        "4-16": {
+          "n": 64,
+          "greedy": 38,
+          "expected": 0.5770585536956787,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.47112005949020386
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.35812875628471375
+          },
+          "pair_both": 4
+        },
+        "8-4": {
+          "n": 64,
+          "greedy": 27,
+          "expected": 0.4285116195678711,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.31520336866378784
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.4002183973789215
+          },
+          "pair_both": 2
+        },
+        "8-8": {
+          "n": 64,
+          "greedy": 27,
+          "expected": 0.4201256036758423,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3239392936229706
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.36590686440467834
+          },
+          "pair_both": 3
+        },
+        "8-16": {
+          "n": 64,
+          "greedy": 28,
+          "expected": 0.44258785247802734,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3340184986591339
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3424268066883087
+          },
+          "pair_both": 3
+        },
+        "8-32": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.45332443714141846,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.33279702067375183
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.36446815729141235
+          },
+          "pair_both": 3
+        },
+        "16-4": {
+          "n": 64,
+          "greedy": 19,
+          "expected": 0.279110848903656,
+          "pair_a": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.2767520546913147
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 33,
+            "expected": 0.5111430883407593
+          },
+          "pair_both": 0
+        },
+        "16-8": {
+          "n": 64,
+          "greedy": 18,
+          "expected": 0.29837900400161743,
+          "pair_a": {
+            "n": 64,
+            "greedy": 15,
+            "expected": 0.23888075351715088
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 31,
+            "expected": 0.49064022302627563
+          },
+          "pair_both": 0
+        },
+        "16-32": {
+          "n": 64,
+          "greedy": 18,
+          "expected": 0.28016847372055054,
+          "pair_a": {
+            "n": 64,
+            "greedy": 18,
+            "expected": 0.2739887237548828
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 28,
+            "expected": 0.4386981427669525
+          },
+          "pair_both": 1
+        },
+        "16-64": {
+          "n": 64,
+          "greedy": 17,
+          "expected": 0.2660316824913025,
+          "pair_a": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.2519029378890991
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.4141232371330261
+          },
+          "pair_both": 1
+        },
+        "32-4": {
+          "n": 64,
+          "greedy": 27,
+          "expected": 0.424841970205307,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.315281480550766
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.37932825088500977
+          },
+          "pair_both": 0
+        },
+        "32-8": {
+          "n": 64,
+          "greedy": 18,
+          "expected": 0.2851724624633789,
+          "pair_a": {
+            "n": 64,
+            "greedy": 19,
+            "expected": 0.3065243661403656
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3496631383895874
+          },
+          "pair_both": 0
+        },
+        "32-64": {
+          "n": 64,
+          "greedy": 17,
+          "expected": 0.2664250135421753,
+          "pair_a": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.3074561655521393
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 20,
+            "expected": 0.31797343492507935
+          },
+          "pair_both": 0
+        },
+        "32-128": {
+          "n": 64,
+          "greedy": 16,
+          "expected": 0.2595084607601166,
+          "pair_a": {
+            "n": 64,
+            "greedy": 18,
+            "expected": 0.28190818428993225
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32946479320526123
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 17,
+          "expected": 0.9413902759552002
+        }
+      },
+      "parameters": 5207,
+      "seconds": 19.789522171020508
+    },
+    {
+      "prefix": "ce",
+      "seed": 43,
+      "mode": "horizon_noise",
+      "qualifies": false,
+      "fork": {
+        "4-4": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.4546034038066864,
+          "pair_a": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.39046040177345276
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.34308159351348877
+          },
+          "pair_both": 2
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 18,
+          "expected": 0.9514732360839844
+        }
+      },
+      "counts": {
+        "prefix": {
+          "attempts": 76800,
+          "wins": 41639,
+          "mixed": 11104,
+          "updates": 1200,
+          "token_ticks": 1849856,
+          "pair_ticks": 11947008,
+          "bank_sha256": "e0bdca24d495fa2d053616b8410469a01fe9c6f771e233401d41f3fad20a0a0f"
+        },
+        "suffix": {
+          "attempts": 76800,
+          "wins": 49573,
+          "mixed": 4083,
+          "updates": 1200,
+          "token_ticks": 1850368,
+          "pair_ticks": 11958272,
+          "bank_sha256": "e67240f6ee28a55c904bd9b2262552cf93b0c45eebb8cdfd1b7af79ec3d2d018"
+        }
+      },
+      "eval": {
+        "2-4": {
+          "n": 64,
+          "greedy": 64,
+          "expected": 0.9993530511856079,
+          "pair_a": {
+            "n": 64,
+            "greedy": 64,
+            "expected": 0.99268639087677
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 64,
+            "expected": 0.9888405203819275
+          },
+          "pair_both": 64
+        },
+        "2-8": {
+          "n": 64,
+          "greedy": 61,
+          "expected": 0.9521410465240479,
+          "pair_a": {
+            "n": 64,
+            "greedy": 50,
+            "expected": 0.7801483273506165
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 56,
+            "expected": 0.8738393783569336
+          },
+          "pair_both": 42
+        },
+        "3-4": {
+          "n": 64,
+          "greedy": 43,
+          "expected": 0.6764886975288391,
+          "pair_a": {
+            "n": 64,
+            "greedy": 35,
+            "expected": 0.5393493175506592
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 32,
+            "expected": 0.5026534199714661
+          },
+          "pair_both": 15
+        },
+        "3-8": {
+          "n": 64,
+          "greedy": 41,
+          "expected": 0.6348143815994263,
+          "pair_a": {
+            "n": 64,
+            "greedy": 36,
+            "expected": 0.5538926720619202
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 33,
+            "expected": 0.5139358043670654
+          },
+          "pair_both": 18
+        },
+        "3-6": {
+          "n": 64,
+          "greedy": 41,
+          "expected": 0.6405496001243591,
+          "pair_a": {
+            "n": 64,
+            "greedy": 34,
+            "expected": 0.5442670583724976
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 32,
+            "expected": 0.501579999923706
+          },
+          "pair_both": 17
+        },
+        "3-12": {
+          "n": 64,
+          "greedy": 39,
+          "expected": 0.611088752746582,
+          "pair_a": {
+            "n": 64,
+            "greedy": 28,
+            "expected": 0.4417332708835602
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 28,
+            "expected": 0.43805521726608276
+          },
+          "pair_both": 14
+        },
+        "4-4": {
+          "n": 64,
+          "greedy": 34,
+          "expected": 0.5221969485282898,
+          "pair_a": {
+            "n": 64,
+            "greedy": 33,
+            "expected": 0.5021235942840576
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 28,
+            "expected": 0.43402543663978577
+          },
+          "pair_both": 7
+        },
+        "4-8": {
+          "n": 64,
+          "greedy": 31,
+          "expected": 0.488162100315094,
+          "pair_a": {
+            "n": 64,
+            "greedy": 33,
+            "expected": 0.5163364410400391
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3822173476219177
+          },
+          "pair_both": 6
+        },
+        "4-16": {
+          "n": 64,
+          "greedy": 30,
+          "expected": 0.4796382784843445,
+          "pair_a": {
+            "n": 64,
+            "greedy": 32,
+            "expected": 0.5047909617424011
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 27,
+            "expected": 0.4184279143810272
+          },
+          "pair_both": 9
+        },
+        "8-4": {
+          "n": 64,
+          "greedy": 25,
+          "expected": 0.4054732918739319,
+          "pair_a": {
+            "n": 64,
+            "greedy": 18,
+            "expected": 0.2807345390319824
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 28,
+            "expected": 0.4303329586982727
+          },
+          "pair_both": 1
+        },
+        "8-8": {
+          "n": 64,
+          "greedy": 25,
+          "expected": 0.39500170946121216,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.27475422620773315
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 27,
+            "expected": 0.4158095419406891
+          },
+          "pair_both": 2
+        },
+        "8-16": {
+          "n": 64,
+          "greedy": 25,
+          "expected": 0.3916298449039459,
+          "pair_a": {
+            "n": 64,
+            "greedy": 17,
+            "expected": 0.26207953691482544
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.40451791882514954
+          },
+          "pair_both": 1
+        },
+        "8-32": {
+          "n": 64,
+          "greedy": 23,
+          "expected": 0.3663041591644287,
+          "pair_a": {
+            "n": 64,
+            "greedy": 16,
+            "expected": 0.24921731650829315
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 27,
+            "expected": 0.42344847321510315
+          },
+          "pair_both": 1
+        },
+        "16-4": {
+          "n": 64,
+          "greedy": 19,
+          "expected": 0.2970157265663147,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.45302116870880127
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.39053159952163696
+          },
+          "pair_both": 0
+        },
+        "16-8": {
+          "n": 64,
+          "greedy": 19,
+          "expected": 0.29722344875335693,
+          "pair_a": {
+            "n": 64,
+            "greedy": 29,
+            "expected": 0.4494796097278595
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.3876156210899353
+          },
+          "pair_both": 0
+        },
+        "16-32": {
+          "n": 64,
+          "greedy": 18,
+          "expected": 0.2895684540271759,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.4074411690235138
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.38986319303512573
+          },
+          "pair_both": 0
+        },
+        "16-64": {
+          "n": 64,
+          "greedy": 19,
+          "expected": 0.298778235912323,
+          "pair_a": {
+            "n": 64,
+            "greedy": 26,
+            "expected": 0.40742453932762146
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 25,
+            "expected": 0.38989514112472534
+          },
+          "pair_both": 0
+        },
+        "32-4": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.45303279161453247,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.32815805077552795
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 23,
+            "expected": 0.3593359589576721
+          },
+          "pair_both": 0
+        },
+        "32-8": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.4530627429485321,
+          "pair_a": {
+            "n": 64,
+            "greedy": 21,
+            "expected": 0.3280525207519531
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 24,
+            "expected": 0.3749954104423523
+          },
+          "pair_both": 0
+        },
+        "32-64": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.4511013329029083,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3427704870700836
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3471652865409851
+          },
+          "pair_both": 0
+        },
+        "32-128": {
+          "n": 64,
+          "greedy": 29,
+          "expected": 0.4511062502861023,
+          "pair_a": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3427591919898987
+          },
+          "pair_b": {
+            "n": 64,
+            "greedy": 22,
+            "expected": 0.3471530079841614
+          },
+          "pair_both": 0
+        },
+        "primitive": {
+          "n": 18,
+          "greedy": 18,
+          "expected": 0.99674391746521
+        }
+      },
+      "parameters": 5207,
+      "seconds": 19.90201473236084
+    }
+  ]
+}
