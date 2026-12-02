@@ -1,0 +1,20 @@
+# Explicit syntax vs raw prefix: acquisition discriminator
+
+## Hypothesis registered before compute (2026-12-02)
+
+The initial serialization pilot (job 3000381) failed native competence: ordinary terminal RL learned neither all primitive pairs nor nested expressions; the two terminal-CE prefixes knew all 18 operator entries but solved only 42/64 and 29/64 four-leaf expressions. OOD same-multiset counterfactual pair accuracy was nearly zero. It does not establish whether interventions help an already competent attention-only computational procedure.
+
+This follow-up is not an undirected longer repeat. It specifically tests whether missing explicit subexpression boundaries are an acquisition bottleneck. Compare three representations of exactly the same tree, with the same small global-attention architecture and final label. Use a short curriculum so primitive operations become available before parsing/composition is demanded. The primary matched-format comparison uses a single neutral/closing marker at every binary operator:
+- raw: `op left right`
+- inert marker: `op MARK left right`
+- closing marker: `op left right MARK`
+
+The latter two have the *same tokens, same token multiset, same sequence lengths and same exact loop/pair budget*. Only marker placement differs. No graph-edge labels, parse depths, attention route restrictions or intermediate outcomes. The raw control differs in token length, thus is not an equal-attention-compute comparison to the marked formats. Three formats share the same model/vocabulary (7 tokens including marker even for raw). A closing marker provides no semantic information absent from the raw prefix string, but makes boundaries explicit in its syntax. This intentionally studies an inductive bias, not claims magic from more task supervision.
+
+CE acquisition (no intermediate labels) of width2 for 400 updates, width2–3 for 600, width2–4 for 800, same training budget/tasks/seed streams across representations. All widths include both operators (three-state RPS winner, mod3 subtraction). Model exactly the primary pilot's shared width24 attention processor with one extra embedding token, four loops. Two prespecified seeds 42,43, all six prefixes reported. Qualification rule identical: all 18 primitive entries correct and >=58/64 greedy native4 at four loops. Report native2/3/4 + counterfactuals even when it fails; all frozen prefix OOD metrics at lengths8/16/32 and multiple clean inference loop counts.
+
+If qualified, fork the exact checkpoint including Adam moments into ordinary and iid .3 hidden-state noise terminal-only RL, 1200 updates on sizes2–4 (same task/action/perturbation streams, 16 groups ×4 samples, four loops). Noise removed entirely at evaluation. Keep the frozen prefix for comparison. No suffix compute when qualification fails; no endpoint selection. The aim of conditional branching is to distinguish improving already learned computational reuse from merely fixing native acquisition. Any positive intervention outcome still does not establish hidden noise vs action exploration mechanism.
+
+Decision: if closing markers substantially improve native nested correctness over inert markers, serialization matters independently of equal compute and primitive competence. If all fail despite curriculum, this simple global transformer interface is a poor starting point, and we should focus on domains where learned attention routing is already attainable, not scale this pilot. A positive qualified native fork will motivate reference-program generalization with no structure annotations; a positive noise result must also improve held-out same-multiset counterfactuals to count as order-sensitive evidence. No claim of novel symbolic parsing architecture.
+
+`base.py` is an unchanged source snapshot of `ut_serialized_pilot/run.py`; its Model is reused except the embedding vocabulary size. Generate labels using base's independently checked semantic tree; every serialized instance independently parsed and verified with matching format.
