@@ -4419,3 +4419,19 @@ the logit comparison to rtol=1e-7, atol=1e-8; no learner, verifier,
 reward, seed, data, or scientific setting changed. Five local tests and
 actual CLI smoke pass. Retry only the missing Dyck panel; preserve
 other job outputs and failure log.
+
+## 2026-12-02 — Published looped-model release versus paper settings
+
+Fan et al., ICLR 2025, `looped-tf` pinned
+33650c3c0cec3dd1d466b32489aaf30df4bda796: Appendix F discusses an
+EMA factor 0.9999 as helpful for parity/binary sum, but released parity
+YAML omits EMA and the schema default is False. The explicitly reduced
+CPU pilot follows the released YAML (no EMA) in both arms; no claim of
+exact paper reproduction. Documented after cross-reading source and
+appendix during the already registered run; no settings changed.
+Kohli et al., COLM 2026, `Loop-Think-Generalize` pinned
+bb22b192977b1b136fde985c8e7a2392d172d97a: paper adaptive criteria
+KL<.01/entropy<3 differ from released helper defaults KL<.5 and
+entropy<3+12/50. Predeclared evaluation reports both criteria as distinct
+non-oracle metrics, plus fixed-loop curves. No silent choice based on
+held-out performance. See respective pilot READMEs.
