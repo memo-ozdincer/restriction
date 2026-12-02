@@ -2663,3 +2663,23 @@ sum checkpoint, Fan official adaptive loop length generalization. STARS
 already at reported arithmetic loop-depth ceiling; smaller-model/novel
 axis possible but not dispatched. Published comparisons in progress;
 no claim of surpassing published results until baseline verified.
+
+### Published baseline extension and closure (2026-12-02)
+
+All ten council Slurm jobs completed exit0; no active work. Scratch/read
+controller 2358p: soft/hard RL0/4 native qualification, soft CE0/2, no
+conditional suffix; free read paths collapse. Released Bansal progressive
+prefix-sum checkpoint (3.12M params, original data/Adam/alpha1 CE) reproduced
+32/32 exact at published237 loops on sampled512bit bank. 48 matched
+32bit updates: every held-out case persistently correct by ticks
+frozen/clean/noise512=218/191/169,1024=425/377/301 (N4). At512 tick169
+4/32,17/32,32/32. Fixed500 loops on8 fresh2048bit all0; no unlimited
+generalization. Released Kohli 28.52M dynamic 12-hop checkpoint:
+native49/50, 100 matched CE updates, OOD13–19 at16 loops frozen97/140,
+clean88, noise.1 73,.3 23; .3 protects easy2–11 late32 187/200 vs
+frozen152/200 but harms harder composition. Fan published-code reduced
+parity H64 (50950 active),4000 updates all four native fail, no reproduction
+of paper's large-budget accuracy. [Combined published results and curves](research/experiments/ut_council/PUBLISHED_RESULTS.md).
+User identified Saunshi et al. ICLR2025 as especially insightful; [note](research/experiments/ut_council/SAUNSHI_LATENT_THOUGHTS_NOTE.md): parameter vs
+computational depth, logarithmic p-hop construction, soft weight tying vs
+state stability; potential next experiments documented, not launched.
