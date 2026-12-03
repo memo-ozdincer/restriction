@@ -3,6 +3,10 @@
 Last updated 2026-12-03
 
 
+## Looped language-model applications
+
+Frozen Ouro-1.4B H100 pilots separated reading an answer, using it after source attention is removed, and preparing for later questions about a program. Exact final registers yielded 288/288 on the attainable three-register suite. A self-authored note changed which complete suites were solved. [Results, raw trajectories and next training design](research/experiments/latent_applications/README.md). GPU workers use [ssh trillium](cluster/TRILLIUM_GPU_QUICKSTART.md).
+
 ## Standard benchmark follow-up council
 
 The council followed every standard-domain lead outside the parallel AlphaCNOT investigation. Exact SAT barriers, a root-local Connect Four search failure, and an exhaustive error-correcting-code trap survived narrower controls. Classical continuations explained the strongest learned CNOT, Boxoban and MaxCut interpretations. See the [current survivor tally and individual trajectories](research/experiments/standard_followup/TALLY.md).
