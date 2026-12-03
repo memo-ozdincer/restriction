@@ -147,3 +147,15 @@ work or upload them merely for completeness. Keep their locations/provenance
 documented; prioritize code, reports, configs, scripts and compact run evidence.
 Continue preferring `def-zhijing`; the September 16 exception for this benchmark
 was superseded by the user's September 20 preference.
+
+## New research frontier (December 3, 2026)
+
+For new exploratory computational/latent/RL post-training work (not reproduction
+of the controlled Lean baseline), begin at [research/frontier/README.md](research/frontier/README.md).
+Check the active track, finding IDs, existing controls and cull status before
+proposing an experiment. The three Tier-1 tracks govern research priority;
+engineering package tracks and frozen witnesses are not an automatic new
+compute queue. Use the frontier experiment template and record the specific
+decision each run can change. Preserve original paths and artifacts, update the
+registry only with verified evidence, and regenerate its human-readable view.
+The original Lean baseline work order and invariants above remain unchanged.

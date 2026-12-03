@@ -1,0 +1,288 @@
+# Findings by frontier track
+
+Generated from `findings.json` by `python3 scripts/project/frontier.py markdown`. Edit the registry, not this view.
+
+## 1A — [optimizer](01_optimizer_retention.md) (active)
+
+### F01 — 22-parameter NAND executor
+
+**Disposition:** frozen_evidence. Terminal reward on ≤8 leaves; frozen supplied large circuits execute exactly.
+
+**Limit:** Supplied graph, not circuit design; noise/CE overlap.
+
+[NOISE_SYSTEMATIC_STUDY_2026-11-30.md](../../research/NOISE_SYSTEMATIC_STUDY_2026-11-30.md) · [RESULTS.md](../../research/experiments/noise_capacity_comparison/RESULTS.md)
+
+### F02 — 15+5D invariant-region certificate
+
+**Disposition:** frozen_evidence. One actual trained checkpoint permanently correct by 15+5D under stated bounded error.
+
+**Limit:** Finite DAG semantics; not global contraction or universal noise mechanism.
+
+[CERTIFICATE.md](../../research/experiments/noise_nand_timing_certificate/CERTIFICATE.md)
+
+### F04 — Five-bit to 256-bit addition
+
+**Disposition:** frozen_evidence. Selected competent checkpoint noisy continuation 99.04% expected at 256 bits; 192/192 exact.
+
+**Limit:** Selected one base; wider ordinary controls weaker, extra inference work.
+
+[NOISE_EXTRAPOLATION_RESULTS_2026-11-30.md](../../research/NOISE_EXTRAPOLATION_RESULTS_2026-11-30.md) · [RESULTS.md](../../research/experiments/noise_direct_long/RESULTS.md)
+
+### F06 — Zero-gradient optimizer-induced forgetting
+
+**Disposition:** active_gate. Five Adam coast steps 98.23→25.03%; relative movement .453%; matched random perturbations ≥97.91%.
+
+**Limit:** One small recurrent witness; scale and precision/decay controls required.
+
+[FRAGILITY_RESEARCH_2026-11-30.md](../../research/FRAGILITY_RESEARCH_2026-11-30.md) · [README.md](../../research/experiments/fragility_weight_geometry/README.md)
+
+### F07 — Invisible acquisition and loss
+
+**Disposition:** active_gate. One trajectory entered high-performance regime29 times, lost28.
+
+**Limit:** Native checkpoint selection failed; heterogeneity; no generic detector.
+
+[RESULTS.md](../../research/experiments/fragility_acquisition_optimizer/RESULTS.md) · [RESULTS.md](../../research/experiments/fragility_checkpoint_selector/RESULTS.md)
+
+### F09 — Backbone transport and specialization
+
+**Disposition:** active_gate. Noise backbone + ordinary readout ~99.2%; ordinary specialization damages long execution.
+
+**Limit:** Mixed-depth rescue costs extra active work; not proof of unique separation.
+
+[FRAGILITY_RESEARCH_2026-11-30.md](../../research/FRAGILITY_RESEARCH_2026-11-30.md) · [RESULTS.md](../../research/experiments/fragility_readout_transfer/RESULTS.md)
+
+### F31 — Optimizer precision and tied occurrence controls
+
+**Disposition:** active_gate. Ouro BF16 apparent finite Q loss disappears FP32; Kohli actual hard heldout losses under both objectives.
+
+**Limit:** Not literal large-model zero-gradient coast confirmation; no tied sign reversal.
+
+[LAUNCH_RESULTS.md](../../research/experiments/alphacnot_latent_council_20261203/LAUNCH_RESULTS.md)
+
+## 1B — [latent](02_latent_interfaces.md) (active)
+
+### F08 — Primitive competence vs reuse
+
+**Disposition:** active_gate. Qualified 19 checkpoint pairs: frozen61.10%, ordinary54.72%, noise78.00% irregular256.
+
+**Limit:** Only qualified operations; not universal, noise not unique.
+
+[RESULTS.md](../../research/experiments/noise_competent_fork/RESULTS.md)
+
+### F10 — Certified learned address head
+
+**Disposition:** frozen_evidence. Two terminal-CE models exact all1024² queries; certified margins .440216/.273153.
+
+**Limit:** Selected head retrieval only, not native whole network or RL.
+
+[RESULTS.md](../../research/experiments/moonshot_council_20261203/reuse_collision_pilot/RESULTS.md)
+
+### F12 — Released looped model carry interface
+
+**Disposition:** active_gate. Kohli raw carry87/192, token and soft192/192; all2000 atomic operations exact.
+
+**Limit:** Atoms trained; external schedule, no universal manifold claim.
+
+[RESULTS.md](../../research/experiments/moonshot_council_20261203/reuse_llm_pilot/RESULTS.md) · [RESULTS.md](../../research/experiments/moonshot_council_20261203/reuse_llm_pilot/atomic_transfer/RESULTS.md)
+
+### F13 — Wrong intermediate output, correct next query
+
+**Disposition:** active_gate. Native trajectory contains wrong decoded destination but correct subsequent address; query/value roles fail differently.
+
+**Limit:** Not evidence of parallel hypotheses or universal superposition.
+
+[RESULTS.md](../../research/experiments/consequence_council_20261203/latent/RESULTS.md)
+
+## 1C — [tail](03_tail_acquisition.md) (control_first)
+
+### F15 — Reciprocal task starvation
+
+**Disposition:** frozen_evidence. p2-only at same 6.03M p2 proposals succeeds128/128 vs mixed0; reciprocal starvation also observed.
+
+**Limit:** Not a universal curriculum benefit.
+
+[RESULTS.md](../../research/experiments/moonshot_council_20261203/reuse_rl_primitive/RESULTS.md) · [RESULTS.md](../../research/experiments/consequence_council_20261203/rl/RESULTS.md)
+
+### F16 — Targeted output reset rescue
+
+**Disposition:** control_first. Source partial head5904→8191/8192 addresses, reset all n4 128/128 n64 116/128; pristine and continuation fail.
+
+**Limit:** Known partial resets, frozen core fails here, Connect4 negative.
+
+[RESULTS.md](../../research/experiments/consequence_council_20261203/rl/RESULTS.md) · [RESULTS.md](../../research/experiments/consequence_council_20261203/transfer_rl/RESULTS.md)
+
+### F17 — Frozen AlphaCNOT trunk rare action access
+
+**Disposition:** control_first. Root14637 q8.13e-18→.2661, output-only pass@128 .8318 vs T4 .4011.
+
+**Limit:** Broad competence collapse; original symmetry frames dominate search.
+
+[RESULTS.md](../../research/experiments/consequence_council_20261203/benchmark/reset/RESULTS.md)
+
+### F18 — Access to success vs useful gradient
+
+**Disposition:** control_first. Same first correct target update35; native IS norm4.26e-17 vs conditional GRPO .00567, 958 IS hits but no acquisition.
+
+**Limit:** Distinct objectives, known MML and MAPO; native success-only already near matches. Same-hit anchored comparison missing.
+
+[RESULTS.md](../../research/experiments/access_council_20261203/rl/RESULTS.md) · [RESULTS.md](../../research/experiments/access_council_20261203/importance_access/RESULTS.md)
+
+### F19 — Actual AlphaCNOT failure-conditioned learning
+
+**Disposition:** control_first. Rare heldout q .19313 vs T8 .13853; all-state .96275; root14603 second gate1.89e-25→.999957.
+
+**Limit:** Strict retention gate narrowly missed; symmetry search dominates inference.
+
+[RESULTS.md](../../research/experiments/access_council_20261203/cnot_failure/training/RESULTS.md) · [RESULTS.md](../../research/experiments/access_council_20261203/cnot_failure/RESULTS.md)
+
+### F23 — Repeated rejected Lean proofs
+
+**Disposition:** control_first. Literal rejected repeats C0 .83%, C1 9.54%, C2 1.11%, C3 2.31%; unsolved C1 19.12%.
+
+**Limit:** Retrospective pass@32 unchanged; no actual generation saving, no test blocks.
+
+[RESULTS.md](../../research/experiments/access_council_20261203/proof_failure_access/RESULTS.md)
+
+## 2A — [portfolio](04_portfolio_engineering.md) (package)
+
+### F28 — Compile before select
+
+**Disposition:** package. Locked GL8 eight compiled 18.26 gates,17982 calls vs50 raw18.83/111379; compiled finalist18.31.
+
+**Limit:** Classical optimizer part of system; training against compiled cost failed.
+
+[COMPUTATIONAL_CONSEQUENCES_2026-12-03.md](../../research/COMPUTATIONAL_CONSEQUENCES_2026-12-03.md) · [README.md](../../research/experiments/consequence_circuit/README.md)
+
+### F30 — Local ingenuity vs global optimization
+
+**Disposition:** package. 439/448 learned local macros beat matched PMH, overall scheduler inferior; TSP/SAT replay controls.
+
+**Limit:** No general optimization advantage; retain negative controls.
+
+[RESULTS.md](../../research/experiments/moonshot_council_20261203/reuse_construction_pilot/RESULTS.md) · [SELECTION_TRANSFER_2026-12-03.md](../../research/SELECTION_TRANSFER_2026-12-03.md)
+
+### F34 — Larger circuit screening and backend selection
+
+**Disposition:** package. 108 public larger maps screened32.00 vs31.93 gates at ~one-sixth neural calls; safe pruning preserves selected finalists.
+
+**Limit:** Classical and GFNI controls limit payoff; timings implementation-specific.
+
+[SELECTION_TRANSFER_2026-12-03.md](../../research/SELECTION_TRANSFER_2026-12-03.md) · [SELECTION_CONSEQUENCES_2026-12-03.md](../../research/SELECTION_CONSEQUENCES_2026-12-03.md)
+
+## 2B — [certificates](05_certified_search.md) (package)
+
+### F29 — Complementary missing-control bound
+
+**Disposition:** package. Exact GL4 bound maximum15844/20160; hybrid kernel ~5x faster; all773 paths match.
+
+**Limit:** Soundness scoped to proof, no global priority claim.
+
+[README.md](../../research/experiments/selection_safe_prune/README.md) · [SELECTION_CONSEQUENCES_2026-12-03.md](../../research/SELECTION_CONSEQUENCES_2026-12-03.md)
+
+### F32 — Exact projected routing bound
+
+**Disposition:** package. Ten-wire adder optimum21 swaps certified in810 expansions versus713309.
+
+**Limit:** Fixed placement, topology and order; 28-wire bound loose.
+
+[README.md](../../research/experiments/consequence_routing/README.md)
+
+### F33 — Exact local obstructions in open constructions
+
+**Disposition:** frozen_evidence. Constant-weight code, sorting prefix and Sokoban deadlock exact local obstructions.
+
+**Limit:** No record improvement; local not global impossibility.
+
+[OPEN_PROBLEM_CONTRIBUTION_2026-12-03.md](../../research/OPEN_PROBLEM_CONTRIBUTION_2026-12-03.md)
+
+## 3 — [archive](06_frozen_and_culled.md) (frozen)
+
+### F03 — Conditional independence in learned NAND
+
+**Disposition:** frozen. Known zero child forces correct parent within two ticks; actual depth120 gate settles tick3.
+
+**Limit:** No measured work saving; coarse halting only if future motivated.
+
+[historical_arithmetic.md](../../research/experiments/original_method_council/historical_arithmetic.md)
+
+### F05 — Nonlinear operation extrapolation and limits
+
+**Disposition:** frozen. Minimax 49.47→97.90%, RPS71.93→98.05%, sets67.41→97.39%; 109-table study mixed.
+
+**Limit:** Not universal or RL-exclusive.
+
+[NOISE_SYSTEMATIC_STUDY_2026-11-30.md](../../research/NOISE_SYSTEMATIC_STUDY_2026-11-30.md) · [RESULTS.md](../../research/experiments/noise_composition_discovery/RESULTS.md)
+
+### F11 — External repeated squaring
+
+**Disposition:** frozen. 192/192 n1024 p256; 32/32 through 2^32 with own output refresh + external schedule.
+
+**Limit:** Classical indexed composition cheaper; not native autonomous reasoning.
+
+[RESULTS.md](../../research/experiments/moonshot_council_20261203/reuse_collision_pilot/RESULTS.md)
+
+### F14 — Lawful random bracketing
+
+**Disposition:** culled. Joint n64 L16 random39/64 vs left0/balanced12.
+
+**Limit:** All n64 L64 fail; discrete carry stronger; no chooser gate.
+
+[RESULTS.md](../../research/experiments/access_council_20261203/latent/RESULTS.md)
+
+### F20 — Feasible permutation search and first success
+
+**Disposition:** frozen. n8 legal first hit update1 vs full195/T4 445;81018 vs686579 verifier proposals; deterministic n6 stronger than stochastic.
+
+**Limit:** 5.16B score terms, n64 poor; known constrained search.
+
+[RESULTS.md](../../research/experiments/access_council_20261203/permutation_train/RESULTS.md) · [RESULTS.md](../../research/experiments/access_council_20261203/topk_first/RESULTS.md)
+
+### F21 — Self-relabeled latent starts degrade true computation
+
+**Disposition:** culled. 14.18M vs7.51M positive outcomes, native n16 L4 4/64 vs57/64.
+
+**Limit:** Direct matched longer training wins, incorrect pseudo semantics.
+
+[RELABEL_RESULTS.md](../../research/experiments/consequence_council_20261203/latent/RELABEL_RESULTS.md)
+
+### F22 — RRL alternative sharpening
+
+**Disposition:** frozen. C3 strongest alternative26.33% vs C2 19.73%; both heldout277/467.
+
+**Limit:** Tactic signatures not semantic variety; RTU broader mode coverage.
+
+[RRL_SELECTIVE_SHARPENING_2026-11-26.md](../../research/RRL_SELECTIVE_SHARPENING_2026-11-26.md) · [CAPABILITY_RETENTION.md](../../research/CAPABILITY_RETENTION.md)
+
+### F24 — Near miss recurrence and scaffold loss
+
+**Disposition:** frozen. 1114 near misses,408 strict; exact correction rises while broader scaffold recurrence falls.
+
+**Limit:** Finite support not erased mathematical capability.
+
+[NEAR_MISS_TRACKING_2026-11-25.md](../../research/NEAR_MISS_TRACKING_2026-11-25.md)
+
+### F25 — Useful invariant intervention
+
+**Disposition:** frozen. 27/128 linked nonzero successes vs bare/irrelevant0; all ablations reject.
+
+**Limit:** Authored invariant, no autonomous discovery or learned transfer.
+
+[REPAIRED_LIBRARY_RESULT_2026-11-19.md](../../research/REPAIRED_LIBRARY_RESULT_2026-11-19.md)
+
+### F26 — Delayed random-start pinball breakthrough
+
+**Disposition:** frozen. User-reported external physical experiments 82.3% switch vs49.4% ordinary,10.1% random.
+
+**Limit:** Separate project; no broad math transfer.
+
+[STATE_EXPOSURE_RLVR_2026-11-26.md](../../research/STATE_EXPOSURE_RLVR_2026-11-26.md)
+
+### F27 — Post-competence racetrack exposure
+
+**Disposition:** frozen. Heldout75→93.75% with exposure, ordinary75%; three retain steering.
+
+**Limit:** Other computational domains negative; four seeds.
+
+[ALCHEMY_DISCOVERY_2026-11-27.md](../../research/ALCHEMY_DISCOVERY_2026-11-27.md)
+

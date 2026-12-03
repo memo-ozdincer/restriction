@@ -1,5 +1,7 @@
 # Continue this project on another machine
 
+**Current research handoff (December 3, 2026):** check out `work/coding-state-exposure` and start with [the consolidated frontier](research/frontier/README.md), [next gates](research/frontier/QUEUE.md), and [code map](research/frontier/CODE_MAP.md). The recovery instructions below preserve the historical mathematics branch and releases; they are not the active experiment queue.
+
 Recovery date: **November 18, 2026**. The current research branch is
 **`work/dominant-mode-rejection`**. GitHub's default branch is older; explicitly
 select the research branch. Start with this file and `PROJECT_STATE.md`.

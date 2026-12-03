@@ -1,0 +1,479 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-03",
+  "tracks": {
+    "optimizer": {
+      "priority": "1A",
+      "state": "active",
+      "document": "research/frontier/01_optimizer_retention.md"
+    },
+    "latent": {
+      "priority": "1B",
+      "state": "active",
+      "document": "research/frontier/02_latent_interfaces.md"
+    },
+    "tail": {
+      "priority": "1C",
+      "state": "control_first",
+      "document": "research/frontier/03_tail_acquisition.md"
+    },
+    "portfolio": {
+      "priority": "2A",
+      "state": "package",
+      "document": "research/frontier/04_portfolio_engineering.md"
+    },
+    "certificates": {
+      "priority": "2B",
+      "state": "package",
+      "document": "research/frontier/05_certified_search.md"
+    },
+    "archive": {
+      "priority": "3",
+      "state": "frozen",
+      "document": "research/frontier/06_frozen_and_culled.md"
+    }
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "title": "22-parameter NAND executor",
+      "track": "optimizer",
+      "secondary": [],
+      "status": "frozen_evidence",
+      "summary": "Terminal reward on ≤8 leaves; frozen supplied large circuits execute exactly.",
+      "limit": "Supplied graph, not circuit design; noise/CE overlap.",
+      "sources": [
+        "research/NOISE_SYSTEMATIC_STUDY_2026-11-30.md",
+        "research/experiments/noise_capacity_comparison/RESULTS.md"
+      ]
+    },
+    {
+      "id": "F02",
+      "title": "15+5D invariant-region certificate",
+      "track": "optimizer",
+      "secondary": [],
+      "status": "frozen_evidence",
+      "summary": "One actual trained checkpoint permanently correct by 15+5D under stated bounded error.",
+      "limit": "Finite DAG semantics; not global contraction or universal noise mechanism.",
+      "sources": [
+        "research/experiments/noise_nand_timing_certificate/CERTIFICATE.md"
+      ]
+    },
+    {
+      "id": "F03",
+      "title": "Conditional independence in learned NAND",
+      "track": "archive",
+      "secondary": [],
+      "status": "frozen",
+      "summary": "Known zero child forces correct parent within two ticks; actual depth120 gate settles tick3.",
+      "limit": "No measured work saving; coarse halting only if future motivated.",
+      "sources": [
+        "research/experiments/original_method_council/historical_arithmetic.md"
+      ]
+    },
+    {
+      "id": "F04",
+      "title": "Five-bit to 256-bit addition",
+      "track": "optimizer",
+      "secondary": [],
+      "status": "frozen_evidence",
+      "summary": "Selected competent checkpoint noisy continuation 99.04% expected at 256 bits; 192/192 exact.",
+      "limit": "Selected one base; wider ordinary controls weaker, extra inference work.",
+      "sources": [
+        "research/NOISE_EXTRAPOLATION_RESULTS_2026-11-30.md",
+        "research/experiments/noise_direct_long/RESULTS.md"
+      ]
+    },
+    {
+      "id": "F05",
+      "title": "Nonlinear operation extrapolation and limits",
+      "track": "archive",
+      "secondary": [],
+      "status": "frozen",
+      "summary": "Minimax 49.47→97.90%, RPS71.93→98.05%, sets67.41→97.39%; 109-table study mixed.",
+      "limit": "Not universal or RL-exclusive.",
+      "sources": [
+        "research/NOISE_SYSTEMATIC_STUDY_2026-11-30.md",
+        "research/experiments/noise_composition_discovery/RESULTS.md"
+      ]
+    },
+    {
+      "id": "F06",
+      "title": "Zero-gradient optimizer-induced forgetting",
+      "track": "optimizer",
+      "secondary": [],
+      "status": "active_gate",
+      "summary": "Five Adam coast steps 98.23→25.03%; relative movement .453%; matched random perturbations ≥97.91%.",
+      "limit": "One small recurrent witness; scale and precision/decay controls required.",
+      "sources": [
+        "research/FRAGILITY_RESEARCH_2026-11-30.md",
+        "research/experiments/fragility_weight_geometry/README.md"
+      ]
+    },
+    {
+      "id": "F07",
+      "title": "Invisible acquisition and loss",
+      "track": "optimizer",
+      "secondary": [],
+      "status": "active_gate",
+      "summary": "One trajectory entered high-performance regime29 times, lost28.",
+      "limit": "Native checkpoint selection failed; heterogeneity; no generic detector.",
+      "sources": [
+        "research/experiments/fragility_acquisition_optimizer/RESULTS.md",
+        "research/experiments/fragility_checkpoint_selector/RESULTS.md"
+      ]
+    },
+    {
+      "id": "F08",
+      "title": "Primitive competence vs reuse",
+      "track": "latent",
+      "secondary": [
+        "optimizer"
+      ],
+      "status": "active_gate",
+      "summary": "Qualified 19 checkpoint pairs: frozen61.10%, ordinary54.72%, noise78.00% irregular256.",
+      "limit": "Only qualified operations; not universal, noise not unique.",
+      "sources": [
+        "research/experiments/noise_competent_fork/RESULTS.md"
+      ]
+    },
+    {
+      "id": "F09",
+      "title": "Backbone transport and specialization",
+      "track": "optimizer",
+      "secondary": [
+        "latent"
+      ],
+      "status": "active_gate",
+      "summary": "Noise backbone + ordinary readout ~99.2%; ordinary specialization damages long execution.",
+      "limit": "Mixed-depth rescue costs extra active work; not proof of unique separation.",
+      "sources": [
+        "research/FRAGILITY_RESEARCH_2026-11-30.md",
+        "research/experiments/fragility_readout_transfer/RESULTS.md"
+      ]
+    },
+    {
+      "id": "F10",
+      "title": "Certified learned address head",
+      "track": "latent",
+      "secondary": [],
+      "status": "frozen_evidence",
+      "summary": "Two terminal-CE models exact all1024² queries; certified margins .440216/.273153.",
+      "limit": "Selected head retrieval only, not native whole network or RL.",
+      "sources": [
+        "research/experiments/moonshot_council_20261203/reuse_collision_pilot/RESULTS.md"
+      ]
+    },
+    {
+      "id": "F11",
+      "title": "External repeated squaring",
+      "track": "archive",
+      "secondary": [],
+      "status": "frozen",
+      "summary": "192/192 n1024 p256; 32/32 through 2^32 with own output refresh + external schedule.",
+      "limit": "Classical indexed composition cheaper; not native autonomous reasoning.",
+      "sources": [
+        "research/experiments/moonshot_council_20261203/reuse_collision_pilot/RESULTS.md"
+      ]
+    },
+    {
+      "id": "F12",
+      "title": "Released looped model carry interface",
+      "track": "latent",
+      "secondary": [],
+      "status": "active_gate",
+      "summary": "Kohli raw carry87/192, token and soft192/192; all2000 atomic operations exact.",
+      "limit": "Atoms trained; external schedule, no universal manifold claim.",
+      "sources": [
+        "research/experiments/moonshot_council_20261203/reuse_llm_pilot/RESULTS.md",
+        "research/experiments/moonshot_council_20261203/reuse_llm_pilot/atomic_transfer/RESULTS.md"
+      ]
+    },
+    {
+      "id": "F13",
+      "title": "Wrong intermediate output, correct next query",
+      "track": "latent",
+      "secondary": [],
+      "status": "active_gate",
+      "summary": "Native trajectory contains wrong decoded destination but correct subsequent address; query/value roles fail differently.",
+      "limit": "Not evidence of parallel hypotheses or universal superposition.",
+      "sources": [
+        "research/experiments/consequence_council_20261203/latent/RESULTS.md"
+      ]
+    },
+    {
+      "id": "F14",
+      "title": "Lawful random bracketing",
+      "track": "archive",
+      "secondary": [
+        "latent"
+      ],
+      "status": "culled",
+      "summary": "Joint n64 L16 random39/64 vs left0/balanced12.",
+      "limit": "All n64 L64 fail; discrete carry stronger; no chooser gate.",
+      "sources": [
+        "research/experiments/access_council_20261203/latent/RESULTS.md"
+      ]
+    },
+    {
+      "id": "F15",
+      "title": "Reciprocal task starvation",
+      "track": "tail",
+      "secondary": [],
+      "status": "frozen_evidence",
+      "summary": "p2-only at same 6.03M p2 proposals succeeds128/128 vs mixed0; reciprocal starvation also observed.",
+      "limit": "Not a universal curriculum benefit.",
+      "sources": [
+        "research/experiments/moonshot_council_20261203/reuse_rl_primitive/RESULTS.md",
+        "research/experiments/consequence_council_20261203/rl/RESULTS.md"
+      ]
+    },
+    {
+      "id": "F16",
+      "title": "Targeted output reset rescue",
+      "track": "tail",
+      "secondary": [],
+      "status": "control_first",
+      "summary": "Source partial head5904→8191/8192 addresses, reset all n4 128/128 n64 116/128; pristine and continuation fail.",
+      "limit": "Known partial resets, frozen core fails here, Connect4 negative.",
+      "sources": [
+        "research/experiments/consequence_council_20261203/rl/RESULTS.md",
+        "research/experiments/consequence_council_20261203/transfer_rl/RESULTS.md"
+      ]
+    },
+    {
+      "id": "F17",
+      "title": "Frozen AlphaCNOT trunk rare action access",
+      "track": "tail",
+      "secondary": [],
+      "status": "control_first",
+      "summary": "Root14637 q8.13e-18→.2661, output-only pass@128 .8318 vs T4 .4011.",
+      "limit": "Broad competence collapse; original symmetry frames dominate search.",
+      "sources": [
+        "research/experiments/consequence_council_20261203/benchmark/reset/RESULTS.md"
+      ]
+    },
+    {
+      "id": "F18",
+      "title": "Access to success vs useful gradient",
+      "track": "tail",
+      "secondary": [],
+      "status": "control_first",
+      "summary": "Same first correct target update35; native IS norm4.26e-17 vs conditional GRPO .00567, 958 IS hits but no acquisition.",
+      "limit": "Distinct objectives, known MML and MAPO; native success-only already near matches. Same-hit anchored comparison missing.",
+      "sources": [
+        "research/experiments/access_council_20261203/rl/RESULTS.md",
+        "research/experiments/access_council_20261203/importance_access/RESULTS.md"
+      ]
+    },
+    {
+      "id": "F19",
+      "title": "Actual AlphaCNOT failure-conditioned learning",
+      "track": "tail",
+      "secondary": [],
+      "status": "control_first",
+      "summary": "Rare heldout q .19313 vs T8 .13853; all-state .96275; root14603 second gate1.89e-25→.999957.",
+      "limit": "Strict retention gate narrowly missed; symmetry search dominates inference.",
+      "sources": [
+        "research/experiments/access_council_20261203/cnot_failure/training/RESULTS.md",
+        "research/experiments/access_council_20261203/cnot_failure/RESULTS.md"
+      ]
+    },
+    {
+      "id": "F20",
+      "title": "Feasible permutation search and first success",
+      "track": "archive",
+      "secondary": [
+        "tail"
+      ],
+      "status": "frozen",
+      "summary": "n8 legal first hit update1 vs full195/T4 445;81018 vs686579 verifier proposals; deterministic n6 stronger than stochastic.",
+      "limit": "5.16B score terms, n64 poor; known constrained search.",
+      "sources": [
+        "research/experiments/access_council_20261203/permutation_train/RESULTS.md",
+        "research/experiments/access_council_20261203/topk_first/RESULTS.md"
+      ]
+    },
+    {
+      "id": "F21",
+      "title": "Self-relabeled latent starts degrade true computation",
+      "track": "archive",
+      "secondary": [
+        "latent"
+      ],
+      "status": "culled",
+      "summary": "14.18M vs7.51M positive outcomes, native n16 L4 4/64 vs57/64.",
+      "limit": "Direct matched longer training wins, incorrect pseudo semantics.",
+      "sources": [
+        "research/experiments/consequence_council_20261203/latent/RELABEL_RESULTS.md"
+      ]
+    },
+    {
+      "id": "F22",
+      "title": "RRL alternative sharpening",
+      "track": "archive",
+      "secondary": [
+        "tail"
+      ],
+      "status": "frozen",
+      "summary": "C3 strongest alternative26.33% vs C2 19.73%; both heldout277/467.",
+      "limit": "Tactic signatures not semantic variety; RTU broader mode coverage.",
+      "sources": [
+        "research/RRL_SELECTIVE_SHARPENING_2026-11-26.md",
+        "research/CAPABILITY_RETENTION.md"
+      ]
+    },
+    {
+      "id": "F23",
+      "title": "Repeated rejected Lean proofs",
+      "track": "tail",
+      "secondary": [],
+      "status": "control_first",
+      "summary": "Literal rejected repeats C0 .83%, C1 9.54%, C2 1.11%, C3 2.31%; unsolved C1 19.12%.",
+      "limit": "Retrospective pass@32 unchanged; no actual generation saving, no test blocks.",
+      "sources": [
+        "research/experiments/access_council_20261203/proof_failure_access/RESULTS.md"
+      ]
+    },
+    {
+      "id": "F24",
+      "title": "Near miss recurrence and scaffold loss",
+      "track": "archive",
+      "secondary": [
+        "tail"
+      ],
+      "status": "frozen",
+      "summary": "1114 near misses,408 strict; exact correction rises while broader scaffold recurrence falls.",
+      "limit": "Finite support not erased mathematical capability.",
+      "sources": [
+        "research/NEAR_MISS_TRACKING_2026-11-25.md"
+      ]
+    },
+    {
+      "id": "F25",
+      "title": "Useful invariant intervention",
+      "track": "archive",
+      "secondary": [],
+      "status": "frozen",
+      "summary": "27/128 linked nonzero successes vs bare/irrelevant0; all ablations reject.",
+      "limit": "Authored invariant, no autonomous discovery or learned transfer.",
+      "sources": [
+        "research/REPAIRED_LIBRARY_RESULT_2026-11-19.md"
+      ]
+    },
+    {
+      "id": "F26",
+      "title": "Delayed random-start pinball breakthrough",
+      "track": "archive",
+      "secondary": [],
+      "status": "frozen",
+      "summary": "User-reported external physical experiments 82.3% switch vs49.4% ordinary,10.1% random.",
+      "limit": "Separate project; no broad math transfer.",
+      "sources": [
+        "research/STATE_EXPOSURE_RLVR_2026-11-26.md"
+      ]
+    },
+    {
+      "id": "F27",
+      "title": "Post-competence racetrack exposure",
+      "track": "archive",
+      "secondary": [],
+      "status": "frozen",
+      "summary": "Heldout75→93.75% with exposure, ordinary75%; three retain steering.",
+      "limit": "Other computational domains negative; four seeds.",
+      "sources": [
+        "research/ALCHEMY_DISCOVERY_2026-11-27.md"
+      ]
+    },
+    {
+      "id": "F28",
+      "title": "Compile before select",
+      "track": "portfolio",
+      "secondary": [],
+      "status": "package",
+      "summary": "Locked GL8 eight compiled 18.26 gates,17982 calls vs50 raw18.83/111379; compiled finalist18.31.",
+      "limit": "Classical optimizer part of system; training against compiled cost failed.",
+      "sources": [
+        "research/COMPUTATIONAL_CONSEQUENCES_2026-12-03.md",
+        "research/experiments/consequence_circuit/README.md"
+      ]
+    },
+    {
+      "id": "F29",
+      "title": "Complementary missing-control bound",
+      "track": "certificates",
+      "secondary": [],
+      "status": "package",
+      "summary": "Exact GL4 bound maximum15844/20160; hybrid kernel ~5x faster; all773 paths match.",
+      "limit": "Soundness scoped to proof, no global priority claim.",
+      "sources": [
+        "research/experiments/selection_safe_prune/README.md",
+        "research/SELECTION_CONSEQUENCES_2026-12-03.md"
+      ]
+    },
+    {
+      "id": "F30",
+      "title": "Local ingenuity vs global optimization",
+      "track": "portfolio",
+      "secondary": [],
+      "status": "package",
+      "summary": "439/448 learned local macros beat matched PMH, overall scheduler inferior; TSP/SAT replay controls.",
+      "limit": "No general optimization advantage; retain negative controls.",
+      "sources": [
+        "research/experiments/moonshot_council_20261203/reuse_construction_pilot/RESULTS.md",
+        "research/SELECTION_TRANSFER_2026-12-03.md"
+      ]
+    },
+    {
+      "id": "F31",
+      "title": "Optimizer precision and tied occurrence controls",
+      "track": "optimizer",
+      "secondary": [],
+      "status": "active_gate",
+      "summary": "Ouro BF16 apparent finite Q loss disappears FP32; Kohli actual hard heldout losses under both objectives.",
+      "limit": "Not literal large-model zero-gradient coast confirmation; no tied sign reversal.",
+      "sources": [
+        "research/experiments/alphacnot_latent_council_20261203/LAUNCH_RESULTS.md"
+      ]
+    },
+    {
+      "id": "F32",
+      "title": "Exact projected routing bound",
+      "track": "certificates",
+      "secondary": [],
+      "status": "package",
+      "summary": "Ten-wire adder optimum21 swaps certified in810 expansions versus713309.",
+      "limit": "Fixed placement, topology and order; 28-wire bound loose.",
+      "sources": [
+        "research/experiments/consequence_routing/README.md"
+      ]
+    },
+    {
+      "id": "F33",
+      "title": "Exact local obstructions in open constructions",
+      "track": "certificates",
+      "secondary": [],
+      "status": "frozen_evidence",
+      "summary": "Constant-weight code, sorting prefix and Sokoban deadlock exact local obstructions.",
+      "limit": "No record improvement; local not global impossibility.",
+      "sources": [
+        "research/OPEN_PROBLEM_CONTRIBUTION_2026-12-03.md"
+      ]
+    },
+    {
+      "id": "F34",
+      "title": "Larger circuit screening and backend selection",
+      "track": "portfolio",
+      "secondary": [
+        "certificates"
+      ],
+      "status": "package",
+      "summary": "108 public larger maps screened32.00 vs31.93 gates at ~one-sixth neural calls; safe pruning preserves selected finalists.",
+      "limit": "Classical and GFNI controls limit payoff; timings implementation-specific.",
+      "sources": [
+        "research/SELECTION_TRANSFER_2026-12-03.md",
+        "research/SELECTION_CONSEQUENCES_2026-12-03.md"
+      ]
+    }
+  ]
+}

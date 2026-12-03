@@ -1,10 +1,12 @@
 # Restriction-RL
 
+**Current research frontier:** [start here](research/frontier/README.md) for the three active research tracks, ranked findings, reusable code, and next experimental gates.
+
 **Recover or continue elsewhere:** use the
 [migration handoff](CONTINUE_ELSEWHERE.md),
 [current project state](PROJECT_STATE.md), and
 [November 18 evidence release](https://github.com/memo-ozdincer/restriction/releases/tag/recovery-2026-11-18).
-The latest research is on `work/dominant-mode-rejection`; GitHub's default branch
+The latest research is on `work/coding-state-exposure`; the original mathematics branch is `work/dominant-mode-rejection`. GitHub's default branch
 is older. The release preserves code history and research evidence; large model
 weights and installed runtimes are explicitly excluded.
 
