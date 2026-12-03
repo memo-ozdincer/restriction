@@ -1,0 +1,66 @@
+NVIDIA H100 80GB HBM3, 81559 MiB
+833f6889e641e2f09800fa1cb6c68abcc6930a73a26bed60b85a8b1ebfb0abd1  run.py
+84e999c1119a0a24741aedca223ef8c1e15ea2b8a15ad2122e78e725ff82f0b2  run.sbatch
+604d267279ac0d41d51de2da46ac74adbbfb349ec35168a4d880eae935ae78d7  PLAN.md
+config.json: OK
+configuration_ouro.py: OK
+merges.txt: OK
+model.safetensors: OK
+modeling_ouro.py: OK
+special_tokens_map.json: OK
+tokenizer.json: OK
+tokenizer_config.json: OK
+vocab.json: OK
+`torch_dtype` is deprecated! Use `dtype` instead!
+discovery {'alternate_count': 14, 'rare_correct_exit_count': 6, 'mean_exit_pdf': [1.2895960465423666e-06, 0.0028945432588898257, 0.3080425320658833, 0.689061631138126], 'mean_q': [0.1121445285777251, 0.258635605724218, 0.32100294006522745, 0.34695286620990373]}
+/scratch/memoozd/rrl/latent-ou-credit-20261203-01/run.py:292: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  loss=float(loss),gradnorm=gn,uniform_stream_seed=9812,
+fixed 0 7 0.3125 1.1966190358063373
+fixed 1 7 0.359375 1.2569110221191397
+fixed 2 7 0.203125 0.9185416423583931
+fixed 3 7 0.328125 0.9809136816773362
+joint 0 7 0.34375 0.8714370630999377
+joint 1 5 0.40625 0.8477892861121189
+joint 2 5 0.109375 0.8479433456971982
+joint 3 8 0.25 0.9269539441931446
+
+scontrol show job 1474691
+JobId=1474691 JobName=ouro-latent-credit
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=605121 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:35 TimeLimit=00:30:00 TimeMin=N/A
+   SubmitTime=2026-12-03T02:09:23 EligibleTime=2026-12-03T02:09:23
+   AccrueTime=2026-12-03T02:09:23
+   StartTime=2026-12-03T02:09:36 EndTime=2026-12-03T02:10:11 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T02:09:36 Scheduler=Backfill
+   Partition=compute AllocNode:Sid=trig-login01:770832
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=trig0037
+   BatchHost=trig0037
+   NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=4,mem=187.50G,node=1,billing=1,gres/gpu=1
+   AllocTRES=cpu=4,mem=187.50G,node=1,billing=1,gres/gpu=1
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=4 MinMemoryNode=187.50G MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/latent-ou-credit-20261203-01/run.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/latent-ou-credit-20261203-01 --output=/scratch/memoozd/rrl/latent-ou-credit-20261203-01/%j.log run.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/latent-ou-credit-20261203-01 --output=/scratch/memoozd/rrl/latent-ou-credit-20261203-01/%j.log run.sbatch
+   WorkDir=/scratch/memoozd/rrl/latent-ou-credit-20261203-01
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/latent-ou-credit-20261203-01 --output=/scratch/memoozd/rrl/latent-ou-credit-20261203-01/%j.log run.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/latent-ou-credit-20261203-01/1474691.log
+   TresPerNode=gres/gpu:1
+   TresPerTask=cpu=4
+
+sacct -j 1474691
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+1474691      ouro-late+ def-zhiji+   00:00:35                         00:00:00   00:00:00      0:0 
+1474691.bat+      batch def-zhiji+   00:00:35                         00:00:00   00:00:00      0:0 
+1474691.ext+     extern def-zhiji+   00:00:35                         00:00:00   00:00:00      0:0 
+
