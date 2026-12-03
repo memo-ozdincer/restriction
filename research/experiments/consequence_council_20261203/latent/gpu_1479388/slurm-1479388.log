@@ -1,0 +1,122 @@
+trig0026 Thu 03 Dec 2026 02:40:36 PM EST
+2.8.0+cu128 2.4.6 NVIDIA H100 80GB HBM3
+Thu Dec  3 14:40:46 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.91.07              Driver Version: 595.91.07      CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H100 80GB HBM3          On  |   00000000:4C:00.0 Off |                    0 |
+| N/A   42C    P0             68W /  700W |       0MiB /  81559MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+same 100 [32767.34, 0.56, 1024.0, 0.0, 502.59, 500.77, 0.0, 0.0, 0.0, 0.0] sec 3.58
+same 200 [32735.49, 3.55, 1023.09, 0.0, 507.12, 499.97, 0.0, 0.0, 0.0, 0.0] sec 6.16
+same 300 [32764.0, 1.78, 1023.95, 0.0, 506.24, 504.65, 0.0, 0.0, 0.0, 0.0] sec 8.75
+same 400 [32765.32, 1.14, 1023.95, 0.0, 501.24, 503.9, 0.0, 0.0, 0.0, 0.0] sec 11.34
+same 500 [32766.98, 0.85, 1024.0, 0.0, 501.71, 502.9, 0.0, 0.0, 0.0, 0.0] sec 13.92
+same 600 [32766.88, 0.66, 1023.99, 0.0, 504.43, 503.11, 0.0, 0.0, 0.0, 0.0] sec 16.52
+same 700 [32767.03, 0.59, 1023.99, 0.0, 502.55, 504.96, 0.0, 0.0, 0.0, 0.0] sec 19.11
+same 800 [32767.39, 0.59, 1024.0, 0.0, 502.12, 503.43, 0.0, 0.0, 0.0, 0.0] sec 21.69
+same 900 [32767.46, 0.47, 1024.0, 0.0, 504.77, 501.79, 0.0, 0.0, 0.0, 0.0] sec 24.28
+same 1000 [32767.5, 0.47, 1024.0, 0.0, 502.52, 503.25, 0.0, 0.0, 0.0, 0.0] sec 26.86
+same 16-4 {'native': [64, 64], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+same 16-8 {'native': [64, 64], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+same 16-16 {'native': [51, 48], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+same 16-32 {'native': [0, 0], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+same 16-64 {'native': [0, 0], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+same 64-4 {'native': [64, 64], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+same 64-8 {'native': [62, 62], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+same 64-16 {'native': [14, 12], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+same 64-32 {'native': [0, 0], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+same 64-64 {'native': [0, 0], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+cross 100 [32698.08, 6.9, 1022.19, 147.19, 147.87, 142.99, 144.67, 147.9, 147.63, 143.4] sec 3.89
+cross 200 [32744.72, 4.23, 1023.49, 145.68, 145.43, 147.57, 146.47, 146.56, 146.08, 145.61] sec 7.76
+cross 300 [32748.46, 4.07, 1023.59, 146.82, 146.13, 147.88, 146.99, 146.03, 144.3, 145.51] sec 11.65
+cross 400 [32757.18, 2.72, 1023.81, 146.89, 143.56, 145.53, 145.71, 146.56, 146.84, 146.9] sec 15.54
+cross 500 [32739.42, 4.25, 1023.37, 145.67, 146.1, 145.66, 144.76, 147.8, 146.03, 145.98] sec 19.42
+cross 600 [32754.26, 2.77, 1023.73, 145.98, 146.44, 145.82, 145.57, 147.15, 145.62, 146.67] sec 23.3
+cross 700 [32729.8, 3.77, 1023.02, 146.24, 144.59, 146.6, 148.37, 147.85, 142.99, 148.68] sec 27.19
+cross 800 [32531.11, 7.68, 1017.0, 144.93, 146.16, 146.19, 145.33, 149.0, 146.26, 144.82] sec 31.07
+cross 900 [32643.32, 7.07, 1020.48, 144.06, 147.45, 147.71, 146.1, 147.17, 147.11, 145.76] sec 34.95
+cross 1000 [32680.14, 5.42, 1021.52, 148.03, 147.62, 146.61, 145.44, 145.76, 146.42, 145.62] sec 38.83
+cross 16-4 {'native': [63, 63], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+cross 16-8 {'native': [64, 64], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+cross 16-16 {'native': [62, 62], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+cross 16-32 {'native': [19, 18], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+cross 16-64 {'native': [0, 0], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+cross 64-4 {'native': [64, 64], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+cross 64-8 {'native': [50, 50], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+cross 64-16 {'native': [53, 53], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+cross 64-32 {'native': [0, 0], 'discrete': [63, 63], 'discrete_swap': [64, 64]}
+cross 64-64 {'native': [0, 0], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+direct 100 [32538.47, 22.12, 1018.22, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] sec 1.92
+direct 200 [32713.03, 10.75, 1022.87, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] sec 3.83
+direct 300 [32740.04, 7.86, 1023.52, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] sec 5.75
+direct 400 [32760.71, 4.02, 1023.95, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] sec 7.67
+direct 500 [32759.7, 3.82, 1023.89, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] sec 9.59
+direct 600 [32762.03, 2.95, 1023.93, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] sec 11.51
+direct 700 [32763.37, 2.73, 1023.96, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] sec 13.43
+direct 800 [32763.84, 2.29, 1023.96, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] sec 15.34
+direct 900 [32762.54, 2.2, 1023.91, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] sec 17.26
+direct 1000 [32765.38, 1.89, 1023.99, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] sec 19.17
+direct 16-4 {'native': [64, 64], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+direct 16-8 {'native': [64, 64], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+direct 16-16 {'native': [64, 64], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+direct 16-32 {'native': [64, 64], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+direct 16-64 {'native': [0, 0], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+direct 64-4 {'native': [64, 64], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+direct 64-8 {'native': [64, 64], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+direct 64-16 {'native': [64, 64], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+direct 64-32 {'native': [48, 47], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+direct 64-64 {'native': [0, 0], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+
+scontrol show job 1479388
+JobId=1479388 JobName=latent-age
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=10570328 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:02:03 TimeLimit=00:32:00 TimeMin=N/A
+   SubmitTime=2026-12-03T14:39:09 EligibleTime=2026-12-03T14:39:09
+   AccrueTime=2026-12-03T14:39:09
+   StartTime=2026-12-03T14:40:28 EndTime=2026-12-03T14:42:31 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T14:40:28 Scheduler=Backfill
+   Partition=debug AllocNode:Sid=trig-login01:848770
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=trig0026
+   BatchHost=trig0026
+   NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=4,mem=187.50G,node=1,billing=1,gres/gpu=1
+   AllocTRES=cpu=4,mem=187.50G,node=1,billing=1,gres/gpu=1
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=4 MinMemoryNode=187.50G MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/consequence-latent-exchange-20261203/age.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env age.sbatch --export=NONE --get-user-env age.sbatch
+   WorkDir=/scratch/memoozd/rrl/consequence-latent-exchange-20261203
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env age.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/consequence-latent-exchange-20261203/slurm-1479388.log
+   TresPerNode=gres/gpu:1
+   TresPerTask=cpu=4
+
+sacct -j 1479388
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+1479388      latent-age def-zhiji+   00:02:03                         00:00:00   00:00:00      0:0 
+1479388.bat+      batch def-zhiji+   00:02:03                         00:00:00   00:00:00      0:0 
+1479388.ext+     extern def-zhiji+   00:02:03                         00:00:00   00:00:00      0:0 
+

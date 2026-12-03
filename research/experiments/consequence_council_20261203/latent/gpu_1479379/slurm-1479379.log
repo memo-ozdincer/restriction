@@ -1,0 +1,142 @@
+trig0038 Thu 03 Dec 2026 02:35:23 PM EST
+2.8.0+cu128 2.4.6 NVIDIA H100 80GB HBM3
+Thu Dec  3 14:35:28 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.91.07              Driver Version: 595.91.07      CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H100 80GB HBM3          On  |   00000000:0C:00.0 Off |                    0 |
+| N/A   41C    P0             70W /  700W |       0MiB /  81559MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+frozen 16-2 {'native': [64, 64], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+frozen 16-4 {'native': [64, 64], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+/scratch/memoozd/rrl/consequence-latent-exchange-20261203/run.py:74: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  trace.append([u,float(loss),int(reward.sum()),int(((reward.sum(-1)>0)&(reward.sum(-1)<K)).sum()),int((prob.argmax(-1)==yy).sum()),sum(s[0] for s in stats)])
+native_train 100 [32716.65, 27.44, 1023.87, 1003.12] sec 1.7
+native_train 200 [32739.35, 18.22, 1023.94, 1010.85] sec 2.9
+native_train 300 [32754.01, 10.87, 1023.99, 1009.96] sec 4.0
+native_train 400 [32757.87, 8.2, 1023.98, 1008.26] sec 5.2
+native_train 500 [32761.65, 5.6, 1024.0, 1007.54] sec 6.4
+native_train 600 [32761.91, 5.21, 1024.0, 1009.78] sec 1.2
+native_train 700 [32762.51, 4.9, 1024.0, 999.95] sec 2.3
+native_train 800 [32764.53, 3.25, 1024.0, 1009.8] sec 3.5
+native_train 900 [32761.43, 4.01, 1023.95, 1003.46] sec 4.7
+native_train 1000 [32764.34, 3.12, 1024.0, 1005.22] sec 5.8
+native_train 1100 [32765.01, 2.8, 1024.0, 1007.02] sec 7.0
+native_train 1200 [32765.56, 2.31, 1024.0, 1001.07] sec 8.2
+native_train 1300 [32766.01, 1.93, 1024.0, 1003.64] sec 9.3
+native_train 1400 [32766.24, 1.67, 1024.0, 1008.14] sec 10.5
+native_train 1500 [32766.4, 1.57, 1024.0, 1006.72] sec 11.7
+native_train 1600 [32766.6, 1.35, 1024.0, 1011.31] sec 12.9
+native_train 1700 [32766.95, 1.04, 1024.0, 1004.3] sec 14.0
+native_train 1800 [32766.69, 1.3, 1024.0, 1004.37] sec 15.2
+native_train 1900 [32767.15, 0.85, 1024.0, 1006.81] sec 16.4
+native_train 2000 [32767.04, 0.9, 1024.0, 1004.54] sec 17.5
+native_train 2100 [32767.09, 0.89, 1024.0, 1003.53] sec 18.7
+native_train 2200 [32767.28, 0.72, 1024.0, 1003.3] sec 19.9
+native_train 2300 [32767.09, 0.9, 1024.0, 1007.08] sec 21.1
+native_train 2400 [32767.32, 0.67, 1024.0, 1012.03] sec 22.2
+native_train 2500 [32767.29, 0.71, 1024.0, 1005.51] sec 23.4
+native_train 2600 [32767.45, 0.55, 1024.0, 1009.97] sec 24.6
+native_train 2700 [32767.37, 0.62, 1024.0, 1008.58] sec 25.7
+native_train 2800 [32767.54, 0.46, 1024.0, 1007.8] sec 26.9
+native_train 2900 [32640.6, 8.91, 1020.47, 1005.11] sec 28.1
+native_train 3000 [32700.79, 9.35, 1022.45, 1003.01] sec 29.2
+native_train 16-4 {'native': [64, 64], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+native_train 16-8 {'native': [50, 49], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+native_train 16-16 {'native': [2, 2], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+native_train 16-32 {'native': [0, 0], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+native_train 16-64 {'native': [0, 0], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+native_train 64-4 {'native': [47, 45], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+native_train 64-8 {'native': [0, 0], 'discrete': [48, 48], 'discrete_swap': [62, 62]}
+native_train 64-16 {'native': [0, 0], 'discrete': [62, 62], 'discrete_swap': [64, 64]}
+native_train 64-32 {'native': [0, 0], 'discrete': [52, 52], 'discrete_swap': [64, 64]}
+native_train 64-64 {'native': [0, 0], 'discrete': [59, 59], 'discrete_swap': [64, 64]}
+exchange 600 [32761.98, 5.16, 1024.0, 1009.78] sec 1.4
+exchange 700 [32762.59, 4.9, 1024.0, 999.95] sec 2.6
+exchange 800 [32764.43, 3.33, 1024.0, 1009.8] sec 3.8
+exchange 900 [32763.7, 3.47, 1023.98, 1003.44] sec 5.0
+exchange 1000 [32765.17, 2.7, 1024.0, 1005.22] sec 6.2
+exchange 1100 [32765.5, 2.43, 1024.0, 1007.02] sec 7.5
+exchange 1200 [32765.55, 2.29, 1024.0, 1001.07] sec 8.7
+exchange 1300 [32765.97, 1.96, 1024.0, 1003.64] sec 9.9
+exchange 1400 [32766.37, 1.55, 1024.0, 1008.14] sec 11.1
+exchange 1500 [32766.09, 1.86, 1024.0, 1006.72] sec 12.3
+exchange 1600 [32766.77, 1.19, 1024.0, 1011.31] sec 13.5
+exchange 1700 [32766.95, 1.01, 1024.0, 1004.3] sec 14.7
+exchange 1800 [32766.72, 1.25, 1024.0, 1004.36] sec 15.8
+exchange 1900 [32767.22, 0.77, 1024.0, 1006.81] sec 17.0
+exchange 2000 [32767.13, 0.79, 1024.0, 1004.54] sec 18.2
+exchange 2100 [32766.95, 0.96, 1024.0, 1003.53] sec 19.4
+exchange 2200 [32767.09, 0.9, 1024.0, 1003.3] sec 20.7
+exchange 2300 [32767.13, 0.85, 1024.0, 1007.08] sec 21.9
+exchange 2400 [32767.25, 0.74, 1024.0, 1012.03] sec 23.1
+exchange 2500 [32767.29, 0.69, 1024.0, 1005.51] sec 24.3
+exchange 2600 [32767.43, 0.57, 1024.0, 1009.97] sec 25.4
+exchange 2700 [32767.49, 0.51, 1024.0, 1008.58] sec 26.6
+exchange 2800 [32767.54, 0.46, 1024.0, 1007.8] sec 27.8
+exchange 2900 [32767.67, 0.33, 1024.0, 1005.53] sec 29.0
+exchange 3000 [32767.49, 0.5, 1024.0, 1004.56] sec 30.2
+exchange 16-4 {'native': [64, 64], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+exchange 16-8 {'native': [64, 64], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+exchange 16-16 {'native': [56, 55], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+exchange 16-32 {'native': [0, 0], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+exchange 16-64 {'native': [0, 0], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+exchange 64-4 {'native': [64, 64], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+exchange 64-8 {'native': [63, 63], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+exchange 64-16 {'native': [11, 11], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+exchange 64-32 {'native': [0, 0], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+exchange 64-64 {'native': [0, 0], 'discrete': [64, 64], 'discrete_swap': [64, 64]}
+
+scontrol show job 1479379
+JobId=1479379 JobName=latent-exchange
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=10570328 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:37 TimeLimit=00:32:00 TimeMin=N/A
+   SubmitTime=2026-12-03T14:35:03 EligibleTime=2026-12-03T14:35:03
+   AccrueTime=2026-12-03T14:35:03
+   StartTime=2026-12-03T14:35:15 EndTime=2026-12-03T14:36:52 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T14:35:15 Scheduler=Main
+   Partition=debug AllocNode:Sid=trig-login01:670570
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=trig0038
+   BatchHost=trig0038
+   NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=4,mem=187.50G,node=1,billing=1,gres/gpu=1
+   AllocTRES=cpu=4,mem=187.50G,node=1,billing=1,gres/gpu=1
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=4 MinMemoryNode=187.50G MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/consequence-latent-exchange-20261203/run.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env run.sbatch --export=NONE --get-user-env run.sbatch
+   WorkDir=/scratch/memoozd/rrl/consequence-latent-exchange-20261203
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env run.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/consequence-latent-exchange-20261203/slurm-1479379.log
+   TresPerNode=gres/gpu:1
+   TresPerTask=cpu=4
+
+sacct -j 1479379
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+1479379      latent-ex+ def-zhiji+   00:01:37                         00:00:00   00:00:00      0:0 
+1479379.bat+      batch def-zhiji+   00:01:37                         00:00:00   00:00:00      0:0 
+1479379.ext+     extern def-zhiji+   00:01:37                         00:00:00   00:00:00      0:0 
+

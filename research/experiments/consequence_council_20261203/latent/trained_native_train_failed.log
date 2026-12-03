@@ -1,0 +1,30 @@
+Traceback (most recent call last):
+  File "/Users/memoozdincer/Documents/Research/human/rrl/research/experiments/consequence_council_20261203/latent/audit_trained.py", line 9, in <module>
+    m=Model('static-key');ck=torch.load(q.checkpoint,weights_only=True);m.load_state_dict(ck['model']);m.eval();assert sh(m)==ck.get('model_hash',ck.get('hash'))
+                             ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/kohli-reuse-env/lib/python3.13/site-packages/torch/serialization.py", line 1521, in load
+    return _load(
+        opened_zipfile,
+    ...<3 lines>...
+        **pickle_load_args,
+    )
+  File "/private/tmp/kohli-reuse-env/lib/python3.13/site-packages/torch/serialization.py", line 2119, in _load
+    result = unpickler.load()
+  File "/private/tmp/kohli-reuse-env/lib/python3.13/site-packages/torch/_weights_only_unpickler.py", line 532, in load
+    self.append(self.persistent_load(pid))
+                ~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/private/tmp/kohli-reuse-env/lib/python3.13/site-packages/torch/serialization.py", line 2083, in persistent_load
+    typed_storage = load_tensor(
+        dtype, nbytes, key, _maybe_decode_ascii(location)
+    )
+  File "/private/tmp/kohli-reuse-env/lib/python3.13/site-packages/torch/serialization.py", line 2049, in load_tensor
+    wrap_storage = restore_location(storage, location)
+  File "/private/tmp/kohli-reuse-env/lib/python3.13/site-packages/torch/serialization.py", line 698, in default_restore_location
+    result = fn(storage, location)
+  File "/private/tmp/kohli-reuse-env/lib/python3.13/site-packages/torch/serialization.py", line 636, in _deserialize
+    device = _validate_device(location, backend_name)
+  File "/private/tmp/kohli-reuse-env/lib/python3.13/site-packages/torch/serialization.py", line 605, in _validate_device
+    raise RuntimeError(
+    ...<5 lines>...
+    )
+RuntimeError: Attempting to deserialize object on a CUDA device but torch.cuda.is_available() is False. If you are running on a CPU-only machine, please use torch.load with map_location=torch.device('cpu') to map your storages to the CPU.

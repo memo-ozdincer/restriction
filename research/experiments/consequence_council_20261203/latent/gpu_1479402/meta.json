@@ -1,0 +1,38 @@
+{
+  "device": "cuda",
+  "torch": "2.8.0+cu128",
+  "job": "1479402",
+  "initial_hash": "9d97049e9577db508e779d4c5b12956e25998bfa0b6883185701d072402acd48",
+  "arms": {
+    "true_suffix": {
+      "seconds": 15.828075633999106,
+      "updates": 500,
+      "proposals": 16384000,
+      "train_block_forwards": 32000,
+      "frozen_block_forwards": 1984000,
+      "same_train_block_backward": 32000,
+      "frozen_donor_decodes": 32000
+    },
+    "relabel": {
+      "seconds": 14.597647082002368,
+      "updates": 500,
+      "proposals": 16384000,
+      "train_block_forwards": 32000,
+      "frozen_block_forwards": 1984000,
+      "same_train_block_backward": 32000,
+      "frozen_donor_decodes": 32000
+    },
+    "direct32": {
+      "seconds": 15.232146065998677,
+      "updates": 350,
+      "proposals": 11468800,
+      "train_block_forwards": 694400,
+      "frozen_block_forwards": 0,
+      "same_train_block_backward": 694400,
+      "frozen_donor_decodes": 0
+    }
+  },
+  "start": 1796327278.7518911,
+  "seed": 43,
+  "finish": 1796327341.117823
+}

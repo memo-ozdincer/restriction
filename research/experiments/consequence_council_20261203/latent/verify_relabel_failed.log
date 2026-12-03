@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/memoozdincer/Documents/Research/human/rrl/research/experiments/consequence_council_20261203/latent/verify_relabel.py", line 23, in <module>
+    pseudo=np.take_along_axis(f[:,-1],r['donor_own'],1)
+  File "/private/tmp/kohli-reuse-env/lib/python3.13/site-packages/numpy/lib/_shape_base_impl.py", line 179, in take_along_axis
+    return arr[_make_along_axis_idx(arr.shape, indices, axis)]
+               ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/kohli-reuse-env/lib/python3.13/site-packages/numpy/lib/_shape_base_impl.py", line 35, in _make_along_axis_idx
+    if not _nx.issubdtype(indices.dtype, _nx.integer):
+                          ^^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'dtype'

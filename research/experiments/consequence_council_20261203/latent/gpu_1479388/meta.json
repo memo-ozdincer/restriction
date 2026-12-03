@@ -1,0 +1,41 @@
+{
+  "seed": 43,
+  "steps": 1000,
+  "device": "cuda",
+  "torch": "2.8.0+cu128",
+  "initial_hash": "24acefaa9bf476e3692052e84241d0f73ec1c8b89297fb565ca177cec52b03e6",
+  "ages": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    12,
+    16
+  ],
+  "arms": {
+    "same": {
+      "seconds": 26.892471110004408,
+      "updates": 1000,
+      "proposals": 32768000,
+      "train_forwards": 192000,
+      "donor_forwards": 960000
+    },
+    "cross": {
+      "seconds": 38.855876899004215,
+      "updates": 1000,
+      "proposals": 32768000,
+      "train_forwards": 192000,
+      "donor_forwards": 960000
+    },
+    "direct": {
+      "seconds": 19.192928110001958,
+      "updates": 1000,
+      "proposals": 32768000,
+      "train_forwards": 960000,
+      "donor_forwards": 0
+    }
+  },
+  "start": 1796326849.606644,
+  "finish": 1796326950.5254695
+}
