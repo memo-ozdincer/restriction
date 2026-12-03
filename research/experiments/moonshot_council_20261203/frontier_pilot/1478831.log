@@ -1,0 +1,76 @@
+data.py: OK
+banks.json: OK
+PLAN.md: OK
+run.py: OK
+run.sbatch: OK
+base_commit.txt: OK
+base_dirty.txt: OK
+/scratch/memoozd/rrl/moonshot-sudoku-native-20261203-01/run.py:102: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  history.append(dict(t=t,success=int(reward.sum()),mixed=mixed,greedy=ok,loss=float(loss),gradnorm=gn,mean_blanks=float(x.eq(0).sum()/B)))
+ordinary 0 {'t': 0, 'success': 2, 'mixed': 2, 'greedy': 1, 'loss': -0.0007723743910901248, 'gradnorm': 0.06422708928585052, 'mean_blanks': 6.083333492279053}
+ordinary 100 {'t': 100, 'success': 3057, 'mixed': 10, 'greedy': 48, 'loss': -0.2300218641757965, 'gradnorm': 1.5519648790359497, 'mean_blanks': 5.9375}
+ordinary 200 {'t': 200, 'success': 3071, 'mixed': 1, 'greedy': 48, 'loss': -0.026852719485759735, 'gradnorm': 0.03844807669520378, 'mean_blanks': 5.770833492279053}
+ordinary 300 {'t': 300, 'success': 3064, 'mixed': 3, 'greedy': 48, 'loss': -0.06502269208431244, 'gradnorm': 0.7817345261573792, 'mean_blanks': 6.1041669845581055}
+ordinary 400 {'t': 400, 'success': 3068, 'mixed': 1, 'greedy': 48, 'loss': -0.010874753817915916, 'gradnorm': 1.236465334892273, 'mean_blanks': 6.25}
+ordinary 500 {'t': 500, 'success': 3001, 'mixed': 2, 'greedy': 48, 'loss': -0.016650116071105003, 'gradnorm': 0.846551239490509, 'mean_blanks': 5.875}
+ordinary 600 {'t': 600, 'success': 3072, 'mixed': 0, 'greedy': 48, 'loss': -0.0, 'gradnorm': 0.0, 'mean_blanks': 5.75}
+ordinary 700 {'t': 700, 'success': 3072, 'mixed': 0, 'greedy': 48, 'loss': -0.0, 'gradnorm': 0.0, 'mean_blanks': 6.083333492279053}
+ordinary 800 {'t': 800, 'success': 3072, 'mixed': 0, 'greedy': 48, 'loss': -0.0, 'gradnorm': 0.0, 'mean_blanks': 5.833333492279053}
+ordinary 900 {'t': 900, 'success': 3072, 'mixed': 0, 'greedy': 48, 'loss': -0.0, 'gradnorm': 0.0, 'mean_blanks': 5.6041669845581055}
+ordinary 1000 {'t': 1000, 'success': 3072, 'mixed': 0, 'greedy': 48, 'loss': -0.0, 'gradnorm': 0.0, 'mean_blanks': 5.6875}
+ordinary 1100 {'t': 1100, 'success': 3072, 'mixed': 0, 'greedy': 48, 'loss': -0.0, 'gradnorm': 0.0, 'mean_blanks': 5.895833492279053}
+completed ordinary
+expose_then_native 0 {'t': 0, 'success': 59, 'mixed': 10, 'greedy': 7, 'loss': -0.0020623679738491774, 'gradnorm': 0.3207641541957855, 'mean_blanks': 5.020833492279053}
+expose_then_native 100 {'t': 100, 'success': 3039, 'mixed': 8, 'greedy': 48, 'loss': -0.17707720398902893, 'gradnorm': 5.2233710289001465, 'mean_blanks': 5.208333492279053}
+expose_then_native 200 {'t': 200, 'success': 3070, 'mixed': 2, 'greedy': 48, 'loss': -0.050964318215847015, 'gradnorm': 0.43639659881591797, 'mean_blanks': 5.395833492279053}
+expose_then_native 300 {'t': 300, 'success': 3070, 'mixed': 2, 'greedy': 48, 'loss': -0.051327548921108246, 'gradnorm': 0.1828223317861557, 'mean_blanks': 5.1041669845581055}
+expose_then_native 400 {'t': 400, 'success': 3066, 'mixed': 2, 'greedy': 48, 'loss': -0.038792096078395844, 'gradnorm': 1.4509981870651245, 'mean_blanks': 5.25}
+expose_then_native 500 {'t': 500, 'success': 3011, 'mixed': 2, 'greedy': 48, 'loss': -0.025618571788072586, 'gradnorm': 0.7893602252006531, 'mean_blanks': 5.1666669845581055}
+expose_then_native 600 {'t': 600, 'success': 3072, 'mixed': 0, 'greedy': 48, 'loss': -0.0, 'gradnorm': 0.0, 'mean_blanks': 5.75}
+expose_then_native 700 {'t': 700, 'success': 3072, 'mixed': 0, 'greedy': 48, 'loss': -0.0, 'gradnorm': 0.0, 'mean_blanks': 6.083333492279053}
+expose_then_native 800 {'t': 800, 'success': 3072, 'mixed': 0, 'greedy': 48, 'loss': -0.0, 'gradnorm': 0.0, 'mean_blanks': 5.833333492279053}
+expose_then_native 900 {'t': 900, 'success': 3072, 'mixed': 0, 'greedy': 48, 'loss': -0.0, 'gradnorm': 0.0, 'mean_blanks': 5.6041669845581055}
+expose_then_native 1000 {'t': 1000, 'success': 3072, 'mixed': 0, 'greedy': 48, 'loss': -0.0, 'gradnorm': 0.0, 'mean_blanks': 5.6875}
+expose_then_native 1100 {'t': 1100, 'success': 3072, 'mixed': 0, 'greedy': 48, 'loss': -0.0, 'gradnorm': 0.0, 'mean_blanks': 5.895833492279053}
+completed expose_then_native
+
+scontrol show job 1478831
+JobId=1478831 JobName=sudoku-cross-native
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=566112 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:40 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-12-03T12:32:38 EligibleTime=2026-12-03T12:32:38
+   AccrueTime=2026-12-03T12:32:38
+   StartTime=2026-12-03T12:34:35 EndTime=2026-12-03T12:35:15 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T12:34:35 Scheduler=Backfill
+   Partition=compute AllocNode:Sid=trig-login01:262700
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=trig0043
+   BatchHost=trig0043
+   NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=4,mem=187.50G,node=1,billing=1,gres/gpu=1
+   AllocTRES=cpu=4,mem=187.50G,node=1,billing=1,gres/gpu=1
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=4 MinMemoryNode=187.50G MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/moonshot-sudoku-native-20261203-01/run.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/moonshot-sudoku-native-20261203-01 --output=/scratch/memoozd/rrl/moonshot-sudoku-native-20261203-01/%j.log run.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/moonshot-sudoku-native-20261203-01 --output=/scratch/memoozd/rrl/moonshot-sudoku-native-20261203-01/%j.log run.sbatch
+   WorkDir=/scratch/memoozd/rrl/moonshot-sudoku-native-20261203-01
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/moonshot-sudoku-native-20261203-01 --output=/scratch/memoozd/rrl/moonshot-sudoku-native-20261203-01/%j.log run.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/moonshot-sudoku-native-20261203-01/1478831.log
+   TresPerNode=gres/gpu:1
+   TresPerTask=cpu=4
+
+sacct -j 1478831
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+1478831      sudoku-cr+ def-zhiji+   00:00:40                         00:00:00   00:00:00      0:0 
+1478831.bat+      batch def-zhiji+   00:00:40                         00:00:00   00:00:00      0:0 
+1478831.ext+     extern def-zhiji+   00:00:40                         00:00:00   00:00:00      0:0 
+

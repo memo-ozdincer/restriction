@@ -1,0 +1,64 @@
+reference.py: OK
+reference.sbatch: OK
+REFERENCE_PLAN.md: OK
+data.py: OK
+banks.json: OK
+model/config.json: OK
+model/trm.py: OK
+model/model.safetensors: OK
+0 6
+8 6
+16 7
+24 7
+32 6
+40 8
+48 8
+56 7
+64 7
+72 6
+80 6
+88 6
+96 7
+104 8
+112 7
+120 7
+
+scontrol show job 1478834
+JobId=1478834 JobName=sudoku-actual-trm
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=566112 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:24 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-12-03T12:34:52 EligibleTime=2026-12-03T12:34:52
+   AccrueTime=2026-12-03T12:34:52
+   StartTime=2026-12-03T12:35:06 EndTime=2026-12-03T12:35:30 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T12:35:06 Scheduler=Backfill
+   Partition=compute AllocNode:Sid=trig-login01:326654
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=trig0038
+   BatchHost=trig0038
+   NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=4,mem=187.50G,node=1,billing=1,gres/gpu=1
+   AllocTRES=cpu=4,mem=187.50G,node=1,billing=1,gres/gpu=1
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=4 MinMemoryNode=187.50G MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/moonshot-sudoku-trm-20261203-01/reference.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/moonshot-sudoku-trm-20261203-01 --output=/scratch/memoozd/rrl/moonshot-sudoku-trm-20261203-01/%j.log reference.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/moonshot-sudoku-trm-20261203-01 --output=/scratch/memoozd/rrl/moonshot-sudoku-trm-20261203-01/%j.log reference.sbatch
+   WorkDir=/scratch/memoozd/rrl/moonshot-sudoku-trm-20261203-01
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/moonshot-sudoku-trm-20261203-01 --output=/scratch/memoozd/rrl/moonshot-sudoku-trm-20261203-01/%j.log reference.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/moonshot-sudoku-trm-20261203-01/1478834.log
+   TresPerNode=gres/gpu:1
+   TresPerTask=cpu=4
+
+sacct -j 1478834
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+1478834      sudoku-ac+ def-zhiji+   00:00:24                         00:00:00   00:00:00      0:0 
+1478834.bat+      batch def-zhiji+   00:00:24                         00:00:00   00:00:00      0:0 
+1478834.ext+     extern def-zhiji+   00:00:24                         00:00:00   00:00:00      0:0 
+

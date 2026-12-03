@@ -1,0 +1,51 @@
+scale.py: OK
+scale.sbatch: OK
+SCALE_PLAN.md: OK
+run.py: OK
+`torch_dtype` is deprecated! Use `dtype` instead!
+bf16 0
+bf16 1
+bf16 2
+fp32 0
+fp32 1
+fp32 2
+
+scontrol show job 1478148
+JobId=1478148 JobName=ouro-credit-scale
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=565782 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:26 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-12-03T10:57:11 EligibleTime=2026-12-03T10:57:11
+   AccrueTime=2026-12-03T10:57:11
+   StartTime=2026-12-03T10:57:39 EndTime=2026-12-03T10:58:05 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T10:57:39 Scheduler=Backfill
+   Partition=compute AllocNode:Sid=trig-login01:295691
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=trig0008
+   BatchHost=trig0008
+   NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=4,mem=187.50G,node=1,billing=1,gres/gpu=1
+   AllocTRES=cpu=4,mem=187.50G,node=1,billing=1,gres/gpu=1
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=4 MinMemoryNode=187.50G MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/latent-ou-credit-scale-20261203-01/scale.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/latent-ou-credit-scale-20261203-01 --output=/scratch/memoozd/rrl/latent-ou-credit-scale-20261203-01/%j.log scale.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/latent-ou-credit-scale-20261203-01 --output=/scratch/memoozd/rrl/latent-ou-credit-scale-20261203-01/%j.log scale.sbatch
+   WorkDir=/scratch/memoozd/rrl/latent-ou-credit-scale-20261203-01
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/latent-ou-credit-scale-20261203-01 --output=/scratch/memoozd/rrl/latent-ou-credit-scale-20261203-01/%j.log scale.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/latent-ou-credit-scale-20261203-01/1478148.log
+   TresPerNode=gres/gpu:1
+   TresPerTask=cpu=4
+
+sacct -j 1478148
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+1478148      ouro-cred+ def-zhiji+   00:00:26                         00:00:00   00:00:00      0:0 
+1478148.bat+      batch def-zhiji+   00:00:26                         00:00:00   00:00:00      0:0 
+1478148.ext+     extern def-zhiji+   00:00:26                         00:00:00   00:00:00      0:0 
+

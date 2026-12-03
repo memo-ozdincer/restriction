@@ -1,0 +1,10 @@
+/Users/memoozdincer/Documents/Research/human/rrl/research/experiments/moonshot_council_20261203/latent_pilot/run.py:119: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:821.)
+  losses.append(float(loss));counts.append(int((logits.detach().argmax(-1)==yy).all(1).sum()));work+=B*n*n*T;calls+=B*n*T
+train 42 static-key 1000 loss 0.0192 whole 0.9388 elapsed 7.1
+train 42 static-key 2000 loss 0.0429 whole 0.8967 elapsed 12.5
+train 42 static-key 3000 loss 0.0033 whole 0.9933 elapsed 18.0
+train 42 static-key 4000 loss 0.0005 whole 0.9992 elapsed 23.6
+train 42 static-key 5000 loss 0.0031 whole 0.9944 elapsed 28.9
+train 42 static-key 6000 loss 0.0029 whole 0.9954 elapsed 34.7
+qualified 42 static-key True [('16-1-cycle', 128), ('16-1-random', 128), ('16-2-cycle', 128), ('16-2-random', 128), ('16-4-cycle', 128), ('16-4-random', 128), ('16-8-cycle', 120), ('16-8-random', 120), ('cf', 114)]

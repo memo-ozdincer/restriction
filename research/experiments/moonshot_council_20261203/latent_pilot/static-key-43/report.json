@@ -1,0 +1,217 @@
+{
+  "seed": 43,
+  "arch": "static-key",
+  "params": 44096,
+  "steps": 6000,
+  "batch": 48,
+  "examples": 288000,
+  "logical_attention_pair_ticks": 68828160,
+  "logical_node_ticks": 5165952,
+  "training_identity_sha": "4ee3d89f7fc7e6e0c7381a35372558d71aa31243f92cbdf85393eff201656fdc",
+  "runtime": 34.61079502105713,
+  "final_hash": "2407184466bc7bf9be3259fca1d6d0f97e0345261d9a2ab95ea7556e09df7832",
+  "native": {
+    "16-1-cycle": {
+      "n": 128,
+      "whole": 128,
+      "node": 2048,
+      "nodes": 2048,
+      "T": 0,
+      "pair_ticks": 0,
+      "decoder_pairs": 32768
+    },
+    "16-1-random": {
+      "n": 128,
+      "whole": 128,
+      "node": 2048,
+      "nodes": 2048,
+      "T": 0,
+      "pair_ticks": 0,
+      "decoder_pairs": 32768
+    },
+    "16-2-cycle": {
+      "n": 128,
+      "whole": 128,
+      "node": 2048,
+      "nodes": 2048,
+      "T": 1,
+      "pair_ticks": 32768,
+      "decoder_pairs": 32768
+    },
+    "16-2-random": {
+      "n": 128,
+      "whole": 128,
+      "node": 2048,
+      "nodes": 2048,
+      "T": 1,
+      "pair_ticks": 32768,
+      "decoder_pairs": 32768
+    },
+    "16-4-cycle": {
+      "n": 128,
+      "whole": 128,
+      "node": 2048,
+      "nodes": 2048,
+      "T": 2,
+      "pair_ticks": 65536,
+      "decoder_pairs": 32768
+    },
+    "16-4-random": {
+      "n": 128,
+      "whole": 128,
+      "node": 2048,
+      "nodes": 2048,
+      "T": 2,
+      "pair_ticks": 65536,
+      "decoder_pairs": 32768
+    },
+    "16-8-cycle": {
+      "n": 128,
+      "whole": 128,
+      "node": 2048,
+      "nodes": 2048,
+      "T": 3,
+      "pair_ticks": 98304,
+      "decoder_pairs": 32768
+    },
+    "16-8-random": {
+      "n": 128,
+      "whole": 120,
+      "node": 2039,
+      "nodes": 2048,
+      "T": 3,
+      "pair_ticks": 98304,
+      "decoder_pairs": 32768
+    },
+    "cf": {
+      "n": 128,
+      "a": 125,
+      "b": 125,
+      "both": 123,
+      "answer_changes": 128
+    }
+  },
+  "qualified": true,
+  "torch": "2.15.0",
+  "device": "cpu",
+  "train_objective": "terminal-label CE, not terminal RL",
+  "precision": "fp32",
+  "ood": {
+    "32-4-cycle": {
+      "n": 128,
+      "whole": 128,
+      "node": 4096,
+      "nodes": 4096,
+      "T": 2,
+      "pair_ticks": 262144,
+      "decoder_pairs": 131072
+    },
+    "32-8-cycle": {
+      "n": 128,
+      "whole": 120,
+      "node": 4087,
+      "nodes": 4096,
+      "T": 3,
+      "pair_ticks": 393216,
+      "decoder_pairs": 131072
+    },
+    "32-16-cycle": {
+      "n": 128,
+      "whole": 11,
+      "node": 3697,
+      "nodes": 4096,
+      "T": 4,
+      "pair_ticks": 524288,
+      "decoder_pairs": 131072
+    },
+    "64-4-cycle": {
+      "n": 128,
+      "whole": 128,
+      "node": 8192,
+      "nodes": 8192,
+      "T": 2,
+      "pair_ticks": 1048576,
+      "decoder_pairs": 524288
+    },
+    "64-8-cycle": {
+      "n": 128,
+      "whole": 80,
+      "node": 8136,
+      "nodes": 8192,
+      "T": 3,
+      "pair_ticks": 1572864,
+      "decoder_pairs": 524288
+    },
+    "64-16-cycle": {
+      "n": 128,
+      "whole": 0,
+      "node": 6799,
+      "nodes": 8192,
+      "T": 4,
+      "pair_ticks": 2097152,
+      "decoder_pairs": 524288
+    },
+    "64-32-cycle": {
+      "n": 128,
+      "whole": 0,
+      "node": 2504,
+      "nodes": 8192,
+      "T": 5,
+      "pair_ticks": 2621440,
+      "decoder_pairs": 524288
+    },
+    "128-4-cycle": {
+      "n": 128,
+      "whole": 123,
+      "node": 16378,
+      "nodes": 16384,
+      "T": 2,
+      "pair_ticks": 4194304,
+      "decoder_pairs": 2097152
+    },
+    "128-8-cycle": {
+      "n": 128,
+      "whole": 22,
+      "node": 16162,
+      "nodes": 16384,
+      "T": 3,
+      "pair_ticks": 6291456,
+      "decoder_pairs": 2097152
+    },
+    "128-16-cycle": {
+      "n": 128,
+      "whole": 0,
+      "node": 11776,
+      "nodes": 16384,
+      "T": 4,
+      "pair_ticks": 8388608,
+      "decoder_pairs": 2097152
+    },
+    "128-32-cycle": {
+      "n": 128,
+      "whole": 0,
+      "node": 2590,
+      "nodes": 16384,
+      "T": 5,
+      "pair_ticks": 10485760,
+      "decoder_pairs": 2097152
+    },
+    "128-64-cycle": {
+      "n": 128,
+      "whole": 0,
+      "node": 179,
+      "nodes": 16384,
+      "T": 6,
+      "pair_ticks": 12582912,
+      "decoder_pairs": 2097152
+    },
+    "cf": {
+      "n": 128,
+      "a": 0,
+      "b": 0,
+      "both": 0,
+      "answer_changes": 128
+    }
+  },
+  "small_moonshot": false
+}

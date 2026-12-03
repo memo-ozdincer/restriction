@@ -1,0 +1,875 @@
+{
+  "scipy": "1.17.1",
+  "models": {
+    "static-key-42": {
+      "cycle": {
+        "n": 16,
+        "native_greedy": {
+          "whole": 0,
+          "nodes": 14,
+          "total_nodes": 16384
+        },
+        "native_assignment": {
+          "whole": 0,
+          "nodes": 17,
+          "total_nodes": 16384
+        },
+        "greedy_refresh": {
+          "whole": 0,
+          "nodes": 4197,
+          "total_nodes": 16384
+        },
+        "assignment_refresh": {
+          "whole": 16,
+          "nodes": 16384,
+          "total_nodes": 16384
+        },
+        "assignment_refresh_stages": {
+          "1": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "2": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "4": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "8": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "16": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "32": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "64": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "128": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "256": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          }
+        },
+        "hybrid_assignment_p1": {
+          "whole": 16,
+          "nodes": 16384,
+          "total_nodes": 16384
+        },
+        "hybrid_greedy_p1": {
+          "whole": 14,
+          "nodes": 15872,
+          "total_nodes": 16384
+        },
+        "native_forward_wall_s": 0.7239018748514354,
+        "assignment_refresh_forward_wall_s": 0.8119344629812986,
+        "native_solver_wall_s": 1.7594262940110639,
+        "refresh_solver_wall_s": 0.554602287360467,
+        "counts": {
+          "native_and_refresh_block_ticks": 131072,
+          "native_and_refresh_attention_pair_ticks": 134217728,
+          "native_encoder_node_ticks": 16384,
+          "refresh_encoder_node_ticks": 147456,
+          "native_readout_pair_ticks": 16777216,
+          "refresh_readout_pair_ticks": 150994944,
+          "native_assignment_maps": 16,
+          "refresh_assignment_maps": 144,
+          "native_assignment_score_entries": 16777216,
+          "refresh_assignment_score_entries": 150994944
+        }
+      },
+      "rewired": {
+        "n": 16,
+        "native_greedy": {
+          "whole": 0,
+          "nodes": 19,
+          "total_nodes": 16384
+        },
+        "native_assignment": {
+          "whole": 0,
+          "nodes": 13,
+          "total_nodes": 16384
+        },
+        "greedy_refresh": {
+          "whole": 0,
+          "nodes": 4312,
+          "total_nodes": 16384
+        },
+        "assignment_refresh": {
+          "whole": 16,
+          "nodes": 16384,
+          "total_nodes": 16384
+        },
+        "assignment_refresh_stages": {
+          "1": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "2": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "4": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "8": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "16": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "32": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "64": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "128": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "256": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          }
+        },
+        "hybrid_assignment_p1": {
+          "whole": 16,
+          "nodes": 16384,
+          "total_nodes": 16384
+        },
+        "hybrid_greedy_p1": {
+          "whole": 14,
+          "nodes": 15872,
+          "total_nodes": 16384
+        },
+        "native_forward_wall_s": 0.7424501250497997,
+        "assignment_refresh_forward_wall_s": 0.832741504185833,
+        "native_solver_wall_s": 1.811317834770307,
+        "refresh_solver_wall_s": 0.562925421516411,
+        "counts": {
+          "native_and_refresh_block_ticks": 131072,
+          "native_and_refresh_attention_pair_ticks": 134217728,
+          "native_encoder_node_ticks": 16384,
+          "refresh_encoder_node_ticks": 147456,
+          "native_readout_pair_ticks": 16777216,
+          "refresh_readout_pair_ticks": 150994944,
+          "native_assignment_maps": 16,
+          "refresh_assignment_maps": 144,
+          "native_assignment_score_entries": 16777216,
+          "refresh_assignment_score_entries": 150994944
+        }
+      },
+      "random": {
+        "n": 16,
+        "native_greedy": {
+          "whole": 0,
+          "nodes": 24,
+          "total_nodes": 16384
+        },
+        "native_assignment": {
+          "whole": 0,
+          "nodes": 22,
+          "total_nodes": 16384
+        },
+        "greedy_refresh": {
+          "whole": 0,
+          "nodes": 5345,
+          "total_nodes": 16384
+        },
+        "assignment_refresh": {
+          "whole": 16,
+          "nodes": 16384,
+          "total_nodes": 16384
+        },
+        "assignment_refresh_stages": {
+          "1": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "2": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "4": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "8": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "16": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "32": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "64": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "128": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "256": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          }
+        },
+        "hybrid_assignment_p1": {
+          "whole": 16,
+          "nodes": 16384,
+          "total_nodes": 16384
+        },
+        "hybrid_greedy_p1": {
+          "whole": 16,
+          "nodes": 16384,
+          "total_nodes": 16384
+        },
+        "native_forward_wall_s": 0.75174791587051,
+        "assignment_refresh_forward_wall_s": 0.8381575425155461,
+        "native_solver_wall_s": 1.8205207901773974,
+        "refresh_solver_wall_s": 0.567758500459604,
+        "counts": {
+          "native_and_refresh_block_ticks": 131072,
+          "native_and_refresh_attention_pair_ticks": 134217728,
+          "native_encoder_node_ticks": 16384,
+          "refresh_encoder_node_ticks": 147456,
+          "native_readout_pair_ticks": 16777216,
+          "refresh_readout_pair_ticks": 150994944,
+          "native_assignment_maps": 16,
+          "refresh_assignment_maps": 144,
+          "native_assignment_score_entries": 16777216,
+          "refresh_assignment_score_entries": 150994944
+        }
+      }
+    },
+    "static-key-43": {
+      "cycle": {
+        "n": 16,
+        "native_greedy": {
+          "whole": 0,
+          "nodes": 16,
+          "total_nodes": 16384
+        },
+        "native_assignment": {
+          "whole": 0,
+          "nodes": 19,
+          "total_nodes": 16384
+        },
+        "greedy_refresh": {
+          "whole": 0,
+          "nodes": 13004,
+          "total_nodes": 16384
+        },
+        "assignment_refresh": {
+          "whole": 16,
+          "nodes": 16384,
+          "total_nodes": 16384
+        },
+        "assignment_refresh_stages": {
+          "1": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "2": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "4": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "8": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "16": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "32": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "64": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "128": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "256": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          }
+        },
+        "hybrid_assignment_p1": {
+          "whole": 16,
+          "nodes": 16384,
+          "total_nodes": 16384
+        },
+        "hybrid_greedy_p1": {
+          "whole": 16,
+          "nodes": 16384,
+          "total_nodes": 16384
+        },
+        "native_forward_wall_s": 0.7447071271017194,
+        "assignment_refresh_forward_wall_s": 0.8365531647577882,
+        "native_solver_wall_s": 3.431994126061909,
+        "refresh_solver_wall_s": 0.5614803872304037,
+        "counts": {
+          "native_and_refresh_block_ticks": 131072,
+          "native_and_refresh_attention_pair_ticks": 134217728,
+          "native_encoder_node_ticks": 16384,
+          "refresh_encoder_node_ticks": 147456,
+          "native_readout_pair_ticks": 16777216,
+          "refresh_readout_pair_ticks": 150994944,
+          "native_assignment_maps": 16,
+          "refresh_assignment_maps": 144,
+          "native_assignment_score_entries": 16777216,
+          "refresh_assignment_score_entries": 150994944
+        }
+      },
+      "rewired": {
+        "n": 16,
+        "native_greedy": {
+          "whole": 0,
+          "nodes": 15,
+          "total_nodes": 16384
+        },
+        "native_assignment": {
+          "whole": 0,
+          "nodes": 17,
+          "total_nodes": 16384
+        },
+        "greedy_refresh": {
+          "whole": 0,
+          "nodes": 12913,
+          "total_nodes": 16384
+        },
+        "assignment_refresh": {
+          "whole": 16,
+          "nodes": 16384,
+          "total_nodes": 16384
+        },
+        "assignment_refresh_stages": {
+          "1": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "2": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "4": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "8": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "16": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "32": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "64": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "128": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "256": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          }
+        },
+        "hybrid_assignment_p1": {
+          "whole": 16,
+          "nodes": 16384,
+          "total_nodes": 16384
+        },
+        "hybrid_greedy_p1": {
+          "whole": 16,
+          "nodes": 16384,
+          "total_nodes": 16384
+        },
+        "native_forward_wall_s": 0.7449181253323331,
+        "assignment_refresh_forward_wall_s": 0.8358889243099838,
+        "native_solver_wall_s": 3.439275501179509,
+        "refresh_solver_wall_s": 0.5624422492692247,
+        "counts": {
+          "native_and_refresh_block_ticks": 131072,
+          "native_and_refresh_attention_pair_ticks": 134217728,
+          "native_encoder_node_ticks": 16384,
+          "refresh_encoder_node_ticks": 147456,
+          "native_readout_pair_ticks": 16777216,
+          "refresh_readout_pair_ticks": 150994944,
+          "native_assignment_maps": 16,
+          "refresh_assignment_maps": 144,
+          "native_assignment_score_entries": 16777216,
+          "refresh_assignment_score_entries": 150994944
+        }
+      },
+      "random": {
+        "n": 16,
+        "native_greedy": {
+          "whole": 0,
+          "nodes": 19,
+          "total_nodes": 16384
+        },
+        "native_assignment": {
+          "whole": 0,
+          "nodes": 28,
+          "total_nodes": 16384
+        },
+        "greedy_refresh": {
+          "whole": 0,
+          "nodes": 13827,
+          "total_nodes": 16384
+        },
+        "assignment_refresh": {
+          "whole": 16,
+          "nodes": 16384,
+          "total_nodes": 16384
+        },
+        "assignment_refresh_stages": {
+          "1": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "2": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "4": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "8": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "16": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "32": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "64": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "128": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "256": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          }
+        },
+        "hybrid_assignment_p1": {
+          "whole": 16,
+          "nodes": 16384,
+          "total_nodes": 16384
+        },
+        "hybrid_greedy_p1": {
+          "whole": 16,
+          "nodes": 16384,
+          "total_nodes": 16384
+        },
+        "native_forward_wall_s": 0.7446944590192288,
+        "assignment_refresh_forward_wall_s": 0.83345133473631,
+        "native_solver_wall_s": 3.3757787910290062,
+        "refresh_solver_wall_s": 0.5570490447571501,
+        "counts": {
+          "native_and_refresh_block_ticks": 131072,
+          "native_and_refresh_attention_pair_ticks": 134217728,
+          "native_encoder_node_ticks": 16384,
+          "refresh_encoder_node_ticks": 147456,
+          "native_readout_pair_ticks": 16777216,
+          "refresh_readout_pair_ticks": 150994944,
+          "native_assignment_maps": 16,
+          "refresh_assignment_maps": 144,
+          "native_assignment_score_entries": 16777216,
+          "refresh_assignment_score_entries": 150994944
+        }
+      }
+    },
+    "dynamic-key-42": {
+      "cycle": {
+        "n": 16,
+        "native_greedy": {
+          "whole": 0,
+          "nodes": 18,
+          "total_nodes": 16384
+        },
+        "native_assignment": {
+          "whole": 0,
+          "nodes": 17,
+          "total_nodes": 16384
+        },
+        "greedy_refresh": {
+          "whole": 0,
+          "nodes": 196,
+          "total_nodes": 16384
+        },
+        "assignment_refresh": {
+          "whole": 13,
+          "nodes": 16252,
+          "total_nodes": 16384
+        },
+        "assignment_refresh_stages": {
+          "1": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "2": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "4": {
+            "whole": 15,
+            "nodes": 16382,
+            "total_nodes": 16384
+          },
+          "8": {
+            "whole": 15,
+            "nodes": 16380,
+            "total_nodes": 16384
+          },
+          "16": {
+            "whole": 15,
+            "nodes": 16376,
+            "total_nodes": 16384
+          },
+          "32": {
+            "whole": 15,
+            "nodes": 16368,
+            "total_nodes": 16384
+          },
+          "64": {
+            "whole": 15,
+            "nodes": 16352,
+            "total_nodes": 16384
+          },
+          "128": {
+            "whole": 15,
+            "nodes": 16320,
+            "total_nodes": 16384
+          },
+          "256": {
+            "whole": 13,
+            "nodes": 16252,
+            "total_nodes": 16384
+          }
+        },
+        "hybrid_assignment_p1": {
+          "whole": 16,
+          "nodes": 16384,
+          "total_nodes": 16384
+        },
+        "hybrid_greedy_p1": {
+          "whole": 16,
+          "nodes": 16384,
+          "total_nodes": 16384
+        },
+        "native_forward_wall_s": 0.7460780398687348,
+        "assignment_refresh_forward_wall_s": 0.8403556297998875,
+        "native_solver_wall_s": 4.232223669067025,
+        "refresh_solver_wall_s": 0.5743175473762676,
+        "counts": {
+          "native_and_refresh_block_ticks": 131072,
+          "native_and_refresh_attention_pair_ticks": 134217728,
+          "native_encoder_node_ticks": 16384,
+          "refresh_encoder_node_ticks": 147456,
+          "native_readout_pair_ticks": 16777216,
+          "refresh_readout_pair_ticks": 150994944,
+          "native_assignment_maps": 16,
+          "refresh_assignment_maps": 144,
+          "native_assignment_score_entries": 16777216,
+          "refresh_assignment_score_entries": 150994944
+        }
+      },
+      "rewired": {
+        "n": 16,
+        "native_greedy": {
+          "whole": 0,
+          "nodes": 17,
+          "total_nodes": 16384
+        },
+        "native_assignment": {
+          "whole": 0,
+          "nodes": 12,
+          "total_nodes": 16384
+        },
+        "greedy_refresh": {
+          "whole": 0,
+          "nodes": 209,
+          "total_nodes": 16384
+        },
+        "assignment_refresh": {
+          "whole": 14,
+          "nodes": 16368,
+          "total_nodes": 16384
+        },
+        "assignment_refresh_stages": {
+          "1": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "2": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "4": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "8": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "16": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "32": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "64": {
+            "whole": 14,
+            "nodes": 16380,
+            "total_nodes": 16384
+          },
+          "128": {
+            "whole": 14,
+            "nodes": 16376,
+            "total_nodes": 16384
+          },
+          "256": {
+            "whole": 14,
+            "nodes": 16368,
+            "total_nodes": 16384
+          }
+        },
+        "hybrid_assignment_p1": {
+          "whole": 16,
+          "nodes": 16384,
+          "total_nodes": 16384
+        },
+        "hybrid_greedy_p1": {
+          "whole": 16,
+          "nodes": 16384,
+          "total_nodes": 16384
+        },
+        "native_forward_wall_s": 0.7450492921052501,
+        "assignment_refresh_forward_wall_s": 0.8369257405865937,
+        "native_solver_wall_s": 4.251419416978024,
+        "refresh_solver_wall_s": 0.5727038766490296,
+        "counts": {
+          "native_and_refresh_block_ticks": 131072,
+          "native_and_refresh_attention_pair_ticks": 134217728,
+          "native_encoder_node_ticks": 16384,
+          "refresh_encoder_node_ticks": 147456,
+          "native_readout_pair_ticks": 16777216,
+          "refresh_readout_pair_ticks": 150994944,
+          "native_assignment_maps": 16,
+          "refresh_assignment_maps": 144,
+          "native_assignment_score_entries": 16777216,
+          "refresh_assignment_score_entries": 150994944
+        }
+      },
+      "random": {
+        "n": 16,
+        "native_greedy": {
+          "whole": 0,
+          "nodes": 15,
+          "total_nodes": 16384
+        },
+        "native_assignment": {
+          "whole": 0,
+          "nodes": 19,
+          "total_nodes": 16384
+        },
+        "greedy_refresh": {
+          "whole": 0,
+          "nodes": 509,
+          "total_nodes": 16384
+        },
+        "assignment_refresh": {
+          "whole": 8,
+          "nodes": 15808,
+          "total_nodes": 16384
+        },
+        "assignment_refresh_stages": {
+          "1": {
+            "whole": 16,
+            "nodes": 16384,
+            "total_nodes": 16384
+          },
+          "2": {
+            "whole": 15,
+            "nodes": 16382,
+            "total_nodes": 16384
+          },
+          "4": {
+            "whole": 13,
+            "nodes": 16376,
+            "total_nodes": 16384
+          },
+          "8": {
+            "whole": 13,
+            "nodes": 16368,
+            "total_nodes": 16384
+          },
+          "16": {
+            "whole": 12,
+            "nodes": 16350,
+            "total_nodes": 16384
+          },
+          "32": {
+            "whole": 10,
+            "nodes": 16312,
+            "total_nodes": 16384
+          },
+          "64": {
+            "whole": 8,
+            "nodes": 16236,
+            "total_nodes": 16384
+          },
+          "128": {
+            "whole": 8,
+            "nodes": 16089,
+            "total_nodes": 16384
+          },
+          "256": {
+            "whole": 8,
+            "nodes": 15808,
+            "total_nodes": 16384
+          }
+        },
+        "hybrid_assignment_p1": {
+          "whole": 16,
+          "nodes": 16384,
+          "total_nodes": 16384
+        },
+        "hybrid_greedy_p1": {
+          "whole": 16,
+          "nodes": 16384,
+          "total_nodes": 16384
+        },
+        "native_forward_wall_s": 0.7212242906680331,
+        "assignment_refresh_forward_wall_s": 0.8074091341113672,
+        "native_solver_wall_s": 4.1060008347267285,
+        "refresh_solver_wall_s": 0.560326335253194,
+        "counts": {
+          "native_and_refresh_block_ticks": 131072,
+          "native_and_refresh_attention_pair_ticks": 134217728,
+          "native_encoder_node_ticks": 16384,
+          "refresh_encoder_node_ticks": 147456,
+          "native_readout_pair_ticks": 16777216,
+          "refresh_readout_pair_ticks": 150994944,
+          "native_assignment_maps": 16,
+          "refresh_assignment_maps": 144,
+          "native_assignment_score_entries": 16777216,
+          "refresh_assignment_score_entries": 150994944
+        }
+      }
+    }
+  }
+}

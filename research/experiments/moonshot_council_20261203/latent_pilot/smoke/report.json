@@ -1,0 +1,99 @@
+{
+  "seed": 42,
+  "arch": "static-key",
+  "params": 44096,
+  "steps": 100,
+  "batch": 48,
+  "examples": 4800,
+  "logical_attention_pair_ticks": 1330176,
+  "logical_node_ticks": 95616,
+  "training_identity_sha": "ef6908031ca66c7b4489602499839340e5204f5d4bf4f385a801946312b146ba",
+  "runtime": 0.5083560943603516,
+  "final_hash": "36558c0f745c6371456055a60e45edd30f5b48c285ba948cb5b1bb084a4f1e2c",
+  "native": {
+    "16-1-cycle": {
+      "n": 128,
+      "whole": 108,
+      "node": 2027,
+      "nodes": 2048,
+      "T": 0,
+      "pair_ticks": 0,
+      "decoder_pairs": 32768
+    },
+    "16-1-random": {
+      "n": 128,
+      "whole": 114,
+      "node": 2033,
+      "nodes": 2048,
+      "T": 0,
+      "pair_ticks": 0,
+      "decoder_pairs": 32768
+    },
+    "16-2-cycle": {
+      "n": 128,
+      "whole": 0,
+      "node": 43,
+      "nodes": 2048,
+      "T": 1,
+      "pair_ticks": 32768,
+      "decoder_pairs": 32768
+    },
+    "16-2-random": {
+      "n": 128,
+      "whole": 0,
+      "node": 203,
+      "nodes": 2048,
+      "T": 1,
+      "pair_ticks": 32768,
+      "decoder_pairs": 32768
+    },
+    "16-4-cycle": {
+      "n": 128,
+      "whole": 0,
+      "node": 34,
+      "nodes": 2048,
+      "T": 2,
+      "pair_ticks": 65536,
+      "decoder_pairs": 32768
+    },
+    "16-4-random": {
+      "n": 128,
+      "whole": 0,
+      "node": 329,
+      "nodes": 2048,
+      "T": 2,
+      "pair_ticks": 65536,
+      "decoder_pairs": 32768
+    },
+    "16-8-cycle": {
+      "n": 128,
+      "whole": 0,
+      "node": 27,
+      "nodes": 2048,
+      "T": 3,
+      "pair_ticks": 98304,
+      "decoder_pairs": 32768
+    },
+    "16-8-random": {
+      "n": 128,
+      "whole": 0,
+      "node": 391,
+      "nodes": 2048,
+      "T": 3,
+      "pair_ticks": 98304,
+      "decoder_pairs": 32768
+    },
+    "cf": {
+      "n": 128,
+      "a": 0,
+      "b": 1,
+      "both": 0,
+      "answer_changes": 82
+    }
+  },
+  "qualified": false,
+  "torch": "2.15.0",
+  "device": "cpu",
+  "train_objective": "terminal-label CE, not terminal RL",
+  "precision": "fp32"
+}

@@ -59,3 +59,18 @@ Raw matrices, all projected quantities, matched-norm predictions, exact replay d
 
 ### Pending directional step-scale / dtype diagnostic
 Parent authorized a final discriminating replay after the above result. Job1478148 accepted under def-zhijing/compute (1 H100,15min) with exact source checksums matched. Registered SCALE_PLAN.md and staged scale.py+scale.sbatch at /scratch/memoozd/rrl/latent-ou-credit-scale-20261203-01. Same seven Q-loss roots, every archived Adam-displacement scale 0,.025,.05,.1,.25,.5,1, native BF16 and same BF16-valued frozen weights cast to FP32 (TF32 disabled), no training. Last authenticated observation: PENDING (Priority). Subsequent SSH multiplex broke and authentication denied; no result available and no blind resubmission. This may continue independently on scheduler. Retrieve and audit only once user restores access; do not claim any outcome.
+
+### Step-scale / dtype diagnostic completed (job1478148)
+Retrieved after SSH restoration: COMPLETED exit0,26s H100 allocation/9.58s script, peak5.98GB. BF16 archived 0/1 endpoints reproduce all six exact logits with zero error. Same frozen BF16-valued base weights cast to strict FP32 (TF32 disabled), same adapters and archived parameter displacement, no optimization. For all7 preregistered Q-loss roots, Q increases monotonically at every step scale in FP32, whereas native BF16 has irregular nonmonotone behavior. Full-scale before→after:
+
+| Update/root | BF16 Q | FP32 Q |
+|---|---:|---:|
+|0/0|.699981→.686678|.680925→.708403|
+|0/3|.206562→.206243|.200997→.208825|
+|0/5|.774774→.772966|.771297→.799466|
+|0/6|.188428→.173324|.178833→.196868|
+|1/0|.293015→.288908|.294269→.295966|
+|1/5|.647386→.645849|.648572→.670056|
+|2/7|.087833→.085996|.085475→.087511|
+
+Example 0/6 all seven scales BF16 [.188428,.185297,.173293,.167849,.159591,.186257,.173324] vs FP32 [.178833,.179274,.179717,.180601,.183269,.187757,.196868]. Strong dtype-specific finite probability rounding/quantization confound. Does not prove BF16 caused learning failure globally (these roots selected by observed BF16 loss), but destroys interpretation of these seven as evidence of intrinsic recurrence-specific or even FP32 finite optimization conflict. Same base tensor values, numerical operation precision differs; no assertion that FP32 reproduction is native model accuracy. Keep precision result, stop. Raw scales.json and job log/hash in scale_scheduler_and_artifact.txt.
