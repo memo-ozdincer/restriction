@@ -1,0 +1,1 @@
+Trillium CPU job 3008049, def-zhijing, debug; scratch /scratch/memoozd/rrl/kohli-terminal-audit-20261203. Submitted once after source checksum verification. Existing source/checkpoint read-only, prior pinned release. No bulk model backups.
