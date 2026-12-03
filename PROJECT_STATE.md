@@ -2,6 +2,10 @@
 
 Last updated 2026-12-03
 
+## Certifying which circuit proposals deserve compute
+
+Counting missing intermediate control values complements a published CNOT lower bound on 2,160 four-wire optima and reduces frozen policy decisions from 3,294 to 1,087 on three 64-wire problems, with all 24 compiled finalists identical. Held-out SAT replays and tour selection limit generalization of a racing strategy. [Results, individual trajectories and baselines](research/SELECTION_CONSEQUENCES_2026-12-03.md).
+
 ## When compiler-aware selection pays off on a physical CPU
 
 On Trillium's EPYC 9655 a universal eight-wire affine kernel beat selecting from eight classical XOR programs on every one of 100 maps at all three tested batch sizes. On wider public maps the specialized affine kernel beat the available XOR families on 45/52 labels at both batch sizes. A separate repair-based tour selector lost to shortest-draft-first on fresh clustered TSP50 under the same number of 2-opt evaluations. [CPU results and timed candidates](research/experiments/selection_gfni/README.md) · [Tour trajectories and controls](research/experiments/selection_racing_tours/README.md).
