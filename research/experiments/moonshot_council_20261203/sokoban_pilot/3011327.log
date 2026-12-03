@@ -1,0 +1,48 @@
+tri0007
+2026-12-03T12:31:23-05:00
+go version go1.27.3 linux/amd64
+14e7c8069dd79c1c50f356458c77547b198eb258578f64e63f7a6215477a1cdc  source.tar.gz
+ada19d1505f45325943d8eb410b9c178b0078cdc11c0c7c260150e4e2cc1c292  prepare.py
+0fc412f372af344b5006439305c27c681eb899722b2385c9641da314c49dcf6b  run.py
+3848c99f89eb3e359669a61cf4747497f391897eeda85ed2504cb75517367bf8  panel.json
+9f5feafd8eea29fba2099a1e409b4c546bc20d4c70559fb8a85142f2bd12f878  sweep.sbatch
+failed to initialize build cache at /home/memoozd/.cache/go-build: mkdir /home/memoozd/.cache/go-build: permission denied
+
+scontrol show job 3011327
+JobId=3011327 JobName=sokoban-frame-audit
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2259862 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=NonZeroExitCode Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=1:0
+   RunTime=00:00:06 TimeLimit=00:35:00 TimeMin=N/A
+   SubmitTime=2026-12-03T12:30:52 EligibleTime=2026-12-03T12:30:52
+   AccrueTime=2026-12-03T12:30:52
+   StartTime=2026-12-03T12:31:18 EndTime=2026-12-03T12:31:24 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T12:31:18 Scheduler=Main
+   Partition=compute AllocNode:Sid=tri-login02:241956
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0007
+   BatchHost=tri0007
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/sokoban-frame-audit-20261203/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/sokoban-frame-audit-20261203 --output=/scratch/memoozd/rrl/sokoban-frame-audit-20261203/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/sokoban-frame-audit-20261203 --output=/scratch/memoozd/rrl/sokoban-frame-audit-20261203/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/sokoban-frame-audit-20261203
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/sokoban-frame-audit-20261203 --output=/scratch/memoozd/rrl/sokoban-frame-audit-20261203/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/sokoban-frame-audit-20261203/3011327.log
+   TresPerTask=cpu=192
+
+sacct -j 3011327
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3011327      sokoban-f+ def-zhiji+   00:00:07                         00:00:00   00:00:00      0:0 
+3011327.bat+      batch def-zhiji+   00:00:07                         00:00:00   00:00:00      0:0 
+3011327.ext+     extern def-zhiji+   00:00:07                         00:00:00   00:00:00      0:0 
+
