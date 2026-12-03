@@ -5,7 +5,7 @@ Last updated 2026-12-03
 
 ## Trained Ouro workspace comparison
 
-Two matched terminal-RL arms finished on Trillium. With ordinary source access the trained model solved 69/70 held-out edited pairs, up from 7/70. Under the hard seal it solved 0/70 despite receiving 6,949 verified rewards. Six-line programs in this panel require at most three copy dependencies. Follow-up comparisons test whether fading source access preserves a competent policy and whether its logits distinguish edits even when its greedy outputs fail. [Raw outputs, controls, scope and GPU history](research/experiments/latent_workspace_train/README.md).
+Two matched terminal-RL arms finished on Trillium. With ordinary source access the trained model solved 69/70 held-out edited pairs, up from 7/70. Under the hard seal it solved 0/70 despite receiving 6,949 verified rewards. Six-line programs in this panel require at most three copy dependencies. Gradually removing access did not rescue the hard-sealed policy. By 384 steps its workspace reliably tracked the last written numeral (48/48 edited pairs) but solved 0/10 earlier effective writes. Ordinary RL transferred to some new binding and depth cases, with an important simple-heuristic control. [Raw outputs, controls, scope and GPU history](research/experiments/latent_workspace_train/README.md).
 
 ## Looped language-model applications
 

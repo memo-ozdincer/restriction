@@ -1,0 +1,99 @@
+{
+  "n": 24,
+  "lineage": {
+    "(8, 'short', 'live')": {
+      "2": 12
+    },
+    "(8, 'short', 'dead')": {
+      "2": 2,
+      "1": 6,
+      "3": 3,
+      "4": 1
+    },
+    "(8, 'deep', 'live')": {
+      "5": 12
+    },
+    "(8, 'deep', 'dead')": {
+      "2": 5,
+      "1": 4,
+      "3": 2,
+      "4": 1
+    },
+    "(12, 'short', 'live')": {
+      "2": 12
+    },
+    "(12, 'short', 'dead')": {
+      "2": 3,
+      "4": 3,
+      "1": 5,
+      "5": 1
+    },
+    "(12, 'deep', 'live')": {
+      "7": 9,
+      "9": 1,
+      "8": 2
+    },
+    "(12, 'deep', 'dead')": {
+      "5": 2,
+      "1": 5,
+      "3": 1,
+      "2": 2,
+      "4": 2
+    }
+  },
+  "joint_direct_control": {
+    "8/short": {
+      "early_binding": 0,
+      "initial_target": 0,
+      "final_ref": 0,
+      "early_fallback_1": 6,
+      "bounded_1": 0,
+      "early_fallback_2": 8,
+      "bounded_2": 9,
+      "early_fallback_3": 11,
+      "bounded_3": 11,
+      "early_fallback_4": 12,
+      "bounded_4": 12
+    },
+    "8/deep": {
+      "early_binding": 0,
+      "initial_target": 0,
+      "final_ref": 0,
+      "early_fallback_1": 4,
+      "bounded_1": 0,
+      "early_fallback_2": 9,
+      "bounded_2": 0,
+      "early_fallback_3": 11,
+      "bounded_3": 0,
+      "early_fallback_4": 12,
+      "bounded_4": 0
+    },
+    "12/short": {
+      "early_binding": 0,
+      "initial_target": 0,
+      "final_ref": 0,
+      "early_fallback_1": 5,
+      "bounded_1": 0,
+      "early_fallback_2": 8,
+      "bounded_2": 11,
+      "early_fallback_3": 8,
+      "bounded_3": 9,
+      "early_fallback_4": 11,
+      "bounded_4": 11
+    },
+    "12/deep": {
+      "early_binding": 0,
+      "initial_target": 0,
+      "final_ref": 0,
+      "early_fallback_1": 5,
+      "bounded_1": 0,
+      "early_fallback_2": 7,
+      "bounded_2": 0,
+      "early_fallback_3": 8,
+      "bounded_3": 0,
+      "early_fallback_4": 10,
+      "bounded_4": 0
+    }
+  },
+  "sha256": "c2379491f82d740ce5a92bc9e48975b8a8e365af9f1f520fe395e7f43f2b05a3"
+}
