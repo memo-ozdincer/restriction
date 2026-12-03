@@ -1,0 +1,9 @@
+# Recovering a classical optimal code
+
+We sought 40 binary words of length ten whose mutual distances are at least four. The two simultaneous coordinate five-cycles were informed by the literature on Best's code. We supplied no codewords. This is a classical calibration instance. See [Best's construction and upper-bound context](https://ir.cwi.nl/pub/12685/12685D.pdf) and [prescribed automorphism search on recent record codes](https://arxiv.org/abs/2610.24025).
+
+Across seeds 0–3, direct max-compatible-degree greedy peaked at 36 each time over 128 constructions per seed. All 64 portfolio selections (including possible duplicate selections across arms) peaked at 24. Measuring overlap with the incumbent could not improve the underlying restricted problem because all transformations were conjugate, and the subsequent search discarded the incumbent. Orbit count in the greedy degree heuristic also ignores differences in orbit weight. Cut this proposer.
+
+A separate deterministic search restricted to even parity and full five-word orbits found eight compatible orbits among 90 candidates in 448 recursive calls. The resulting 40 words attain minimum distance four on all 780 pairwise comparisons. Runtime was 0.0021 seconds after imports, including building the orbit graph, search and pairwise verification, excluding shared compatibility-mask startup. DFS, parity and orbit-size filtering all changed together; no isolated speedup follows. We measured witness construction. Optimality comes from the published upper bound.
+
+Run python3 run.py and python3 exact.py in this directory. Standard-library Python, local Mac CPU, base 33563a8 with unrelated untracked work. The [registered questions](PLAN.md), [pilot witnesses and timing](raw.json) and [exact witness](exact.json) are archived. The next mathematical bar is improving a live lower bound or reducing end-to-end time against the strongest published solver at a fixed witness size.

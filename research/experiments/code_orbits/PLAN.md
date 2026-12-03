@@ -1,0 +1,9 @@
+# Can an unsuccessful code identify a useful symmetry for a stronger search?
+
+Target the classical binary (10,M,4) problem. An exact 40-word witness reaches the published optimum. The prior DIMACS trajectory suggested that inexpensive local choices trap code construction. Published code constructions motivate testing two simultaneous coordinate 5-cycles. The cycle type is an externally supplied prior; the coordinate ordering and XOR conjugation are unknown to the search.
+
+Hypothesis before launch: among conjugates of that cycle type, transformations with the largest overlap between a locally constructed code and its image produce larger subsequent codes than randomly selected transformations. The score sees only the incumbent. Test whether this suggests a reusable learned proposer. A random portfolio that already reaches 40 cheaply makes this target unsuitable for claiming a learning advantage.
+
+Use four independent starts. For each, draw 128 transformations; select eight highest ranked and eight random, prospectively. Solve each quotient with the same randomized greedy clique builder. Include the same builder on individual words with equal total numbers of constructions, record elapsed time and preserve complete witnesses. Independently check all reported winners. Report restricted search without claims of upper bounds. Only scale learning if the ranking helps against the random portfolio. 
+
+Follow-up registered after all portfolios returned 24. Conjugate groups induce isomorphic quotients when the incumbent is discarded. Hypothesis: the representation still contains an optimal code and greedy missed it. Try a deterministic exact target-clique DFS on orbits of size five in each parity class. Eight mutually compatible orbits give 40 codewords. A miss only excludes this additional restriction. A hit makes this classical solver a mandatory baseline for any proposed learning project.
