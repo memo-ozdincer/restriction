@@ -1,0 +1,3 @@
+# Is the dead fourth codeword a general algebraic trap?
+
+The unique immediately fatal fourth word 45 equals 134 XOR 120 XOR 211 on hamming8-4. Before running this count, hypothesis: taking affine closure of three mutually compatible words is unusually likely to yield a maximal size-four code. Exhaust all compatible triples containing zero (translation maps any triple to this population with constant multiplicity). For every legal next word count whether any fifth word remains. Compare XOR completion versus every other legal choice, report conditioning on the previously observed triangle's distance triple. A null population result would cut the generalization of the single network case. This diagnoses a benchmark landscape; it does not show the network implements XOR.

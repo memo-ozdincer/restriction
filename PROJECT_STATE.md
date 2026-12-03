@@ -1,6 +1,11 @@
 # Project State
 
-Last updated 2026-11-26
+Last updated 2026-12-03
+
+
+## Standard benchmark follow-up council
+
+The council followed every standard-domain lead outside the parallel AlphaCNOT investigation. Exact SAT barriers, a root-local Connect Four search failure, and an exhaustive error-correcting-code trap survived narrower controls. Classical continuations explained the strongest learned CNOT, Boxoban and MaxCut interpretations. See the [current survivor tally and individual trajectories](research/experiments/standard_followup/TALLY.md).
 
 
 ## Native Lean feedback versus restart

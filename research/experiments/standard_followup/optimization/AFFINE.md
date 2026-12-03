@@ -1,0 +1,14 @@
+# All immediately fatal fourth words on DIMACS hamming8-4
+
+In the recorded trajectory, three pairwise compatible words are 134, 120 and 211. Their XOR equals 45. There are 35 legal fourth words. Adding 45 forms a four-word affine plane over the binary field: translating by 134 gives zero, two independent vectors and their XOR. Each of the other 34 choices permits at least one fifth word. Two frozen policies choose 45 on this draw. Another policy constructs a 16-word code on the benchmark. The four-word code is maximal (no addition), while larger codes exist. [Original paths](hamming.json.gz) · [Exact attainable extension sizes on this case](code_seam.json)
+
+We tested whether this arithmetic identity carries beyond that trajectory. The rule on the actual benchmark is Hamming distance at least four between every pair of eight-bit words. Translation by bitwise XOR preserves all distances. We fixed one word at zero and enumerated *all* compatible choices of the other two as an unordered pair. Each unnormalized unordered triple has exactly three ways to select the word translated to zero, so comparisons weight every original triple equally. For every legal fourth word we intersected the four masks of legal neighbors to determine exactly whether a fifth exists. [Registered question](AFFINE_PLAN.md) · [Code](closure_census.py) · [Full counts](closure_census.json)
+
+| Legal fourth choice | Total enumerated | No fifth word exists |
+|---|---:|---:|
+| XOR of the first three | 7,875 | **1,680** |
+| Every other legal word | 417,060 | **0** |
+
+There are seven possible unordered distance triples. In classes (4,5,7) and (5,5,6) every XOR closure is immediately fatal, 840 of 840 in each. In the other five classes no closure is immediately fatal. A legal fifth word alone gives no guarantee of an optimal completion. This is a finite exhaustive property of one standard code space; it makes no novelty claim in coding theory. The network received a conflict graph and per-vertex features, without the binary spellings of the words. This result does not establish a neural XOR computation. The fatal option conflicts with all remaining alternatives, so its residual graph degree identifies the trap without knowing any algebra. The models were trained on cubic graphs with degree divided by three. Here the fatal option has degree 34; every other option has degree 17, 22 or 25. Dividing degree by its current maximum puts 45 last for all four frozen policies. With this change throughout the whole construction, hamming8-4 improves from 9.375 words on average to 16 on all 16 runs. An ordinary minimum-degree algorithm also reaches 16. [All six benchmark replays](scaled_codes.json.gz) · [Optimization report](RESULTS.md).
+
+Base 24101e2, dirty tree. Standard-library Python on local arm64 CPU. Execute python3 closure_census.py to regenerate the census. All benchmark data and frozen weight provenance are in the linked experiment.

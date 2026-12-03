@@ -1,0 +1,212 @@
+{
+  "uniform": {
+    "optimal": 0.8147452670304233,
+    "p80": 0.8829789875440915
+  },
+  "fixed-43_native": {
+    "optimal": 0.05866024477515328,
+    "p80": 0.591267345945991
+  },
+  "fixed-43_tie": {
+    "optimal": 0.9418156145123903,
+    "p80": 0.9418228635668351,
+    "largest_decision": {
+      "tick": 6,
+      "boxes": [
+        35,
+        44,
+        46,
+        47
+      ],
+      "player": 15,
+      "occupancy": 0.2626284519675373,
+      "contribution": 0.10016511237930087,
+      "actions": [
+        {
+          "push": [
+            35,
+            45
+          ],
+          "h": 8,
+          "distance": -1,
+          "native": 3.5684604003886897e-07,
+          "conditioned": 0.0,
+          "baseline_continuation": 0.0
+        },
+        {
+          "push": [
+            35,
+            34
+          ],
+          "h": 8,
+          "distance": 8,
+          "native": 0.0060306889221380736,
+          "conditioned": 0.0,
+          "baseline_continuation": 0.43333333333333096
+        },
+        {
+          "push": [
+            35,
+            36
+          ],
+          "h": 8,
+          "distance": 8,
+          "native": 7.440989432332238e-06,
+          "conditioned": 0.0,
+          "baseline_continuation": 0.7999999999999989
+        },
+        {
+          "push": [
+            44,
+            54
+          ],
+          "h": 6,
+          "distance": 6,
+          "native": 0.9707292203262713,
+          "conditioned": 0.976743435587863,
+          "baseline_continuation": 1.0
+        },
+        {
+          "push": [
+            46,
+            56
+          ],
+          "h": 99999,
+          "distance": -1,
+          "native": 0.00011892883635462338,
+          "conditioned": 0.0,
+          "baseline_continuation": 0.0
+        },
+        {
+          "push": [
+            47,
+            57
+          ],
+          "h": 6,
+          "distance": 8,
+          "native": 0.023113364079763585,
+          "conditioned": 0.023256564412136933,
+          "baseline_continuation": 0.19999999999999823
+        }
+      ]
+    }
+  },
+  "fixed-43_inverse": {
+    "optimal": 0.9965707556060865,
+    "p80": 0.9972815866509823
+  },
+  "noise-44_native": {
+    "optimal": 0.0036201567732422604,
+    "p80": 0.18168031349916947
+  },
+  "noise-44_tie": {
+    "optimal": 0.999703354137975,
+    "p80": 0.9999693338841137,
+    "largest_decision": {
+      "tick": 3,
+      "boxes": [
+        27,
+        34,
+        44,
+        46
+      ],
+      "player": 15,
+      "occupancy": 0.9929201267141774,
+      "contribution": 0.15128315765597572,
+      "actions": [
+        {
+          "push": [
+            27,
+            17
+          ],
+          "h": 99999,
+          "distance": -1,
+          "native": 6.551561078603893e-05,
+          "conditioned": 0.0,
+          "baseline_continuation": 0.0
+        },
+        {
+          "push": [
+            27,
+            37
+          ],
+          "h": 9,
+          "distance": 9,
+          "native": 0.15514364808468858,
+          "conditioned": 0.15524793149619098,
+          "baseline_continuation": 0.6870370370370368
+        },
+        {
+          "push": [
+            34,
+            33
+          ],
+          "h": 99999,
+          "distance": -1,
+          "native": 0.0006060547300019766,
+          "conditioned": 0.0,
+          "baseline_continuation": 0.0
+        },
+        {
+          "push": [
+            34,
+            35
+          ],
+          "h": 9,
+          "distance": 9,
+          "native": 0.8441584689911592,
+          "conditioned": 0.844725889740135,
+          "baseline_continuation": 0.9316931216931216
+        },
+        {
+          "push": [
+            46,
+            36
+          ],
+          "h": 9,
+          "distance": 9,
+          "native": 4.429734408896045e-06,
+          "conditioned": 4.432711957908926e-06,
+          "baseline_continuation": 0.5879629629629629
+        },
+        {
+          "push": [
+            46,
+            56
+          ],
+          "h": 9,
+          "distance": 9,
+          "native": 1.2497893042847615e-06,
+          "conditioned": 1.2506293792341327e-06,
+          "baseline_continuation": 1.0
+        },
+        {
+          "push": [
+            46,
+            45
+          ],
+          "h": 9,
+          "distance": 9,
+          "native": 2.0481655116112074e-05,
+          "conditioned": 2.0495422336975396e-05,
+          "baseline_continuation": 0.5
+        },
+        {
+          "push": [
+            46,
+            47
+          ],
+          "h": 11,
+          "distance": 11,
+          "native": 1.5140453483735422e-07,
+          "conditioned": 0.0,
+          "baseline_continuation": 0.8829789875440915
+        }
+      ]
+    }
+  },
+  "noise-44_inverse": {
+    "optimal": 0.9999986583883396,
+    "p80": 0.9999990925276773
+  }
+}

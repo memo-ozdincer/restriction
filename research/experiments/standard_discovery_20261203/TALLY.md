@@ -1,5 +1,7 @@
 # Standard-benchmark discovery fleet — 2026-12-03
 
+Next council: [updated survivor tally and experimental controls](../standard_followup/TALLY.md).
+
 User direction (verbatim):
 
 > okay but i SERIOUSLY consider working on the same games/np-hard/circuit design whatever that are standard to work on, so that we can see if our model does anything unexpectedly good.
