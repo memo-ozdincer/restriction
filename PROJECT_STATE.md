@@ -2733,3 +2733,20 @@ new computational reuse evidence. Full [phase](research/experiments/latent_block
 [trajectory synthesis](research/experiments/latent_block_schedule_20261202/trajectory/RESULTS.md)
 and saved compact weights, logs, plots. Larger acquisition-failed p-hop/iGSM
 panels not launched blindly.
+
+## Original-method research reset (2026-12-02)
+
+User explicitly redirects away from generic noise, averaging, and replications
+of literature mechanisms. Council began with individual trajectories and
+counterexamples in historical Lean, reversible search, and latent computation,
+then generated and screened new mechanisms against known work. The strict
+novelty threshold eliminated all flagship proposals this round; no new jobs
+launched. Keep the concrete observations and two conditional narrow protocols
+(live artifact-clock refund, in-flight computation across optimizer updates)
+only as research notes, not approved training directions. Exact verifier-only
+continuation compatibility is a useful discovery diagnostic, not a claimed
+method. Discovery before prior-art veto; preserve native terminal goals, no
+human-specified intermediate objects; avoid aggregate-only reasoning. See
+[original-method council](research/experiments/original_method_council/README.md)
+with verbatim user direction, all candidate/rejected mechanisms, individual
+raw evidence, literature checks, and controls in three domain reports.

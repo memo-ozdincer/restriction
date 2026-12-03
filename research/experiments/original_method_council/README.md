@@ -1,0 +1,56 @@
+# Original-method council — 2026-12-02
+
+## User's redirection (verbatim)
+
+> I'm not gonna lie, I HATE these directions that we're taking. Ever since we've done adding random noise to the model as a research direction, we've just been regurgitating other people's methods, lets go back to fundamentals, our old type of experiments, HEAVILY USING WHAT WE LEARNED FROM OUR CURRENT ONES.
+>
+> Something original. Not averaging weights or just injecting noise or anything, a unique METHOD as well. So on top of all the requirements the subagents have been considering, now this is an extremely important one, it must have NO precdent in literature. The best way to do that would be to literally write out all ideas that come to our mind from our results, our research (NOT THE AGGREGATE RESULTS, THE AGGREGATE RESULTS ARE ALMOST NEVER INTERESTING, ALWAYS ALWAYS ALWAYS THE RAW DATA, THE ROLLOUTS, THE IDIOSYNCRACIES ETC.) SUGGEST UNIQUE IDEAS, AND CUT THEM DOWN IF THEY'RE UNORIGINAL. SUBAGENT COUNCIL. GO. I'm not saying Looped transformers or latent reasoning are bad directions, they're extremely trendy, but we obviously need to get there from OUR ORIGINAL THREAD) not the existing work (if we wanna go that way). That was kind of my fault for giving you papers, sorry. Raw data observations from these, and older experiments and our intuition is best
+>
+> ssh trillium-cpu is open as well if you or they would like
+
+## Rules
+
+Discovery is unconstrained; culling is not. Start with specific saved paths, interventions, checkpoint events or counterexamples, not paper abstracts or average benchmark scores. Keep the exact native goal and correctness verifier; no supplied reasoning objects or human taste rewards. New mechanism rather than new application of an old mechanism. Distinguish a new observation from a new algorithm; a diagnostic is not a trainer. Search for the causal operation, not a proposed name. Reject close precedents and obvious combinations; never claim an absence of precedent as a proven universal fact. No compute unless a hypothesis and a decision-relevant comparison can be registered first.
+
+## Root raw-data reading
+
+* [AC seed44 bank43](../revival_pattern_audit/seed44.json): root `(XXyxy,xyXYY)`. An old failed 25-step prefix reduces to seven non-loop edges. Later continuation instantly reverses edge seven; six survive. Old surviving edge NLL rises 1.324→1.475, new suffix falls .786→.034. At the archived endpoint, common/ordinary/adaptive continuation probabilities 5.48e-6/4.60e-9/.8447. Adaptive root success .9877 despite probability of visiting that exact endpoint at most 3.25e-5 in the old window. The policy does not have to return to the exact old state to discover the usable portion. See [exact probability audit](../revival_counterfactual/results.json).
+* [AC seed42 bank131](../revival_pattern_audit/seed42.json): all ten loop-erased old edges survive, plus three new. Old prefix gets much less likely, new suffix becomes much more likely, endpoint becomes extremely rare. Yet ordinary root solved at .9996 and shortest path is three moves: not every recovered approach is worth training. Bank158 erases all 26 historical moves (returned to root). These are essential negative controls, not outliers to discard.
+* [Historical optimizer direction](../fragility_weight_geometry/momentum_direction.json), seed42: with no new sampled reward or gradient, one Adam coast step improves long32 from .9823→.9849, five steps reduce it to .2503, L2 .020922 (~.453% of norm). Sixteen matched isotropic directions retain at least .9791; opposite direction .8155. This is a particular direction of capability destruction, not simply fragile weights. Seed44 improves instead. An already-successful local policy can still be changing computationally without detectable change in the native objective.
+* [Phase reuse trajectories](../latent_block_schedule_20261202/trajectory/results/pointer/44-rl.json): archived recurrent blocks and snapshots can behave very differently when repeatedly reused. Prior weak-soft seed44 normal 50/512 vs block3 repeated 330/512, even though no explicit lesson said block3 was useful. Prior averaging result is a diagnostic, not our method. A candidate must address discoverability of useful behavior, not mechanically average weights.
+
+## Root idea inventory / first cull
+
+| Idea from the above cases | Decision and reason |
+|---|---|
+| Reopen failed states when current continuation improves | Reject as new method: archived state reset / prioritized replay / Go-Explore family; also already tried here. |
+| Join early prefixes to later suffixes at identical states | Reject: trajectory stitching; AC131 shows recovered route may be useless. |
+| Give new rewards only to old paths whose exact retained edges survive deletion | Reject: human intervention in credit; counterfactual step deletion is explicitly studied in [TrajEvolve](https://arxiv.org/abs/2610.28060). |
+| Replay old policy as an option for difficult segments | Reject: option/policy reuse family; revives loops as readily as insight. |
+| Archive RNG tapes, not paths | Reject: close to common-random-number policy comparison and fixed-randomness search; council also screened. |
+| Devote more samples to rare currently successful modes | Reject: already our dominant-mode exclusion and related diversity/importance sampling. |
+| Normalize or remove redundant action permutations from probability mass | Reject pending a genuinely new operation: quotient/marginal policy gradients and symmetry reduction; can erase useful paths. |
+| Stop or reset momentum when reward saturates | Reject: optimizer-state manipulation, not a new discovery method. |
+| Select checkpoint or recurrent block by native competence | Reject: checkpoint selection / adaptive computation scheduling, already explored. |
+| Swap computational blocks or infer a common interface | Reject as currently formulated: module reuse/co-adaptation, no new learning mechanism. |
+| Train alternative histories that can meet at one state while retaining full terminal goal | Hold as diagnostic only: could reduce to stitching, hindsight, or shared continuation; requires something fundamentally different to count. |
+| Train a policy to choose where to erase its own wasted travel | Hold only as an exact environment operation if it genuinely differs from backtracking/trace deletion and extended horizons; see game council. |
+
+The evidence motivates a question broader than exploration: **what useful computation does learning make invisible before another part of the model can exploit it?** Neither preservation of every old behavior nor a universal stability objective answers it. We need to distinguish a genuinely new way to expose opportunities from new metrics or new names for prior methods.
+
+## Council reports and verdict
+
+- [Lean: raw near-misses, native compatibility matrices, and three new action freedoms](lean.md). Several failed proofs contain the same executable endings as their accepted siblings; an earlier orientation/type/setup choice can decide whether the rest works. The proposed exact matrix tests actual terminal outcomes of combinations of independently sampled fragments, but is explicitly a diagnostic, not a novel learning method. Recombination, repair, hindsight credit, batch selection, deferred binding, inference queues and cooperating proof contexts all fail the originality screen.
+- [Reversible search: actual old/new paths, artifact clock, action equivalence](game.md). The best live-path candidate refunds only artifact length when the full native state repeats, not real computation. It has substantial loop-erased reinforcement and longer-horizon overlap, and is not an approved new direction. Additional candidate freedoms (coordinate frame, equality queries, deferred ordering) are downgraded against symmetry, action-equivalence exploration and partial-order planning.
+- [Latent computation: individual output timelines, incompatible phases, misleading readouts](latent.md). The strongest new protocol idea leaves an ordinary computation unfinished across *actual* optimizer updates and resumes it under the new weights. It needs no injected noise, old successful solutions, intermediate labels or weight averaging. However, asynchronous recurrent state staleness and online recurrent updates already expose closely related version handoffs. It does not clear the strict originality bar. Many additional state-exposure, scheduling, stability and augmentation proposals were vetoed.
+
+**No method cleared the strict novelty screen in this round.** This is not proof that no novel method exists, nor that all rejected ideas are exact duplicates. It means the council found substantial enough precedent (or a fatal experimental confound) not to recommend them as an original method. The two narrow protocols above are inventoried only so that we do not silently reinvent them later. No training or new cluster jobs were launched. Raw evidence and explicit counterexamples are the deliverable; no aggregate-score chase.
+
+## What remains genuinely interesting to investigate
+
+1. **Discoverability versus composability.** In Lean, two failed entrances can give identical future instructions as an accepted one; in latent pointer execution, a block can do better without the preceding blocks. Before designing another intervention, seek actual examples with two independently failed ordinary rollouts but an ordinary verifier-accepted cross-combination. Also seek the reverse: two accepted rollouts whose crossed combinations fail. A semantic interface is not a human-specified lemma or a decoded bit. The current corpus illustrates the phenomenon but does not yet establish the two-failed off-diagonal case by direct verification.
+2. **Useful old work need not be visited again.** The AC case A almost never returns to the archived endpoint under the mature policy; case C proves that a fully retained archive may add no useful capability. Any new proposal that assumes exact return, retention of old actions, or rewards similarity to a failed path is suspect. Discover what survives as a reusable operation rather than a literal path.
+3. **Correct-now is not correct-later, and stable isn't universally better.** Pointer sample 202 loses a correct computation under strong noise, sample 251 acquires one. NAND hidden leaves need not decode correctly for the full circuit to be correct. Do not turn an inferred human-readable invariant, generic stability, or optimizer preference into the new goal.
+4. **The experiment must make a distinction observable.** If complete native behavior and rewards are identical for two candidate computational realizations, ordinary terminal RL cannot prefer one on evidence from those observations alone. The intended new degree of freedom must expose a new *native verifiable experience*, not encode our preference for a latent representation. No proposal yet cleanly achieves this with an unprecedented mechanism.
+
+The next discovery cycle should be selected by raw anomalies and counterexamples, not by architecture fashion or a literature benchmark. Prior art is a veto, not a source of our methods. The full idea inventories remain available, including dead ends.
