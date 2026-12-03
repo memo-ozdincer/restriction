@@ -1,0 +1,101 @@
+{
+  "seed": 42,
+  "arch": "untied",
+  "params": 46090,
+  "steps": 6000,
+  "batch": 48,
+  "examples": 288000,
+  "logical_attention_pair_ticks": 69998592,
+  "logical_node_ticks": 5204736,
+  "logical_encoder_node_calls": 8685312,
+  "logical_write_node_calls": 5204736,
+  "logical_decoder_pair_ticks": 46669824,
+  "training_identity_sha": "dcd9762269159806ea4eee5d63144126b04ac1d0a91282a6dc47622ac2f0a639",
+  "runtime": 38.09550189971924,
+  "final_hash": "f081fdf1d7ced1617328f1ec118db2df30d98eb2d7e159415388790c748fb6d3",
+  "native": {
+    "16-1-cycle": {
+      "n": 128,
+      "whole": 128,
+      "node": 2048,
+      "nodes": 2048,
+      "T": 0,
+      "pair_ticks": 0,
+      "decoder_pairs": 32768
+    },
+    "16-1-random": {
+      "n": 128,
+      "whole": 128,
+      "node": 2048,
+      "nodes": 2048,
+      "T": 0,
+      "pair_ticks": 0,
+      "decoder_pairs": 32768
+    },
+    "16-2-cycle": {
+      "n": 128,
+      "whole": 0,
+      "node": 815,
+      "nodes": 2048,
+      "T": 1,
+      "pair_ticks": 32768,
+      "decoder_pairs": 32768
+    },
+    "16-2-random": {
+      "n": 128,
+      "whole": 0,
+      "node": 893,
+      "nodes": 2048,
+      "T": 1,
+      "pair_ticks": 32768,
+      "decoder_pairs": 32768
+    },
+    "16-4-cycle": {
+      "n": 128,
+      "whole": 0,
+      "node": 67,
+      "nodes": 2048,
+      "T": 2,
+      "pair_ticks": 65536,
+      "decoder_pairs": 32768
+    },
+    "16-4-random": {
+      "n": 128,
+      "whole": 0,
+      "node": 275,
+      "nodes": 2048,
+      "T": 2,
+      "pair_ticks": 65536,
+      "decoder_pairs": 32768
+    },
+    "16-8-cycle": {
+      "n": 128,
+      "whole": 0,
+      "node": 12,
+      "nodes": 2048,
+      "T": 3,
+      "pair_ticks": 98304,
+      "decoder_pairs": 32768
+    },
+    "16-8-random": {
+      "n": 128,
+      "whole": 1,
+      "node": 432,
+      "nodes": 2048,
+      "T": 3,
+      "pair_ticks": 98304,
+      "decoder_pairs": 32768
+    },
+    "cf": {
+      "n": 128,
+      "a": 0,
+      "b": 1,
+      "both": 0,
+      "answer_changes": 25
+    }
+  },
+  "qualified": false,
+  "torch": "2.15.0",
+  "train_objective": "terminal-label CE, not RL",
+  "precision": "fp32"
+}

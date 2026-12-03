@@ -1,0 +1,1120 @@
+{
+  "greedy": {
+    "gate": false,
+    "banks": {
+      "64-2-cycle": {
+        "stages": [
+          {
+            "power": 1,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 2,
+            "n": 128,
+            "whole": 95,
+            "nodes": 8155,
+            "total_nodes": 8192
+          }
+        ],
+        "block_ticks": 8192,
+        "attention_pairs": 524288,
+        "readout_pairs": 524288,
+        "collision_rows_mean": 0.578125,
+        "swaps": 0,
+        "swap_score_entries": 0,
+        "wall_s": 0.09116100007668138
+      },
+      "64-2-random": {
+        "stages": [
+          {
+            "power": 1,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 2,
+            "n": 128,
+            "whole": 99,
+            "nodes": 8153,
+            "total_nodes": 8192
+          }
+        ],
+        "block_ticks": 8192,
+        "attention_pairs": 524288,
+        "readout_pairs": 524288,
+        "collision_rows_mean": 0.609375,
+        "swaps": 0,
+        "swap_score_entries": 0,
+        "wall_s": 0.060351749998517334
+      },
+      "64-2-cf": {
+        "n": 128,
+        "both": 95,
+        "first": 97,
+        "second": 99,
+        "swap_score_entries": 0,
+        "wall_s": 0.1685584168881178
+      },
+      "64-16-cycle": {
+        "stages": [
+          {
+            "power": 1,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 2,
+            "n": 128,
+            "whole": 102,
+            "nodes": 8161,
+            "total_nodes": 8192
+          },
+          {
+            "power": 4,
+            "n": 128,
+            "whole": 74,
+            "nodes": 8089,
+            "total_nodes": 8192
+          },
+          {
+            "power": 8,
+            "n": 128,
+            "whole": 64,
+            "nodes": 7965,
+            "total_nodes": 8192
+          },
+          {
+            "power": 16,
+            "n": 128,
+            "whole": 58,
+            "nodes": 7731,
+            "total_nodes": 8192
+          }
+        ],
+        "block_ticks": 32768,
+        "attention_pairs": 2097152,
+        "readout_pairs": 2097152,
+        "collision_rows_mean": 2.869140625,
+        "swaps": 0,
+        "swap_score_entries": 0,
+        "wall_s": 0.26284979202318937
+      },
+      "64-16-random": {
+        "stages": [
+          {
+            "power": 1,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 2,
+            "n": 128,
+            "whole": 91,
+            "nodes": 8146,
+            "total_nodes": 8192
+          },
+          {
+            "power": 4,
+            "n": 128,
+            "whole": 78,
+            "nodes": 8077,
+            "total_nodes": 8192
+          },
+          {
+            "power": 8,
+            "n": 128,
+            "whole": 61,
+            "nodes": 7937,
+            "total_nodes": 8192
+          },
+          {
+            "power": 16,
+            "n": 128,
+            "whole": 49,
+            "nodes": 7682,
+            "total_nodes": 8192
+          }
+        ],
+        "block_ticks": 32768,
+        "attention_pairs": 2097152,
+        "readout_pairs": 2097152,
+        "collision_rows_mean": 3.13671875,
+        "swaps": 0,
+        "swap_score_entries": 0,
+        "wall_s": 0.29856029199436307
+      },
+      "64-16-cf": {
+        "n": 128,
+        "both": 49,
+        "first": 56,
+        "second": 57,
+        "swap_score_entries": 0,
+        "wall_s": 0.6262876669643447
+      },
+      "64-32-cycle": {
+        "stages": [
+          {
+            "power": 1,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 2,
+            "n": 128,
+            "whole": 97,
+            "nodes": 8158,
+            "total_nodes": 8192
+          },
+          {
+            "power": 4,
+            "n": 128,
+            "whole": 79,
+            "nodes": 8097,
+            "total_nodes": 8192
+          },
+          {
+            "power": 8,
+            "n": 128,
+            "whole": 67,
+            "nodes": 7986,
+            "total_nodes": 8192
+          },
+          {
+            "power": 16,
+            "n": 128,
+            "whole": 58,
+            "nodes": 7770,
+            "total_nodes": 8192
+          },
+          {
+            "power": 32,
+            "n": 128,
+            "whole": 48,
+            "nodes": 7334,
+            "total_nodes": 8192
+          }
+        ],
+        "block_ticks": 40960,
+        "attention_pairs": 2621440,
+        "readout_pairs": 2621440,
+        "collision_rows_mean": 4.4828125,
+        "swaps": 0,
+        "swap_score_entries": 0,
+        "wall_s": 0.3327286670682952
+      },
+      "64-32-random": {
+        "stages": [
+          {
+            "power": 1,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 2,
+            "n": 128,
+            "whole": 101,
+            "nodes": 8163,
+            "total_nodes": 8192
+          },
+          {
+            "power": 4,
+            "n": 128,
+            "whole": 81,
+            "nodes": 8107,
+            "total_nodes": 8192
+          },
+          {
+            "power": 8,
+            "n": 128,
+            "whole": 68,
+            "nodes": 8002,
+            "total_nodes": 8192
+          },
+          {
+            "power": 16,
+            "n": 128,
+            "whole": 60,
+            "nodes": 7810,
+            "total_nodes": 8192
+          },
+          {
+            "power": 32,
+            "n": 128,
+            "whole": 54,
+            "nodes": 7500,
+            "total_nodes": 8192
+          }
+        ],
+        "block_ticks": 40960,
+        "attention_pairs": 2621440,
+        "readout_pairs": 2621440,
+        "collision_rows_mean": 3.4796875,
+        "swaps": 0,
+        "swap_score_entries": 0,
+        "wall_s": 0.4369990839622915
+      },
+      "64-32-cf": {
+        "n": 128,
+        "both": 35,
+        "first": 43,
+        "second": 43,
+        "swap_score_entries": 0,
+        "wall_s": 0.9236828749999404
+      }
+    },
+    "source_swap_sha": "736fd9b668c3c8c55d2079499e096d3bd61f013cfc5a9403daeaacc480be29b4"
+  },
+  "margin": {
+    "gate": true,
+    "banks": {
+      "64-2-cycle": {
+        "stages": [
+          {
+            "power": 1,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 2,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          }
+        ],
+        "block_ticks": 8192,
+        "attention_pairs": 524288,
+        "readout_pairs": 524288,
+        "collision_rows_mean": 0.578125,
+        "swaps": 0,
+        "swap_score_entries": 0,
+        "wall_s": 0.08695150003768504
+      },
+      "64-2-random": {
+        "stages": [
+          {
+            "power": 1,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 2,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          }
+        ],
+        "block_ticks": 8192,
+        "attention_pairs": 524288,
+        "readout_pairs": 524288,
+        "collision_rows_mean": 0.609375,
+        "swaps": 0,
+        "swap_score_entries": 0,
+        "wall_s": 0.10399208299349993
+      },
+      "64-2-cf": {
+        "n": 128,
+        "both": 127,
+        "first": 127,
+        "second": 128,
+        "swap_score_entries": 0,
+        "wall_s": 0.19645166699774563
+      },
+      "64-16-cycle": {
+        "stages": [
+          {
+            "power": 1,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 2,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 4,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 8,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 16,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          }
+        ],
+        "block_ticks": 32768,
+        "attention_pairs": 2097152,
+        "readout_pairs": 2097152,
+        "collision_rows_mean": 0.5625,
+        "swaps": 0,
+        "swap_score_entries": 0,
+        "wall_s": 0.4369297919329256
+      },
+      "64-16-random": {
+        "stages": [
+          {
+            "power": 1,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 2,
+            "n": 128,
+            "whole": 127,
+            "nodes": 8190,
+            "total_nodes": 8192
+          },
+          {
+            "power": 4,
+            "n": 128,
+            "whole": 127,
+            "nodes": 8188,
+            "total_nodes": 8192
+          },
+          {
+            "power": 8,
+            "n": 128,
+            "whole": 127,
+            "nodes": 8184,
+            "total_nodes": 8192
+          },
+          {
+            "power": 16,
+            "n": 128,
+            "whole": 127,
+            "nodes": 8177,
+            "total_nodes": 8192
+          }
+        ],
+        "block_ticks": 32768,
+        "attention_pairs": 2097152,
+        "readout_pairs": 2097152,
+        "collision_rows_mean": 0.69140625,
+        "swaps": 0,
+        "swap_score_entries": 0,
+        "wall_s": 0.46596104104537517
+      },
+      "64-16-cf": {
+        "n": 128,
+        "both": 128,
+        "first": 128,
+        "second": 128,
+        "swap_score_entries": 0,
+        "wall_s": 0.7982708329800516
+      },
+      "64-32-cycle": {
+        "stages": [
+          {
+            "power": 1,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 2,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 4,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 8,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 16,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 32,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          }
+        ],
+        "block_ticks": 40960,
+        "attention_pairs": 2621440,
+        "readout_pairs": 2621440,
+        "collision_rows_mean": 0.5609375,
+        "swaps": 0,
+        "swap_score_entries": 0,
+        "wall_s": 0.46691874996759
+      },
+      "64-32-random": {
+        "stages": [
+          {
+            "power": 1,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 2,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 4,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 8,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 16,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 32,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          }
+        ],
+        "block_ticks": 40960,
+        "attention_pairs": 2621440,
+        "readout_pairs": 2621440,
+        "collision_rows_mean": 0.534375,
+        "swaps": 0,
+        "swap_score_entries": 0,
+        "wall_s": 0.42361441592220217
+      },
+      "64-32-cf": {
+        "n": 128,
+        "both": 126,
+        "first": 127,
+        "second": 126,
+        "swap_score_entries": 0,
+        "wall_s": 0.9669887908967212
+      },
+      "256-128-cycle": {
+        "stages": [
+          {
+            "power": 1,
+            "n": 16,
+            "whole": 16,
+            "nodes": 4096,
+            "total_nodes": 4096
+          },
+          {
+            "power": 2,
+            "n": 16,
+            "whole": 7,
+            "nodes": 4064,
+            "total_nodes": 4096
+          },
+          {
+            "power": 4,
+            "n": 16,
+            "whole": 3,
+            "nodes": 4002,
+            "total_nodes": 4096
+          },
+          {
+            "power": 8,
+            "n": 16,
+            "whole": 1,
+            "nodes": 3866,
+            "total_nodes": 4096
+          },
+          {
+            "power": 16,
+            "n": 16,
+            "whole": 1,
+            "nodes": 3628,
+            "total_nodes": 4096
+          },
+          {
+            "power": 32,
+            "n": 16,
+            "whole": 1,
+            "nodes": 3226,
+            "total_nodes": 4096
+          },
+          {
+            "power": 64,
+            "n": 16,
+            "whole": 0,
+            "nodes": 2601,
+            "total_nodes": 4096
+          },
+          {
+            "power": 128,
+            "n": 16,
+            "whole": 0,
+            "nodes": 1755,
+            "total_nodes": 4096
+          }
+        ],
+        "block_ticks": 28672,
+        "attention_pairs": 7340032,
+        "readout_pairs": 7340032,
+        "collision_rows_mean": 30.830357142857142,
+        "swaps": 0,
+        "swap_score_entries": 0,
+        "wall_s": 0.9292041249573231
+      },
+      "256-128-random": {
+        "stages": [
+          {
+            "power": 1,
+            "n": 16,
+            "whole": 16,
+            "nodes": 4096,
+            "total_nodes": 4096
+          },
+          {
+            "power": 2,
+            "n": 16,
+            "whole": 9,
+            "nodes": 4078,
+            "total_nodes": 4096
+          },
+          {
+            "power": 4,
+            "n": 16,
+            "whole": 3,
+            "nodes": 4026,
+            "total_nodes": 4096
+          },
+          {
+            "power": 8,
+            "n": 16,
+            "whole": 1,
+            "nodes": 3918,
+            "total_nodes": 4096
+          },
+          {
+            "power": 16,
+            "n": 16,
+            "whole": 1,
+            "nodes": 3725,
+            "total_nodes": 4096
+          },
+          {
+            "power": 32,
+            "n": 16,
+            "whole": 1,
+            "nodes": 3409,
+            "total_nodes": 4096
+          },
+          {
+            "power": 64,
+            "n": 16,
+            "whole": 1,
+            "nodes": 2895,
+            "total_nodes": 4096
+          },
+          {
+            "power": 128,
+            "n": 16,
+            "whole": 1,
+            "nodes": 2250,
+            "total_nodes": 4096
+          }
+        ],
+        "block_ticks": 28672,
+        "attention_pairs": 7340032,
+        "readout_pairs": 7340032,
+        "collision_rows_mean": 29.866071428571427,
+        "swaps": 0,
+        "swap_score_entries": 0,
+        "wall_s": 0.783116832957603
+      },
+      "256-128-cf": {
+        "n": 16,
+        "both": 1,
+        "first": 1,
+        "second": 1,
+        "swap_score_entries": 0,
+        "wall_s": 1.724083791137673
+      }
+    },
+    "source_swap_sha": "736fd9b668c3c8c55d2079499e096d3bd61f013cfc5a9403daeaacc480be29b4"
+  },
+  "swap": {
+    "gate": true,
+    "banks": {
+      "64-2-cycle": {
+        "stages": [
+          {
+            "power": 1,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 2,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          }
+        ],
+        "block_ticks": 8192,
+        "attention_pairs": 524288,
+        "readout_pairs": 524288,
+        "collision_rows_mean": 0.578125,
+        "swaps": 0,
+        "swap_score_entries": 524288,
+        "wall_s": 0.15171674999874085
+      },
+      "64-2-random": {
+        "stages": [
+          {
+            "power": 1,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 2,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          }
+        ],
+        "block_ticks": 8192,
+        "attention_pairs": 524288,
+        "readout_pairs": 524288,
+        "collision_rows_mean": 0.609375,
+        "swaps": 0,
+        "swap_score_entries": 524288,
+        "wall_s": 0.13421120902057737
+      },
+      "64-2-cf": {
+        "n": 128,
+        "both": 128,
+        "first": 128,
+        "second": 128,
+        "swap_score_entries": 1052672,
+        "wall_s": 0.24735716602299362
+      },
+      "64-16-cycle": {
+        "stages": [
+          {
+            "power": 1,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 2,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 4,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 8,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 16,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          }
+        ],
+        "block_ticks": 32768,
+        "attention_pairs": 2097152,
+        "readout_pairs": 2097152,
+        "collision_rows_mean": 0.5625,
+        "swaps": 0,
+        "swap_score_entries": 2097152,
+        "wall_s": 0.4336963329697028
+      },
+      "64-16-random": {
+        "stages": [
+          {
+            "power": 1,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 2,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 4,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 8,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 16,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          }
+        ],
+        "block_ticks": 32768,
+        "attention_pairs": 2097152,
+        "readout_pairs": 2097152,
+        "collision_rows_mean": 0.697265625,
+        "swaps": 2,
+        "swap_score_entries": 2105344,
+        "wall_s": 0.43517750001046807
+      },
+      "64-16-cf": {
+        "n": 128,
+        "both": 128,
+        "first": 128,
+        "second": 128,
+        "swap_score_entries": 4194304,
+        "wall_s": 0.8908472080947831
+      },
+      "64-32-cycle": {
+        "stages": [
+          {
+            "power": 1,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 2,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 4,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 8,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 16,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 32,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          }
+        ],
+        "block_ticks": 40960,
+        "attention_pairs": 2621440,
+        "readout_pairs": 2621440,
+        "collision_rows_mean": 0.5609375,
+        "swaps": 0,
+        "swap_score_entries": 2621440,
+        "wall_s": 0.5430252919904888
+      },
+      "64-32-random": {
+        "stages": [
+          {
+            "power": 1,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 2,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 4,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 8,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 16,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          },
+          {
+            "power": 32,
+            "n": 128,
+            "whole": 128,
+            "nodes": 8192,
+            "total_nodes": 8192
+          }
+        ],
+        "block_ticks": 40960,
+        "attention_pairs": 2621440,
+        "readout_pairs": 2621440,
+        "collision_rows_mean": 0.534375,
+        "swaps": 0,
+        "swap_score_entries": 2621440,
+        "wall_s": 0.588385249953717
+      },
+      "64-32-cf": {
+        "n": 128,
+        "both": 128,
+        "first": 128,
+        "second": 128,
+        "swap_score_entries": 5259264,
+        "wall_s": 1.1106532510602847
+      },
+      "256-128-cycle": {
+        "stages": [
+          {
+            "power": 1,
+            "n": 16,
+            "whole": 16,
+            "nodes": 4096,
+            "total_nodes": 4096
+          },
+          {
+            "power": 2,
+            "n": 16,
+            "whole": 12,
+            "nodes": 4085,
+            "total_nodes": 4096
+          },
+          {
+            "power": 4,
+            "n": 16,
+            "whole": 11,
+            "nodes": 4072,
+            "total_nodes": 4096
+          },
+          {
+            "power": 8,
+            "n": 16,
+            "whole": 8,
+            "nodes": 4034,
+            "total_nodes": 4096
+          },
+          {
+            "power": 16,
+            "n": 16,
+            "whole": 7,
+            "nodes": 3969,
+            "total_nodes": 4096
+          },
+          {
+            "power": 32,
+            "n": 16,
+            "whole": 6,
+            "nodes": 3852,
+            "total_nodes": 4096
+          },
+          {
+            "power": 64,
+            "n": 16,
+            "whole": 5,
+            "nodes": 3646,
+            "total_nodes": 4096
+          },
+          {
+            "power": 128,
+            "n": 16,
+            "whole": 4,
+            "nodes": 3268,
+            "total_nodes": 4096
+          }
+        ],
+        "block_ticks": 28672,
+        "attention_pairs": 7340032,
+        "readout_pairs": 7340032,
+        "collision_rows_mean": 31.517857142857142,
+        "swaps": 110,
+        "swap_score_entries": 14548992,
+        "wall_s": 1.1566550410352647
+      },
+      "256-128-random": {
+        "stages": [
+          {
+            "power": 1,
+            "n": 16,
+            "whole": 16,
+            "nodes": 4096,
+            "total_nodes": 4096
+          },
+          {
+            "power": 2,
+            "n": 16,
+            "whole": 14,
+            "nodes": 4092,
+            "total_nodes": 4096
+          },
+          {
+            "power": 4,
+            "n": 16,
+            "whole": 13,
+            "nodes": 4082,
+            "total_nodes": 4096
+          },
+          {
+            "power": 8,
+            "n": 16,
+            "whole": 11,
+            "nodes": 4064,
+            "total_nodes": 4096
+          },
+          {
+            "power": 16,
+            "n": 16,
+            "whole": 10,
+            "nodes": 4029,
+            "total_nodes": 4096
+          },
+          {
+            "power": 32,
+            "n": 16,
+            "whole": 9,
+            "nodes": 3963,
+            "total_nodes": 4096
+          },
+          {
+            "power": 64,
+            "n": 16,
+            "whole": 8,
+            "nodes": 3833,
+            "total_nodes": 4096
+          },
+          {
+            "power": 128,
+            "n": 16,
+            "whole": 7,
+            "nodes": 3639,
+            "total_nodes": 4096
+          }
+        ],
+        "block_ticks": 28672,
+        "attention_pairs": 7340032,
+        "readout_pairs": 7340032,
+        "collision_rows_mean": 28.991071428571427,
+        "swaps": 128,
+        "swap_score_entries": 15728640,
+        "wall_s": 1.205092457938008
+      },
+      "256-128-cf": {
+        "n": 16,
+        "both": 5,
+        "first": 7,
+        "second": 8,
+        "swap_score_entries": 29884416,
+        "wall_s": 2.3730956660583615
+      }
+    },
+    "source_swap_sha": "736fd9b668c3c8c55d2079499e096d3bd61f013cfc5a9403daeaacc480be29b4"
+  }
+}

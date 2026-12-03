@@ -1,0 +1,9 @@
+# Terminal-reward acquisition of a reusable pointer operation
+
+Mixed one-hop/two-hop training succeeds on one-hop but fails on the harder two-hop operation. Two sampled reward seeds and two expected-reward controls fail qualification; CE terminal-label controls qualify. Raw reward audit (seed42): 6,129,619 p1 successes versus 124,053 p2 successes and 264 mixed p2 groups, with mixed groups disappearing over the run.
+
+The prespecified discriminating follow-up (`P2_ONLY_PLAN.md`) retained the exact 1,473 p2 update roots and random draws (6,033,408 p2 proposals), starting from pristine seed42, and removed all p1 optimizer updates. No intermediate labels or shaping; terminal whole-map correctness only. This is fewer total updates and changes Adam history. P2-only acquired 5,686,523 successful proposals and 5,168 mixed groups. Fixed endpoint n4 p2 128/128 cycle, 128/128 random, 127/128 changed pairs; p1 untrained 0/128. Frozen n6/8/16 p2 127–128/128, n64 p2 99/128 cycle and97/128 random. Exact replay validates all 1,473 updates.
+
+Native deep recurrence p4+ fails. External own-output re-encoding with score-based margin and strictly improving pair swaps produces 128/128 cycle, random and paired changed maps at n64 p2,p16,p32. At n256 p128 results are 4/16,7/16,5/16; n1024 abandoned after failure and expense of residual decoding, not a measured result. Independent label audit `verify.json` covers all saved final and intermediate labels. This is evidence for objective competition and acquisition of a locally reusable operation from reward alone, not evidence of arbitrary-width generalization or a novel general training algorithm. Single prespecified follow-up seed; no claim about seed prevalence.
+
+All scripts, traces, compact weights, registered plans, and evaluator cost changes are in this directory. See `FAST_DECODER_NOTE.md` for the computationally equivalent decoder refactor and bounded stop.

@@ -1,0 +1,598 @@
+{
+  "seed": 43,
+  "arch": "tied",
+  "params": 44746,
+  "steps": 6000,
+  "batch": 48,
+  "examples": 288000,
+  "logical_attention_pair_ticks": 68828160,
+  "logical_node_ticks": 5165952,
+  "logical_encoder_node_calls": 8610048,
+  "logical_write_node_calls": 5165952,
+  "logical_decoder_pair_ticks": 45794304,
+  "training_identity_sha": "4ee3d89f7fc7e6e0c7381a35372558d71aa31243f92cbdf85393eff201656fdc",
+  "runtime": 37.385321378707886,
+  "final_hash": "29b78560d19f00222ff01e91481fb2d819bc0197b514a92e72014d8bb9587e3c",
+  "native": {
+    "16-1-cycle": {
+      "n": 128,
+      "whole": 128,
+      "node": 2048,
+      "nodes": 2048,
+      "T": 0,
+      "pair_ticks": 0,
+      "decoder_pairs": 32768
+    },
+    "16-1-random": {
+      "n": 128,
+      "whole": 128,
+      "node": 2048,
+      "nodes": 2048,
+      "T": 0,
+      "pair_ticks": 0,
+      "decoder_pairs": 32768
+    },
+    "16-2-cycle": {
+      "n": 128,
+      "whole": 128,
+      "node": 2048,
+      "nodes": 2048,
+      "T": 1,
+      "pair_ticks": 32768,
+      "decoder_pairs": 32768
+    },
+    "16-2-random": {
+      "n": 128,
+      "whole": 127,
+      "node": 2047,
+      "nodes": 2048,
+      "T": 1,
+      "pair_ticks": 32768,
+      "decoder_pairs": 32768
+    },
+    "16-4-cycle": {
+      "n": 128,
+      "whole": 126,
+      "node": 2046,
+      "nodes": 2048,
+      "T": 2,
+      "pair_ticks": 65536,
+      "decoder_pairs": 32768
+    },
+    "16-4-random": {
+      "n": 128,
+      "whole": 125,
+      "node": 2045,
+      "nodes": 2048,
+      "T": 2,
+      "pair_ticks": 65536,
+      "decoder_pairs": 32768
+    },
+    "16-8-cycle": {
+      "n": 128,
+      "whole": 125,
+      "node": 2044,
+      "nodes": 2048,
+      "T": 3,
+      "pair_ticks": 98304,
+      "decoder_pairs": 32768
+    },
+    "16-8-random": {
+      "n": 128,
+      "whole": 126,
+      "node": 2045,
+      "nodes": 2048,
+      "T": 3,
+      "pair_ticks": 98304,
+      "decoder_pairs": 32768
+    },
+    "cf": {
+      "n": 128,
+      "a": 123,
+      "b": 124,
+      "both": 123,
+      "answer_changes": 128
+    }
+  },
+  "qualified": true,
+  "torch": "2.15.0",
+  "train_objective": "terminal-label CE, not RL",
+  "precision": "fp32",
+  "ood": {
+    "32-16-cycle": {
+      "n": 128,
+      "whole": 113,
+      "node": 4080,
+      "nodes": 4096,
+      "nonpermutation": 15,
+      "trace": [
+        {
+          "n": 128,
+          "whole": 128,
+          "node": 4096,
+          "nodes": 4096,
+          "nonpermutation": 0
+        },
+        {
+          "n": 128,
+          "whole": 128,
+          "node": 4096,
+          "nodes": 4096,
+          "nonpermutation": 0,
+          "prev_whole_exact": 128,
+          "prev_whole_exact_now_wrong": 0,
+          "wrong_nodes_both_prev_correct": 0
+        },
+        {
+          "n": 128,
+          "whole": 120,
+          "node": 4088,
+          "nodes": 4096,
+          "nonpermutation": 8,
+          "prev_whole_exact": 128,
+          "prev_whole_exact_now_wrong": 8,
+          "wrong_nodes_both_prev_correct": 8
+        },
+        {
+          "n": 128,
+          "whole": 118,
+          "node": 4086,
+          "nodes": 4096,
+          "nonpermutation": 10,
+          "prev_whole_exact": 120,
+          "prev_whole_exact_now_wrong": 5,
+          "wrong_nodes_both_prev_correct": 5
+        },
+        {
+          "n": 128,
+          "whole": 113,
+          "node": 4080,
+          "nodes": 4096,
+          "nonpermutation": 15,
+          "prev_whole_exact": 118,
+          "prev_whole_exact_now_wrong": 9,
+          "wrong_nodes_both_prev_correct": 10
+        }
+      ]
+    },
+    "32-16-random": {
+      "n": 128,
+      "whole": 99,
+      "node": 4065,
+      "nodes": 4096,
+      "nonpermutation": 29
+    },
+    "32-16-cf": {
+      "n": 128,
+      "both": 100,
+      "first": 102,
+      "second": 108
+    },
+    "64-16-cycle": {
+      "n": 128,
+      "whole": 56,
+      "node": 8076,
+      "nodes": 8192,
+      "nonpermutation": 72,
+      "trace": [
+        {
+          "n": 128,
+          "whole": 128,
+          "node": 8192,
+          "nodes": 8192,
+          "nonpermutation": 0
+        },
+        {
+          "n": 128,
+          "whole": 127,
+          "node": 8191,
+          "nodes": 8192,
+          "nonpermutation": 1,
+          "prev_whole_exact": 128,
+          "prev_whole_exact_now_wrong": 1,
+          "wrong_nodes_both_prev_correct": 1
+        },
+        {
+          "n": 128,
+          "whole": 86,
+          "node": 8148,
+          "nodes": 8192,
+          "nonpermutation": 42,
+          "prev_whole_exact": 127,
+          "prev_whole_exact_now_wrong": 41,
+          "wrong_nodes_both_prev_correct": 43
+        },
+        {
+          "n": 128,
+          "whole": 71,
+          "node": 8116,
+          "nodes": 8192,
+          "nonpermutation": 57,
+          "prev_whole_exact": 86,
+          "prev_whole_exact_now_wrong": 16,
+          "wrong_nodes_both_prev_correct": 36
+        },
+        {
+          "n": 128,
+          "whole": 56,
+          "node": 8076,
+          "nodes": 8192,
+          "nonpermutation": 72,
+          "prev_whole_exact": 71,
+          "prev_whole_exact_now_wrong": 20,
+          "wrong_nodes_both_prev_correct": 51
+        }
+      ]
+    },
+    "64-16-random": {
+      "n": 128,
+      "whole": 60,
+      "node": 8092,
+      "nodes": 8192,
+      "nonpermutation": 68
+    },
+    "64-16-cf": {
+      "n": 128,
+      "both": 41,
+      "first": 47,
+      "second": 50
+    },
+    "64-32-cycle": {
+      "n": 128,
+      "whole": 21,
+      "node": 7901,
+      "nodes": 8192,
+      "nonpermutation": 107,
+      "trace": [
+        {
+          "n": 128,
+          "whole": 128,
+          "node": 8192,
+          "nodes": 8192,
+          "nonpermutation": 0
+        },
+        {
+          "n": 128,
+          "whole": 128,
+          "node": 8192,
+          "nodes": 8192,
+          "nonpermutation": 0,
+          "prev_whole_exact": 128,
+          "prev_whole_exact_now_wrong": 0,
+          "wrong_nodes_both_prev_correct": 0
+        },
+        {
+          "n": 128,
+          "whole": 103,
+          "node": 8160,
+          "nodes": 8192,
+          "nonpermutation": 25,
+          "prev_whole_exact": 128,
+          "prev_whole_exact_now_wrong": 25,
+          "wrong_nodes_both_prev_correct": 32
+        },
+        {
+          "n": 128,
+          "whole": 83,
+          "node": 8136,
+          "nodes": 8192,
+          "nonpermutation": 45,
+          "prev_whole_exact": 103,
+          "prev_whole_exact_now_wrong": 21,
+          "wrong_nodes_both_prev_correct": 29
+        },
+        {
+          "n": 128,
+          "whole": 61,
+          "node": 8085,
+          "nodes": 8192,
+          "nonpermutation": 67,
+          "prev_whole_exact": 83,
+          "prev_whole_exact_now_wrong": 25,
+          "wrong_nodes_both_prev_correct": 59
+        },
+        {
+          "n": 128,
+          "whole": 21,
+          "node": 7901,
+          "nodes": 8192,
+          "nonpermutation": 107,
+          "prev_whole_exact": 61,
+          "prev_whole_exact_now_wrong": 42,
+          "wrong_nodes_both_prev_correct": 159
+        }
+      ]
+    },
+    "64-32-random": {
+      "n": 128,
+      "whole": 20,
+      "node": 7882,
+      "nodes": 8192,
+      "nonpermutation": 108
+    },
+    "64-32-cf": {
+      "n": 128,
+      "both": 14,
+      "first": 23,
+      "second": 23
+    },
+    "128-64-cycle": {
+      "n": 128,
+      "whole": 0,
+      "node": 12691,
+      "nodes": 16384,
+      "nonpermutation": 128,
+      "trace": [
+        {
+          "n": 128,
+          "whole": 128,
+          "node": 16384,
+          "nodes": 16384,
+          "nonpermutation": 0
+        },
+        {
+          "n": 128,
+          "whole": 115,
+          "node": 16371,
+          "nodes": 16384,
+          "nonpermutation": 13,
+          "prev_whole_exact": 128,
+          "prev_whole_exact_now_wrong": 13,
+          "wrong_nodes_both_prev_correct": 13
+        },
+        {
+          "n": 128,
+          "whole": 41,
+          "node": 16252,
+          "nodes": 16384,
+          "nonpermutation": 87,
+          "prev_whole_exact": 115,
+          "prev_whole_exact_now_wrong": 74,
+          "wrong_nodes_both_prev_correct": 118
+        },
+        {
+          "n": 128,
+          "whole": 15,
+          "node": 16134,
+          "nodes": 16384,
+          "nonpermutation": 113,
+          "prev_whole_exact": 41,
+          "prev_whole_exact_now_wrong": 29,
+          "wrong_nodes_both_prev_correct": 128
+        },
+        {
+          "n": 128,
+          "whole": 2,
+          "node": 15901,
+          "nodes": 16384,
+          "nonpermutation": 126,
+          "prev_whole_exact": 15,
+          "prev_whole_exact_now_wrong": 15,
+          "wrong_nodes_both_prev_correct": 239
+        },
+        {
+          "n": 128,
+          "whole": 0,
+          "node": 15014,
+          "nodes": 16384,
+          "nonpermutation": 128,
+          "prev_whole_exact": 2,
+          "prev_whole_exact_now_wrong": 2,
+          "wrong_nodes_both_prev_correct": 699
+        },
+        {
+          "n": 128,
+          "whole": 0,
+          "node": 12691,
+          "nodes": 16384,
+          "nonpermutation": 128,
+          "prev_whole_exact": 0,
+          "prev_whole_exact_now_wrong": 0,
+          "wrong_nodes_both_prev_correct": 1445
+        }
+      ]
+    },
+    "128-64-random": {
+      "n": 128,
+      "whole": 0,
+      "node": 12839,
+      "nodes": 16384,
+      "nonpermutation": 128
+    },
+    "128-64-cf": {
+      "n": 128,
+      "both": 0,
+      "first": 0,
+      "second": 0
+    },
+    "256-64-cycle": {
+      "n": 128,
+      "whole": 0,
+      "node": 17334,
+      "nodes": 32768,
+      "nonpermutation": 128,
+      "trace": [
+        {
+          "n": 128,
+          "whole": 128,
+          "node": 32768,
+          "nodes": 32768,
+          "nonpermutation": 0
+        },
+        {
+          "n": 128,
+          "whole": 81,
+          "node": 32716,
+          "nodes": 32768,
+          "nonpermutation": 47,
+          "prev_whole_exact": 128,
+          "prev_whole_exact_now_wrong": 47,
+          "wrong_nodes_both_prev_correct": 52
+        },
+        {
+          "n": 128,
+          "whole": 2,
+          "node": 32251,
+          "nodes": 32768,
+          "nonpermutation": 126,
+          "prev_whole_exact": 81,
+          "prev_whole_exact_now_wrong": 79,
+          "wrong_nodes_both_prev_correct": 467
+        },
+        {
+          "n": 128,
+          "whole": 0,
+          "node": 31837,
+          "nodes": 32768,
+          "nonpermutation": 128,
+          "prev_whole_exact": 2,
+          "prev_whole_exact_now_wrong": 2,
+          "wrong_nodes_both_prev_correct": 456
+        },
+        {
+          "n": 128,
+          "whole": 0,
+          "node": 30595,
+          "nodes": 32768,
+          "nonpermutation": 128,
+          "prev_whole_exact": 0,
+          "prev_whole_exact_now_wrong": 0,
+          "wrong_nodes_both_prev_correct": 1194
+        },
+        {
+          "n": 128,
+          "whole": 0,
+          "node": 26407,
+          "nodes": 32768,
+          "nonpermutation": 128,
+          "prev_whole_exact": 0,
+          "prev_whole_exact_now_wrong": 0,
+          "wrong_nodes_both_prev_correct": 3176
+        },
+        {
+          "n": 128,
+          "whole": 0,
+          "node": 17334,
+          "nodes": 32768,
+          "nonpermutation": 128,
+          "prev_whole_exact": 0,
+          "prev_whole_exact_now_wrong": 0,
+          "wrong_nodes_both_prev_correct": 4938
+        }
+      ]
+    },
+    "256-64-random": {
+      "n": 128,
+      "whole": 0,
+      "node": 17673,
+      "nodes": 32768,
+      "nonpermutation": 128
+    },
+    "256-64-cf": {
+      "n": 128,
+      "both": 0,
+      "first": 0,
+      "second": 0
+    },
+    "256-128-cycle": {
+      "n": 128,
+      "whole": 0,
+      "node": 6377,
+      "nodes": 32768,
+      "nonpermutation": 128,
+      "trace": [
+        {
+          "n": 128,
+          "whole": 128,
+          "node": 32768,
+          "nodes": 32768,
+          "nonpermutation": 0
+        },
+        {
+          "n": 128,
+          "whole": 81,
+          "node": 32714,
+          "nodes": 32768,
+          "nonpermutation": 47,
+          "prev_whole_exact": 128,
+          "prev_whole_exact_now_wrong": 47,
+          "wrong_nodes_both_prev_correct": 54
+        },
+        {
+          "n": 128,
+          "whole": 2,
+          "node": 32273,
+          "nodes": 32768,
+          "nonpermutation": 126,
+          "prev_whole_exact": 81,
+          "prev_whole_exact_now_wrong": 79,
+          "wrong_nodes_both_prev_correct": 437
+        },
+        {
+          "n": 128,
+          "whole": 0,
+          "node": 31851,
+          "nodes": 32768,
+          "nonpermutation": 128,
+          "prev_whole_exact": 2,
+          "prev_whole_exact_now_wrong": 2,
+          "wrong_nodes_both_prev_correct": 446
+        },
+        {
+          "n": 128,
+          "whole": 0,
+          "node": 30630,
+          "nodes": 32768,
+          "nonpermutation": 128,
+          "prev_whole_exact": 0,
+          "prev_whole_exact_now_wrong": 0,
+          "wrong_nodes_both_prev_correct": 1158
+        },
+        {
+          "n": 128,
+          "whole": 0,
+          "node": 26399,
+          "nodes": 32768,
+          "nonpermutation": 128,
+          "prev_whole_exact": 0,
+          "prev_whole_exact_now_wrong": 0,
+          "wrong_nodes_both_prev_correct": 3270
+        },
+        {
+          "n": 128,
+          "whole": 0,
+          "node": 17381,
+          "nodes": 32768,
+          "nonpermutation": 128,
+          "prev_whole_exact": 0,
+          "prev_whole_exact_now_wrong": 0,
+          "wrong_nodes_both_prev_correct": 4932
+        },
+        {
+          "n": 128,
+          "whole": 0,
+          "node": 6377,
+          "nodes": 32768,
+          "nonpermutation": 128,
+          "prev_whole_exact": 0,
+          "prev_whole_exact_now_wrong": 0,
+          "wrong_nodes_both_prev_correct": 3437
+        }
+      ]
+    },
+    "256-128-random": {
+      "n": 128,
+      "whole": 0,
+      "node": 7074,
+      "nodes": 32768,
+      "nonpermutation": 128
+    },
+    "256-128-cf": {
+      "n": 128,
+      "both": 0,
+      "first": 0,
+      "second": 0
+    }
+  },
+  "ambitious_gate": false
+}

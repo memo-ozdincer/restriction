@@ -1,0 +1,331 @@
+{
+  "model": {
+    "sha": "0941c3a628670052c86153906c75f21bf1f8c65656c64a76a6d1029320d6a082",
+    "config": {
+      "n": 8,
+      "topology": "all",
+      "edges": null,
+      "seed": 1,
+      "width": 256,
+      "layers": 9,
+      "architecture": "residual",
+      "observation": "matrix",
+      "activation": "elu",
+      "steps": 500000,
+      "batch_size": 64,
+      "simulations": 50,
+      "max_depth": null,
+      "max_steps": 256,
+      "reward": "mixed",
+      "switch_fraction": 0.5,
+      "curriculum_steps": 0,
+      "curriculum_start": 1,
+      "switch_success_threshold": 0.0,
+      "switch_min_episodes": 1,
+      "discount": 0.99,
+      "value_lr": 0.0001,
+      "policy_lr": 4e-05,
+      "b1": 0.9,
+      "b2": 0.99,
+      "eps": 1e-05,
+      "weight_decay": 1e-06,
+      "target_update": 100,
+      "value_target": "maxq",
+      "value_scale": 0.1,
+      "maxvisit_init": 50.0,
+      "use_mixed_value": true,
+      "gumbel_scale": 1.0,
+      "q_rescale": true,
+      "q_epsilon": 1e-08,
+      "log_every": 100,
+      "checkpoint_every": 10000,
+      "terminal_mode": "identity-only"
+    },
+    "update": 500000,
+    "protocol": "two-environment-minus-one-reward-v4"
+  },
+  "revision": "d7107c5b3aee45b0d807260dca3f27dcb3b9a6a3",
+  "qiskit": "2.6.2",
+  "panels": [
+    {
+      "n": 8,
+      "instances": 100,
+      "summary": {
+        "overhead": {
+          "solved": 100,
+          "mean": 0.0
+        },
+        "learned": {
+          "solved": 100,
+          "mean": 20.42
+        },
+        "local_pmh1": {
+          "solved": 100,
+          "mean": 30.62
+        },
+        "local_pmh4": {
+          "solved": 100,
+          "mean": 26.54
+        },
+        "gaussian": {
+          "solved": 100,
+          "mean": 34.56
+        },
+        "global_pmh1": {
+          "solved": 100,
+          "mean": 30.62
+        },
+        "global_pmh50": {
+          "solved": 100,
+          "mean": 22.75
+        },
+        "learned_vs_local_pmh1": {
+          "better": 99,
+          "equal": 1,
+          "worse": 0
+        },
+        "learned_vs_local_pmh4": {
+          "better": 98,
+          "equal": 2,
+          "worse": 0
+        },
+        "learned_vs_global_pmh1": {
+          "better": 99,
+          "equal": 1,
+          "worse": 0
+        },
+        "learned_vs_global_pmh50": {
+          "better": 90,
+          "equal": 5,
+          "worse": 5
+        },
+        "learned_vs_gaussian": {
+          "better": 100,
+          "equal": 0,
+          "worse": 0
+        }
+      },
+      "timing": {
+        "learned_calls": 8937,
+        "unique_calls": 8375,
+        "learned_forward_seconds": 0.2853345409967005,
+        "local_pmh_seconds": 0.017638292047195137,
+        "shared_schedule_verification_seconds": 0.06802070862613618,
+        "global_pmh1_plus50_candidates": 5100,
+        "global_pmh_seconds": 0.5317083894042298,
+        "gaussian_seconds": 0.028512582066468894,
+        "entire_seconds": 1.3496179170906544
+      }
+    },
+    {
+      "n": 16,
+      "instances": 32,
+      "summary": {
+        "overhead": {
+          "solved": 32,
+          "mean": 68.03125
+        },
+        "learned": {
+          "solved": 32,
+          "mean": 109.25
+        },
+        "local_pmh1": {
+          "solved": 32,
+          "mean": 131.28125
+        },
+        "local_pmh4": {
+          "solved": 32,
+          "mean": 123.09375
+        },
+        "gaussian": {
+          "solved": 32,
+          "mean": 133.34375
+        },
+        "global_pmh1": {
+          "solved": 32,
+          "mean": 173.25
+        },
+        "global_pmh50": {
+          "solved": 32,
+          "mean": 147.3125
+        },
+        "learned_vs_local_pmh1": {
+          "better": 32,
+          "equal": 0,
+          "worse": 0
+        },
+        "learned_vs_local_pmh4": {
+          "better": 32,
+          "equal": 0,
+          "worse": 0
+        },
+        "learned_vs_global_pmh1": {
+          "better": 32,
+          "equal": 0,
+          "worse": 0
+        },
+        "learned_vs_global_pmh50": {
+          "better": 32,
+          "equal": 0,
+          "worse": 0
+        },
+        "learned_vs_gaussian": {
+          "better": 32,
+          "equal": 0,
+          "worse": 0
+        }
+      },
+      "timing": {
+        "learned_calls": 5780,
+        "unique_calls": 5528,
+        "learned_forward_seconds": 0.2077136670704931,
+        "local_pmh_seconds": 0.012004374992102385,
+        "shared_schedule_verification_seconds": 0.047358122072182596,
+        "global_pmh1_plus50_candidates": 1632,
+        "global_pmh_seconds": 0.767464118427597,
+        "gaussian_seconds": 0.0335089594591409,
+        "entire_seconds": 1.6426418339833617
+      }
+    },
+    {
+      "n": 32,
+      "instances": 32,
+      "summary": {
+        "overhead": {
+          "solved": 32,
+          "mean": 395.65625
+        },
+        "learned": {
+          "solved": 32,
+          "mean": 478.71875
+        },
+        "local_pmh1": {
+          "solved": 32,
+          "mean": 519.375
+        },
+        "local_pmh4": {
+          "solved": 32,
+          "mean": 503.84375
+        },
+        "gaussian": {
+          "solved": 32,
+          "mean": 530.34375
+        },
+        "global_pmh1": {
+          "solved": 32,
+          "mean": 842.34375
+        },
+        "global_pmh50": {
+          "solved": 32,
+          "mean": 810.46875
+        },
+        "learned_vs_local_pmh1": {
+          "better": 32,
+          "equal": 0,
+          "worse": 0
+        },
+        "learned_vs_local_pmh4": {
+          "better": 32,
+          "equal": 0,
+          "worse": 0
+        },
+        "learned_vs_global_pmh1": {
+          "better": 32,
+          "equal": 0,
+          "worse": 0
+        },
+        "learned_vs_global_pmh50": {
+          "better": 32,
+          "equal": 0,
+          "worse": 0
+        },
+        "learned_vs_gaussian": {
+          "better": 31,
+          "equal": 0,
+          "worse": 1
+        }
+      },
+      "timing": {
+        "learned_calls": 11509,
+        "unique_calls": 11025,
+        "learned_forward_seconds": 0.4717454998753965,
+        "local_pmh_seconds": 0.02306562417652458,
+        "shared_schedule_verification_seconds": 0.11444796272553504,
+        "global_pmh1_plus50_candidates": 1632,
+        "global_pmh_seconds": 2.636942688142881,
+        "gaussian_seconds": 0.06589725241065025,
+        "entire_seconds": 7.597478374955244
+      }
+    },
+    {
+      "n": 64,
+      "instances": 32,
+      "summary": {
+        "overhead": {
+          "solved": 32,
+          "mean": 1773.84375
+        },
+        "learned": {
+          "solved": 32,
+          "mean": 1940.71875
+        },
+        "local_pmh1": {
+          "solved": 32,
+          "mean": 2022.3125
+        },
+        "local_pmh4": {
+          "solved": 32,
+          "mean": 1991.4375
+        },
+        "gaussian": {
+          "solved": 32,
+          "mean": 2078.8125
+        },
+        "global_pmh1": {
+          "solved": 32,
+          "mean": 3328.59375
+        },
+        "global_pmh50": {
+          "solved": 32,
+          "mean": 3286.3125
+        },
+        "learned_vs_local_pmh1": {
+          "better": 32,
+          "equal": 0,
+          "worse": 0
+        },
+        "learned_vs_local_pmh4": {
+          "better": 32,
+          "equal": 0,
+          "worse": 0
+        },
+        "learned_vs_global_pmh1": {
+          "better": 32,
+          "equal": 0,
+          "worse": 0
+        },
+        "learned_vs_global_pmh50": {
+          "better": 32,
+          "equal": 0,
+          "worse": 0
+        },
+        "learned_vs_gaussian": {
+          "better": 32,
+          "equal": 0,
+          "worse": 0
+        }
+      },
+      "timing": {
+        "learned_calls": 23021,
+        "unique_calls": 22084,
+        "learned_forward_seconds": 0.7765790820121765,
+        "local_pmh_seconds": 0.0521864159964025,
+        "shared_schedule_verification_seconds": 0.22825312102213502,
+        "global_pmh1_plus50_candidates": 1632,
+        "global_pmh_seconds": 10.040073519921862,
+        "gaussian_seconds": 0.22017462679650635,
+        "entire_seconds": 47.79906091699377
+      }
+    }
+  ]
+}

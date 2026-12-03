@@ -1,0 +1,1884 @@
+{
+  "models": {
+    "tied-42": {
+      "all_native_ood_labels_and_predictions_verified": 20480,
+      "train_sha": "dcd9762269159806ea4eee5d63144126b04ac1d0a91282a6dc47622ac2f0a639",
+      "initial_base_sha_matches": true
+    },
+    "untied-42": {
+      "all_native_ood_labels_and_predictions_verified": 20480,
+      "train_sha": "dcd9762269159806ea4eee5d63144126b04ac1d0a91282a6dc47622ac2f0a639",
+      "initial_base_sha_matches": true
+    },
+    "tied-43": {
+      "all_native_ood_labels_and_predictions_verified": 430080,
+      "train_sha": "4ee3d89f7fc7e6e0c7381a35372558d71aa31243f92cbdf85393eff201656fdc",
+      "initial_base_sha_matches": true,
+      "diagnostic": {
+        "64-16": {
+          "stages": [
+            {
+              "power": 1,
+              "native_whole": 128,
+              "native_nodes": 8192,
+              "collision_corrected_whole": 128,
+              "collision_corrected_nodes": 8192,
+              "wrong_unique": 0,
+              "wrong_total": 0,
+              "collision_rows": 0,
+              "payload_rms": 1.0,
+              "payload_own_bit_cos_mean": 1.0,
+              "payload_own_bit_sign_agreement": 1.0
+            },
+            {
+              "power": 2,
+              "native_whole": 127,
+              "native_nodes": 8191,
+              "collision_corrected_whole": 128,
+              "collision_corrected_nodes": 8192,
+              "wrong_unique": 0,
+              "wrong_total": 1,
+              "collision_rows": 2,
+              "payload_rms": 2.657764196395874,
+              "payload_own_bit_cos_mean": 0.9526227712631226,
+              "payload_own_bit_sign_agreement": 0.998095703125
+            },
+            {
+              "power": 4,
+              "native_whole": 86,
+              "native_nodes": 8148,
+              "collision_corrected_whole": 128,
+              "collision_corrected_nodes": 8192,
+              "wrong_unique": 0,
+              "wrong_total": 44,
+              "collision_rows": 88,
+              "payload_rms": 2.911916971206665,
+              "payload_own_bit_cos_mean": 0.9205248355865479,
+              "payload_own_bit_sign_agreement": 0.9889404296875
+            },
+            {
+              "power": 8,
+              "native_whole": 71,
+              "native_nodes": 8116,
+              "collision_corrected_whole": 128,
+              "collision_corrected_nodes": 8192,
+              "wrong_unique": 0,
+              "wrong_total": 76,
+              "collision_rows": 150,
+              "payload_rms": 2.923579454421997,
+              "payload_own_bit_cos_mean": 0.8995838165283203,
+              "payload_own_bit_sign_agreement": 0.97945556640625
+            },
+            {
+              "power": 16,
+              "native_whole": 56,
+              "native_nodes": 8076,
+              "collision_corrected_whole": 126,
+              "collision_corrected_nodes": 8188,
+              "wrong_unique": 1,
+              "wrong_total": 116,
+              "collision_rows": 228,
+              "payload_rms": 2.9210474491119385,
+              "payload_own_bit_cos_mean": 0.8775379657745361,
+              "payload_own_bit_sign_agreement": 0.9675537109375
+            }
+          ],
+          "fresh_own_previous": {
+            "prev_exact": 71,
+            "native_next_exact_on_prev": 51,
+            "fresh_next_exact_on_prev": 71,
+            "fresh_all": 71
+          }
+        },
+        "256-128": {
+          "stages": [
+            {
+              "power": 1,
+              "native_whole": 128,
+              "native_nodes": 32768,
+              "collision_corrected_whole": 128,
+              "collision_corrected_nodes": 32768,
+              "wrong_unique": 0,
+              "wrong_total": 0,
+              "collision_rows": 0,
+              "payload_rms": 1.0,
+              "payload_own_bit_cos_mean": 1.0,
+              "payload_own_bit_sign_agreement": 1.0
+            },
+            {
+              "power": 2,
+              "native_whole": 81,
+              "native_nodes": 32714,
+              "collision_corrected_whole": 128,
+              "collision_corrected_nodes": 32768,
+              "wrong_unique": 0,
+              "wrong_total": 54,
+              "collision_rows": 108,
+              "payload_rms": 2.565481185913086,
+              "payload_own_bit_cos_mean": 0.9518190026283264,
+              "payload_own_bit_sign_agreement": 0.9977691650390625
+            },
+            {
+              "power": 4,
+              "native_whole": 2,
+              "native_nodes": 32273,
+              "collision_corrected_whole": 127,
+              "collision_corrected_nodes": 32766,
+              "wrong_unique": 1,
+              "wrong_total": 495,
+              "collision_rows": 976,
+              "payload_rms": 2.822087287902832,
+              "payload_own_bit_cos_mean": 0.9201371669769287,
+              "payload_own_bit_sign_agreement": 0.988916015625
+            },
+            {
+              "power": 8,
+              "native_whole": 0,
+              "native_nodes": 31851,
+              "collision_corrected_whole": 119,
+              "collision_corrected_nodes": 32744,
+              "wrong_unique": 3,
+              "wrong_total": 917,
+              "collision_rows": 1803,
+              "payload_rms": 2.811896800994873,
+              "payload_own_bit_cos_mean": 0.8983067870140076,
+              "payload_own_bit_sign_agreement": 0.979034423828125
+            },
+            {
+              "power": 16,
+              "native_whole": 0,
+              "native_nodes": 30630,
+              "collision_corrected_whole": 40,
+              "collision_corrected_nodes": 32294,
+              "wrong_unique": 49,
+              "wrong_total": 2138,
+              "collision_rows": 4085,
+              "payload_rms": 2.7557613849639893,
+              "payload_own_bit_cos_mean": 0.87278151512146,
+              "payload_own_bit_sign_agreement": 0.96480712890625
+            },
+            {
+              "power": 32,
+              "native_whole": 0,
+              "native_nodes": 26399,
+              "collision_corrected_whole": 0,
+              "collision_corrected_nodes": 28250,
+              "wrong_unique": 636,
+              "wrong_total": 6369,
+              "collision_rows": 10526,
+              "payload_rms": 2.6416213512420654,
+              "payload_own_bit_cos_mean": 0.8405478596687317,
+              "payload_own_bit_sign_agreement": 0.9441986083984375
+            },
+            {
+              "power": 64,
+              "native_whole": 0,
+              "native_nodes": 17381,
+              "collision_corrected_whole": 0,
+              "collision_corrected_nodes": 17496,
+              "wrong_unique": 2905,
+              "wrong_total": 15387,
+              "collision_rows": 19143,
+              "payload_rms": 2.4667739868164062,
+              "payload_own_bit_cos_mean": 0.8061622977256775,
+              "payload_own_bit_sign_agreement": 0.919879150390625
+            },
+            {
+              "power": 128,
+              "native_whole": 0,
+              "native_nodes": 6377,
+              "collision_corrected_whole": 0,
+              "collision_corrected_nodes": 5574,
+              "wrong_unique": 5441,
+              "wrong_total": 26391,
+              "collision_rows": 24721,
+              "payload_rms": 2.269512414932251,
+              "payload_own_bit_cos_mean": 0.7781023383140564,
+              "payload_own_bit_sign_agreement": 0.8999359130859375
+            }
+          ]
+        }
+      }
+    },
+    "untied-43": {
+      "all_native_ood_labels_and_predictions_verified": 430080,
+      "train_sha": "4ee3d89f7fc7e6e0c7381a35372558d71aa31243f92cbdf85393eff201656fdc",
+      "initial_base_sha_matches": true,
+      "diagnostic": {
+        "64-16": {
+          "stages": [
+            {
+              "power": 1,
+              "native_whole": 128,
+              "native_nodes": 8192,
+              "collision_corrected_whole": 128,
+              "collision_corrected_nodes": 8192,
+              "wrong_unique": 0,
+              "wrong_total": 0,
+              "collision_rows": 0,
+              "payload_rms": 1.0,
+              "payload_own_bit_cos_mean": 1.0,
+              "payload_own_bit_sign_agreement": 1.0
+            },
+            {
+              "power": 2,
+              "native_whole": 61,
+              "native_nodes": 8097,
+              "collision_corrected_whole": 128,
+              "collision_corrected_nodes": 8192,
+              "wrong_unique": 0,
+              "wrong_total": 95,
+              "collision_rows": 190,
+              "payload_rms": 3.9189209938049316,
+              "payload_own_bit_cos_mean": 0.8806216716766357,
+              "payload_own_bit_sign_agreement": 0.962548828125
+            },
+            {
+              "power": 4,
+              "native_whole": 52,
+              "native_nodes": 8082,
+              "collision_corrected_whole": 128,
+              "collision_corrected_nodes": 8192,
+              "wrong_unique": 0,
+              "wrong_total": 110,
+              "collision_rows": 219,
+              "payload_rms": 3.9134366512298584,
+              "payload_own_bit_cos_mean": 0.8679888248443604,
+              "payload_own_bit_sign_agreement": 0.95379638671875
+            },
+            {
+              "power": 8,
+              "native_whole": 48,
+              "native_nodes": 8063,
+              "collision_corrected_whole": 128,
+              "collision_corrected_nodes": 8192,
+              "wrong_unique": 0,
+              "wrong_total": 129,
+              "collision_rows": 257,
+              "payload_rms": 3.9216220378875732,
+              "payload_own_bit_cos_mean": 0.8533704280853271,
+              "payload_own_bit_sign_agreement": 0.94483642578125
+            },
+            {
+              "power": 16,
+              "native_whole": 47,
+              "native_nodes": 8053,
+              "collision_corrected_whole": 127,
+              "collision_corrected_nodes": 8189,
+              "wrong_unique": 0,
+              "wrong_total": 139,
+              "collision_rows": 274,
+              "payload_rms": 3.923595428466797,
+              "payload_own_bit_cos_mean": 0.8332901000976562,
+              "payload_own_bit_sign_agreement": 0.9305419921875
+            }
+          ],
+          "fresh_own_previous": {
+            "prev_exact": 48,
+            "native_next_exact_on_prev": 36,
+            "fresh_next_exact_on_prev": 42,
+            "fresh_all": 42
+          }
+        },
+        "256-128": {
+          "stages": [
+            {
+              "power": 1,
+              "native_whole": 128,
+              "native_nodes": 32768,
+              "collision_corrected_whole": 128,
+              "collision_corrected_nodes": 32768,
+              "wrong_unique": 0,
+              "wrong_total": 0,
+              "collision_rows": 0,
+              "payload_rms": 1.0,
+              "payload_own_bit_cos_mean": 1.0,
+              "payload_own_bit_sign_agreement": 1.0
+            },
+            {
+              "power": 2,
+              "native_whole": 0,
+              "native_nodes": 31135,
+              "collision_corrected_whole": 127,
+              "collision_corrected_nodes": 32766,
+              "wrong_unique": 0,
+              "wrong_total": 1633,
+              "collision_rows": 3263,
+              "payload_rms": 3.7876393795013428,
+              "payload_own_bit_cos_mean": 0.8841238021850586,
+              "payload_own_bit_sign_agreement": 0.9645782470703125
+            },
+            {
+              "power": 4,
+              "native_whole": 0,
+              "native_nodes": 30975,
+              "collision_corrected_whole": 116,
+              "collision_corrected_nodes": 32732,
+              "wrong_unique": 3,
+              "wrong_total": 1793,
+              "collision_rows": 3570,
+              "payload_rms": 3.774007797241211,
+              "payload_own_bit_cos_mean": 0.8711978197097778,
+              "payload_own_bit_sign_agreement": 0.9560791015625
+            },
+            {
+              "power": 8,
+              "native_whole": 0,
+              "native_nodes": 30750,
+              "collision_corrected_whole": 103,
+              "collision_corrected_nodes": 32676,
+              "wrong_unique": 7,
+              "wrong_total": 2018,
+              "collision_rows": 3990,
+              "payload_rms": 3.7533106803894043,
+              "payload_own_bit_cos_mean": 0.8551298379898071,
+              "payload_own_bit_sign_agreement": 0.945892333984375
+            },
+            {
+              "power": 16,
+              "native_whole": 0,
+              "native_nodes": 29899,
+              "collision_corrected_whole": 44,
+              "collision_corrected_nodes": 32149,
+              "wrong_unique": 73,
+              "wrong_total": 2869,
+              "collision_rows": 5438,
+              "payload_rms": 3.6942667961120605,
+              "payload_own_bit_cos_mean": 0.8322263956069946,
+              "payload_own_bit_sign_agreement": 0.9292694091796875
+            },
+            {
+              "power": 32,
+              "native_whole": 0,
+              "native_nodes": 26730,
+              "collision_corrected_whole": 0,
+              "collision_corrected_nodes": 29271,
+              "wrong_unique": 574,
+              "wrong_total": 6038,
+              "collision_rows": 10076,
+              "payload_rms": 3.570477247238159,
+              "payload_own_bit_cos_mean": 0.8021934032440186,
+              "payload_own_bit_sign_agreement": 0.90711669921875
+            },
+            {
+              "power": 64,
+              "native_whole": 0,
+              "native_nodes": 19213,
+              "collision_corrected_whole": 0,
+              "collision_corrected_nodes": 20429,
+              "wrong_unique": 2493,
+              "wrong_total": 13555,
+              "collision_rows": 17573,
+              "payload_rms": 3.344022035598755,
+              "payload_own_bit_cos_mean": 0.7679640054702759,
+              "payload_own_bit_sign_agreement": 0.8831298828125
+            },
+            {
+              "power": 128,
+              "native_whole": 0,
+              "native_nodes": 8531,
+              "collision_corrected_whole": 0,
+              "collision_corrected_nodes": 8103,
+              "wrong_unique": 5468,
+              "wrong_total": 24237,
+              "collision_rows": 23267,
+              "payload_rms": 3.0353145599365234,
+              "payload_own_bit_cos_mean": 0.7375009655952454,
+              "payload_own_bit_sign_agreement": 0.8624359130859375
+            }
+          ]
+        }
+      }
+    }
+  },
+  "old_samebank": {
+    "static-key-42": {
+      "32-16-cycle": {
+        "n": 128,
+        "whole": 0,
+        "node": 3447,
+        "nodes": 4096,
+        "nonpermutation": 128,
+        "trace": [
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 4096,
+            "nodes": 4096,
+            "nonpermutation": 0
+          },
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 4096,
+            "nodes": 4096,
+            "nonpermutation": 0,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 0
+          },
+          {
+            "n": 128,
+            "whole": 127,
+            "node": 4094,
+            "nodes": 4096,
+            "nonpermutation": 1,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 1,
+            "wrong_nodes_both_prev_correct": 2
+          },
+          {
+            "n": 128,
+            "whole": 108,
+            "node": 4068,
+            "nodes": 4096,
+            "nonpermutation": 20,
+            "prev_whole_exact": 127,
+            "prev_whole_exact_now_wrong": 19,
+            "wrong_nodes_both_prev_correct": 24
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 3447,
+            "nodes": 4096,
+            "nonpermutation": 128,
+            "prev_whole_exact": 108,
+            "prev_whole_exact_now_wrong": 108,
+            "wrong_nodes_both_prev_correct": 602
+          }
+        ]
+      },
+      "32-16-random": {
+        "n": 128,
+        "whole": 3,
+        "node": 3510,
+        "nodes": 4096,
+        "nonpermutation": 125
+      },
+      "32-16-cf": {
+        "n": 128,
+        "both": 0,
+        "first": 1,
+        "second": 1
+      },
+      "64-16-cycle": {
+        "n": 128,
+        "whole": 0,
+        "node": 6098,
+        "nodes": 8192,
+        "nonpermutation": 128,
+        "trace": [
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 8192,
+            "nodes": 8192,
+            "nonpermutation": 0
+          },
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 8192,
+            "nodes": 8192,
+            "nonpermutation": 0,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 0
+          },
+          {
+            "n": 128,
+            "whole": 125,
+            "node": 8189,
+            "nodes": 8192,
+            "nonpermutation": 3,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 3,
+            "wrong_nodes_both_prev_correct": 3
+          },
+          {
+            "n": 128,
+            "whole": 40,
+            "node": 8049,
+            "nodes": 8192,
+            "nonpermutation": 88,
+            "prev_whole_exact": 125,
+            "prev_whole_exact_now_wrong": 85,
+            "wrong_nodes_both_prev_correct": 138
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 6098,
+            "nodes": 8192,
+            "nonpermutation": 128,
+            "prev_whole_exact": 40,
+            "prev_whole_exact_now_wrong": 40,
+            "wrong_nodes_both_prev_correct": 1851
+          }
+        ]
+      },
+      "64-16-random": {
+        "n": 128,
+        "whole": 0,
+        "node": 6136,
+        "nodes": 8192,
+        "nonpermutation": 128
+      },
+      "64-16-cf": {
+        "n": 128,
+        "both": 0,
+        "first": 0,
+        "second": 0
+      },
+      "64-32-cycle": {
+        "n": 128,
+        "whole": 0,
+        "node": 1675,
+        "nodes": 8192,
+        "nonpermutation": 128,
+        "trace": [
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 8192,
+            "nodes": 8192,
+            "nonpermutation": 0
+          },
+          {
+            "n": 128,
+            "whole": 126,
+            "node": 8190,
+            "nodes": 8192,
+            "nonpermutation": 2,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 2,
+            "wrong_nodes_both_prev_correct": 2
+          },
+          {
+            "n": 128,
+            "whole": 123,
+            "node": 8187,
+            "nodes": 8192,
+            "nonpermutation": 5,
+            "prev_whole_exact": 126,
+            "prev_whole_exact_now_wrong": 4,
+            "wrong_nodes_both_prev_correct": 4
+          },
+          {
+            "n": 128,
+            "whole": 51,
+            "node": 8048,
+            "nodes": 8192,
+            "nonpermutation": 77,
+            "prev_whole_exact": 123,
+            "prev_whole_exact_now_wrong": 72,
+            "wrong_nodes_both_prev_correct": 134
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 6104,
+            "nodes": 8192,
+            "nonpermutation": 128,
+            "prev_whole_exact": 51,
+            "prev_whole_exact_now_wrong": 51,
+            "wrong_nodes_both_prev_correct": 1840
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 1675,
+            "nodes": 8192,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 3087
+          }
+        ]
+      },
+      "64-32-random": {
+        "n": 128,
+        "whole": 0,
+        "node": 2063,
+        "nodes": 8192,
+        "nonpermutation": 128
+      },
+      "64-32-cf": {
+        "n": 128,
+        "both": 0,
+        "first": 0,
+        "second": 0
+      },
+      "128-64-cycle": {
+        "n": 128,
+        "whole": 0,
+        "node": 163,
+        "nodes": 16384,
+        "nonpermutation": 128,
+        "trace": [
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 16384,
+            "nodes": 16384,
+            "nonpermutation": 0
+          },
+          {
+            "n": 128,
+            "whole": 126,
+            "node": 16382,
+            "nodes": 16384,
+            "nonpermutation": 2,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 2,
+            "wrong_nodes_both_prev_correct": 2
+          },
+          {
+            "n": 128,
+            "whole": 102,
+            "node": 16353,
+            "nodes": 16384,
+            "nonpermutation": 26,
+            "prev_whole_exact": 126,
+            "prev_whole_exact_now_wrong": 25,
+            "wrong_nodes_both_prev_correct": 30
+          },
+          {
+            "n": 128,
+            "whole": 1,
+            "node": 15727,
+            "nodes": 16384,
+            "nonpermutation": 127,
+            "prev_whole_exact": 102,
+            "prev_whole_exact_now_wrong": 101,
+            "wrong_nodes_both_prev_correct": 607
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 9451,
+            "nodes": 16384,
+            "nonpermutation": 128,
+            "prev_whole_exact": 1,
+            "prev_whole_exact_now_wrong": 1,
+            "wrong_nodes_both_prev_correct": 5775
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 1389,
+            "nodes": 16384,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 4382
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 163,
+            "nodes": 16384,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 106
+          }
+        ]
+      },
+      "128-64-random": {
+        "n": 128,
+        "whole": 0,
+        "node": 536,
+        "nodes": 16384,
+        "nonpermutation": 128
+      },
+      "128-64-cf": {
+        "n": 128,
+        "both": 0,
+        "first": 0,
+        "second": 0
+      },
+      "256-64-cycle": {
+        "n": 128,
+        "whole": 0,
+        "node": 127,
+        "nodes": 32768,
+        "nonpermutation": 128,
+        "trace": [
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 32768,
+            "nodes": 32768,
+            "nonpermutation": 0
+          },
+          {
+            "n": 128,
+            "whole": 125,
+            "node": 32765,
+            "nodes": 32768,
+            "nonpermutation": 3,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 3,
+            "wrong_nodes_both_prev_correct": 3
+          },
+          {
+            "n": 128,
+            "whole": 22,
+            "node": 32538,
+            "nodes": 32768,
+            "nonpermutation": 106,
+            "prev_whole_exact": 125,
+            "prev_whole_exact_now_wrong": 103,
+            "wrong_nodes_both_prev_correct": 229
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 29213,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 22,
+            "prev_whole_exact_now_wrong": 22,
+            "wrong_nodes_both_prev_correct": 3208
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 11665,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 14896
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 725,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 3755
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 127,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 23
+          }
+        ]
+      },
+      "256-64-random": {
+        "n": 128,
+        "whole": 0,
+        "node": 379,
+        "nodes": 32768,
+        "nonpermutation": 128
+      },
+      "256-64-cf": {
+        "n": 128,
+        "both": 0,
+        "first": 0,
+        "second": 0
+      },
+      "256-128-cycle": {
+        "n": 128,
+        "whole": 0,
+        "node": 130,
+        "nodes": 32768,
+        "nonpermutation": 128,
+        "trace": [
+          {
+            "n": 128,
+            "whole": 127,
+            "node": 32767,
+            "nodes": 32768,
+            "nonpermutation": 1
+          },
+          {
+            "n": 128,
+            "whole": 122,
+            "node": 32762,
+            "nodes": 32768,
+            "nonpermutation": 6,
+            "prev_whole_exact": 127,
+            "prev_whole_exact_now_wrong": 6,
+            "wrong_nodes_both_prev_correct": 6
+          },
+          {
+            "n": 128,
+            "whole": 21,
+            "node": 32520,
+            "nodes": 32768,
+            "nonpermutation": 107,
+            "prev_whole_exact": 122,
+            "prev_whole_exact_now_wrong": 101,
+            "wrong_nodes_both_prev_correct": 245
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 29289,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 21,
+            "prev_whole_exact_now_wrong": 21,
+            "wrong_nodes_both_prev_correct": 3104
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 11618,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 15053
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 716,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 3660
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 111,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 16
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 130,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 0
+          }
+        ]
+      },
+      "256-128-random": {
+        "n": 128,
+        "whole": 0,
+        "node": 374,
+        "nodes": 32768,
+        "nonpermutation": 128
+      },
+      "256-128-cf": {
+        "n": 128,
+        "both": 0,
+        "first": 0,
+        "second": 0
+      }
+    },
+    "static-key-43": {
+      "32-16-cycle": {
+        "n": 128,
+        "whole": 21,
+        "node": 3773,
+        "nodes": 4096,
+        "nonpermutation": 107,
+        "trace": [
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 4096,
+            "nodes": 4096,
+            "nonpermutation": 0
+          },
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 4096,
+            "nodes": 4096,
+            "nonpermutation": 0,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 0
+          },
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 4096,
+            "nodes": 4096,
+            "nonpermutation": 0,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 0
+          },
+          {
+            "n": 128,
+            "whole": 119,
+            "node": 4086,
+            "nodes": 4096,
+            "nonpermutation": 9,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 9,
+            "wrong_nodes_both_prev_correct": 10
+          },
+          {
+            "n": 128,
+            "whole": 21,
+            "node": 3773,
+            "nodes": 4096,
+            "nonpermutation": 107,
+            "prev_whole_exact": 119,
+            "prev_whole_exact_now_wrong": 98,
+            "wrong_nodes_both_prev_correct": 310
+          }
+        ]
+      },
+      "32-16-random": {
+        "n": 128,
+        "whole": 8,
+        "node": 3723,
+        "nodes": 4096,
+        "nonpermutation": 120
+      },
+      "32-16-cf": {
+        "n": 128,
+        "both": 4,
+        "first": 8,
+        "second": 12
+      },
+      "64-16-cycle": {
+        "n": 128,
+        "whole": 0,
+        "node": 6809,
+        "nodes": 8192,
+        "nonpermutation": 128,
+        "trace": [
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 8192,
+            "nodes": 8192,
+            "nonpermutation": 0
+          },
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 8192,
+            "nodes": 8192,
+            "nonpermutation": 0,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 0
+          },
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 8192,
+            "nodes": 8192,
+            "nonpermutation": 0,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 0
+          },
+          {
+            "n": 128,
+            "whole": 100,
+            "node": 8158,
+            "nodes": 8192,
+            "nonpermutation": 28,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 28,
+            "wrong_nodes_both_prev_correct": 34
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 6809,
+            "nodes": 8192,
+            "nonpermutation": 128,
+            "prev_whole_exact": 100,
+            "prev_whole_exact_now_wrong": 100,
+            "wrong_nodes_both_prev_correct": 1333
+          }
+        ]
+      },
+      "64-16-random": {
+        "n": 128,
+        "whole": 0,
+        "node": 6796,
+        "nodes": 8192,
+        "nonpermutation": 128
+      },
+      "64-16-cf": {
+        "n": 128,
+        "both": 0,
+        "first": 0,
+        "second": 0
+      },
+      "64-32-cycle": {
+        "n": 128,
+        "whole": 0,
+        "node": 2487,
+        "nodes": 8192,
+        "nonpermutation": 128,
+        "trace": [
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 8192,
+            "nodes": 8192,
+            "nonpermutation": 0
+          },
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 8192,
+            "nodes": 8192,
+            "nonpermutation": 0,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 0
+          },
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 8192,
+            "nodes": 8192,
+            "nonpermutation": 0,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 0
+          },
+          {
+            "n": 128,
+            "whole": 87,
+            "node": 8142,
+            "nodes": 8192,
+            "nonpermutation": 41,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 41,
+            "wrong_nodes_both_prev_correct": 50
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 6783,
+            "nodes": 8192,
+            "nonpermutation": 128,
+            "prev_whole_exact": 87,
+            "prev_whole_exact_now_wrong": 87,
+            "wrong_nodes_both_prev_correct": 1324
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 2487,
+            "nodes": 8192,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 3287
+          }
+        ]
+      },
+      "64-32-random": {
+        "n": 128,
+        "whole": 0,
+        "node": 2749,
+        "nodes": 8192,
+        "nonpermutation": 128
+      },
+      "64-32-cf": {
+        "n": 128,
+        "both": 0,
+        "first": 0,
+        "second": 0
+      },
+      "128-64-cycle": {
+        "n": 128,
+        "whole": 0,
+        "node": 207,
+        "nodes": 16384,
+        "nonpermutation": 128,
+        "trace": [
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 16384,
+            "nodes": 16384,
+            "nonpermutation": 0
+          },
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 16384,
+            "nodes": 16384,
+            "nonpermutation": 0,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 0
+          },
+          {
+            "n": 128,
+            "whole": 121,
+            "node": 16377,
+            "nodes": 16384,
+            "nonpermutation": 7,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 7,
+            "wrong_nodes_both_prev_correct": 7
+          },
+          {
+            "n": 128,
+            "whole": 30,
+            "node": 16164,
+            "nodes": 16384,
+            "nonpermutation": 98,
+            "prev_whole_exact": 121,
+            "prev_whole_exact_now_wrong": 91,
+            "wrong_nodes_both_prev_correct": 208
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 11766,
+            "nodes": 16384,
+            "nonpermutation": 128,
+            "prev_whole_exact": 30,
+            "prev_whole_exact_now_wrong": 30,
+            "wrong_nodes_both_prev_correct": 4249
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 2686,
+            "nodes": 16384,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 6049
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 207,
+            "nodes": 16384,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 356
+          }
+        ]
+      },
+      "128-64-random": {
+        "n": 128,
+        "whole": 0,
+        "node": 690,
+        "nodes": 16384,
+        "nonpermutation": 128
+      },
+      "128-64-cf": {
+        "n": 128,
+        "both": 0,
+        "first": 0,
+        "second": 0
+      },
+      "256-64-cycle": {
+        "n": 128,
+        "whole": 0,
+        "node": 134,
+        "nodes": 32768,
+        "nonpermutation": 128,
+        "trace": [
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 32768,
+            "nodes": 32768,
+            "nonpermutation": 0
+          },
+          {
+            "n": 128,
+            "whole": 127,
+            "node": 32767,
+            "nodes": 32768,
+            "nonpermutation": 1,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 1,
+            "wrong_nodes_both_prev_correct": 1
+          },
+          {
+            "n": 128,
+            "whole": 103,
+            "node": 32740,
+            "nodes": 32768,
+            "nonpermutation": 25,
+            "prev_whole_exact": 127,
+            "prev_whole_exact_now_wrong": 24,
+            "wrong_nodes_both_prev_correct": 26
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 31620,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 103,
+            "prev_whole_exact_now_wrong": 103,
+            "wrong_nodes_both_prev_correct": 1107
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 18509,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 12296
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 2238,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 8766
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 134,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 151
+          }
+        ]
+      },
+      "256-64-random": {
+        "n": 128,
+        "whole": 0,
+        "node": 455,
+        "nodes": 32768,
+        "nonpermutation": 128
+      },
+      "256-64-cf": {
+        "n": 128,
+        "both": 0,
+        "first": 0,
+        "second": 0
+      },
+      "256-128-cycle": {
+        "n": 128,
+        "whole": 0,
+        "node": 121,
+        "nodes": 32768,
+        "nonpermutation": 128,
+        "trace": [
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 32768,
+            "nodes": 32768,
+            "nonpermutation": 0
+          },
+          {
+            "n": 128,
+            "whole": 127,
+            "node": 32767,
+            "nodes": 32768,
+            "nonpermutation": 1,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 1,
+            "wrong_nodes_both_prev_correct": 1
+          },
+          {
+            "n": 128,
+            "whole": 95,
+            "node": 32733,
+            "nodes": 32768,
+            "nonpermutation": 33,
+            "prev_whole_exact": 127,
+            "prev_whole_exact_now_wrong": 33,
+            "wrong_nodes_both_prev_correct": 35
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 31582,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 95,
+            "prev_whole_exact_now_wrong": 95,
+            "wrong_nodes_both_prev_correct": 1139
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 18194,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 12528
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 2137,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 8501
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 138,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 114
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 121,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 0
+          }
+        ]
+      },
+      "256-128-random": {
+        "n": 128,
+        "whole": 0,
+        "node": 455,
+        "nodes": 32768,
+        "nonpermutation": 128
+      },
+      "256-128-cf": {
+        "n": 128,
+        "both": 0,
+        "first": 0,
+        "second": 0
+      }
+    },
+    "dynamic-key-42": {
+      "32-16-cycle": {
+        "n": 128,
+        "whole": 1,
+        "node": 3533,
+        "nodes": 4096,
+        "nonpermutation": 127,
+        "trace": [
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 4096,
+            "nodes": 4096,
+            "nonpermutation": 0
+          },
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 4096,
+            "nodes": 4096,
+            "nonpermutation": 0,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 0
+          },
+          {
+            "n": 128,
+            "whole": 127,
+            "node": 4095,
+            "nodes": 4096,
+            "nonpermutation": 1,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 1,
+            "wrong_nodes_both_prev_correct": 1
+          },
+          {
+            "n": 128,
+            "whole": 90,
+            "node": 4052,
+            "nodes": 4096,
+            "nonpermutation": 38,
+            "prev_whole_exact": 127,
+            "prev_whole_exact_now_wrong": 37,
+            "wrong_nodes_both_prev_correct": 43
+          },
+          {
+            "n": 128,
+            "whole": 1,
+            "node": 3533,
+            "nodes": 4096,
+            "nonpermutation": 127,
+            "prev_whole_exact": 90,
+            "prev_whole_exact_now_wrong": 89,
+            "wrong_nodes_both_prev_correct": 493
+          }
+        ]
+      },
+      "32-16-random": {
+        "n": 128,
+        "whole": 2,
+        "node": 3408,
+        "nodes": 4096,
+        "nonpermutation": 126
+      },
+      "32-16-cf": {
+        "n": 128,
+        "both": 0,
+        "first": 2,
+        "second": 3
+      },
+      "64-16-cycle": {
+        "n": 128,
+        "whole": 0,
+        "node": 5464,
+        "nodes": 8192,
+        "nonpermutation": 128,
+        "trace": [
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 8192,
+            "nodes": 8192,
+            "nonpermutation": 0
+          },
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 8192,
+            "nodes": 8192,
+            "nonpermutation": 0,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 0
+          },
+          {
+            "n": 128,
+            "whole": 118,
+            "node": 8182,
+            "nodes": 8192,
+            "nonpermutation": 10,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 10,
+            "wrong_nodes_both_prev_correct": 10
+          },
+          {
+            "n": 128,
+            "whole": 14,
+            "node": 7858,
+            "nodes": 8192,
+            "nonpermutation": 114,
+            "prev_whole_exact": 118,
+            "prev_whole_exact_now_wrong": 104,
+            "wrong_nodes_both_prev_correct": 321
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 5464,
+            "nodes": 8192,
+            "nonpermutation": 128,
+            "prev_whole_exact": 14,
+            "prev_whole_exact_now_wrong": 14,
+            "wrong_nodes_both_prev_correct": 2168
+          }
+        ]
+      },
+      "64-16-random": {
+        "n": 128,
+        "whole": 0,
+        "node": 5507,
+        "nodes": 8192,
+        "nonpermutation": 128
+      },
+      "64-16-cf": {
+        "n": 128,
+        "both": 0,
+        "first": 0,
+        "second": 0
+      },
+      "64-32-cycle": {
+        "n": 128,
+        "whole": 0,
+        "node": 1508,
+        "nodes": 8192,
+        "nonpermutation": 128,
+        "trace": [
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 8192,
+            "nodes": 8192,
+            "nonpermutation": 0
+          },
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 8192,
+            "nodes": 8192,
+            "nonpermutation": 0,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 0
+          },
+          {
+            "n": 128,
+            "whole": 118,
+            "node": 8180,
+            "nodes": 8192,
+            "nonpermutation": 10,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 10,
+            "wrong_nodes_both_prev_correct": 12
+          },
+          {
+            "n": 128,
+            "whole": 13,
+            "node": 7834,
+            "nodes": 8192,
+            "nonpermutation": 115,
+            "prev_whole_exact": 118,
+            "prev_whole_exact_now_wrong": 105,
+            "wrong_nodes_both_prev_correct": 338
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 5531,
+            "nodes": 8192,
+            "nonpermutation": 128,
+            "prev_whole_exact": 13,
+            "prev_whole_exact_now_wrong": 13,
+            "wrong_nodes_both_prev_correct": 2063
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 1508,
+            "nodes": 8192,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 2490
+          }
+        ]
+      },
+      "64-32-random": {
+        "n": 128,
+        "whole": 0,
+        "node": 1699,
+        "nodes": 8192,
+        "nonpermutation": 128
+      },
+      "64-32-cf": {
+        "n": 128,
+        "both": 0,
+        "first": 0,
+        "second": 0
+      },
+      "128-64-cycle": {
+        "n": 128,
+        "whole": 0,
+        "node": 126,
+        "nodes": 16384,
+        "nonpermutation": 128,
+        "trace": [
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 16384,
+            "nodes": 16384,
+            "nonpermutation": 0
+          },
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 16384,
+            "nodes": 16384,
+            "nonpermutation": 0,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 0
+          },
+          {
+            "n": 128,
+            "whole": 59,
+            "node": 16285,
+            "nodes": 16384,
+            "nonpermutation": 69,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 69,
+            "wrong_nodes_both_prev_correct": 99
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 14523,
+            "nodes": 16384,
+            "nonpermutation": 128,
+            "prev_whole_exact": 59,
+            "prev_whole_exact_now_wrong": 59,
+            "wrong_nodes_both_prev_correct": 1704
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 6805,
+            "nodes": 16384,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 6324
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 739,
+            "nodes": 16384,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 2409
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 126,
+            "nodes": 16384,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 28
+          }
+        ]
+      },
+      "128-64-random": {
+        "n": 128,
+        "whole": 0,
+        "node": 321,
+        "nodes": 16384,
+        "nonpermutation": 128
+      },
+      "128-64-cf": {
+        "n": 128,
+        "both": 0,
+        "first": 0,
+        "second": 0
+      },
+      "256-64-cycle": {
+        "n": 128,
+        "whole": 0,
+        "node": 135,
+        "nodes": 32768,
+        "nonpermutation": 128,
+        "trace": [
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 32768,
+            "nodes": 32768,
+            "nonpermutation": 0
+          },
+          {
+            "n": 128,
+            "whole": 116,
+            "node": 32756,
+            "nodes": 32768,
+            "nonpermutation": 12,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 12,
+            "wrong_nodes_both_prev_correct": 12
+          },
+          {
+            "n": 128,
+            "whole": 1,
+            "node": 31955,
+            "nodes": 32768,
+            "nonpermutation": 127,
+            "prev_whole_exact": 116,
+            "prev_whole_exact_now_wrong": 115,
+            "wrong_nodes_both_prev_correct": 798
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 23454,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 1,
+            "prev_whole_exact_now_wrong": 1,
+            "wrong_nodes_both_prev_correct": 7959
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 5070,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 12293
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 162,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 747
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 135,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 0
+          }
+        ]
+      },
+      "256-64-random": {
+        "n": 128,
+        "whole": 0,
+        "node": 192,
+        "nodes": 32768,
+        "nonpermutation": 128
+      },
+      "256-64-cf": {
+        "n": 128,
+        "both": 0,
+        "first": 0,
+        "second": 0
+      },
+      "256-128-cycle": {
+        "n": 128,
+        "whole": 0,
+        "node": 147,
+        "nodes": 32768,
+        "nonpermutation": 128,
+        "trace": [
+          {
+            "n": 128,
+            "whole": 128,
+            "node": 32768,
+            "nodes": 32768,
+            "nonpermutation": 0
+          },
+          {
+            "n": 128,
+            "whole": 116,
+            "node": 32754,
+            "nodes": 32768,
+            "nonpermutation": 12,
+            "prev_whole_exact": 128,
+            "prev_whole_exact_now_wrong": 12,
+            "wrong_nodes_both_prev_correct": 14
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 32007,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 116,
+            "prev_whole_exact_now_wrong": 116,
+            "wrong_nodes_both_prev_correct": 748
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 23322,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 8164
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 5047,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 12122
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 204,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 766
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 127,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 1
+          },
+          {
+            "n": 128,
+            "whole": 0,
+            "node": 147,
+            "nodes": 32768,
+            "nonpermutation": 128,
+            "prev_whole_exact": 0,
+            "prev_whole_exact_now_wrong": 0,
+            "wrong_nodes_both_prev_correct": 0
+          }
+        ]
+      },
+      "256-128-random": {
+        "n": 128,
+        "whole": 0,
+        "node": 151,
+        "nodes": 32768,
+        "nonpermutation": 128
+      },
+      "256-128-cf": {
+        "n": 128,
+        "both": 0,
+        "first": 0,
+        "second": 0
+      }
+    }
+  }
+}

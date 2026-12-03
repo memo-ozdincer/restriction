@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/Users/memoozdincer/Documents/Research/human/rrl/research/experiments/moonshot_council_20261203/reuse_llm_pilot/frozen.py", line 132, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/private/tmp/kohli-reuse-env/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+  File "/Users/memoozdincer/Documents/Research/human/rrl/research/experiments/moonshot_council_20261203/reuse_llm_pilot/frozen.py", line 96, in main
+    xs,ys=zip(*official[i:i+8]);z,h=fwd(m,list(xs),8,q.device);res=summarize(z,list(ys));res['target']=list(ys);result['native_gate'].append(res)
+                                    ~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/memoozdincer/Documents/Research/human/rrl/research/experiments/moonshot_council_20261203/reuse_llm_pilot/frozen.py", line 80, in fwd
+    assert len(records)==steps and torch.equal(z,records[-1])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

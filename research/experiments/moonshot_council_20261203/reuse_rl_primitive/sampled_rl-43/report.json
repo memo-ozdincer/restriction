@@ -1,0 +1,58 @@
+{
+  "seed": 43,
+  "mode": "sampled_rl",
+  "params": 44096,
+  "init_sha": "e8749120390e6983e11dc8689c8b85ffdf56a79e3724eb2624c30de51d6397f4",
+  "stages": [
+    {
+      "stage": 1,
+      "steps": 3000,
+      "roots": 96000,
+      "proposal_maps": 12288000,
+      "mixed_groups": 4276,
+      "verified_successes": 7090359,
+      "block_node_ticks": 197376,
+      "attention_pair_ticks": 789504,
+      "train_sha": "8981cfa7915a3bb3385009f4701aafad41d02e6e602758a24d0c7803779c47dd",
+      "action_sha": "ced4ec46d4b87fb8e0f6a5979c301367fc2d65fc02094333ce156a5e30462204",
+      "reward_sha": "4405b90fec5097261a8e0e2545daf8e09e41159e1326019e0cedf40f5a6ab2b0",
+      "native": {
+        "4-1-cycle": {
+          "n": 128,
+          "whole": 128,
+          "nodes": 512,
+          "total_nodes": 512
+        },
+        "4-1-random": {
+          "n": 128,
+          "whole": 128,
+          "nodes": 512,
+          "total_nodes": 512
+        },
+        "4-2-cycle": {
+          "n": 128,
+          "whole": 0,
+          "nodes": 23,
+          "total_nodes": 512
+        },
+        "4-2-random": {
+          "n": 128,
+          "whole": 44,
+          "nodes": 231,
+          "total_nodes": 512
+        },
+        "cf": {
+          "n": 128,
+          "first": 0,
+          "second": 47,
+          "both": 0
+        }
+      },
+      "qualified": false,
+      "model_sha": "ebc0983dd060fe5956148ce0edf94e1e8a339c716c72cb507603166beed4ce88",
+      "runtime_s": 8.375890970230103
+    }
+  ],
+  "final_qualified": false,
+  "torch": "2.15.0"
+}
