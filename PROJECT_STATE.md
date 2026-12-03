@@ -3,6 +3,12 @@
 Last updated 2026-12-03
 
 
+## Two exact barriers in construction search
+
+On the ten-bit distance-four code, unrestricted tie-breaking under the native maximum-degree rule loses every optimal completion at choice eleven. A single uniformly timed random legal choice followed by ordinary greedy produced 23 optimal codes in 4,096 attempts, even as mean size fell. [Replay](research/experiments/code_blind_timing/README.md) · [Isometry census and exact action probabilities](research/experiments/code_trade_probe/README.md).
+
+Wang's published 28-channel sorting network requires all five remaining layers after its first eight. Twenty-five original inputs witness the obstruction on one output. Every tested single edit of layer eight also fails. Cut seven remains open. At widths six and eight, states differing in one word can have incompatible completions, and small classical checks resolve the matched hard eight-wire panel. [28-channel search](research/experiments/sort28_window/README.md) · [Independent audit](research/experiments/sort_completion_audit/README.md) · [Small-width controls](research/experiments/sort_completion_probe/README.md).
+
 ## Exact code-construction calibration
 
 On the classical ten-bit distance-four code, incumbent-ranked symmetry selection stalled at 24 words and direct greedy reached 36. An orbit-based depth-first search recovered the known optimum of 40 in 448 calls. Cut the conjugate-ranking proposal. [Runs and verified witness](research/experiments/code_orbits/README.md).

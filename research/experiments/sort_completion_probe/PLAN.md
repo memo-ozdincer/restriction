@@ -1,0 +1,7 @@
+# Exact two-layer sorting continuations
+
+A legal prefix is a sequence of full comparator matchings; on channels indexed low to high, comparator (i,j) puts the smaller bit on i. Every state is the distinct set of binary output words for the full input cube. Hypothesis before measurement: even equal profiles of output counts separately at every Hamming weight conceal both feasible and impossible two-layer completions. Each suffix may use any partial matching in either layer. We will count all syntactic two-layer completions and independently replay witnesses. An empty layer is allowed.
+
+Run all three-layer full-matching prefixes on six channels and 5,000 sampled four-layer full-matching prefixes on eight channels with an equal mixture of uniform, low-output tournament and randomized greedy prefix construction (strata alternate modulo three). Record seeds and the full prefix, per-weight counts, number of valid suffixes, and first verified witness. Look for a failing state where each weight class is solvable on its own; extract an inclusion-minimal joint obstruction and compare its nearby matched successful state. Also check simple classical rankings based on output count and the published window-size heuristic. Equal profiles with a genuine split motivate investigating prefix choice, but alone establish no walltime, learning, or record advantage. No split ends this version.
+
+CPU-only exact finite computation; no model, labels in training, or times extrapolated to 28 channels. Inspect sharp cases before proposing methods.

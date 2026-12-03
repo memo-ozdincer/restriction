@@ -1,0 +1,12 @@
+# A single blind move lowers the mean and unlocks the known optimum
+
+Starting with all ten-bit words available, choose a word of maximum compatibility degree, then retain only words at distance at least four from it. Continue to maximality. The intervention draws a step uniformly from 1 to 40 before each attempt. At that step choose uniformly among all legal words, then immediately restore the identical ordinary policy. If the run has already ended, leave it ended. The code receives neither a solution nor an informed time or word. The paired policies use the same tie-breaking seed and a separate timing generator. We chose this test after examining earlier trajectories and knowing that a specially timed move could work.
+
+| Arm | 40-word optimal witnesses | Mean terminal size | Degree evaluations |
+| --- | ---: | ---: | ---: |
+| Ordinary greedy | 0 / 4,096 | 35.0352 | 35,502,968 |
+| One uniformly timed legal choice | 23 / 4,096 | 33.7620 | 33,416,118 |
+
+The first optimal code occurred on attempt 12. Successful deviations occurred at steps 5, 6, 7, 8 and 9 (3, 6, 4, 4 and 6 times respectively). All 4,096 attempts count, including 508 that ended before the scheduled choice. Among paired runs the altered run finished smaller 1,492 times, the same size 2,383 times, and larger 221 times. A separate Python checker verified every pairwise distance in every archived run, and replayed all 23 successes, checking the degree of every alternative at every ordinary choice. The 23 hits are successful runs, not a count of inequivalent codes. The endpoint changes interpretation: average code size gets worse; the probability of obtaining a verified optimum becomes positive. Learning, generalization, and superiority over a symmetry-aware classical solver remain untested. [Earlier classical optimum recovery](../code_orbits/README.md) · [Exact privileged and blind action probabilities](../code_trade_probe/)
+
+Local Apple CPU, std::mt19937 construction seeds 700000–704095 and separate timing seed 20261203. clang++ with libc++, -std=c++17 -O3 -mcpu=native. Measured constructor and compression pipeline wall time about 0.81 s for both arms together, excluding compilation and Python verification. Timing is hardware dependent. The objective and encoding coincide with the earlier binary code task. No external dataset or checkpoint. [Plan](PLAN.md) · [Full paths](paths.gz) · [Replayed witnesses](results.json).
