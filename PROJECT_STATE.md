@@ -2877,3 +2877,6 @@ gap survives, simple frames solve all embedded GL3 roots; local Clifford
 frames complementary but not superior to matched T1 sampling. Keep raw
 trajectories and exposure-vs-consolidation question, cull new-method claims.
 CPU only, no cluster allocation.
+
+### AlphaCNOT → latent reasoning design council (2026-12-03)
+[Integrated designs](research/experiments/alphacnot_latent_council_20261203/README.md), [worker brief](research/experiments/alphacnot_latent_council_20261203/WORKER_BRIEF.md). New retrospective Kohli census: 18 of 102 previously-ever-correct harder rows lose all correct readouts within32 loops under ordinary terminal-CE continuation, 8 new rows gain. Separate causal experiment pending. Prioritize exact terminal success-mass and tied-occurrence gradient audit, exact anonymous latent trees, actual Ouro learned-exit joint policy, and dynamic depth access oracle in GL4. Existing stochastic-depth, latent RL, per-use gradient attribution and swaps already published; do not claim them as novelty. GPU login/account checked and worker brief staged with verified checksum; no new allocations.
