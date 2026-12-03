@@ -2,6 +2,10 @@
 
 Last updated 2026-12-03
 
+## When compiler-aware selection pays off on a physical CPU
+
+On Trillium's EPYC 9655 a universal eight-wire affine kernel beat selecting from eight classical XOR programs on every one of 100 maps at all three tested batch sizes. On wider public maps the specialized affine kernel beat the available XOR families on 45/52 labels at both batch sizes. A separate repair-based tour selector lost to shortest-draft-first on fresh clustered TSP50 under the same number of 2-opt evaluations. [CPU results and timed candidates](research/experiments/selection_gfni/README.md) · [Tour trajectories and controls](research/experiments/selection_racing_tours/README.md).
+
 
 ## Consequences of allowing alternative moves and schedules
 
