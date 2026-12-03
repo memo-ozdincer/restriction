@@ -1,0 +1,7 @@
+# Selection versus ordinary postprocessing
+
+Hypothesis: compiling only the raw winner may explain the whole AlphaCNOT gain. Compare first 8/50 per-target candidates, native-cost first vs compile all, same local exact five-wire pass. Recheck archived panel identity, timing, query counts, actual author baseline, and routing certificate admissibility with exact independent projected-cost checks. Restrict conclusions to the implemented solver and hardware assumptions.
+
+The eight-proposal winner-first control could discard equal-length drafts. Before running, test whether compiling all raw ties suffices on the 100 locked targets; also admit one additional raw gate and compare all eight. Count exact strict gains and compilation calls across each cutoff. A strict all-vs-ties improvement proves every winning draft was initially longer on that root.
+
+We found 35 strict ranking reversals. Before generating outputs, fix seed 814902 and take 100 fresh matrices disjoint from every previous panel. Fix 8 frame order, fixed two-item shortlist. Compare two raw shortest then five-wire, four-wire-compiled score top two then five-wire on the original raw circuits, raw+1 inclusive then five-wire, and all then five-wire. Break ties by original frame order. Count both four- and five-wire calls and measure actual elapsed deployment time with both compilers and independent verification; report setup separately. No tuning. Stop after this test.
