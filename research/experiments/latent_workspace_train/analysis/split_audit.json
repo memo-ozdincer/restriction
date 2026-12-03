@@ -1,0 +1,1339 @@
+{
+  "splits": {
+    "train": {
+      "n": 384,
+      "unique_families": 169,
+      "by_depth": {
+        "4": 233,
+        "2": 69,
+        "3": 82
+      },
+      "changed_register_counts": {
+        "1": 305,
+        "2": 79
+      },
+      "sha256": "9f5b6392a9369f9bb5642f8d62951aeec44e6244496af6a994affd89d803c7f8"
+    },
+    "dev": {
+      "n": 6,
+      "unique_families": 6,
+      "by_depth": {
+        "3": 2,
+        "4": 4
+      },
+      "changed_register_counts": {
+        "1": 6
+      },
+      "sha256": "6c16a8e51404d6cc17d03c8c31d4b66d7ab7eaf6c06a07f80bed095a67dcd94e"
+    },
+    "test": {
+      "n": 26,
+      "unique_families": 26,
+      "by_depth": {
+        "3": 6,
+        "4": 10,
+        "5": 5,
+        "6": 5
+      },
+      "changed_register_counts": {
+        "1": 17,
+        "2": 9
+      },
+      "sha256": "86f5096f013e56916f1c568792aa5cd2792183ed869e33bae6ae9491267acebb"
+    }
+  },
+  "training_fitted_blind": {
+    "mode_by_query": {
+      "0+0": 1,
+      "0+1": 2,
+      "0+2": 3,
+      "1+0": 1,
+      "1+1": 2,
+      "1+2": 3,
+      "2+0": 4,
+      "2+1": 5,
+      "2+2": 6
+    },
+    "metrics": {
+      "dev/add0": {
+        "single": {
+          "n": 36,
+          "correct": 8,
+          "digit_correct": 8
+        },
+        "suite": {
+          "n": 12,
+          "exact": 1
+        },
+        "family": {
+          "n": 6,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "1",
+            17
+          ],
+          [
+            "4",
+            11
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 12,
+            "both_correct": 3,
+            "digit_both_correct": 3,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.25,
+            "families": 6
+          },
+          "changed": {
+            "n": 6,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 6
+          }
+        }
+      },
+      "dev/add1": {
+        "single": {
+          "n": 36,
+          "correct": 8,
+          "digit_correct": 8
+        },
+        "suite": {
+          "n": 12,
+          "exact": 1
+        },
+        "family": {
+          "n": 6,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "2",
+            17
+          ],
+          [
+            "5",
+            11
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 12,
+            "both_correct": 3,
+            "digit_both_correct": 3,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.25,
+            "families": 6
+          },
+          "changed": {
+            "n": 6,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 6
+          }
+        }
+      },
+      "dev/add2": {
+        "single": {
+          "n": 36,
+          "correct": 8,
+          "digit_correct": 8
+        },
+        "suite": {
+          "n": 12,
+          "exact": 1
+        },
+        "family": {
+          "n": 6,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "3",
+            17
+          ],
+          [
+            "6",
+            11
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 12,
+            "both_correct": 3,
+            "digit_both_correct": 3,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.25,
+            "families": 6
+          },
+          "changed": {
+            "n": 6,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 6
+          }
+        }
+      },
+      "dev/all": {
+        "single": {
+          "n": 108,
+          "correct": 24,
+          "digit_correct": 24
+        },
+        "suite": {
+          "n": 12,
+          "exact": 1
+        },
+        "family": {
+          "n": 6,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "1",
+            17
+          ],
+          [
+            "2",
+            17
+          ],
+          [
+            "3",
+            17
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 36,
+            "both_correct": 9,
+            "digit_both_correct": 9,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.25,
+            "families": 6
+          },
+          "changed": {
+            "n": 18,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 6
+          }
+        }
+      },
+      "dev/depth3": {
+        "single": {
+          "n": 36,
+          "correct": 15,
+          "digit_correct": 15
+        },
+        "suite": {
+          "n": 4,
+          "exact": 1
+        },
+        "family": {
+          "n": 2,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "1",
+            4
+          ],
+          [
+            "2",
+            4
+          ],
+          [
+            "3",
+            4
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 12,
+            "both_correct": 6,
+            "digit_both_correct": 6,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.5,
+            "families": 2
+          },
+          "changed": {
+            "n": 6,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 2
+          }
+        }
+      },
+      "dev/depth4": {
+        "single": {
+          "n": 72,
+          "correct": 9,
+          "digit_correct": 9
+        },
+        "suite": {
+          "n": 8,
+          "exact": 0
+        },
+        "family": {
+          "n": 4,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "1",
+            13
+          ],
+          [
+            "2",
+            13
+          ],
+          [
+            "3",
+            13
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 24,
+            "both_correct": 3,
+            "digit_both_correct": 3,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.125,
+            "families": 4
+          },
+          "changed": {
+            "n": 12,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 4
+          }
+        }
+      },
+      "dev/native_depth": {
+        "single": {
+          "n": 108,
+          "correct": 24,
+          "digit_correct": 24
+        },
+        "suite": {
+          "n": 12,
+          "exact": 1
+        },
+        "family": {
+          "n": 6,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "1",
+            17
+          ],
+          [
+            "2",
+            17
+          ],
+          [
+            "3",
+            17
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 36,
+            "both_correct": 9,
+            "digit_both_correct": 9,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.25,
+            "families": 6
+          },
+          "changed": {
+            "n": 18,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 6
+          }
+        }
+      },
+      "dev/native_questions": {
+        "single": {
+          "n": 72,
+          "correct": 16,
+          "digit_correct": 16
+        },
+        "suite": {
+          "n": 12,
+          "exact": 1
+        },
+        "family": {
+          "n": 6,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "1",
+            17
+          ],
+          [
+            "2",
+            17
+          ],
+          [
+            "4",
+            11
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 24,
+            "both_correct": 6,
+            "digit_both_correct": 6,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.25,
+            "families": 6
+          },
+          "changed": {
+            "n": 12,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 6
+          }
+        }
+      },
+      "dev/new_questions": {
+        "single": {
+          "n": 36,
+          "correct": 8,
+          "digit_correct": 8
+        },
+        "suite": {
+          "n": 12,
+          "exact": 1
+        },
+        "family": {
+          "n": 6,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "3",
+            17
+          ],
+          [
+            "6",
+            11
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 12,
+            "both_correct": 3,
+            "digit_both_correct": 3,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.25,
+            "families": 6
+          },
+          "changed": {
+            "n": 6,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 6
+          }
+        }
+      },
+      "dev/seen_depth_native_questions": {
+        "single": {
+          "n": 72,
+          "correct": 16,
+          "digit_correct": 16
+        },
+        "suite": {
+          "n": 12,
+          "exact": 1
+        },
+        "family": {
+          "n": 6,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "1",
+            17
+          ],
+          [
+            "2",
+            17
+          ],
+          [
+            "4",
+            11
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 24,
+            "both_correct": 6,
+            "digit_both_correct": 6,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.25,
+            "families": 6
+          },
+          "changed": {
+            "n": 12,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 6
+          }
+        }
+      },
+      "dev/seen_depth_new_questions": {
+        "single": {
+          "n": 36,
+          "correct": 8,
+          "digit_correct": 8
+        },
+        "suite": {
+          "n": 12,
+          "exact": 1
+        },
+        "family": {
+          "n": 6,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "3",
+            17
+          ],
+          [
+            "6",
+            11
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 12,
+            "both_correct": 3,
+            "digit_both_correct": 3,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.25,
+            "families": 6
+          },
+          "changed": {
+            "n": 6,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 6
+          }
+        }
+      },
+      "test/add0": {
+        "single": {
+          "n": 156,
+          "correct": 29,
+          "digit_correct": 29
+        },
+        "suite": {
+          "n": 52,
+          "exact": 1
+        },
+        "family": {
+          "n": 26,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "1",
+            85
+          ],
+          [
+            "4",
+            42
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 43,
+            "both_correct": 8,
+            "digit_both_correct": 8,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.17307692307692307,
+            "families": 26
+          },
+          "changed": {
+            "n": 35,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 26
+          }
+        }
+      },
+      "test/add1": {
+        "single": {
+          "n": 156,
+          "correct": 29,
+          "digit_correct": 29
+        },
+        "suite": {
+          "n": 52,
+          "exact": 1
+        },
+        "family": {
+          "n": 26,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "2",
+            85
+          ],
+          [
+            "5",
+            42
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 43,
+            "both_correct": 8,
+            "digit_both_correct": 8,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.17307692307692307,
+            "families": 26
+          },
+          "changed": {
+            "n": 35,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 26
+          }
+        }
+      },
+      "test/add2": {
+        "single": {
+          "n": 156,
+          "correct": 29,
+          "digit_correct": 29
+        },
+        "suite": {
+          "n": 52,
+          "exact": 1
+        },
+        "family": {
+          "n": 26,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "3",
+            85
+          ],
+          [
+            "6",
+            42
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 43,
+            "both_correct": 8,
+            "digit_both_correct": 8,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.17307692307692307,
+            "families": 26
+          },
+          "changed": {
+            "n": 35,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 26
+          }
+        }
+      },
+      "test/all": {
+        "single": {
+          "n": 468,
+          "correct": 87,
+          "digit_correct": 87
+        },
+        "suite": {
+          "n": 52,
+          "exact": 1
+        },
+        "family": {
+          "n": 26,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "1",
+            85
+          ],
+          [
+            "2",
+            85
+          ],
+          [
+            "3",
+            85
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 129,
+            "both_correct": 24,
+            "digit_both_correct": 24,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.17307692307692307,
+            "families": 26
+          },
+          "changed": {
+            "n": 105,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 26
+          }
+        }
+      },
+      "test/depth3": {
+        "single": {
+          "n": 108,
+          "correct": 24,
+          "digit_correct": 24
+        },
+        "suite": {
+          "n": 12,
+          "exact": 0
+        },
+        "family": {
+          "n": 6,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "1",
+            17
+          ],
+          [
+            "2",
+            17
+          ],
+          [
+            "3",
+            17
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 36,
+            "both_correct": 9,
+            "digit_both_correct": 9,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.25,
+            "families": 6
+          },
+          "changed": {
+            "n": 18,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 6
+          }
+        }
+      },
+      "test/depth4": {
+        "single": {
+          "n": 180,
+          "correct": 36,
+          "digit_correct": 36
+        },
+        "suite": {
+          "n": 20,
+          "exact": 1
+        },
+        "family": {
+          "n": 10,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "1",
+            33
+          ],
+          [
+            "2",
+            33
+          ],
+          [
+            "3",
+            33
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 45,
+            "both_correct": 9,
+            "digit_both_correct": 9,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.2,
+            "families": 10
+          },
+          "changed": {
+            "n": 45,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 10
+          }
+        }
+      },
+      "test/depth5": {
+        "single": {
+          "n": 90,
+          "correct": 18,
+          "digit_correct": 18
+        },
+        "suite": {
+          "n": 10,
+          "exact": 0
+        },
+        "family": {
+          "n": 5,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "1",
+            16
+          ],
+          [
+            "2",
+            16
+          ],
+          [
+            "3",
+            16
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 24,
+            "both_correct": 3,
+            "digit_both_correct": 3,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.1,
+            "families": 5
+          },
+          "changed": {
+            "n": 21,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 5
+          }
+        }
+      },
+      "test/depth6": {
+        "single": {
+          "n": 90,
+          "correct": 9,
+          "digit_correct": 9
+        },
+        "suite": {
+          "n": 10,
+          "exact": 0
+        },
+        "family": {
+          "n": 5,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "1",
+            19
+          ],
+          [
+            "2",
+            19
+          ],
+          [
+            "3",
+            19
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 24,
+            "both_correct": 3,
+            "digit_both_correct": 3,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.1,
+            "families": 5
+          },
+          "changed": {
+            "n": 21,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 5
+          }
+        }
+      },
+      "test/native_depth": {
+        "single": {
+          "n": 288,
+          "correct": 60,
+          "digit_correct": 60
+        },
+        "suite": {
+          "n": 32,
+          "exact": 1
+        },
+        "family": {
+          "n": 16,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "1",
+            50
+          ],
+          [
+            "2",
+            50
+          ],
+          [
+            "3",
+            50
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 81,
+            "both_correct": 18,
+            "digit_both_correct": 18,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.21875,
+            "families": 16
+          },
+          "changed": {
+            "n": 63,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 16
+          }
+        }
+      },
+      "test/native_questions": {
+        "single": {
+          "n": 312,
+          "correct": 58,
+          "digit_correct": 58
+        },
+        "suite": {
+          "n": 52,
+          "exact": 1
+        },
+        "family": {
+          "n": 26,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "1",
+            85
+          ],
+          [
+            "2",
+            85
+          ],
+          [
+            "4",
+            42
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 86,
+            "both_correct": 16,
+            "digit_both_correct": 16,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.17307692307692307,
+            "families": 26
+          },
+          "changed": {
+            "n": 70,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 26
+          }
+        }
+      },
+      "test/new_depth": {
+        "single": {
+          "n": 180,
+          "correct": 27,
+          "digit_correct": 27
+        },
+        "suite": {
+          "n": 20,
+          "exact": 0
+        },
+        "family": {
+          "n": 10,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "1",
+            35
+          ],
+          [
+            "2",
+            35
+          ],
+          [
+            "3",
+            35
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 48,
+            "both_correct": 6,
+            "digit_both_correct": 6,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.1,
+            "families": 10
+          },
+          "changed": {
+            "n": 42,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 10
+          }
+        }
+      },
+      "test/new_depth_native_questions": {
+        "single": {
+          "n": 120,
+          "correct": 18,
+          "digit_correct": 18
+        },
+        "suite": {
+          "n": 20,
+          "exact": 0
+        },
+        "family": {
+          "n": 10,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "1",
+            35
+          ],
+          [
+            "2",
+            35
+          ],
+          [
+            "4",
+            16
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 32,
+            "both_correct": 4,
+            "digit_both_correct": 4,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.1,
+            "families": 10
+          },
+          "changed": {
+            "n": 28,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 10
+          }
+        }
+      },
+      "test/new_depth_new_questions": {
+        "single": {
+          "n": 60,
+          "correct": 9,
+          "digit_correct": 9
+        },
+        "suite": {
+          "n": 20,
+          "exact": 0
+        },
+        "family": {
+          "n": 10,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "3",
+            35
+          ],
+          [
+            "6",
+            16
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 16,
+            "both_correct": 2,
+            "digit_both_correct": 2,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.1,
+            "families": 10
+          },
+          "changed": {
+            "n": 14,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 10
+          }
+        }
+      },
+      "test/new_questions": {
+        "single": {
+          "n": 156,
+          "correct": 29,
+          "digit_correct": 29
+        },
+        "suite": {
+          "n": 52,
+          "exact": 1
+        },
+        "family": {
+          "n": 26,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "3",
+            85
+          ],
+          [
+            "6",
+            42
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 43,
+            "both_correct": 8,
+            "digit_both_correct": 8,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.17307692307692307,
+            "families": 26
+          },
+          "changed": {
+            "n": 35,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 26
+          }
+        }
+      },
+      "test/seen_depth_native_questions": {
+        "single": {
+          "n": 192,
+          "correct": 40,
+          "digit_correct": 40
+        },
+        "suite": {
+          "n": 32,
+          "exact": 1
+        },
+        "family": {
+          "n": 16,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "1",
+            50
+          ],
+          [
+            "2",
+            50
+          ],
+          [
+            "4",
+            26
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 54,
+            "both_correct": 12,
+            "digit_both_correct": 12,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.21875,
+            "families": 16
+          },
+          "changed": {
+            "n": 42,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 16
+          }
+        }
+      },
+      "test/seen_depth_new_questions": {
+        "single": {
+          "n": 96,
+          "correct": 20,
+          "digit_correct": 20
+        },
+        "suite": {
+          "n": 32,
+          "exact": 1
+        },
+        "family": {
+          "n": 16,
+          "exact": 0
+        },
+        "common_wrong_outputs": [
+          [
+            "3",
+            50
+          ],
+          [
+            "6",
+            26
+          ]
+        ],
+        "pairs": {
+          "invariant": {
+            "n": 27,
+            "both_correct": 6,
+            "digit_both_correct": 6,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.21875,
+            "families": 16
+          },
+          "changed": {
+            "n": 21,
+            "both_correct": 0,
+            "digit_both_correct": 0,
+            "changed_prediction": 0,
+            "changed_digit": 0,
+            "mean_family_both_correct": 0.0,
+            "families": 16
+          }
+        }
+      }
+    }
+  }
+}

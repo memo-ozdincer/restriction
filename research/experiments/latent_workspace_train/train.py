@@ -60,7 +60,10 @@ def logits(model,examples,vis):
     if vis!='full':
         for i,z in enumerate(examples):
             first,sep,q=z['edges']
-            m[i,:,q:,first:(sep if vis=='sealed' else q)]=neg
+            if isinstance(vis,float):
+                m[i,:,q:,first:sep]=vis
+            else:
+                m[i,:,q:,first:(sep if vis=='sealed' else q)]=neg
     endpoints=torch.tensor([len(z['ids'])-1 for z in examples],device=DEVICE)
     pos,back=endpoints.unique(sorted=True,return_inverse=True)
     out=model(ids,attention_mask={'full_attention':m},use_cache=False,logits_to_keep=pos).logits

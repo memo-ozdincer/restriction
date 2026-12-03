@@ -3,6 +3,10 @@
 Last updated 2026-12-03
 
 
+## Trained Ouro workspace comparison
+
+Two matched terminal-RL arms finished on Trillium. With ordinary source access the trained model solved 69/70 held-out edited pairs, up from 7/70. Under the hard seal it solved 0/70 despite receiving 6,949 verified rewards. Six-line programs in this panel require at most three copy dependencies. Follow-up comparisons test whether fading source access preserves a competent policy and whether its logits distinguish edits even when its greedy outputs fail. [Raw outputs, controls, scope and GPU history](research/experiments/latent_workspace_train/README.md).
+
 ## Looped language-model applications
 
 Frozen Ouro-1.4B H100 pilots separated reading an answer, using it after source attention is removed, and preparing for later questions about a program. Exact final registers yielded 288/288 on the attainable three-register suite. A self-authored note changed which complete suites were solved. [Results, raw trajectories and next training design](research/experiments/latent_applications/README.md). GPU workers use [ssh trillium](cluster/TRILLIUM_GPU_QUICKSTART.md).
