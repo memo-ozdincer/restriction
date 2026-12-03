@@ -1,0 +1,211 @@
+{
+  "rows": [
+    {
+      "i": 0,
+      "root": 7723,
+      "budget": 5,
+      "q_log": -60.42314338690102,
+      "q_exact": 5.735380663834547e-27,
+      "q_archive": 5.7353806638345325e-27,
+      "target_endpoint_rank": 16,
+      "reachable_endpoints": 8001,
+      "dp_transitions": 1209600,
+      "arms": {
+        "T1": {
+          "success": 0,
+          "first": null,
+          "unique_paths": 2,
+          "unique_failures": 2,
+          "repeat_failed_paths": 1022,
+          "unique_failed_endpoints": 2,
+          "repeat_failed_endpoints": 1022,
+          "unique_success_paths": 0,
+          "first_native_logp": null,
+          "first_log_remaining": null,
+          "final_log_remaining": 0.0,
+          "coverage": {
+            "1": false,
+            "4": false,
+            "16": false,
+            "32": false,
+            "64": false,
+            "128": false,
+            "256": false,
+            "512": false,
+            "1024": false
+          }
+        },
+        "T2": {
+          "success": 0,
+          "first": null,
+          "unique_paths": 3,
+          "unique_failures": 3,
+          "repeat_failed_paths": 1021,
+          "unique_failed_endpoints": 3,
+          "repeat_failed_endpoints": 1021,
+          "unique_success_paths": 0,
+          "first_native_logp": null,
+          "first_log_remaining": null,
+          "final_log_remaining": 0.0,
+          "coverage": {
+            "1": false,
+            "4": false,
+            "16": false,
+            "32": false,
+            "64": false,
+            "128": false,
+            "256": false,
+            "512": false,
+            "1024": false
+          }
+        },
+        "T4": {
+          "success": 0,
+          "first": null,
+          "unique_paths": 7,
+          "unique_failures": 7,
+          "repeat_failed_paths": 1017,
+          "unique_failed_endpoints": 6,
+          "repeat_failed_endpoints": 1018,
+          "unique_success_paths": 0,
+          "first_native_logp": null,
+          "first_log_remaining": null,
+          "final_log_remaining": 0.0,
+          "coverage": {
+            "1": false,
+            "4": false,
+            "16": false,
+            "32": false,
+            "64": false,
+            "128": false,
+            "256": false,
+            "512": false,
+            "1024": false
+          }
+        },
+        "T8": {
+          "success": 2,
+          "first": 284,
+          "unique_paths": 27,
+          "unique_failures": 26,
+          "repeat_failed_paths": 996,
+          "unique_failed_endpoints": 14,
+          "repeat_failed_endpoints": 1008,
+          "unique_success_paths": 1,
+          "first_native_logp": -60.42314338690102,
+          "first_log_remaining": 0.0,
+          "final_log_remaining": 0.0,
+          "coverage": {
+            "1": false,
+            "4": false,
+            "16": false,
+            "32": false,
+            "64": false,
+            "128": false,
+            "256": false,
+            "512": true,
+            "1024": true
+          }
+        },
+        "failure-path": {
+          "success": 979,
+          "first": 32,
+          "unique_paths": 46,
+          "unique_failures": 45,
+          "repeat_failed_paths": 0,
+          "unique_failed_endpoints": 22,
+          "repeat_failed_endpoints": 23,
+          "unique_success_paths": 1,
+          "first_native_logp": -60.42314338690102,
+          "first_log_remaining": -60.15492517464092,
+          "final_log_remaining": -60.421914552438636,
+          "coverage": {
+            "1": false,
+            "4": false,
+            "16": false,
+            "32": true,
+            "64": true,
+            "128": true,
+            "256": true,
+            "512": true,
+            "1024": true
+          }
+        },
+        "all-path": {
+          "success": 2,
+          "first": 32,
+          "unique_paths": 1024,
+          "unique_failures": 1022,
+          "repeat_failed_paths": 0,
+          "unique_failed_endpoints": 251,
+          "repeat_failed_endpoints": 771,
+          "unique_success_paths": 2,
+          "first_native_logp": -60.42314338690102,
+          "first_log_remaining": -60.15492517464092,
+          "final_log_remaining": -145.0373987020841,
+          "coverage": {
+            "1": false,
+            "4": false,
+            "16": false,
+            "32": true,
+            "64": true,
+            "128": true,
+            "256": true,
+            "512": true,
+            "1024": true
+          }
+        },
+        "failure-endpoint": {
+          "success": 1001,
+          "first": 18,
+          "unique_paths": 24,
+          "unique_failures": 23,
+          "repeat_failed_paths": 0,
+          "unique_failed_endpoints": 23,
+          "repeat_failed_endpoints": 0,
+          "unique_success_paths": 1,
+          "first_native_logp": -60.42314338690102,
+          "first_log_remaining": -60.21170148670945,
+          "final_log_remaining": -60.4229768862562,
+          "coverage": {
+            "1": false,
+            "4": false,
+            "16": false,
+            "32": true,
+            "64": true,
+            "128": true,
+            "256": true,
+            "512": true,
+            "1024": true
+          }
+        },
+        "frame-T1": {
+          "success": 995,
+          "first": 1,
+          "unique_paths": 6,
+          "unique_failures": 4,
+          "repeat_failed_paths": 25,
+          "unique_failed_endpoints": 2,
+          "repeat_failed_endpoints": 27,
+          "unique_success_paths": 2,
+          "first_native_logp": -60.42314338690102,
+          "first_log_remaining": 0.0,
+          "final_log_remaining": 0.0,
+          "coverage": {
+            "1": true,
+            "4": true,
+            "16": true,
+            "32": true,
+            "64": true,
+            "128": true,
+            "256": true,
+            "512": true,
+            "1024": true
+          }
+        }
+      },
+      "seconds": 0.431519833044149
+    }
+  ],
+  "seconds": 0.475611082976684
+}

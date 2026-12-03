@@ -1,0 +1,50 @@
+tri0003
+2026-12-03T17:07:58-05:00
+1bbe2299c6f82eab14cc825e705c4ecd7490adfca0351f3a2b4e2d906d66ea89  STOP_PLAN.md
+3e59b55a4fad86da0681dea16c8afda345457a40a7f9ae683c33257cd047a10d  stop.py
+11e3991f2f822169f54bbb1363138a686c6e287be57f562c644b456299682be9  sample_stop.py
+4f537ebc373d7bb6939541cc66126771fadc8a5daa67796a1fd86a95bdebea11  sampler_stop.cpp
+7b89f2e0e5b8a4eacd6ceabeaebe992fb8beb7e24404a4b501a891d7f2a5a32a  train.py
+a81c04b1848f603120138caf680083edba02d4390d65d94a42310e12cd1f7058  baseline.py
+502550a504c6b4eefed21160b8b81a105f761cdd4fe04ab91e684f9dcfa20139  sample.py
+619e714b1f8dd0b36de26b061dcbddb0697a06ca439acc90b9780276890e6a5a  sampler.cpp
+e15564cbbf9fb404bcbb270ca6526634eddc376804fbac35038aa45c053828f3  source.pt
+
+scontrol show job 3013340
+JobId=3013340 JobName=failure-stop-first
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12241612 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:23 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-12-03T17:07:52 EligibleTime=2026-12-03T17:07:52
+   AccrueTime=2026-12-03T17:07:52
+   StartTime=2026-12-03T17:07:53 EndTime=2026-12-03T17:08:16 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T17:07:53 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login04:1040282
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0003
+   BatchHost=tri0003
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/access-failure-stop-first-20261203-01/stop.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/access-failure-stop-first-20261203-01 --output=/scratch/memoozd/rrl/access-failure-stop-first-20261203-01/%j.log stop.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/access-failure-stop-first-20261203-01 --output=/scratch/memoozd/rrl/access-failure-stop-first-20261203-01/%j.log stop.sbatch
+   WorkDir=/scratch/memoozd/rrl/access-failure-stop-first-20261203-01
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/access-failure-stop-first-20261203-01 --output=/scratch/memoozd/rrl/access-failure-stop-first-20261203-01/%j.log stop.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/access-failure-stop-first-20261203-01/3013340.log
+   TresPerTask=cpu=192
+
+sacct -j 3013340
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3013340      failure-s+ def-zhiji+   00:00:23                         00:00:00   00:00:00      0:0 
+3013340.bat+      batch def-zhiji+   00:00:23                         00:00:00   00:00:00      0:0 
+3013340.ext+     extern def-zhiji+   00:00:23                         00:00:00   00:00:00      0:0 
+

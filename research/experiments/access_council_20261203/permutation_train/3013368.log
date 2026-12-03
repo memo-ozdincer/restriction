@@ -1,0 +1,48 @@
+tri0047
+2026-12-03T17:13:27-05:00
+PLAN.md: OK
+baseline.py: OK
+source.pt: OK
+topk.py: OK
+run.py: OK
+run.sbatch: OK
+smoke.log: OK
+
+scontrol show job 3013368
+JobId=3013368 JobName=access-perm-n8
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12241612 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:31 TimeLimit=00:20:00 TimeMin=N/A
+   SubmitTime=2026-12-03T17:13:22 EligibleTime=2026-12-03T17:13:22
+   AccrueTime=2026-12-03T17:13:22
+   StartTime=2026-12-03T17:13:23 EndTime=2026-12-03T17:13:54 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T17:13:23 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login04:1231800
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0047
+   BatchHost=tri0047
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/access-perm-n8-20261203/run.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/access-perm-n8-20261203 --output=/scratch/memoozd/rrl/access-perm-n8-20261203/%j.log run.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/access-perm-n8-20261203 --output=/scratch/memoozd/rrl/access-perm-n8-20261203/%j.log run.sbatch
+   WorkDir=/scratch/memoozd/rrl/access-perm-n8-20261203
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/access-perm-n8-20261203 --output=/scratch/memoozd/rrl/access-perm-n8-20261203/%j.log run.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/access-perm-n8-20261203/3013368.log
+   TresPerTask=cpu=192
+
+sacct -j 3013368
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3013368      access-pe+ def-zhiji+   00:00:31                         00:00:00   00:00:00      0:0 
+3013368.bat+      batch def-zhiji+   00:00:31                         00:00:00   00:00:00      0:0 
+3013368.ext+     extern def-zhiji+   00:00:31                         00:00:00   00:00:00      0:0 
+

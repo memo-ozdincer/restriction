@@ -1,0 +1,62 @@
+tri0003
+2026-12-03T17:10:11-05:00
+PLAN.md: OK
+baseline.py: OK
+source.pt: OK
+train.py: OK
+sample.py: OK
+sampler.cpp: OK
+topk.py: OK
+run.py: OK
+run.sbatch: OK
+test.log: OK
+topk 50 p2 found 45 proposals 95140 p2q 1.7150257835098615e-10 sec 1.18
+topk 100 p2 found 620 proposals 121214 p2q 0.7492822838243897 sec 1.56
+topk 150 p2 found 763 proposals 123141 p2q 0.8540175223155994 sec 1.72
+topk 200 p2 found 750 proposals 124893 p2q 0.9480139661815825 sec 1.87
+topk 250 p2 found 761 proposals 126551 p2q 0.9884959894112442 sec 2.02
+topk 300 p2 found 756 proposals 128190 p2q 0.8547808362381065 sec 2.18
+topk 350 p2 found 766 proposals 129825 p2q 0.991046255190337 sec 2.33
+topk 400 p2 found 758 proposals 131440 p2q 0.9883830812218513 sec 2.48
+topk 450 p2 found 754 proposals 133057 p2q 0.9664230080506189 sec 2.63
+topk 500 p2 found 740 proposals 134666 p2q 0.9960901245068596 sec 2.78
+FINAL {'mode': 'topk-first', 'source': '1dad2848dc6543d095244c762214c1f1e3922dbaf818a284e5c4baabfbc1c7d4', 'final': 'a2035416bc4097e966563161ca9aa1e21bb3d9ed3ad1eb0282f3ea84b5df44d2', 'physical_proposals': 134666, 'potential_proposals': 2048000, 'uniform_sha': 'e4347fad64d7e86695500cd9fe31155bd4e6da53da4292c1088e94182b2dd6c0', 'root_sha': 'cb13d3ddd55498d5c1627c4686c8c8fd9a8728d0a64eb9694586105c3344ad01', 'steps': 500, 'eval': {'4-1-cycle': 128, '4-1-random': 128, '4-2-cycle': 127, '4-2-random': 128, '4-p2-pair': 127, '6-1-cycle': 128, '6-1-random': 128, '6-2-cycle': 126, '6-2-random': 127, '6-p2-pair': 127, '16-1-cycle': 128, '16-1-random': 128, '16-2-cycle': 110, '16-2-random': 112, '16-p2-pair': 108, '64-1-cycle': 128, '64-1-random': 128, '64-2-cycle': 3, '64-2-random': 4, '64-p2-pair': 4}, 'wall': 2.918020419005188, 'torch': '2.14.1', 'totals': [{'successful_roots': 8000, 'nonidentity_roots': 7993, 'proposals': 8000, 'heap_pushes': 8000, 'sampler_seconds': 0.08847676808363758}, {'successful_roots': 7143, 'nonidentity_roots': 6713, 'proposals': 126666, 'heap_pushes': 448666, 'sampler_seconds': 1.1564757231099065}]}
+
+scontrol show job 3013351
+JobId=3013351 JobName=access-topk-first
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12241612 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:21 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-12-03T17:10:04 EligibleTime=2026-12-03T17:10:04
+   AccrueTime=2026-12-03T17:10:04
+   StartTime=2026-12-03T17:10:05 EndTime=2026-12-03T17:10:26 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T17:10:05 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login04:1104961
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0003
+   BatchHost=tri0003
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/access-topk-first-20261203/run.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/access-topk-first-20261203 --output=/scratch/memoozd/rrl/access-topk-first-20261203/%j.log run.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/access-topk-first-20261203 --output=/scratch/memoozd/rrl/access-topk-first-20261203/%j.log run.sbatch
+   WorkDir=/scratch/memoozd/rrl/access-topk-first-20261203
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/access-topk-first-20261203 --output=/scratch/memoozd/rrl/access-topk-first-20261203/%j.log run.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/access-topk-first-20261203/3013351.log
+   TresPerTask=cpu=192
+
+sacct -j 3013351
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3013351      access-to+ def-zhiji+   00:00:21                         00:00:00   00:00:00      0:0 
+3013351.bat+      batch def-zhiji+   00:00:21                         00:00:00   00:00:00      0:0 
+3013351.ext+     extern def-zhiji+   00:00:21                         00:00:00   00:00:00      0:0 
+
