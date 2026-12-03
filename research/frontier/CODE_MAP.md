@@ -16,7 +16,7 @@
 
 1. Run `python3 scripts/project/frontier.py show Fxx` to identify evidence and relevant owner.
 2. Read track's reusable entrypoints, original plan and verifier, and source hash; inspect existing jobs/results before allocating.
-3. Write a new plan using [registration template](EXPERIMENT_TEMPLATE.md), then a minimal versioned adapter or script; preserve historic source unchanged, pin imports by commit and path. If importing an external runner from old experiment, record exact SHA and CLI. 
+3. Write a new plan using [registration template](EXPERIMENT_TEMPLATE.md), then a minimal versioned adapter or script; preserve historic source unchanged, pin imports by commit and path. If importing an external runner from old experiment, record exact SHA and CLI.
 4. Execute bounded gate only, verify independently and document all failures. No expensive compute simply to reproduce a spectacular aggregate.
 5. Update owner track and registry only when evidence changes; update decision log for discrepancies and PROJECT_STATE at milestone. Run `frontier.py check` prior to commit. Use existing repo conventions for tests and review staged paths for secrets. Never force-push.
 

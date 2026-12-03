@@ -285,4 +285,3 @@ Generated from `findings.json` by `python3 scripts/project/frontier.py markdown`
 **Limit:** Other computational domains negative; four seeds.
 
 [ALCHEMY_DISCOVERY_2026-11-27.md](../../research/ALCHEMY_DISCOVERY_2026-11-27.md)
-
