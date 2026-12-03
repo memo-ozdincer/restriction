@@ -3,6 +3,12 @@
 Last updated 2026-12-03
 
 
+## Learning a departure from the empty start
+
+On the 40-word code, terminal feedback alone selected when and where in the ordinary heuristic ranking to depart once. The empirical arm sweep and Thompson sampling selected step seven, second quartile in all three fits. Independent fresh attempts yielded 1,121/6,144 optimums for that selected arm, 823 for REINFORCE, 34 for an untimed uniform move and zero for ordinary greedy. A classical symmetry-based solver already attains this optimum cheaply. [Clean-root experiment and controls](research/experiments/departure_root_policy/README.md).
+
+After proxy practice, returning to the full 40-word reward yielded seven wins across 262,144 continuation episodes from the four 36-word policies. One 33-word policy showed delayed recovery to 55.54% final access. [Matched-budget forks](research/experiments/departure_recovery/README.md). Widening a 27-channel sorting network also exposed a cost to deleting a gate that was redundant at the original width. The constructive searches on published sorting networks yielded no record improvement. [Allowed changes, exhaustive witnesses and limits](research/experiments/departure_sort_construct/README.md).
+
 ## Practice objectives and exact departures
 
 On the ten-bit code, actual first-action REINFORCE at a fixed sixth-word prefix learned four distinct moves with essentially 55.55% optimum access under full reward. Training to 36 drove every seed below 0.002% strict success. The capped gradient initially improved strict access. [Training curves and exact evaluations](research/experiments/departure_censored/README.md). The trained GL4 circuit policy exhibits a related strict-length versus loose-reliability trade with an independently reconstructed one-extra-gate witness. [Circuit audit](research/experiments/departure_circuit_objective/README.md) · [Independent critique](research/experiments/departure_review/README.md).

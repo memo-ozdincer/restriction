@@ -1,0 +1,24 @@
+# Finding the seventh move from an empty code
+
+Can a searcher discover where to depart from its ordinary heuristic using only a reward for a complete 40-word code? Every attempt starts empty. The searcher specifies one of 40 construction steps and one of four quartiles of the legal moves ranked by compatible degree. At that step the solver picks a random word in that quartile, randomly ordering ties. At every other step it chooses a random maximum-degree word. Each attempt uses fresh native tie choices. The searcher has no access to the previous seventh-word witness, the prefix, or any absolute word identity. The action space explicitly supplies degree ranks, a single departure, the goal size and the horizon. [Prospective design](PLAN.md)
+
+| Fresh full-root attempts | Fit 0 | Fit 1 | Fit 2 | Total |
+| --- | ---: | ---: | ---: | ---: |
+| Stochastic REINFORCE policy | 254 | 181 | 388 | 823/6,144 (13.40%) |
+| Highest empirical arm after balanced exploration | 364 | 369 | 388 | 1,121/6,144 (18.25%) |
+| Uniform departure time and word | 10 | 14 | 10 | 34/6,144 (0.55%) |
+| Ordinary greedy | 0 | 0 | 0 | 0/6,144 |
+
+Both fitting methods got 10,240 complete episodes per fit with matched root seeds. The empirical selector ran 64 trials per arm. All three independent fits chose the seventh step and the second quartile (ranks 25–50% down the sorted list). REINFORCE put over 99.8% mass on its favorite choice in every fit. Its picks were step six, second quartile; step seven, first quartile; and step seven, second quartile. Fresh evaluation was paired by root RNG seeds, so comparison of identical selected arms reuses trajectories; the three fits use disjoint evaluation seed sets. The test evaluates repeatability on one code problem. It does not test transfer to another instance.
+
+Across fitting, REINFORCE produced 3,542 verified-size endpoints against 122 during balanced exploration, at 257,024,281 and 257,111,851 compatible-degree computations respectively. Balanced exploration deliberately reserves all exploitation for deployment. Its superior final yield shows why a bandit learning advantage cannot be inferred from the online totals. An earlier exact classical solver already reaches the known optimum cheaply from a supplied coding-theoretic symmetry. The contribution here is removing the oracle timing, prefix and word identity from the departure experiment. [Classical baseline](../code_orbits/README.md) · [Per-fit results and witnesses](results.json)
+
+Apple CPU, standard libc++/C++17. Compile run.cpp with clang++ -O3 -mcpu=native -std=c++17 and run it from this folder with arguments 0, 1 and 2 separately. audit.py compresses fresh text outputs when present. The independent Python audit checked every pairwise distance on every fresh trajectory, checked native maximal-degree and release rank step by step on the first success per condition/seed, and checked maximality on those witnesses. Each training raw row stores episode index, fit method, simulator seed, chosen arm, terminal length and score count. Each evaluation raw row stores episode, method, seed, step, bin, score count and full trajectory. The policy files contain final action probabilities and sample-and-select reward counts by arm. No model files or external libraries.
+
+## Classical adaptive control and exact deployment rate
+
+Thompson sampling began with independent Beta(1,1) distributions on all 160 arms and received the same binary reward and fitting budget. The best posterior-mean arm was step seven, second quartile in all three fits. With paired test seeds it reproduces the empirical selector’s exact same 1,121 successful episodes. It found 839, 818 and 640 optima *during* fitting, a total of 2,297. This places it between REINFORCE and balanced exploration on the training yield. The selected arm comparison measures fresh restarts on a single task. [Raw controls and exact probabilities](rivals.json)
+
+All six-word ordinary prefixes belong to one Hamming isometry class. Given the earlier exact 40-word access probabilities for each of the 440 individual words, random tie ordering allocates each tied score group uniformly across the ranks it occupies. Weighting groups by their overlap with each 110-word quartile gives exact optimum probabilities of **17/198, 173/990, 2/99 and 0** in descending degree quartile order. Thus the repeated empirical winner has true clean-root success **17.475%** every time it is deployed under this solver. This exact calculation was done after fitting and used no trajectories from fresh evaluation. [Prefix isometry census and individual probabilities](../code_trade_probe/README.md)
+
+For this control compile thompson.cpp in the same way as run.cpp, then run seeds 0 to 2 and execute verify_rivals.py. It checks all 6,144 extra final codes and independently reconstructs each selected arm.
