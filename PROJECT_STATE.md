@@ -7,6 +7,10 @@ Last updated 2026-12-03
 
 The circuit deployment, routing bound, and coding-theory exclusion each produce a measurable consequence. The sorting-network result failed a stronger general-synthesis control. Two Trillium CPU jobs finished the open-code coordinate and word-release sweeps. [Results across four domains, including strong controls](research/COMPUTATIONAL_CONSEQUENCES_2026-12-03.md).
 
+## Which parts of compiler-aware selection transfer?
+
+Screening 50 larger layouts by their known outer-gate cost, then invoking the eight-wire frozen model on eight residuals, nearly matched compiling eight finalists after all fifty neural proposals. On the held-out 9/12/15-wire public panel the two averaged 32.00 and 31.93 gates at 13,631 and 81,511 learned steps. Frozen POMO tours showed strict reversals on 6/64 native uniform instances and 22/64 clustered instances; LKH remained stronger on average. Training a root selector with compiled reward and allocating future proposals by early consensus failed against ordinary controls. [Scaled circuits](research/experiments/selection_scale/README.md) · [Tours](research/experiments/selection_transfer_tours/README.md) · [Terminal reward](research/experiments/selection_training/README.md) · [Budget allocation](research/experiments/selection_allocation/README.md).
+
 ## Compacting neural circuit proposals before selection
 
 On a locked panel of 100 fresh eight-wire matrices, eight AlphaCNOT proposals compiled before selection achieved 18.26 CNOTs per matrix with 17,982 model calls. Fifty raw proposals used 111,379 calls and averaged 18.83 CNOTs; compiling only their final winner brings them to 18.31. With the same eight drafts, choosing first then compiling averages 18.90. Every returned circuit passed all 256 binary inputs. The transferable benefit is saved inference and a better selection among equal-size portfolios. [Method and complete timings](research/experiments/consequence_circuit/README.md).
