@@ -1,0 +1,47 @@
+package main
+
+import "flag"
+
+var pocketMode, pocketHits int
+
+func init() { flag.IntVar(&pocketMode, "open-pocket", 0, "0 off, 1 observe, 2 prune proven corral") }
+func (s *solver) trappedPocket(id int32) bool {
+	lv := s.lv
+	if s.pocketPatterns == nil {
+		s.pocketPatterns = make([][5]int32, 0)
+		for corner := range lv.Wall {
+			if lv.Wall[corner] {
+				continue
+			}
+			xy := func(dx, dy int) int {
+				x, y := corner%lv.W+dx, corner/lv.W+dy
+				if x < 0 || y < 0 || x >= lv.W || x+y*lv.W >= len(lv.Wall) {
+					return -1
+				}
+				return x + y*lv.W
+			}
+			wall := func(v int) bool { return v < 0 || lv.Wall[v] }
+			for _, u := range [][2]int{{0, -1}, {1, 0}, {0, 1}, {-1, 0}} {
+				for _, sign := range []int{-1, 1} {
+					vx, vy := -u[1]*sign, u[0]*sign
+					pos := func(a, b int) int { return xy(a*u[0]+b*vx, a*u[1]+b*vy) }
+					// Original orientation: u points right, v points down from fixed corner.
+					if !(wall(pos(-1, 0)) && wall(pos(0, -1)) && wall(pos(-1, 1)) && wall(pos(-1, 2))) {
+						continue
+					}
+					c, d, b, gap := pos(1, 0), pos(1, 1), pos(0, 2), pos(0, 1)
+					if wall(c) || wall(d) || wall(b) || wall(gap) || lv.Goal[b] || lv.Goal[d] {
+						continue
+					}
+					s.pocketPatterns = append(s.pocketPatterns, [5]int32{int32(corner), int32(c), int32(d), int32(b), int32(gap)})
+				}
+			}
+		}
+	}
+	for _, w := range s.pocketPatterns {
+		if s.occ[w[0]] && s.occ[w[1]] && s.occ[w[2]] && s.occ[w[3]] && s.player[id] != w[4] {
+			return true
+		}
+	}
+	return false
+}

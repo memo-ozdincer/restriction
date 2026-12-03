@@ -1,5 +1,7 @@
 # A redundant gate at 27 wires makes the best tested widening cheaper at 28
 
+**Follow-up.** A single legal retiming of the pruned 27-wire circuit removes its one-gate widening penalty. Among all 95 legal schedules, exactly the 65 that leave a layer free between two specified comparisons admit seven fresh-wire contacts at the successful rank. The fixed-schedule result below still holds. [Retiming experiment and independent verification](../open_sort_retime/README.md)
+
 Wang published a 28-wire sorter with 159 comparators in 13 layers. Restrict its input wire 8 to zero and trace the constant. Six comparisons with that known value become pure routing choices. The remaining 153 gates form a 27-wire sorter. Its seventh-layer comparison between old wires 0 and 4 **never swaps on any 27-wire input**. Erasing it produces a 152-gate sorter with identical wire values at every layer on all 134,217,728 inputs. These are known size/depth benchmarks. [Original construction](https://arxiv.org/abs/2511.04107) · [Maintained size/depth table](https://bertdobbelaere.github.io/sorting_networks.html)
 
 We widened each circuit by inserting a fresh wire at any of the 28 ranks. In each existing layer it may idle or compare with any old wire that is idle in that layer. Comparators are standard ascending, the old gates stay in their original layers, and the new wire stays at its chosen rank. All paths, all choices of partners and all ranks are permitted within this family. The circuit receives ordinary binary inputs on every wire at verification.

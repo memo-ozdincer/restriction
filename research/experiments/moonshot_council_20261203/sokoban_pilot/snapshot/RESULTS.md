@@ -1,4 +1,7 @@
 # Legal native snapshot continuation and exact goal-loss barrier
+
+**December 3 follow-up.** An independent replay and four-box deadlock certificate establish that OTS641 was already unsolvable by push 27, at 17 occupied goals. The next 80 pushes raised occupancy to 25. The restricted barrier below remains valid, but this particular snapshot cannot supply a winning continuation under the full rules. [Certificate and prospective search](../../../open_game_departure/README.md)
+
 CPU job3011368 completed2m53s exit0. Three boards (official unsolved OTS117/641 plus known-other-solver OTS685), actual released solver macro/novelty donor lanes (400k expansions each, 100k/200k/400k raw best dumps). 15 distinct legal snapshots recovered by independently replaying LURD prefixes from the actual board. Full native environment retained (all boxes/goals/walls and player state); upstream reduced frozen-goal residual ignored. Neither 15 snapshot continuations nor paired 15 original native restarts solved at60s. No benefit claim, no RL training. Full source solver JSON traces in results.json; parent donor path/location /scratch/memoozd/rrl/sokoban-native-snapshot-20261203, compact donor and suffix results and selected exact snapshot saved.
 
 ## Exact physical obstruction at the closest actual 641 near miss

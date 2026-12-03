@@ -3,6 +3,10 @@
 Last updated 2026-12-03
 
 
+## Open problems and solver weak points
+
+A complete 95-schedule sorting-network census revises the earlier necessity claim. A single retiming recovers the gate lost by pruning. On the published 159-word constant-weight code, two-word exchanges opened 14 new components with 211,756 states, all exhausted without an immediate improvement. An independently certified Sokoban deadlock precedes the apparent 25/27 near miss by 80 pushes. Blind action voting in the frozen circuit policy improved on greedy decoding, but full-rollout portfolios and ordinary beam search found more optimal circuits. [Cross-domain evidence and limits](research/OPEN_PROBLEM_CONTRIBUTION_2026-12-03.md).
+
 ## Learning a departure from the empty start
 
 On the 40-word code, terminal feedback alone selected when and where in the ordinary heuristic ranking to depart once. The empirical arm sweep and Thompson sampling selected step seven, second quartile in all three fits. Independent fresh attempts yielded 1,121/6,144 optimums for that selected arm, 823 for REINFORCE, 34 for an untimed uniform move and zero for ordinary greedy. A classical symmetry-based solver already attains this optimum cheaply. [Clean-root experiment and controls](research/experiments/departure_root_policy/README.md).
