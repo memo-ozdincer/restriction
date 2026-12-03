@@ -4453,3 +4453,6 @@ decoded and mapping validated; otherwise matched reset explicitly recorded.
 No Gold roots or exact optimal paths enter training. Prior source-style MCTS
 reproduced current validation source settings, not unverified historical
 training. See `research/experiments/alphacnot_deep_20261203/training/PLAN.md`.
+
+### D-GL4-depth-selector-20261203 — flat-return numerical residual
+Original tied GL4 policy and first learned budget selector use float32 standardized returns with epsilon denominator. Independent replay of selector reveals 8,966 of15,482 constant-return groups had nonzero float32 residual advantage. Preserve original frozen core and record discrepancy; rerun selector only with exact zero for constant returns and identical other settings. Corrected result .4730 optimal mass vs .4746 original, fixed4 .4623. Original core not claimed to satisfy exact zero flat-advantage invariant; this is a new exploratory circuit task, not primary Lean trainer. See looped_access/RESULTS.md.

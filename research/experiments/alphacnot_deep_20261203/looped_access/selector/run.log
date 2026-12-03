@@ -1,0 +1,132 @@
+/Users/memoozdincer/Documents/Research/human/rrl/research/experiments/alphacnot_deep_20261203/looped_access/selector/run.py:47: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:821.)
+  hist.append([u,int(done.sum()),float(r.mean()),int(c.sum()),int(n.sum()),int((rg.std(1,unbiased=False)>0).sum()),float(loss)])
+100 [99, 245, 0.7985026240348816, 3042, 802, 11, -0.3130534887313843] 2.1010576670523733
+200 [199, 247, 0.7858073115348816, 3393, 849, 8, -0.1110156998038292] 5.143895458080806
+300 [299, 247, 0.8271483778953552, 2864, 725, 3, -0.06782197952270508] 6.558470542076975
+400 [399, 255, 0.7718098759651184, 3777, 950, 7, -0.006942299660295248] 7.354061208083294
+500 [499, 240, 0.8284505009651184, 2668, 672, 3, -0.03874063491821289] 8.368596042040735
+600 [599, 251, 0.8193359375, 3072, 776, 4, 0.061377864331007004] 9.298581250011921
+/Users/memoozdincer/Documents/Research/human/rrl/research/experiments/alphacnot_deep_20261203/looped_access/selector/run.py:86: RuntimeWarning: Mean of empty slice
+  return dict(exact_q=float(q.mean()),solved=int(done.sum()),optimal=int(opt.sum()),root_optimal=int(opt.reshape(512,32).any(1).sum()),root_solved=int(done.reshape(512,32).any(1).sum()),logical_calls=int(c.sum()),mean_length=float(n[done].mean()))
+/private/tmp/saunshi-cpu-venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+{
+  "initial": {
+    "exact_q": 0.22400602648268542,
+    "solved": 5947,
+    "optimal": 3729,
+    "root_optimal": 373,
+    "root_solved": 503,
+    "logical_calls": 374992,
+    "mean_length": 5.605010929880612
+  },
+  "trained": {
+    "exact_q": 0.4746393469139377,
+    "solved": 9728,
+    "optimal": 7802,
+    "root_optimal": 362,
+    "root_solved": 457,
+    "logical_calls": 360945,
+    "mean_length": 5.302734375
+  },
+  "uniform": {
+    "exact_q": 0.24581631668580728,
+    "solved": 7151,
+    "optimal": 3930,
+    "root_optimal": 387,
+    "root_solved": 507,
+    "logical_calls": 367501,
+    "mean_length": 5.85400643266676
+  },
+  "fixed1_T1": {
+    "exact_q": 0.16154491774838423,
+    "solved": 14160,
+    "optimal": 2623,
+    "root_optimal": 305,
+    "root_solved": 512,
+    "logical_calls": 136275,
+    "mean_length": 7.739194915254237
+  },
+  "fixed1_T2": {
+    "exact_q": 0.061106893596103336,
+    "solved": 9507,
+    "optimal": 1013,
+    "root_optimal": 273,
+    "root_solved": 512,
+    "logical_calls": 164310,
+    "mean_length": 8.602713789839067
+  },
+  "fixed2_T1": {
+    "exact_q": 0.35531916000561703,
+    "solved": 16041,
+    "optimal": 5787,
+    "root_optimal": 343,
+    "root_solved": 512,
+    "logical_calls": 226666,
+    "mean_length": 6.808615422978617
+  },
+  "fixed2_T2": {
+    "exact_q": 0.24840893963212465,
+    "solved": 15378,
+    "optimal": 4055,
+    "root_optimal": 391,
+    "root_solved": 512,
+    "logical_calls": 251664,
+    "mean_length": 7.39758095981272
+  },
+  "fixed4_T1": {
+    "exact_q": 0.4623168407315118,
+    "solved": 9104,
+    "optimal": 7588,
+    "root_optimal": 309,
+    "root_solved": 335,
+    "logical_calls": 363184,
+    "mean_length": 5.17530755711775
+  },
+  "fixed4_T2": {
+    "exact_q": 0.3768266821339676,
+    "solved": 7797,
+    "optimal": 6102,
+    "root_optimal": 330,
+    "root_solved": 350,
+    "logical_calls": 367136,
+    "mean_length": 5.163780941387714
+  },
+  "fixed8_T1": {
+    "exact_q": 0.02115963047529693,
+    "solved": 348,
+    "optimal": 348,
+    "root_optimal": 11,
+    "root_solved": 11,
+    "logical_calls": 392960,
+    "mean_length": 2.9080459770114944
+  },
+  "fixed8_T2": {
+    "exact_q": 0.019011425689478802,
+    "solved": 313,
+    "optimal": 313,
+    "root_optimal": 11,
+    "root_solved": 11,
+    "logical_calls": 392960,
+    "mean_length": 2.8977635782747604
+  },
+  "fixed16_T1": {
+    "exact_q": 0.0,
+    "solved": 0,
+    "optimal": 0,
+    "root_optimal": 0,
+    "root_solved": 0,
+    "logical_calls": 262144,
+    "mean_length": NaN
+  },
+  "fixed16_T2": {
+    "exact_q": 0.0,
+    "solved": 0,
+    "optimal": 0,
+    "root_optimal": 0,
+    "root_solved": 0,
+    "logical_calls": 262144,
+    "mean_length": NaN
+  }
+}

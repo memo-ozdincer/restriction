@@ -1,0 +1,51 @@
+tri0207
+2026-12-03T02:08:45-05:00
+c68c7ce19d58d46b0d84a6d618be9df19b32f1c7be83d777ece795d2caeb2b48  audit_train.py
+9301dc9e6ad1fc0f159747fbfd045890a26d4acacd8d9b400bcfe61a87af1c13  replay.py
+54405d933299cc433764736370e4b2ed86404f98e75b44e4e946381224564125  PLAN.md
+130106ac49746e733e1900fe4c5a4ef561485aeb63c18284614110618b44c0fc  sweep.sbatch
+6d27c776e7e3a1b94ba6acdef573ea5bbfa3e22225211789809a28f969b23794  /scratch/memoozd/rrl/ut-published-composition-20261202/artifacts/checkpoint_epoch_5019.pt
+39e8f7bf50388fabc49fb7152338af49ba3e7d7d34c1d05e9825783d100fdbef  /scratch/memoozd/rrl/ut-published-composition-20261202/artifacts/train_subset.json
+5c940bf19655585f76067db18718ef9fbcdb0bbd992c7f0cddc30fae4790d0f0  /scratch/memoozd/rrl/ut-published-composition-20261202/artifacts/test_subset.json
+54beefa3f1d310ad96376c80f2bbfbc689703d42188e41d211a1bafa416cbd93  /scratch/memoozd/rrl/ut-published-composition-20261202/artifacts/vocab.json
+9d5685234dcf6961030dbe9c3955f4b6d03135b8a892792ba186f66c4e655d9a  /scratch/memoozd/rrl/ut-published-composition-20261202/upstream/gpt_utils_extrapolation.py
+2026-12-03T02:12:54-05:00
+
+scontrol show job 3008049
+JobId=3008049 JobName=kohli-terminal-audit
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12263572 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:04:14 TimeLimit=00:45:00 TimeMin=N/A
+   SubmitTime=2026-12-03T02:06:14 EligibleTime=2026-12-03T02:06:14
+   AccrueTime=2026-12-03T02:06:14
+   StartTime=2026-12-03T02:08:40 EndTime=2026-12-03T02:12:54 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T02:08:40 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login06:2579570
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0207
+   BatchHost=tri0207
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/kohli-terminal-audit-20261203/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/kohli-terminal-audit-20261203 --output=/scratch/memoozd/rrl/kohli-terminal-audit-20261203/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/kohli-terminal-audit-20261203 --output=/scratch/memoozd/rrl/kohli-terminal-audit-20261203/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/kohli-terminal-audit-20261203
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/kohli-terminal-audit-20261203 --output=/scratch/memoozd/rrl/kohli-terminal-audit-20261203/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/kohli-terminal-audit-20261203/3008049.log
+   TresPerTask=cpu=192
+
+sacct -j 3008049
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3008049      kohli-ter+ def-zhiji+   00:04:14                         00:00:00   00:00:00      0:0 
+3008049.bat+      batch def-zhiji+   00:04:14                         00:00:00   00:00:00      0:0 
+3008049.ext+     extern def-zhiji+   00:04:14                         00:00:00   00:00:00      0:0 
+
