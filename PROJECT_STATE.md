@@ -3,6 +3,10 @@
 Last updated 2026-12-03
 
 
+## Consequences of allowing alternative moves and schedules
+
+The circuit deployment, routing bound, and coding-theory exclusion each produce a measurable consequence. The sorting-network result failed a stronger general-synthesis control. Two Trillium CPU jobs finished the open-code coordinate and word-release sweeps. [Results across four domains, including strong controls](research/COMPUTATIONAL_CONSEQUENCES_2026-12-03.md).
+
 ## Compacting neural circuit proposals before selection
 
 On a locked panel of 100 fresh eight-wire matrices, eight AlphaCNOT proposals compiled before selection achieved 18.26 CNOTs per matrix with 17,982 model calls. Fifty raw proposals used 111,379 calls and averaged 18.83 CNOTs; compiling only their final winner brings them to 18.31. With the same eight drafts, choosing first then compiling averages 18.90. Every returned circuit passed all 256 binary inputs. The transferable benefit is saved inference and a better selection among equal-size portfolios. [Method and complete timings](research/experiments/consequence_circuit/README.md).

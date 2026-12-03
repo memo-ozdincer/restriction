@@ -1,0 +1,420 @@
+{
+ "panels": {
+  "arbitrary.jsonl.gz": {
+   "rows": 108,
+   "result": {
+    "unsat": 95,
+    "sorted": 8,
+    "iteration_limit": 4,
+    "conflict_limit": 1
+   },
+   "seconds": 139.183,
+   "winning_tasks": [
+    [
+     10,
+     30,
+     8,
+     "fixed_arbitrary"
+    ],
+    [
+     10,
+     30,
+     8,
+     "retime_arbitrary"
+    ],
+    [
+     10,
+     31,
+     8,
+     "fixed_arbitrary"
+    ],
+    [
+     10,
+     31,
+     8,
+     "retime_arbitrary"
+    ],
+    [
+     12,
+     40,
+     9,
+     "fixed_arbitrary"
+    ],
+    [
+     12,
+     40,
+     9,
+     "retime_arbitrary"
+    ]
+   ]
+  },
+  "arbitrary_surgery10.jsonl.gz": {
+   "rows": 500,
+   "result": {
+    "unsat": 349,
+    "conflict_limit": 151
+   },
+   "seconds": 523.675,
+   "winning_tasks": []
+  },
+  "arbitrary_surgery12.jsonl.gz": {
+   "rows": 840,
+   "result": {
+    "conflict_limit": 400,
+    "unsat": 436,
+    "iteration_limit": 4
+   },
+   "seconds": 2076.6607,
+   "winning_tasks": []
+  },
+  "boundary10.jsonl.gz": {
+   "rows": 80,
+   "result": {
+    "unsat": 70,
+    "sorted": 10
+   },
+   "seconds": 4.836,
+   "winning_tasks": [
+    [
+     10,
+     31,
+     8,
+     "retime"
+    ],
+    [
+     10,
+     32,
+     8,
+     "retime"
+    ],
+    [
+     10,
+     33,
+     8,
+     "retime"
+    ]
+   ]
+  },
+  "boundary12.jsonl.gz": {
+   "rows": 144,
+   "result": {
+    "unsat": 118,
+    "sorted": 26
+   },
+   "seconds": 25.6531,
+   "winning_tasks": [
+    [
+     12,
+     40,
+     9,
+     "retime"
+    ],
+    [
+     12,
+     41,
+     9,
+     "fixed"
+    ],
+    [
+     12,
+     41,
+     9,
+     "retime"
+    ],
+    [
+     12,
+     42,
+     9,
+     "fixed"
+    ],
+    [
+     12,
+     42,
+     9,
+     "retime"
+    ],
+    [
+     12,
+     43,
+     9,
+     "fixed"
+    ],
+    [
+     12,
+     43,
+     9,
+     "retime"
+    ],
+    [
+     12,
+     44,
+     9,
+     "fixed"
+    ],
+    [
+     12,
+     44,
+     9,
+     "retime"
+    ]
+   ]
+  },
+  "bridge.jsonl.gz": {
+   "rows": 312,
+   "result": {
+    "unsat": 301,
+    "sorted": 6,
+    "conflict_limit": 5
+   },
+   "seconds": 173.7007,
+   "winning_tasks": [
+    [
+     6,
+     12,
+     5,
+     "fixed_arbitrary"
+    ],
+    [
+     6,
+     12,
+     5,
+     "fixed_one_arbitrary"
+    ],
+    [
+     8,
+     19,
+     6,
+     "fixed_arbitrary"
+    ],
+    [
+     8,
+     19,
+     6,
+     "fixed_one_arbitrary"
+    ],
+    [
+     16,
+     60,
+     10,
+     "fixed_arbitrary"
+    ],
+    [
+     16,
+     60,
+     10,
+     "fixed_one_arbitrary"
+    ]
+   ]
+  },
+  "control10-early.jsonl.gz": {
+   "rows": 10,
+   "result": {
+    "unsat": 10
+   },
+   "seconds": 0.1735,
+   "winning_tasks": []
+  },
+  "control10-late.jsonl.gz": {
+   "rows": 10,
+   "result": {
+    "unsat": 10
+   },
+   "seconds": 0.2011,
+   "winning_tasks": []
+  },
+  "control12-early.jsonl.gz": {
+   "rows": 12,
+   "result": {
+    "unsat": 12
+   },
+   "seconds": 0.5038,
+   "winning_tasks": []
+  },
+  "control12-late.jsonl.gz": {
+   "rows": 12,
+   "result": {
+    "unsat": 12
+   },
+   "seconds": 0.5963,
+   "winning_tasks": []
+  },
+  "frontier.jsonl.gz": {
+   "rows": 312,
+   "result": {
+    "unsat": 301,
+    "sorted": 6,
+    "iteration_limit": 4,
+    "conflict_limit": 1
+   },
+   "seconds": 21.4599,
+   "winning_tasks": [
+    [
+     6,
+     12,
+     5,
+     "fixed"
+    ],
+    [
+     6,
+     12,
+     5,
+     "retime"
+    ],
+    [
+     8,
+     19,
+     6,
+     "fixed"
+    ],
+    [
+     8,
+     19,
+     6,
+     "retime"
+    ],
+    [
+     16,
+     60,
+     10,
+     "fixed"
+    ],
+    [
+     16,
+     60,
+     10,
+     "retime"
+    ]
+   ]
+  },
+  "one_extra.jsonl.gz": {
+   "rows": 198,
+   "result": {
+    "unsat": 194,
+    "sorted": 4
+   },
+   "seconds": 2.8131,
+   "winning_tasks": [
+    [
+     8,
+     20,
+     6,
+     "fixed"
+    ],
+    [
+     8,
+     20,
+     6,
+     "retime"
+    ],
+    [
+     16,
+     61,
+     10,
+     "fixed"
+    ],
+    [
+     16,
+     61,
+     10,
+     "retime"
+    ]
+   ]
+  },
+  "relaxed.jsonl.gz": {
+   "rows": 168,
+   "result": {
+    "unsat": 137,
+    "iteration_limit": 19,
+    "conflict_limit": 9,
+    "sorted": 3
+   },
+   "seconds": 81.2375,
+   "winning_tasks": [
+    [
+     10,
+     31,
+     8,
+     "retime"
+    ],
+    [
+     12,
+     40,
+     9,
+     "retime"
+    ]
+   ]
+  },
+  "surgery10-29-1.jsonl.gz": {
+   "rows": 500,
+   "result": {
+    "unsat": 500
+   },
+   "seconds": 10.4282,
+   "winning_tasks": []
+  },
+  "surgery10-30-1.jsonl.gz": {
+   "rows": 500,
+   "result": {
+    "unsat": 500
+   },
+   "seconds": 12.9879,
+   "winning_tasks": []
+  },
+  "surgery12-39-1.jsonl.gz": {
+   "rows": 840,
+   "result": {
+    "unsat": 840
+   },
+   "seconds": 71.3921,
+   "winning_tasks": []
+  }
+ },
+ "positive_rows": 63,
+ "distinct_checked": 43,
+ "random": [
+  {
+   "n": 10,
+   "unique": 49,
+   "hits": 8,
+   "first_sample": 3,
+   "searches": 21,
+   "seconds": 0.6695,
+   "joint_seconds": 0.1442,
+   "baseline": [
+    false,
+    false
+   ]
+  },
+  {
+   "n": 12,
+   "unique": 56,
+   "hits": 1,
+   "first_sample": 35,
+   "searches": 385,
+   "seconds": 26.130499999999994,
+   "joint_seconds": 0.1431,
+   "baseline": [
+    false,
+    false
+   ]
+  }
+ ],
+ "batcher": {
+  "9": {
+   "gates": 28,
+   "depth": 9
+  },
+  "10": {
+   "gates": 32,
+   "depth": 10
+  },
+  "11": {
+   "gates": 38,
+   "depth": 10
+  },
+  "12": {
+   "gates": 42,
+   "depth": 10
+  }
+ }
+}

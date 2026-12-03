@@ -48,7 +48,7 @@ def audit_routes():
         if not dest.exists():
             continue
         costs=[]
-        for route in json.loads(dest.read_text()):
+        for route in (case for path in here.glob('astar-'+row['name']+'*.json') for case in json.loads(path.read_text())):
             sites={k:k for k in range(row['width'])}
             i=swaps=0
             for action in route['path']:
