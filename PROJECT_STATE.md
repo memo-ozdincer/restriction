@@ -2777,3 +2777,29 @@ positive samples and zero homogeneous-diagonal→mixed groups, stop. No GPU.
 Mixed min/RPS exact paired child-vector clamp shows persistent parent
 incompatibility with equal correct child decodes; mixed training fixes
 the measured small panel. See [council execution index](research/experiments/original_method_council/README.md).
+
+## Frontier fundamental-experiment council (2026-12-02)
+
+User clarification: experiments before mechanisms; broad hypothesis-driven
+raw trajectory discovery rather than a novelty-gated method invention loop.
+Three independent council reports plus registered frozen tests. Same-weight
+native pointer #123 two legal histories meet key13 and identical suffix→11,
+cross produces wrong0 with margin3.994; generally same-version future
+portability is good, so rare cases not universal. Exact two-action access
+oracle AC root41245 ordinary native1.58e-7→.999413 with two substitutions,
+one .00483; weak-soft pointer raw OOD ten cases require two isolated
+block substitutions (all single and homogeneous fail), random matched
+schedules stronger, no algorithm claim. Repeated correct key in identical
+static map can lose subsequent operation through loop age; independent
+agent high-confidence cases. Root dynamic transient edits generally preserve
+consequence, not evidence systematic snap-back; equal oracle rare cases.
+Strong matched computational-age test: native8/4, all1558 distinct
+checkpoint/example base+delay paths entirely correct, eight equal extra
+loop calls, 1/2/4/8 distinct visited values: resumed suffix5/694/1106/1142.
+Same-weight, same future, actual legal one-swap maps; fixed point legitimately
+absorbing in static task. No-self-loop matched forward/inverse16 tapes:
+170 all-delay-correct dedup events, resume52 vs83 (5 vs7 distinct keys),
+long bank null; not proof of state-count causal law. Short wait/release
+training pilot job3007465 already completed25s, analysis pending; guarded
+unordered program small native pilot commissioned. No GPUs. See [frontier
+council index](research/experiments/original_method_council/README.md).
