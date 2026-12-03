@@ -1,0 +1,150 @@
+tri0003
+2026-12-03T14:39:30-05:00
+3.11.5 (main, Oct 28 2026, 12:48:11) [GCC 12.3.1 20230526] 2.4.2
+27ef7acc0418878329e4a93bfdc4b988203fcd966146dece520843c879d9e8f7  search.py
+22654b3691982a4b36b0d15f74d74079f59f760bf7c8c9fd479819fd8a497c1a  exact_search.cpp
+f34abca2378ff883d4989c39711381762ecb2d5e32ed694c3277346db4f6257a  search_inputs.json
+fba5e284a2863690c3f87ff05e2d5707ba68a37b5b462f40000e64a92b5d18e2  weights.npz
+e6df613d14ef0ad64d43def3503923f3e6acf64a295cdb0d9e50c3fa5941c480  search.sbatch
+6385e4da680b2344f95bfe3865347095e722162fa204d2c432ee88f89e46415a  SEARCH_PLAN.md
+3 19 19 19 19 1.001
+75 19 19 18 19 0.995
+15 18 18 17 18 1.006
+66 17 17 17 17 1.001
+70 19 19 19 19 1.002
+72 16 16 15 16 1.004
+39 20 20 18 20 1.014
+52 16 16 16 16 1.019
+97 19 19 19 19 1.004
+8 14 14 14 14 1.009
+79 18 18 18 18 1.012
+76 19 19 18 19 1.014
+63 19 19 19 19 1.011
+51 17 17 17 17 1.023
+55 20 20 19 20 1.023
+62 17 17 17 17 1.02
+0 17 17 17 17 1.025
+7 19 19 18 19 1.026
+25 18 18 17 18 1.025
+19 17 17 16 17 1.026
+83 17 17 16 17 1.014
+96 19 18 18 19 1.01
+64 14 14 14 14 1.021
+11 17 17 17 17 1.029
+1 20 20 18 20 1.029
+34 18 18 18 18 1.031
+23 19 18 18 19 1.028
+74 17 17 17 17 1.018
+6 17 17 17 17 1.033
+27 20 20 20 20 1.034
+46 18 18 17 18 1.027
+37 17 16 17 17 1.026
+73 18 17 18 18 1.028
+13 16 16 16 16 1.038
+49 18 18 17 18 1.038
+84 19 19 17 19 1.028
+58 17 17 16 17 1.038
+21 19 18 18 19 1.035
+22 20 20 19 20 1.041
+57 18 17 17 18 1.036
+99 19 18 18 19 1.02
+26 19 19 19 19 1.043
+33 20 20 20 20 1.044
+87 19 19 19 19 1.034
+32 16 16 15 16 1.039
+61 17 17 16 17 1.042
+85 19 19 18 19 1.04
+54 19 19 19 19 1.045
+48 19 19 18 19 1.044
+20 20 19 19 20 1.045
+59 18 18 17 18 1.051
+69 18 17 18 18 1.045
+2 21 21 20 21 1.047
+44 20 20 18 20 1.057
+77 19 18 17 19 1.043
+36 19 19 18 19 1.065
+92 18 16 16 18 1.043
+95 18 18 17 18 1.041
+50 16 15 16 16 1.058
+56 20 20 20 20 1.068
+40 18 17 17 18 1.058
+16 19 19 19 19 1.07
+94 20 19 20 20 1.053
+14 20 20 19 20 1.071
+43 19 18 19 19 1.067
+71 16 16 15 16 1.054
+67 18 18 18 18 1.064
+81 20 20 19 20 1.067
+78 19 19 19 19 1.065
+47 18 18 18 18 1.079
+5 18 17 17 18 1.081
+82 21 21 20 21 1.073
+35 20 20 19 20 1.093
+42 17 17 17 17 1.082
+29 20 20 19 20 1.085
+90 18 17 17 18 1.072
+53 20 18 18 20 1.086
+86 22 22 19 22 1.095
+68 21 20 20 21 1.096
+31 18 17 18 18 1.09
+60 17 17 17 17 1.092
+45 20 20 20 20 1.097
+93 19 18 18 19 1.082
+10 17 17 17 17 1.116
+38 18 17 17 18 1.113
+9 18 17 17 18 1.107
+28 16 16 15 16 1.117
+88 18 17 17 18 1.11
+98 19 19 18 19 1.109
+24 21 20 20 21 1.132
+89 19 19 18 19 1.131
+91 18 17 17 18 1.134
+65 18 17 17 18 1.143
+12 19 18 17 19 1.154
+41 18 18 17 18 1.161
+17 20 19 19 20 1.169
+80 19 18 18 19 1.164
+30 20 18 18 20 1.202
+4 20 20 18 20 1.256
+18 20 20 19 20 1.266
+74da9efc02f0a907f474e8a9563d8cf676bf449f2dc357df5d655d2658abfd6a  search_summary.json
+005a404e1e5204462ee469c1359f9afc34251521149d92bca5933b31c71bdde4  RAW_SHA256SUMS
+
+scontrol show job 3012460
+JobId=3012460 JobName=closure-cnot8
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12237926 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:10 TimeLimit=00:12:00 TimeMin=N/A
+   SubmitTime=2026-12-03T14:39:22 EligibleTime=2026-12-03T14:39:23
+   AccrueTime=2026-12-03T14:39:23
+   StartTime=2026-12-03T14:39:25 EndTime=2026-12-03T14:39:35 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T14:39:25 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login01:1716572
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0003
+   BatchHost=tri0003
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/consequence-cnot-closure-20261203/search.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/consequence-cnot-closure-20261203 --output=/scratch/memoozd/rrl/consequence-cnot-closure-20261203/%j.log search.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/consequence-cnot-closure-20261203 --output=/scratch/memoozd/rrl/consequence-cnot-closure-20261203/%j.log search.sbatch
+   WorkDir=/scratch/memoozd/rrl/consequence-cnot-closure-20261203
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/consequence-cnot-closure-20261203 --output=/scratch/memoozd/rrl/consequence-cnot-closure-20261203/%j.log search.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/consequence-cnot-closure-20261203/3012460.log
+   TresPerTask=cpu=192
+
+sacct -j 3012460
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3012460      closure-c+ def-zhiji+   00:00:10                         00:00:00   00:00:00      0:0 
+3012460.bat+      batch def-zhiji+   00:00:10                         00:00:00   00:00:00      0:0 
+3012460.ext+     extern def-zhiji+   00:00:10                         00:00:00   00:00:00      0:0 
+

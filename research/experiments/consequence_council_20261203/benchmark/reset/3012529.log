@@ -1,0 +1,50 @@
+tri0004
+2026-12-03T14:48:35-05:00
+3.11.5 (main, Oct 28 2026, 12:48:11) [GCC 12.3.1 20230526] 2.4.2
+e64cb73187c56513be8c43c56c7270c8d8d059a60429b5d9d2d40c05dec0364f  train.py
+01a336449f28796c6cd9a69a46646650efc61e0782fd009c98dd39fcca1805b2  eval.py
+d6fd779ca6d275987e5837ffda0001c8cc65a4e85a9bc700956aa76ddadf203d  train.npz
+1e74c3700d9b7319c12c29a209b2455cb0ab962314398199909cf1e79da1af07  eval.npz
+3fb26e40da1f62db8af0477ec0fdeb5b07595081977dda6301b062e34f5646ab  inputs.json
+b41b6ad45a107d93363c15173f002064fca24967a7fd413743cac8166128be9c  weights.npz
+373ce527f0a1b2fca5e2f5767188a45c817cef75b717cb7a4e97e8f3acf03ff2  reset.sbatch
+1527b7945dd9447d8df29fa6adee1841f615925a7031e94a4ef2d12dcb5565fe  PLAN.md
+
+scontrol show job 3012529
+JobId=3012529 JobName=reset-alpha4
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12237162 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:58 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-12-03T14:47:59 EligibleTime=2026-12-03T14:47:59
+   AccrueTime=2026-12-03T14:47:59
+   StartTime=2026-12-03T14:48:30 EndTime=2026-12-03T14:50:28 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T14:48:30 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login01:1783377
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0004
+   BatchHost=tri0004
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/consequence-cnot-readout-reset-20261203/reset.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/consequence-cnot-readout-reset-20261203 --output=/scratch/memoozd/rrl/consequence-cnot-readout-reset-20261203/%j.log reset.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/consequence-cnot-readout-reset-20261203 --output=/scratch/memoozd/rrl/consequence-cnot-readout-reset-20261203/%j.log reset.sbatch
+   WorkDir=/scratch/memoozd/rrl/consequence-cnot-readout-reset-20261203
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/consequence-cnot-readout-reset-20261203 --output=/scratch/memoozd/rrl/consequence-cnot-readout-reset-20261203/%j.log reset.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/consequence-cnot-readout-reset-20261203/3012529.log
+   TresPerTask=cpu=192
+
+sacct -j 3012529
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3012529      reset-alp+ def-zhiji+   00:01:58                         00:00:00   00:00:00      0:0 
+3012529.bat+      batch def-zhiji+   00:01:58                         00:00:00   00:00:00      0:0 
+3012529.ext+     extern def-zhiji+   00:01:58                         00:00:00   00:00:00      0:0 
+

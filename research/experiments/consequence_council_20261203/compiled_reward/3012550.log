@@ -1,0 +1,48 @@
+tri0115
+2026-12-03T14:53:14-05:00
+d74642b89f6d6b690f388874d6559ddbd9e95783fa50bf2ab51a2216fc32f2cd  run.py
+e64cb73187c56513be8c43c56c7270c8d8d059a60429b5d9d2d40c05dec0364f  network.py
+874d71f2b177eb7a346d6cd3faf978eb44a983e3f53c0d368eeb03ecf80cdc89  PLAN.md
+cf218c04f7e0293608a43c7d290e0ecb90f417cdbfd90c86cd69d84771d7c187  sweep.sbatch
+b925167400adbd38a6a6a93ffbdfb2e025c040be265a8afcfaa15a74a9148832  compiler.cpp
+eb6671fe035280c300edf025468dabeb495236456c041d1468e50b673b70b317  data.npz
+fba5e284a2863690c3f87ff05e2d5707ba68a37b5b462f40000e64a92b5d18e2  weights.npz
+
+scontrol show job 3012550
+JobId=3012550 JobName=compiled-terminal-GL8
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12232198 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:28 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-12-03T14:53:06 EligibleTime=2026-12-03T14:53:06
+   AccrueTime=2026-12-03T14:53:06
+   StartTime=2026-12-03T14:53:09 EndTime=2026-12-03T14:53:37 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T14:53:09 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login01:1823946
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0115
+   BatchHost=tri0115
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/consequence-compiled-terminal-GL8-20261203-01/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/consequence-compiled-terminal-GL8-20261203-01 --output=/scratch/memoozd/rrl/consequence-compiled-terminal-GL8-20261203-01/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/consequence-compiled-terminal-GL8-20261203-01 --output=/scratch/memoozd/rrl/consequence-compiled-terminal-GL8-20261203-01/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/consequence-compiled-terminal-GL8-20261203-01
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/consequence-compiled-terminal-GL8-20261203-01 --output=/scratch/memoozd/rrl/consequence-compiled-terminal-GL8-20261203-01/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/consequence-compiled-terminal-GL8-20261203-01/3012550.log
+   TresPerTask=cpu=192
+
+sacct -j 3012550
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3012550      compiled-+ def-zhiji+   00:00:28                         00:00:00   00:00:00      0:0 
+3012550.bat+      batch def-zhiji+   00:00:28                         00:00:00   00:00:00      0:0 
+3012550.ext+     extern def-zhiji+   00:00:28                         00:00:00   00:00:00      0:0 
+
