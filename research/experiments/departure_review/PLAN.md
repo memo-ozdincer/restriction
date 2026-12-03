@@ -1,0 +1,3 @@
+# Independent check of the two deadline comparisons
+
+Hypothesis: integral gate reachability or the convention for absorbing the identity could explain the selected circuit reversal. Recompute first-hit probabilities on root 53750 from the original logits alone, building binary matrices and forward-propagating probability rather than loading the saved transition graph or reuse its backward value recursion. Audit training source and checkpoint event stream for strict-goal label use. Large discrepancies overturn the witness. If it reproduces, inspect how much of the result is action choice at a fixed root, familiar geometry or selection over 512 roots.

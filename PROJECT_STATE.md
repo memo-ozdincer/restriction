@@ -3,6 +3,12 @@
 Last updated 2026-12-03
 
 
+## Practice objectives and exact departures
+
+On the ten-bit code, actual first-action REINFORCE at a fixed sixth-word prefix learned four distinct moves with essentially 55.55% optimum access under full reward. Training to 36 drove every seed below 0.002% strict success. The capped gradient initially improved strict access. [Training curves and exact evaluations](research/experiments/departure_censored/README.md). The trained GL4 circuit policy exhibits a related strict-length versus loose-reliability trade with an independently reconstructed one-extra-gate witness. [Circuit audit](research/experiments/departure_circuit_objective/README.md) · [Independent critique](research/experiments/departure_review/README.md).
+
+On a published 28-coordinate constant-weight code, no legal configuration obtainable by donating up to one point per block to a fresh coordinate admits an extra block. A verified 42-block code exists in the larger space. [Exact construction boundary](research/experiments/departure_code_frontier/README.md). On held-out SATLIB the tested one-flip interventions failed to outperform ordinary probSAT. [Native control and replays](research/experiments/departure_native/README.md).
+
 ## Two exact barriers in construction search
 
 On the ten-bit distance-four code, unrestricted tie-breaking under the native maximum-degree rule loses every optimal completion at choice eleven. A single uniformly timed random legal choice followed by ordinary greedy produced 23 optimal codes in 4,096 attempts, even as mean size fell. [Replay](research/experiments/code_blind_timing/README.md) · [Isometry census and exact action probabilities](research/experiments/code_trade_probe/README.md).
