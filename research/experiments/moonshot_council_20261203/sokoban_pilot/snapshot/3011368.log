@@ -1,0 +1,61 @@
+af4dfdf236aeebbd2a43992fb989307e697589ddc3f4cd93b40e1fc14b03d94e  run_snapshot.py
+dfebb0623488663debd1f656b994fe3abb87733d12183e7e15a91d826278d5f9  PLAN.md
+56d080e7a7bf5bdaf6dd515b3e3912be26d79af2927145a83e3a3e2eebc26aa3  sweep.sbatch
+6ee32d316aaca5bfea3049366f927335febe0707c51297ff9ed560397f25e82d  /scratch/memoozd/rrl/sokoban-frame-audit-20261203-retry/soksolv
+tri0218
+2026-12-03T12:36:46-05:00
+snapshot 117 macro macro-100000.path moves 264 on_goals 12
+snapshot 117 macro macro-400000.path moves 191 on_goals 12
+snapshot 117 novelty novelty-100000.path moves 343 on_goals 13
+snapshot 117 novelty novelty-400000.path moves 249 on_goals 14
+snapshot 641 macro macro-100000.path moves 175 on_goals 22
+snapshot 641 macro macro-200000.path moves 466 on_goals 24
+snapshot 641 macro macro-400000.path moves 258 on_goals 23
+snapshot 641 novelty novelty-100000.path moves 234 on_goals 23
+snapshot 641 novelty novelty-200000.path moves 295 on_goals 23
+snapshot 641 novelty novelty-400000.path moves 591 on_goals 25
+snapshot 685 macro macro-100000.path moves 142 on_goals 16
+snapshot 685 macro macro-200000.path moves 355 on_goals 16
+snapshot 685 macro macro-400000.path moves 219 on_goals 17
+snapshot 685 novelty novelty-100000.path moves 553 on_goals 17
+snapshot 685 novelty novelty-200000.path moves 337 on_goals 20
+done 15 []
+
+scontrol show job 3011368
+JobId=3011368 JobName=soko-native-snapshot
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2255662 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:02:53 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-12-03T12:36:41 EligibleTime=2026-12-03T12:36:41
+   AccrueTime=2026-12-03T12:36:41
+   StartTime=2026-12-03T12:36:42 EndTime=2026-12-03T12:39:35 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T12:36:42 Scheduler=Main
+   Partition=compute AllocNode:Sid=tri-login02:380593
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0218
+   BatchHost=tri0218
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/sokoban-native-snapshot-20261203/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/sokoban-native-snapshot-20261203 --output=/scratch/memoozd/rrl/sokoban-native-snapshot-20261203/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/sokoban-native-snapshot-20261203 --output=/scratch/memoozd/rrl/sokoban-native-snapshot-20261203/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/sokoban-native-snapshot-20261203
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/sokoban-native-snapshot-20261203 --output=/scratch/memoozd/rrl/sokoban-native-snapshot-20261203/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/sokoban-native-snapshot-20261203/3011368.log
+   TresPerTask=cpu=192
+
+sacct -j 3011368
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3011368      soko-nati+ def-zhiji+   00:02:53                         00:00:00   00:00:00      0:0 
+3011368.bat+      batch def-zhiji+   00:02:53                         00:00:00   00:00:00      0:0 
+3011368.ext+     extern def-zhiji+   00:02:53                         00:00:00   00:00:00      0:0 
+
