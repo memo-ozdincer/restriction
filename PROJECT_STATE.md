@@ -5,7 +5,7 @@ Last updated 2026-12-03
 
 ## Open problems and solver weak points
 
-A complete 95-schedule sorting-network census revises the earlier necessity claim. A single retiming recovers the gate lost by pruning. On the published 159-word constant-weight code, two-word exchanges opened 14 new components with 211,756 states, all exhausted without an immediate improvement. An independently certified Sokoban deadlock precedes the apparent 25/27 near miss by 80 pushes. Blind action voting in the frozen circuit policy improved on greedy decoding, but full-rollout portfolios and ordinary beam search found more optimal circuits. [Cross-domain evidence and limits](research/OPEN_PROBLEM_CONTRIBUTION_2026-12-03.md).
+A complete 95-schedule sorting-network census revises the earlier necessity claim. A single retiming recovers the gate lost by pruning. On the published 159-word constant-weight code, two-word exchanges opened 14 new components with 211,756 states, all exhausted without an immediate improvement. An independently certified Sokoban deadlock precedes the apparent 25/27 near miss by 80 pushes. The native solver recreated the four-box trap in all eight fresh seeds. Pruning yielded zero solves, as did 20 alternatives from immediately before the certified failure. Blind action voting in the frozen circuit policy improved on greedy decoding, but full-rollout portfolios and ordinary beam search found more optimal circuits. [Cross-domain evidence and limits](research/OPEN_PROBLEM_CONTRIBUTION_2026-12-03.md).
 
 ## Learning a departure from the empty start
 

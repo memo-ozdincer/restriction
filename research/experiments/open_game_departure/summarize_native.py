@@ -3,6 +3,7 @@
 import gzip
 import json
 from pathlib import Path
+from collections import Counter
 from statistics import median
 
 folder = Path(__file__).parent
@@ -10,10 +11,7 @@ rows = json.loads(gzip.decompress((folder / "native.json.gz").read_bytes()))
 assert len(rows) == 57
 idx = {(row["id"], row["seed"], row["mode"]): row for row in rows}
 assert len(idx) == len(rows)
-assert all(
-    row["solver"]["nodes_expanded"] == row["node_cap"] or row["solver"]["solved"]
-    for row in rows
-)
+assert all(0 <= row["solver"]["nodes_expanded"] <= row["node_cap"] for row in rows)
 for row in rows:
     assert bool(row.get("verified_root_frame1_solution")) == bool(
         row["solver"]["solved"]
@@ -53,5 +51,10 @@ for kind in ("sibling", "predecessor"):
         samples=len(cell),
         solves=sum(r["solver"]["solved"] for r in cell),
         expanded=sum(r["solver"]["nodes_expanded"] for r in cell),
+        reached_node_cap=sum(
+            r["solver"]["nodes_expanded"] == r["node_cap"] for r in cell
+        ),
+        reasons=dict(Counter(r["solver"]["reason"] for r in cell)),
+        actual_expansions=[r["solver"]["nodes_expanded"] for r in cell],
     )
 (folder / "native_summary.json").write_text(json.dumps(out, indent=2) + "\n")

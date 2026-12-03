@@ -26,3 +26,22 @@ The first result corrects the interpretation of a previously interesting failure
 From this directory, compile `c++ -std=c++17 -O3 search.cpp -o /tmp/open-sok-search` and `c++ -std=c++17 -O3 project.cpp -o /tmp/open-sok-project`, then run `python3 trace.py`, `python3 minimal.py`, and `python3 corral.py`. Run `python3 reproduce_exact.py` to regenerate the auxiliary band and subset runs. The scripts read the archived rotated board and original native trajectory at relative paths. Projection caps are limits on distinct generated states. The independent 74-state validation has no cap.
 
 For the prospective search, build [soksolv at 8664be2](https://github.com/healeycodes/soksolv/tree/8664be2fd3c16f2334b25fd86a42aaf3fe57b850) twice (Go 1.27.3, Darwin arm64). Place the pristine binary at `/tmp/beear115-go/soksolv`. Apply `python3 instrument.py /path/to/separate/clean/checkout`, build its binary at `/tmp/beear115-go/soksolv-pocket`, then run `python3 native.py`. The observer checks the legal four-box pattern in all eight orientations. Only forward non-isolated macro expansions are counted; pruning also propagates upstream dead-state bookkeeping. All runs use one search thread. Existing exact results were generated locally; noninteractive CPU-cluster authentication was unavailable. No model training was involved.
+
+## Does this occur at ordinary entrances?
+
+A separate coordinate implementation found the same first offending push and all 81 offending saved states after symmetry-transforming the entire donor in each of eight ways. It found the four-box pattern at **zero of 10,043 original entrances** across the 89 XSB files in the pinned Open Test Suite. There were no skipped boards. This scope matters: the weak point here arises during search. The corpus count concerns this particular pattern only. [Every source file's hash and scan counts](corpus.json) · [Screen](corpus.py)
+
+## What happens if native search rejects this deadlock?
+
+We let the pinned policy expand from the ordinary entrance, with and without sound pruning for this pattern. For each seed, both variants completed 100,000 reported expansions. Counts below are expanded search events, including revisits. Seed 2 also ran in a separately built pristine solver; its best path, legal replay and occupancy matched the observation-only binary exactly.
+
+| Eight paired macro-lane searches | Observe | Prune |
+|---|---:|---:|
+| Total expansions | 800,000 | 800,000 |
+| Expansions detected in this dead pocket | 12,815 (1.60%) | 113 (0.014%) |
+| Seeds reaching 24 goals in the 100k diagnostic dump | 0/8 | 2/8 |
+| Complete ordinary-start solves | 0/8 | 0/8 |
+
+The ordinary lane entered the certified class in every seed (1,347–1,929 events per seed). At pruning time, 11–18 hits per seed remained because the triggering node is counted before its descendants are discarded. Six matched seeds selected the exact same 22-goal trajectory in both arms. In the other two (seeds 7 and 8), the original 32-push best became a 93-push, 24-goal position. Their 476- and 460-move paths reach the **same box layout and reachable player region**. Their best passes the three-box screen; completing it remains unverified. The 100k dump is the upstream diagnostic for the active solver instance; the historical donor that reached 25 used a larger run. All 17 fresh best paths independently replay in the benchmark's original orientation. [Seed-level comparison](native_summary.json) · [All native records, legal prefixes, best paths and solver output](native.json.gz) · [Independent replay counts](original_replay.json)
+
+We separately ran the unmodified solver from each of the 20 siblings at push 26 that passed the three-box abstraction and paired each with a seed-matched restart from their parent. Neither arm found a solution (0/20 each). Eleven sibling runs reached the 25,000-node cap; the solver labelled nine `exhausted` at 24–116 expansions, for 275,697 expansions total. All predecessor runs reached their cap (500,000 expansions total). The solver calls the reached node cap `timeout` in its output; no run ended because of memory or a short wall-time cutoff. Native heuristic exhaustion leaves solvability unresolved. The original 14 rejected alternatives have mathematical deadlock certificates. [Raw outcomes](native.json.gz) · [Input hashes, toolchain and host](provenance.json)
