@@ -3,6 +3,10 @@
 Last updated 2026-12-03
 
 
+## Compacting neural circuit proposals before selection
+
+On a locked panel of 100 fresh eight-wire matrices, eight AlphaCNOT proposals compiled before selection achieved 18.26 CNOTs per matrix with 17,982 model calls. Fifty raw proposals used 111,379 calls and averaged 18.83 CNOTs; compiling only their final winner brings them to 18.31. With the same eight drafts, choosing first then compiling averages 18.90. Every returned circuit passed all 256 binary inputs. The transferable benefit is saved inference and a better selection among equal-size portfolios. [Method and complete timings](research/experiments/consequence_circuit/README.md).
+
 ## Using timing freedom to certify real routes
 
 Exact four-wire routing costs can lower-bound the swap cost remaining in a larger circuit. On QASMBench’s ten-wire adder the method certified the 21-swap optimum in 810 A* expansions, against 713,309 with the same search and a geometry bound. The SAT circuit also benefited; setup outweighed the smaller pruning gains on the DNN and HHL examples. On the next published adder, width 28, the bound was loose. All counts use fixed input placement, a line and a prescribed gate order. [Study, exact paths and controls](research/experiments/consequence_routing/README.md).
