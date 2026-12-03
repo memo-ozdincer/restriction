@@ -2800,6 +2800,29 @@ Same-weight, same future, actual legal one-swap maps; fixed point legitimately
 absorbing in static task. No-self-loop matched forward/inverse16 tapes:
 170 all-delay-correct dedup events, resume52 vs83 (5 vs7 distinct keys),
 long bank null; not proof of state-count causal law. Short wait/release
-training pilot job3007465 already completed25s, analysis pending; guarded
-unordered program small native pilot commissioned. No GPUs. See [frontier
+training pilot job3007465 completed24s: strict common scope wait8 N529
+full suffix2/9/9/43, static long15 wait145/768 vs ordinary289/irrelevant309; guarded
+unordered program small native pilot job3007475 complete27s; both arms
+stopped250 updates at acquisition gate (native RL.455, CE.555), no conditional
+computation claim. No GPUs. See [frontier
 council index](research/experiments/original_method_council/README.md).
+
+Decisive residual-magnitude frozen control: all1868 matched correct
+pre-return events, fixed8 suffix8, full cycle1275, fixed magnitude to
+early1716, full cycle enlarged to fixed18; no-self-loop tape52/83 becomes
+125/136 at early common norm, reciprocal norms61/61. Most dramatic
+liveness loss attributable to scalar residual inertia, not evidence of
+new computational principle. No generic normalization method claim.
+
+Same-model interface scalar control: native cases111/123 still fail
+with donor norm matched to receiver, reciprocal receiver works; OOD19
+persistent past and19 future cases. Rare failure survives scalar confound,
+not universal portability failure. See [frontier interface scale](research/experiments/original_method_council/frontier_interface_scale/RESULTS.md).
+
+Wait-training scalar-control cull: common correct-release wait8 N529,
+old/new whole suffix2/9/9/43 becomes509/469/456/445 when reduced to own
+pre-delay magnitude; matching older growth ratios to wait also replicates
+advantage. Targeted effect largely residual inertia, no scale. Both CPU jobs
+3007465/3007475 finished; no active council jobs or GPU. Original questions
+remain composition beyond scalar confounds, conditional computation without
+supplied adjacency/order, coordinated access on unsaturated native tasks.

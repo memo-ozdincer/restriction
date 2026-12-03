@@ -56,3 +56,24 @@ Individual raw case seed43 CE t600, item7. Both native detours execute all seven
 - B: `9,0,13,3,8,3,13,3,8,3,13,0,9,15,7,15,9` → observed suffix **`0,13,3`**.
 
 In this case, even the first step after detour is correct for both. The difference surfaces only on the second resumed step. This is a more compelling witness of path-dependent latent computational lifetime than a fixed-point example alone. No selector or intervention trained here.
+
+## Decisive alternative explanation: residual magnitude, not a new semantic principle
+
+The two individual cases motivated inspecting actual attention and residual updates. [Raw per-head execution trace](individual_attention.json), reproduced exact original predictions (initial implementation named inspect.py shadowed Python stdlib; renamed trace_attention.py, no result was produced by failed invocation). Case0 after fixed8 wait has query norm23.79, compared with11.38 after true8-cycle. On the first resumed operation both versions still attend the current true key's row in two heads at approximately .99/ .97 vs1.00/.99. Residual update norm10.0 vs8.8. Yet the larger state remains decoded as old15, whereas smaller state moves1. At fixed16 the query grows to38.5 while update norm stays ~10. Case7 tape A vs B at the second resumed call: pre-query norm21.5 vs11.9, update norm9.7 vs11.8. Attention alone does not establish causal access, but the observation strongly motivates a scalar alternative.
+
+The [registered scalar control](PLAN.md) rescaled only the norm of the **entire existing query**, keeping its direction, weights and all future inputs unchanged. Neither the target nor expected hidden representation supplied. This is a frozen diagnostic, explicitly **not** another proposal to use normalization as a novel training method. Dedup9 unique checkpoints, 1868 matched examples where base and both delay executions correct at every tick up to return. Every rescaled seam remains correctly decoded.
+
+| Existing query at resumed computation | Exact entire remaining suffix correct /1868 |
+|---|---:|
+| Original no-delay |1868|
+| Actual fixed8 |8|
+| Actual full8-cycle |1275|
+| Fixed8, only magnitude matched to no-delay |1716|
+| Fixed8, only magnitude matched to full-cycle |1332|
+| Full-cycle, only magnitude enlarged to fixed8 |18|
+| Full-cycle, only magnitude matched to no-delay |1579|
+| Fixed8 identity scalar |8|
+
+Raw case0 fixed8 `[15,15,1]` becomes exact `[1,3,0]` simply reducing norm23.79→8.40 or11.38. Conversely working full-cycle becomes `[1,1,1]` when enlarged from11.38→23.79. [Counts](scale_control.json), [all traces](scale_raw.json.gz). This is compelling causal evidence that scalar state magnitude is a major contributor to that striking liveness failure, compatible with known pre-LN residual accumulation, rather than a new complex latent algorithm. It does not imply norm always determines correct continuation: there are residual failures at equal norm and many parts of latent state not measured.
+
+The same control on no-self-loop tapes (170 strict paired events): native A52, B83; both matched to no-delay magnitude A125, B136; reciprocally swap their magnitudes A61, B61. [Counts](tape_scale.json), [raw](tape_scale_raw.json.gz). A residual 11-event difference at a common norm remains; no claim of a pure directional advantage. Much of the graded semantic-history effect is accounted for by learned residual magnitudes. **Downgrade as a flagship original method**. The scientific discovery is that correct readouts can persist while the update-to-state ratio collapses, and that actual computation histories produce very different magnitudes. Do not go back to generic normalization or noise training just because it would solve this artifact. Use a model/setting in which this simple scalar alternative is not the dominant explanation before attributing a failure to semantic compositionality.
