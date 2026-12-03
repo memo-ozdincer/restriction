@@ -1,0 +1,159 @@
+{
+  "0": {
+    "n": 467,
+    "c1_unsolved": 192,
+    "all": {
+      "c0": 276,
+      "c1": 275,
+      "c2": 277,
+      "c3": 277
+    },
+    "c1_unsolved_other_solved": {
+      "c0": 2,
+      "c2": 2,
+      "c3": 2
+    }
+  },
+  "1": {
+    "n": 281,
+    "c1_unsolved": 189,
+    "all": {
+      "c0": 93,
+      "c1": 92,
+      "c2": 94,
+      "c3": 94
+    },
+    "c1_unsolved_other_solved": {
+      "c0": 2,
+      "c2": 2,
+      "c3": 2
+    }
+  },
+  "8": {
+    "n": 193,
+    "c1_unsolved": 157,
+    "all": {
+      "c0": 36,
+      "c1": 36,
+      "c2": 38,
+      "c3": 38
+    },
+    "c1_unsolved_other_solved": {
+      "c0": 1,
+      "c2": 2,
+      "c3": 2
+    }
+  },
+  "16": {
+    "n": 134,
+    "c1_unsolved": 115,
+    "all": {
+      "c0": 20,
+      "c1": 19,
+      "c2": 21,
+      "c3": 21
+    },
+    "c1_unsolved_other_solved": {
+      "c0": 1,
+      "c2": 2,
+      "c3": 2
+    }
+  },
+  "32": {
+    "n": 62,
+    "c1_unsolved": 53,
+    "all": {
+      "c0": 10,
+      "c1": 9,
+      "c2": 10,
+      "c3": 11
+    },
+    "c1_unsolved_other_solved": {
+      "c0": 1,
+      "c2": 1,
+      "c3": 2
+    }
+  },
+  "64": {
+    "n": 12,
+    "c1_unsolved": 9,
+    "all": {
+      "c0": 3,
+      "c1": 3,
+      "c2": 3,
+      "c3": 3
+    },
+    "c1_unsolved_other_solved": {
+      "c0": 0,
+      "c2": 0,
+      "c3": 0
+    }
+  },
+  "lost_gained": {
+    "lost": 2,
+    "gained": 1,
+    "lost_dup_c1": 64,
+    "gained_dup_c1": 10,
+    "lost_top": [
+      {
+        "root": "numbertheory_notequiv2i2jasqbsqdiv8",
+        "c1_duplicate": 61,
+        "c0_first": 48,
+        "c2_first": 76,
+        "c3_first": 13
+      },
+      {
+        "root": "mathd_algebra_215",
+        "c1_duplicate": 3,
+        "c0_first": 52,
+        "c2_first": null,
+        "c3_first": null
+      }
+    ]
+  },
+  "witness": {
+    "root": "numbertheory_notequiv2i2jasqbsqdiv8",
+    "raw": {
+      "c3": {
+        "first_correct": {
+          "index": 12,
+          "proof": "  intro h\n  have h₁ := h 2 4\n  simp at h₁\n  have h₂ := h 2 0\n  simp at h₂\n  have h₃ := h 4 0\n  simp at h₃\n  omega\n```",
+          "proposal_id": "842dcbfa4f9f9db9941454deecfb6cebeafe6d6a02bed6d59faa28be5186d313"
+        },
+        "most_rejected": {
+          "proof": "  intro h\n  have h₁ := h 2 4\n  have h₂ := h 2 4\n  simp at h₁ h₂\n  omega\n```",
+          "count": 5
+        }
+      },
+      "c2": {
+        "first_correct": {
+          "index": 75,
+          "proof": "  intro h\n  have h₁ := h 2 2\n  have h₂ := h 2 0\n  simp at h₁ h₂\n  <;> omega\n```",
+          "proposal_id": "d3a62fbe228bd1308982d4a327c1f46f6571bcabaffa994dc9703b21f389ff11"
+        },
+        "most_rejected": {
+          "proof": "  push_neg\n  use 0, 2\n  simp\n```",
+          "count": 5
+        }
+      },
+      "c0": {
+        "first_correct": {
+          "index": 47,
+          "proof": "  intro h\n  have h₁ := h 0 2\n  simp at h₁\n  cases h₁ with\n  | intro k hk =>\n    have h₂ := hk\n    simp at h₂\n    omega\n```",
+          "proposal_id": "3bd7b9940eca590be0bfdef4ce0fd2d20705c29a1c2b4e7497afce6a1de42556"
+        },
+        "most_rejected": {
+          "proof": "  intro h\n  have h₁ := h 2 4\n  simp at h₁\n  cases h₁ with\n  | intro k hk =>\n    have h₂ := hk\n    simp at h₂\n    omega\n```",
+          "count": 7
+        }
+      },
+      "c1": {
+        "first_correct": null,
+        "most_rejected": {
+          "proof": "  intro h\n  have h₁ := h 2 4\n  simp at h₁\n  have h₂ := h 2 6\n  simp at h₂\n  tauto\n```",
+          "count": 12
+        }
+      }
+    }
+  }
+}

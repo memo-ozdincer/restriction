@@ -1,0 +1,166 @@
+Thu 03 Dec 2026 03:04:11 PM EST trig0025
+2.8.0+cu128 2.4.6 NVIDIA H100 80GB HBM3
+Thu Dec  3 15:04:21 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.91.07              Driver Version: 595.91.07      CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H100 80GB HBM3          On  |   00000000:4C:00.0 Off |                    0 |
+| N/A   41C    P0             71W /  700W |       0MiB /  81559MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+frozen 16-8 {'left': 64, 'balanced': 62, 'right': 27, 'random91822': 61, 'random91823': 58, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 57}
+frozen 16-16 {'left': 64, 'balanced': 24, 'right': 0, 'random91822': 50, 'random91823': 10, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 4}
+frozen 16-32 {'left': 63, 'balanced': 0, 'right': 0, 'random91822': 1, 'random91823': 0, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 0}
+frozen 16-64 {'left': 54, 'balanced': 0, 'right': 0, 'random91822': 0, 'random91823': 0, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 0}
+frozen 64-8 {'left': 61, 'balanced': 26, 'right': 0, 'random91822': 27, 'random91823': 17, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 1}
+frozen 64-16 {'left': 62, 'balanced': 0, 'right': 0, 'random91822': 4, 'random91823': 0, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 0}
+frozen 64-32 {'left': 59, 'balanced': 0, 'right': 0, 'random91822': 0, 'random91823': 0, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 0}
+frozen 64-64 {'left': 31, 'balanced': 0, 'right': 0, 'random91822': 0, 'random91823': 0, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 0}
+left 100 [32766.98, 0.61, 1023.99, 63.99, 7.0] sec 1.58
+left 200 [32704.28, 1.88, 1022.07, 62.46, 7.0] sec 2.58
+left 300 [32754.19, 0.87, 1023.6, 63.65, 7.0] sec 3.64
+left 400 [32765.26, 0.53, 1023.94, 63.94, 7.0] sec 4.64
+left 500 [32767.01, 0.45, 1023.99, 63.99, 7.0] sec 5.64
+left 600 [32765.77, 0.31, 1023.94, 63.94, 7.0] sec 6.71
+left 700 [32766.98, 0.31, 1023.98, 63.98, 7.0] sec 7.71
+left 800 [32766.74, 0.25, 1023.97, 63.97, 7.0] sec 8.71
+left 900 [32767.34, 0.29, 1023.99, 63.99, 7.0] sec 9.71
+left 1000 [32767.06, 0.3, 1023.98, 63.98, 7.0] sec 10.72
+left 1100 [32767.48, 0.2, 1023.99, 63.99, 7.0] sec 11.72
+left 1200 [32767.81, 0.18, 1024.0, 64.0, 7.0] sec 12.73
+left 1300 [32766.97, 0.24, 1023.98, 63.98, 7.0] sec 13.73
+left 1400 [32767.15, 0.2, 1023.98, 63.98, 7.0] sec 14.73
+left 1500 [32767.44, 0.19, 1023.99, 63.99, 7.0] sec 15.74
+left 1600 [32766.86, 0.16, 1023.97, 63.97, 7.0] sec 16.73
+left 1700 [32767.49, 0.13, 1023.99, 63.99, 7.0] sec 17.73
+left 1800 [32767.77, 0.21, 1024.0, 64.0, 7.0] sec 18.72
+left 1900 [32767.15, 0.21, 1023.98, 63.98, 7.0] sec 19.72
+left 2000 [32767.9, 0.1, 1024.0, 64.0, 7.0] sec 20.71
+left 16-8 {'left': 64, 'balanced': 61, 'right': 14, 'random91822': 58, 'random91823': 58, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 54}
+left 16-16 {'left': 64, 'balanced': 11, 'right': 0, 'random91822': 45, 'random91823': 3, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 1}
+left 16-32 {'left': 61, 'balanced': 0, 'right': 0, 'random91822': 0, 'random91823': 0, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 0}
+left 16-64 {'left': 34, 'balanced': 0, 'right': 0, 'random91822': 0, 'random91823': 0, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 0}
+left 64-8 {'left': 64, 'balanced': 24, 'right': 0, 'random91822': 22, 'random91823': 8, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 4}
+left 64-16 {'left': 64, 'balanced': 0, 'right': 0, 'random91822': 1, 'random91823': 0, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 0}
+left 64-32 {'left': 60, 'balanced': 0, 'right': 0, 'random91822': 0, 'random91823': 0, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 0}
+left 64-64 {'left': 10, 'balanced': 0, 'right': 0, 'random91822': 0, 'random91823': 0, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 0}
+balanced 100 [32744.64, 4.95, 1023.55, 63.55, 3.0] sec 0.62
+balanced 200 [32763.78, 1.92, 1023.97, 63.97, 3.0] sec 1.23
+balanced 300 [32764.73, 1.54, 1023.96, 63.96, 3.0] sec 1.85
+balanced 400 [32766.31, 1.07, 1024.0, 64.0, 3.0] sec 2.47
+balanced 500 [32767.16, 0.68, 1024.0, 64.0, 3.0] sec 3.08
+balanced 600 [32767.2, 0.68, 1024.0, 64.0, 3.0] sec 3.7
+balanced 700 [32766.63, 0.84, 1023.99, 63.99, 3.0] sec 4.31
+balanced 800 [32767.02, 0.69, 1024.0, 64.0, 3.0] sec 4.93
+balanced 900 [32766.94, 0.67, 1024.0, 64.0, 3.0] sec 5.55
+balanced 1000 [32767.31, 0.59, 1024.0, 64.0, 3.0] sec 6.16
+balanced 1100 [32767.07, 0.6, 1024.0, 64.0, 3.0] sec 6.78
+balanced 1200 [32767.47, 0.48, 1024.0, 64.0, 3.0] sec 7.4
+balanced 1300 [32767.09, 0.63, 1024.0, 64.0, 3.0] sec 8.03
+balanced 1400 [32765.81, 0.84, 1023.97, 63.97, 3.0] sec 8.65
+balanced 1500 [32761.58, 1.92, 1023.89, 63.89, 3.0] sec 9.27
+balanced 1600 [32761.0, 2.02, 1023.93, 63.93, 3.0] sec 9.88
+balanced 1700 [32766.0, 0.98, 1023.98, 63.98, 3.0] sec 10.5
+balanced 1800 [32767.36, 0.54, 1024.0, 64.0, 3.0] sec 11.12
+balanced 1900 [32766.87, 0.63, 1024.0, 64.0, 3.0] sec 11.73
+balanced 2000 [32767.0, 0.48, 1023.99, 63.99, 3.0] sec 12.35
+balanced 16-8 {'left': 64, 'balanced': 64, 'right': 64, 'random91822': 64, 'random91823': 64, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 64}
+balanced 16-16 {'left': 53, 'balanced': 63, 'right': 12, 'random91822': 62, 'random91823': 55, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 53}
+balanced 16-32 {'left': 12, 'balanced': 36, 'right': 0, 'random91822': 44, 'random91823': 16, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 9}
+balanced 16-64 {'left': 0, 'balanced': 3, 'right': 0, 'random91822': 3, 'random91823': 1, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 0}
+balanced 64-8 {'left': 64, 'balanced': 64, 'right': 34, 'random91822': 63, 'random91823': 63, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 62}
+balanced 64-16 {'left': 22, 'balanced': 52, 'right': 0, 'random91822': 49, 'random91823': 17, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 12}
+balanced 64-32 {'left': 0, 'balanced': 1, 'right': 0, 'random91822': 4, 'random91823': 0, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 0}
+balanced 64-64 {'left': 0, 'balanced': 0, 'right': 0, 'random91822': 0, 'random91823': 0, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 0}
+random 100 [32724.46, 5.99, 1022.99, 63.0, 4.54] sec 0.77
+random 200 [32757.91, 2.72, 1023.86, 63.86, 4.52] sec 1.53
+random 300 [32728.48, 4.27, 1022.99, 63.04, 4.57] sec 2.31
+random 400 [32754.7, 2.59, 1023.73, 63.73, 4.66] sec 3.09
+random 500 [32762.27, 1.91, 1023.94, 63.94, 4.69] sec 3.87
+random 600 [32764.76, 1.52, 1023.99, 63.99, 4.7] sec 4.65
+random 700 [32765.69, 1.15, 1023.98, 63.98, 4.69] sec 5.43
+random 800 [32765.82, 1.01, 1023.99, 63.99, 4.76] sec 6.22
+random 900 [32765.89, 1.02, 1024.0, 64.0, 4.74] sec 7.01
+random 1000 [32766.1, 1.01, 1023.99, 63.99, 4.63] sec 7.78
+random 1100 [32766.63, 0.74, 1023.99, 63.99, 4.63] sec 8.56
+random 1200 [32767.05, 0.66, 1024.0, 64.0, 4.49] sec 9.32
+random 1300 [32767.11, 0.62, 1024.0, 64.0, 4.7] sec 10.11
+random 1400 [32766.98, 0.65, 1024.0, 64.0, 4.72] sec 10.89
+random 1500 [32766.93, 0.68, 1024.0, 64.0, 4.68] sec 11.67
+random 1600 [32765.86, 0.75, 1023.98, 63.98, 4.71] sec 12.46
+random 1700 [32762.68, 1.38, 1023.92, 63.92, 4.7] sec 13.24
+random 1800 [32737.62, 3.31, 1023.25, 63.35, 4.67] sec 14.02
+random 1900 [32763.93, 1.52, 1023.97, 63.97, 4.66] sec 14.8
+random 2000 [32766.21, 0.85, 1023.98, 63.98, 4.75] sec 15.59
+random 16-8 {'left': 64, 'balanced': 64, 'right': 64, 'random91822': 64, 'random91823': 64, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 64}
+random 16-16 {'left': 64, 'balanced': 64, 'right': 31, 'random91822': 63, 'random91823': 61, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 61}
+random 16-32 {'left': 61, 'balanced': 55, 'right': 0, 'random91822': 56, 'random91823': 46, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 38}
+random 16-64 {'left': 8, 'balanced': 9, 'right': 0, 'random91822': 20, 'random91823': 9, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 2}
+random 64-8 {'left': 63, 'balanced': 64, 'right': 56, 'random91822': 64, 'random91823': 64, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 64}
+random 64-16 {'left': 62, 'balanced': 55, 'right': 0, 'random91822': 59, 'random91823': 48, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 39}
+random 64-32 {'left': 48, 'balanced': 13, 'right': 0, 'random91822': 25, 'random91823': 1, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 0}
+random 64-64 {'left': 0, 'balanced': 0, 'right': 0, 'random91822': 0, 'random91823': 0, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 0}
+direct32 100 [32718.45, 3.2, 1022.59, 63.04, 31.0] sec 3.67
+direct32 200 [32718.67, 2.97, 1022.6, 62.96, 31.0] sec 7.33
+direct32 300 [32716.14, 2.54, 1022.49, 62.89, 31.0] sec 10.99
+direct32 400 [32377.49, 7.72, 1012.18, 57.33, 31.0] sec 14.75
+direct32 16-8 {'left': 63, 'balanced': 50, 'right': 4, 'random91822': 49, 'random91823': 43, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 38}
+direct32 16-16 {'left': 60, 'balanced': 5, 'right': 0, 'random91822': 29, 'random91823': 0, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 63, 'random_swap': 64, 'joint_bal_random': 0}
+direct32 16-32 {'left': 61, 'balanced': 0, 'right': 0, 'random91822': 0, 'random91823': 0, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 64, 'random_swap': 64, 'joint_bal_random': 0}
+direct32 16-64 {'left': 56, 'balanced': 0, 'right': 0, 'random91822': 0, 'random91823': 0, 'balanced_greedy': 63, 'balanced_swap': 64, 'random_greedy': 63, 'random_swap': 64, 'joint_bal_random': 0}
+direct32 64-8 {'left': 34, 'balanced': 3, 'right': 0, 'random91822': 1, 'random91823': 2, 'balanced_greedy': 64, 'balanced_swap': 64, 'random_greedy': 62, 'random_swap': 64, 'joint_bal_random': 0}
+direct32 64-16 {'left': 29, 'balanced': 0, 'right': 0, 'random91822': 0, 'random91823': 0, 'balanced_greedy': 63, 'balanced_swap': 64, 'random_greedy': 59, 'random_swap': 64, 'joint_bal_random': 0}
+direct32 64-32 {'left': 19, 'balanced': 0, 'right': 0, 'random91822': 0, 'random91823': 0, 'balanced_greedy': 62, 'balanced_swap': 64, 'random_greedy': 60, 'random_swap': 64, 'joint_bal_random': 0}
+direct32 64-64 {'left': 6, 'balanced': 0, 'right': 0, 'random91822': 0, 'random91823': 0, 'balanced_greedy': 55, 'balanced_swap': 64, 'random_greedy': 56, 'random_swap': 64, 'joint_bal_random': 0}
+
+scontrol show job 1479514
+JobId=1479514 JobName=associative-access
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=10570328 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:02:12 TimeLimit=00:25:00 TimeMin=N/A
+   SubmitTime=2026-12-03T15:03:36 EligibleTime=2026-12-03T15:03:36
+   AccrueTime=2026-12-03T15:03:36
+   StartTime=2026-12-03T15:04:01 EndTime=2026-12-03T15:06:13 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T15:04:01 Scheduler=Backfill
+   Partition=debug AllocNode:Sid=trig-login01:1799840
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=trig0025
+   BatchHost=trig0025
+   NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=4,mem=187.50G,node=1,billing=1,gres/gpu=1
+   AllocTRES=cpu=4,mem=187.50G,node=1,billing=1,gres/gpu=1
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=4 MinMemoryNode=187.50G MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/associative-access-20261203/run.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env run.sbatch --export=NONE --get-user-env run.sbatch
+   WorkDir=/scratch/memoozd/rrl/associative-access-20261203
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env run.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/associative-access-20261203/slurm-1479514.log
+   TresPerNode=gres/gpu:1
+   TresPerTask=cpu=4
+
+sacct -j 1479514
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+1479514      associati+ def-zhiji+   00:02:12                         00:00:00   00:00:00      0:0 
+1479514.bat+      batch def-zhiji+   00:02:12                         00:00:00   00:00:00      0:0 
+1479514.ext+     extern def-zhiji+   00:02:12                         00:00:00   00:00:00      0:0 
+

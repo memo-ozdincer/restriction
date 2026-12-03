@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/memoozdincer/Documents/Research/human/rrl/research/experiments/access_council_20261203/proof_failure_access/audit.py", line 79, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/Users/memoozdincer/Documents/Research/human/rrl/research/experiments/access_council_20261203/proof_failure_access/audit.py", line 61, in main
+    assert [r['candidate_index'] for r in rs]==list(range(128));assert len(set(r['environment_hash'] for r in rs))==1
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
