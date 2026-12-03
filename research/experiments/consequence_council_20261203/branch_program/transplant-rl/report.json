@@ -1,0 +1,116 @@
+{
+  "arm": "transplant",
+  "objective": "rl",
+  "steps": 6000,
+  "batch": 128,
+  "group": 64,
+  "params": 29422,
+  "trainable": 29422,
+  "roots": 768000,
+  "proposal_pairs": 49152000,
+  "recurrence_calls": 2304000,
+  "attention_pairs": 12288000,
+  "active_params": 29422,
+  "successful_proposals": 5892876,
+  "mixed_groups": 429276,
+  "init_sha": "2e848a6734b8de0e010793eaece568ed358ca021b9e7fc819a64b4febf447583",
+  "final_sha": "c8219f110712858f698b9baec139705968ce1cc11c2535cfb7f91b912ad105cf",
+  "data_sha": "d123b26fc20f478278f2859706a6f4d8ef0653cc9da1096e562c22f11751e837",
+  "action_sha": "93f74b556636b44dd2f1fc73bb4d7efe302740b1e19ec64618d0af16889b310d",
+  "table": [
+    [
+      2,
+      1,
+      0,
+      3
+    ],
+    [
+      1,
+      3,
+      0,
+      2
+    ],
+    [
+      3,
+      2,
+      1,
+      0
+    ],
+    [
+      2,
+      0,
+      3,
+      1
+    ],
+    [
+      1,
+      0,
+      2,
+      3
+    ],
+    [
+      0,
+      3,
+      1,
+      2
+    ],
+    [
+      2,
+      1,
+      3,
+      0
+    ],
+    [
+      1,
+      2,
+      3,
+      0
+    ]
+  ],
+  "torch": "2.14.1",
+  "runtime_s": 22.399295806884766,
+  "eval": {
+    "4_3": {
+      "first": 20,
+      "second": 19,
+      "changed": 56,
+      "both_changed": 0,
+      "n": 128
+    },
+    "4_8": {
+      "first": 21,
+      "second": 23,
+      "changed": 77,
+      "both_changed": 0,
+      "n": 128
+    },
+    "4_16": {
+      "first": 19,
+      "second": 22,
+      "changed": 72,
+      "both_changed": 0,
+      "n": 128
+    },
+    "8_3": {
+      "first": 14,
+      "second": 11,
+      "changed": 28,
+      "both_changed": 0,
+      "n": 128
+    },
+    "8_8": {
+      "first": 16,
+      "second": 7,
+      "changed": 54,
+      "both_changed": 0,
+      "n": 128
+    },
+    "8_16": {
+      "first": 11,
+      "second": 10,
+      "changed": 58,
+      "both_changed": 0,
+      "n": 128
+    }
+  }
+}

@@ -1,0 +1,71 @@
+tri0090
+2026-12-03T12:32:47-05:00
+go version go1.27.3 linux/amd64
+14e7c8069dd79c1c50f356458c77547b198eb258578f64e63f7a6215477a1cdc  source.tar.gz
+ada19d1505f45325943d8eb410b9c178b0078cdc11c0c7c260150e4e2cc1c292  prepare.py
+0fc412f372af344b5006439305c27c681eb899722b2385c9641da314c49dcf6b  run.py
+3848c99f89eb3e359669a61cf4747497f391897eeda85ed2504cb75517367bf8  panel.json
+3b2b73ccc4b9e1b41537987ed9f011aac28cf5072e08e2ca7440d593dd1416b0  sweep.sbatch
+6ee32d316aaca5bfea3049366f927335febe0707c51297ff9ed560397f25e82d  soksolv
+5d2ab0cde0a9e1dbc9f1190827f05a3840071d4d836628c0d9306becc0e82b48  checksol
+build and exact smoke passed
+16 320 10019 frames False 60.5
+32 320 4865 frames False 120.7
+48 320 641 frames False 120.8
+64 320 4897 frames False 180.8
+80 320 9641 frames False 241.1
+96 320 10019 frames False 241.3
+112 320 4865 frames False 301.5
+128 320 641 frames False 361.4
+144 320 4897 frames False 361.9
+160 320 9641 frames False 421.9
+176 320 10019 frames False 481.8
+192 320 4865 frames False 482.4
+208 320 641 frames False 542.3
+224 320 4897 frames False 602.2
+240 320 9641 frames False 602.8
+256 320 10019 frames False 662.6
+272 320 4865 frames False 722.5
+288 320 641 frames False 723.2
+304 320 4897 frames False 783.0
+320 320 9641 frames False 842.9
+done 320 0 843.3867509249976
+
+scontrol show job 3011341
+JobId=3011341 JobName=sokoban-frame-audit
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2259862 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:14:17 TimeLimit=00:35:00 TimeMin=N/A
+   SubmitTime=2026-12-03T12:31:47 EligibleTime=2026-12-03T12:31:47
+   AccrueTime=2026-12-03T12:31:47
+   StartTime=2026-12-03T12:32:41 EndTime=2026-12-03T12:46:58 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T12:32:41 Scheduler=Main
+   Partition=compute AllocNode:Sid=tri-login02:262728
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0090
+   BatchHost=tri0090
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/sokoban-frame-audit-20261203-retry/retry.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/sokoban-frame-audit-20261203-retry --output=/scratch/memoozd/rrl/sokoban-frame-audit-20261203-retry/%j.log retry.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/sokoban-frame-audit-20261203-retry --output=/scratch/memoozd/rrl/sokoban-frame-audit-20261203-retry/%j.log retry.sbatch
+   WorkDir=/scratch/memoozd/rrl/sokoban-frame-audit-20261203-retry
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/sokoban-frame-audit-20261203-retry --output=/scratch/memoozd/rrl/sokoban-frame-audit-20261203-retry/%j.log retry.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/sokoban-frame-audit-20261203-retry/3011341.log
+   TresPerTask=cpu=192
+
+sacct -j 3011341
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3011341      sokoban-f+ def-zhiji+   00:14:18                         00:00:00   00:00:00      0:0 
+3011341.bat+      batch def-zhiji+   00:14:18                         00:00:00   00:00:00      0:0 
+3011341.ext+     extern def-zhiji+   00:14:18                         00:00:00   00:00:00      0:0 
+

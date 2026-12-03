@@ -1,0 +1,47 @@
+tri1187
+2026-12-03T14:40:53-05:00
+fc8e9933feddeaf055f8ad6a0f5ed3e3920416b4faf1cacc3a8254c222b45a26  fork_replay.py
+a1ff93085be7871d71aa298c5466f1964d2448e40fab821ed467278d7e6df00b  fork.py
+e0af99b6ff948c8038e1194191e9e8a05cd50cb86dd449310f92248db9e5749d  run.py
+a81c04b1848f603120138caf680083edba02d4390d65d94a42310e12cd1f7058  baseline.py
+0769a561f100a8ada2ed0672d10f387c67d45679dcb79406d6067c618afc2b97  REPLAY_PLAN.md
+5d7fd2ccfc6c0841e379719ab17dec7104fc1029be94435724403d1df8e1b154  replay.sbatch
+
+scontrol show job 3012464
+JobId=3012464 JobName=interface-replay
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12237163 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:30 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-12-03T14:40:08 EligibleTime=2026-12-03T14:40:08
+   AccrueTime=2026-12-03T14:40:08
+   StartTime=2026-12-03T14:40:46 EndTime=2026-12-03T14:41:16 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T14:40:46 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login01:1722090
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri1187
+   BatchHost=tri1187
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/consequence-interface-replay-20261203-01/replay.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/consequence-interface-replay-20261203-01 --output=/scratch/memoozd/rrl/consequence-interface-replay-20261203-01/%j.log replay.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/consequence-interface-replay-20261203-01 --output=/scratch/memoozd/rrl/consequence-interface-replay-20261203-01/%j.log replay.sbatch
+   WorkDir=/scratch/memoozd/rrl/consequence-interface-replay-20261203-01
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/consequence-interface-replay-20261203-01 --output=/scratch/memoozd/rrl/consequence-interface-replay-20261203-01/%j.log replay.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/consequence-interface-replay-20261203-01/3012464.log
+   TresPerTask=cpu=192
+
+sacct -j 3012464
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3012464      interface+ def-zhiji+   00:00:30                         00:00:00   00:00:00      0:0 
+3012464.bat+      batch def-zhiji+   00:00:30                         00:00:00   00:00:00      0:0 
+3012464.ext+     extern def-zhiji+   00:00:30                         00:00:00   00:00:00      0:0 
+

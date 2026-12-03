@@ -1,0 +1,44 @@
+tri0166
+2026-12-03T14:33:55-05:00
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'numpy'
+
+scontrol show job 3012427
+JobId=3012427 JobName=joint-terminal-goals
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12241362 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=NonZeroExitCode Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=1:0
+   RunTime=00:00:04 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-12-03T14:33:50 EligibleTime=2026-12-03T14:33:50
+   AccrueTime=2026-12-03T14:33:50
+   StartTime=2026-12-03T14:33:51 EndTime=2026-12-03T14:33:55 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T14:33:51 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login01:1677824
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0166
+   BatchHost=tri0166
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/consequence-joint-terminal-goals-20261203-01/run.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/consequence-joint-terminal-goals-20261203-01 --output=/scratch/memoozd/rrl/consequence-joint-terminal-goals-20261203-01/%j.log run.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/consequence-joint-terminal-goals-20261203-01 --output=/scratch/memoozd/rrl/consequence-joint-terminal-goals-20261203-01/%j.log run.sbatch
+   WorkDir=/scratch/memoozd/rrl/consequence-joint-terminal-goals-20261203-01
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/consequence-joint-terminal-goals-20261203-01 --output=/scratch/memoozd/rrl/consequence-joint-terminal-goals-20261203-01/%j.log run.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/consequence-joint-terminal-goals-20261203-01/3012427.log
+   TresPerTask=cpu=192
+
+sacct -j 3012427
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3012427      joint-ter+ def-zhiji+   00:00:04                         00:00:00   00:00:00      0:0 
+3012427.bat+      batch def-zhiji+   00:00:04                         00:00:00   00:00:00      0:0 
+3012427.ext+     extern def-zhiji+   00:00:04                         00:00:00   00:00:00      0:0 
+
