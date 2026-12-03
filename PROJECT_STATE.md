@@ -2826,3 +2826,27 @@ advantage. Targeted effect largely residual inertia, no scale. Both CPU jobs
 3007465/3007475 finished; no active council jobs or GPU. Original questions
 remain composition beyond scalar confounds, conditional computation without
 supplied adjacency/order, coordinated access on unsaturated native tasks.
+
+## Standard benchmark discovery fleet (2026-12-03)
+
+User explicitly redirects to established games, NP-hard optimization and
+circuit benchmarks with creative hypothesis tests, deep follow-ups only
+if strange, and a living survivor/cull tally. Local CPU fleet (no GPU).
+[Ledger](research/experiments/standard_discovery_20261203/TALLY.md).
+Root actual 7×6 Connect Four official Pons End-Easy: scratch terminal-only
+MLP native q .298→.413 vs tactical .686, isolated wins collapse under
+mirror or 4-ply; cut. Public self-play AlphaZero-style checkpoints tiny/
+medium/large actual greedy .359/.728/.927 (classical4 .952), large value
+.9997 on one root despite winning-action mass .0036 and native q.00178.
+PUCT64 resolves this; all4 large low-q roots resolved by PUCT256 or
+classical4. Cut flagship, preserve raw access mismatch. Gset G55 from
+8–20-vertex trained network escaped exact2-flip plateau, but same-cut
+scalar control dominates (10080 vs10022 in84 calls). TSPLIB learned
+linear move score survives gain/entropy/symmetry, classical double-bridge
+wins mean/best; no optimizer claim. 8-puzzle transfer cut vs strong depth
+heuristics. Boxoban two standard4-box levels from1–2-box frozen policy
+survive exact nonincrease support and depth8 controls, entropy-rank
+controls; A* still solves easily. AlphaCNOT actual Gold4 benchmark saturated;
+Gold5 exact optimality access gap extreme, public network Gold21 native
+p~7.6e-18→.999999897 under two oracle choices, full solver control pending.
+Other pending circuit/Boxoban follow-ups recorded in ledger.
