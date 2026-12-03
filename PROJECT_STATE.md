@@ -4,6 +4,8 @@ Last updated 2026-12-03
 
 **Active frontier (start here):** [research/frontier/README.md](research/frontier/README.md). Three Tier-1 tracks, two engineering packaging tracks, explicit frozen/cull register, and next gates. This file is the chronological evidence ledger, not the active queue.
 
+The frontier registry now links the paired SAT replays, equal-work tour and allocation controls, native CPU comparisons, and exact circuit certificates under [F28–F30 and F34](research/frontier/FINDINGS.md#f28--compile-before-select).
+
 ## Certifying which circuit proposals deserve compute
 
 Counting missing intermediate control values complements a published CNOT lower bound on 2,160 four-wire optima and reduces frozen policy decisions from 3,294 to 1,087 on three 64-wire problems, with all 24 compiled finalists identical. Combining the two bounds sped up the six-wire search kernel about fivefold relative to the cached published bound alone. Held-out SAT replays and tour selection limit generalization of a racing strategy. [Results, individual trajectories and baselines](research/SELECTION_CONSEQUENCES_2026-12-03.md).

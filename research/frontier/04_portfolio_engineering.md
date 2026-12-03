@@ -15,12 +15,18 @@ On locked fresh100 GL8 matrices, frozen actual AlphaCNOT, exact functionality on
 
 Compiler cold startup adds1.43s. 6.2× fewer neural calls at comparable locked compiled quality; not a global optimum claim. Across35/100, even all tied raw shortest drafts miss the best compiled eligible candidate. Gold007 raw21→21 vs22→18. Larger 108 public 9/12/15-wire maps: eight screened residual drafts 32.00 gates vs50 proposals with eight compiled finalists31.93, 13,631 vs81,511 calls; model only solves eight-wire residual, all outer gates charged. This is a screening tradeoff, not exact equivalence.
 
+## What a winning trajectory tells us
+
+On clustered TSP50, finishing all eight tours recovered a better result than finishing any initially shortest draft on 22/64 instances, compared with 6/64 on uniform instances. One winning tour began last and overtook its rivals on move 14. Choosing which draft to finish from its first move then lost to shortest-first on fresh clustered instances at equal work. On SATLIB, freezing the starting assignments and changing only the continuation seed reversed nine of the thirteen apparent wins. This replay is a useful control whenever a rare hit is used to select a starting state for further practice. [Tour trajectories](../experiments/selection_transfer_tours/README.md) · [Equal-work racing](../experiments/selection_racing_tours/README.md) · [SAT replay](../experiments/selection_sat_transfer/README.md).
+
+Two cheaper controls also belong in the package. Allocating extra proposals where early drafts agreed lost to six proposals everywhere on held-out CNOT and clustered TSP. On 1,024 fresh circuits, retrying after failure solved 1,012, versus 995 for probing four branches and choosing by learned compiled cost. [Budget allocation](../experiments/selection_allocation/README.md) · [First-gate training and retry](../experiments/selection_training/README.md).
+
 ## Why not continue blindly
 
 - Actual GL8 terminal compiled-cost training failed against frozen portfolio even with many real ranking reversals (23→23 advantage−1.134 vs25→17 +1.134). Do not assume diversity collapse caused this; measure it if testing best-of-K training.
 - Local learned CNOT macros: 439/448 beat matched local classical PMH but global scheduler exceeded stronger direct classical baseline. The recent closure, local rewrite, dynamic frames and larger late-branch controls failed.
-- SAT apparent worse-draft winners: 97/832 independent replay successes vs131/832 raw minima; continuation luck confounded selection. TSP repair racing lost8–13 on fresh clustered panel. Published LKH stronger on average.
-- Backend selection is physical-hardware specific: fewer CNOTs can mean more ARM instructions or AMD bytes. Classical XOR synthesis beats tested neural alternatives on mean size, generic GFNI beats eight-wire profiled classical portfolio on actual AMD execution. Do not pursue small XOR as AI research.
+- LKH produced shorter tours on average. At the primary SAT flip budget, two ranked neural starts solved 29/56 formulas, matching one ranked uniform start. CaDiCaL solved all 56.
+- Backend selection is physical-hardware specific: fewer CNOTs can mean more ARM instructions or AMD bytes. Classical XOR synthesis beats tested neural alternatives on mean size, generic GFNI beats eight-wire profiled classical portfolio on actual AMD execution. On 52 wider public labels (49 distinct maps), the specialized affine kernel beat every available profiled XOR family on 45 labels at both batch sizes. [Native timing and verification](../experiments/selection_gfni/README.md).
 
 ## Code, artifacts and packaging
 

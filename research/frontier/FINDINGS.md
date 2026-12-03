@@ -148,35 +148,35 @@ Generated from `findings.json` by `python3 scripts/project/frontier.py markdown`
 
 ### F28 — Compile before select
 
-**Disposition:** package. Locked GL8 eight compiled 18.26 gates,17982 calls vs50 raw18.83/111379; compiled finalist18.31.
+**Disposition:** package. On 100 held-out eight-wire maps, compiling all eight drafts before selection averaged 18.26 gates at 17,982 logical model calls. Generating 50 drafts and compiling the raw winner averaged 18.31 gates at 111,379 calls. On 35 maps, even retaining all ties for raw shortest missed the best compiled draft in the tested portfolio.
 
-**Limit:** Classical optimizer part of system; training against compiled cost failed.
+**Limit:** Classical rewriting contributes to the result. Training on compiled cost failed to improve on the frozen portfolio.
 
-[COMPUTATIONAL_CONSEQUENCES_2026-12-03.md](../../research/COMPUTATIONAL_CONSEQUENCES_2026-12-03.md) · [README.md](../../research/experiments/consequence_circuit/README.md)
+[COMPUTATIONAL_CONSEQUENCES_2026-12-03.md](../../research/COMPUTATIONAL_CONSEQUENCES_2026-12-03.md) · [README.md](../../research/experiments/consequence_circuit/README.md) · [README.md](../../research/experiments/selection_training/README.md) · [README.md](../../research/experiments/selection_allocation/README.md)
 
 ### F30 — Local ingenuity vs global optimization
 
-**Disposition:** package. 439/448 learned local macros beat matched PMH, overall scheduler inferior; TSP/SAT replay controls.
+**Disposition:** package. Learned local macros beat the matched classical residual solver on 439/448 cases, while the global scheduler lost to a stronger direct solver. In SAT, the 13 surprising winning starts solved 97/832 fresh continuations versus 131/832 for the raw favorites. In clustered TSP50, first-move racing beat shortest-first on 8/128 and lost on 13/128 at equal work.
 
-**Limit:** No general optimization advantage; retain negative controls.
+**Limit:** A verified finishing trajectory can be worth keeping even when its starting state has little predictive value on replay. The SAT counts come from 13 selected formulas with 64 paired continuations each.
 
-[RESULTS.md](../../research/experiments/moonshot_council_20261203/reuse_construction_pilot/RESULTS.md) · [SELECTION_TRANSFER_2026-12-03.md](../../research/SELECTION_TRANSFER_2026-12-03.md)
+[RESULTS.md](../../research/experiments/moonshot_council_20261203/reuse_construction_pilot/RESULTS.md) · [SELECTION_TRANSFER_2026-12-03.md](../../research/SELECTION_TRANSFER_2026-12-03.md) · [README.md](../../research/experiments/selection_sat_transfer/README.md) · [README.md](../../research/experiments/selection_transfer_tours/README.md) · [README.md](../../research/experiments/selection_racing_tours/README.md)
 
 ### F34 — Larger circuit screening and backend selection
 
-**Disposition:** package. 108 public larger maps screened32.00 vs31.93 gates at ~one-sixth neural calls; safe pruning preserves selected finalists.
+**Disposition:** package. Screening eight layouts on 108 public maps averaged 32.00 gates at 13,631 logical model steps versus 31.93 at 81,511. Certified pruning on three 64-wire maps reduced 3,294 steps to 1,087 and preserved all 24 compiled finalists. An AMD affine kernel beat the profiled classical XOR portfolio on 100/100 eight-wire maps at each of three batch sizes.
 
-**Limit:** Classical and GFNI controls limit payoff; timings implementation-specific.
+**Limit:** Only the eight-wire residual uses the frozen model. The certificate preserves the eight raw-shortest finalists under the specified tie rule. Native execution results depend on the CPU and bitsliced interface.
 
-[SELECTION_TRANSFER_2026-12-03.md](../../research/SELECTION_TRANSFER_2026-12-03.md) · [SELECTION_CONSEQUENCES_2026-12-03.md](../../research/SELECTION_CONSEQUENCES_2026-12-03.md)
+[SELECTION_TRANSFER_2026-12-03.md](../../research/SELECTION_TRANSFER_2026-12-03.md) · [SELECTION_CONSEQUENCES_2026-12-03.md](../../research/SELECTION_CONSEQUENCES_2026-12-03.md) · [README.md](../../research/experiments/selection_applications/README.md) · [README.md](../../research/experiments/selection_review/README.md) · [README.md](../../research/experiments/selection_gfni/README.md)
 
 ## 2B — [certificates](05_certified_search.md) (package)
 
 ### F29 — Complementary missing-control bound
 
-**Disposition:** package. Exact GL4 bound maximum15844/20160; hybrid kernel ~5x faster; all773 paths match.
+**Disposition:** package. A missing-control lower bound certified 2,160 four-wire optima missed by our implementation of the published bound. Together they matched the exact distance on 15,844/20,160 maps. On six-wire repair the combination ran about 4× faster end to end than the cached published bound alone, with identical circuits on all 773 drafts.
 
-**Limit:** Soundness scoped to proof, no global priority claim.
+**Limit:** The proof assumes unit-cost CNOTs, fixed wire labels, all-to-all connectivity and no ancillas. Timing is specific to these implementations and inputs.
 
 [README.md](../../research/experiments/selection_safe_prune/README.md) · [SELECTION_CONSEQUENCES_2026-12-03.md](../../research/SELECTION_CONSEQUENCES_2026-12-03.md)
 

@@ -9,6 +9,10 @@
 - Routing: QASMBench ten-wire fixed-order line adder optimum21 swaps, exact four-wire projected bound reduced A* expansions713,309→810; next 28-wire adder bound loose. Setup outweighs small gains on some instances.
 - Open construction boundaries: the 159-word constant-weight code local search and protected-word obstruction do not establish impossibility of a 160-word construction; no record improvement. Sorting-network fixed-prefix certificate does not exclude different prefixes or retiming. Sokoban deadlock certifies a particular state, not full board unsolvability.
 
+### What the missing-control bound adds
+
+The two bounds catch different costs. For the four-wire map with row masks [1, 6, 5, 11], the published bound gives three gates, the missing-control bound gives four, and exhaustive shortest-path search verifies four. Across the complete population the new count certifies 2,160 additional optima. In six-wire search, testing missing controls first and consulting the cached published bound only when needed cut end-to-end time from 0.342–0.346 s to 0.085–0.086 s. The same strong bound saved 11.3% of logical model decisions beyond the earlier changed-wire selector on 128 archived layout comparisons, with every finalist preserved. These were two pivot orders on 64 labeled targets. [Proof, timings and exhaustive census](../experiments/selection_safe_prune/README.md) · [Layout comparisons](../experiments/selection_applications/README.md).
+
 ## Reusable source and witnesses
 
 - [Missing-control proof and implementation](../experiments/selection_safe_prune/README.md); [bound.hpp](../experiments/selection_safe_prune/bound.hpp), [published bound](../experiments/selection_safe_prune/lmc.hpp), [six-wire search](../experiments/selection_safe_prune/six.cpp), [validation](../experiments/selection_safe_prune/validate.cpp), [reversal symmetry](../experiments/selection_safe_prune/REVERSAL.md).
