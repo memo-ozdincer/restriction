@@ -1,0 +1,168 @@
+{
+  "meta": {
+    "sha": "5e7584b6b9f29c1c87c476e582f188573d80e8d5264f903a874022e23d1adb62",
+    "config": {
+      "n": 5,
+      "topology": "all",
+      "edges": null,
+      "seed": 0,
+      "width": 256,
+      "layers": 9,
+      "architecture": "residual",
+      "observation": "matrix",
+      "activation": "elu",
+      "steps": 500000,
+      "batch_size": 64,
+      "simulations": 50,
+      "max_depth": null,
+      "max_steps": 100,
+      "reward": "mixed",
+      "switch_fraction": 0.5,
+      "curriculum_steps": 0,
+      "curriculum_start": 1,
+      "switch_success_threshold": 0.0,
+      "switch_min_episodes": 1,
+      "discount": 0.99,
+      "value_lr": 0.0001,
+      "policy_lr": 4e-05,
+      "b1": 0.9,
+      "b2": 0.99,
+      "eps": 1e-05,
+      "weight_decay": 1e-06,
+      "target_update": 100,
+      "value_target": "maxq",
+      "value_scale": 0.1,
+      "maxvisit_init": 50.0,
+      "use_mixed_value": true,
+      "gumbel_scale": 1.0,
+      "q_rescale": true,
+      "q_epsilon": 1e-08,
+      "log_every": 100,
+      "checkpoint_every": 10000,
+      "terminal_mode": "identity-only"
+    },
+    "update": 500000,
+    "protocol": "two-environment-minus-one-reward-v4"
+  },
+  "jax": "0.10.2",
+  "numpy": "2.4.6",
+  "scope": "matched known score-function terminal RL, no MCTS/teacher",
+  "source_sha256": "fa644523da0179bfd85bb63222fe6ae080d3741352a4db34be53d27ac08beac6",
+  "source_data_sha256": "4a3633c6696dddfcbb9ce07301be2aeb9509441712f7d4248d9273fc7e41573e",
+  "seed": 45240,
+  "train": {
+    "T1": {
+      "wall": 4.641906976699829,
+      "proposals": 8192,
+      "solved": 8192,
+      "timeouts": 0,
+      "collisions": 0,
+      "valid_groups": 1024,
+      "mixed_groups": 359,
+      "valid_mixed_groups": 359,
+      "logical_policy_calls": 67491,
+      "padded_policy_calls": 91520,
+      "gradient_nonzero_weight_decisions": 25811,
+      "padded_gradient_calls": 65536,
+      "updates": 64,
+      "mean_length": 8.2386474609375,
+      "mean_native_return": -6.077605092973754,
+      "loss_first": -0.34388530254364014,
+      "loss_last": -0.3282335102558136
+    },
+    "T4": {
+      "wall": 5.668581008911133,
+      "proposals": 8192,
+      "solved": 8192,
+      "timeouts": 0,
+      "collisions": 1,
+      "valid_groups": 1023,
+      "mixed_groups": 971,
+      "valid_mixed_groups": 970,
+      "logical_policy_calls": 74017,
+      "padded_policy_calls": 128128,
+      "gradient_nonzero_weight_decisions": 71203,
+      "padded_gradient_calls": 120832,
+      "updates": 64,
+      "mean_length": 9.0352783203125,
+      "mean_native_return": -6.8164197215362305,
+      "loss_first": -4.044143497943878,
+      "loss_last": -2.5173877477645874
+    }
+  },
+  "eval": {
+    "initial": {
+      "fresh": {
+        "n": 100,
+        "native_q0_mean": 0.7593883315566394,
+        "greedy_opt": 76,
+        "T4_50_opt": 97,
+        "greedy_solved": 100,
+        "greedy_mean": 8.23
+      },
+      "gold": {
+        "n": 100,
+        "native_q0_mean": 0.7344400877553003,
+        "greedy_opt": 77,
+        "T4_50_opt": 97,
+        "greedy_solved": 100,
+        "greedy_mean": 8.27
+      }
+    },
+    "T1": {
+      "fresh": {
+        "n": 100,
+        "native_q0_mean": 0.7462026640324226,
+        "greedy_opt": 76,
+        "T4_50_opt": 98,
+        "greedy_solved": 100,
+        "greedy_mean": 8.21
+      },
+      "gold": {
+        "n": 100,
+        "native_q0_mean": 0.7330332708811292,
+        "greedy_opt": 78,
+        "T4_50_opt": 97,
+        "greedy_solved": 100,
+        "greedy_mean": 8.26
+      }
+    },
+    "T4": {
+      "fresh": {
+        "n": 100,
+        "native_q0_mean": 0.7645990444794086,
+        "greedy_opt": 81,
+        "T4_50_opt": 98,
+        "greedy_solved": 100,
+        "greedy_mean": 8.15
+      },
+      "gold": {
+        "n": 100,
+        "native_q0_mean": 0.7275708323832687,
+        "greedy_opt": 71,
+        "T4_50_opt": 97,
+        "greedy_solved": 100,
+        "greedy_mean": 8.33
+      }
+    }
+  },
+  "rare": {
+    "T1": {
+      "rare_descending": 5,
+      "rare_positive": 2,
+      "rare_nonzero": 3,
+      "median_pre": 0.0001023680015350692,
+      "median_final": 0.00021840605870218673,
+      "median_ratio": 1.2862588323682713
+    },
+    "T4": {
+      "rare_descending": 5,
+      "rare_positive": 4,
+      "rare_nonzero": 5,
+      "median_pre": 0.0006364581058733165,
+      "median_final": 0.0004338454820218852,
+      "median_ratio": 0.8384168870025274
+    }
+  },
+  "wall": 23.62976384162903
+}

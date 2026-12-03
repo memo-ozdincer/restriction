@@ -1,0 +1,660 @@
+{
+  "inf": {
+    "root": [
+      7,
+      24,
+      9,
+      19,
+      4
+    ],
+    "native_q": [
+      2.51176805143563e-19,
+      5.652874013456547e-09,
+      0.023857146685549016,
+      0.999996759528984
+    ],
+    "prefix": [
+      2.51176805143563e-19,
+      5.652874013456547e-09,
+      2.3694600909279113e-07,
+      2.3694677688475518e-07
+    ],
+    "forced3": [
+      {
+        "state": [
+          7,
+          24,
+          9,
+          19,
+          4
+        ],
+        "gate": [
+          3,
+          4
+        ],
+        "forced": true,
+        "p": 4.4433469514028077e-11,
+        "native_greedy_gate": [
+          2,
+          3
+        ],
+        "native_greedy_p": 0.999988946802407,
+        "chosen_logit": 15.055194854736328,
+        "greedy_logit": 38.8922119140625,
+        "distance": 9,
+        "hamming_before": 14,
+        "hamming_after": 15
+      },
+      {
+        "state": [
+          7,
+          24,
+          9,
+          19,
+          23
+        ],
+        "gate": [
+          2,
+          3
+        ],
+        "forced": true,
+        "p": 0.023857223994191892,
+        "native_greedy_gate": [
+          0,
+          4
+        ],
+        "native_greedy_p": 0.975379084503603,
+        "chosen_logit": 34.003662109375,
+        "greedy_logit": 37.71440124511719,
+        "distance": 8,
+        "hamming_before": 15,
+        "hamming_after": 13
+      },
+      {
+        "state": [
+          7,
+          24,
+          9,
+          26,
+          23
+        ],
+        "gate": [
+          3,
+          1
+        ],
+        "forced": false,
+        "p": 0.9999967596437725,
+        "native_greedy_gate": [
+          3,
+          1
+        ],
+        "native_greedy_p": 0.9999967596437725,
+        "chosen_logit": 54.31327438354492,
+        "greedy_logit": 54.31327438354492,
+        "distance": 7,
+        "hamming_before": 13,
+        "hamming_after": 10
+      },
+      {
+        "state": [
+          7,
+          2,
+          9,
+          26,
+          23
+        ],
+        "gate": [
+          4,
+          3
+        ],
+        "forced": true,
+        "p": 2.3694677691195402e-07,
+        "native_greedy_gate": [
+          0,
+          4
+        ],
+        "native_greedy_p": 0.9999522479593103,
+        "chosen_logit": 38.17621612548828,
+        "greedy_logit": 53.43159866333008,
+        "distance": 6,
+        "hamming_before": 10,
+        "hamming_after": 10
+      },
+      {
+        "state": [
+          7,
+          2,
+          9,
+          13,
+          23
+        ],
+        "gate": [
+          3,
+          2
+        ],
+        "forced": false,
+        "p": 0.99794799915435,
+        "native_greedy_gate": [
+          3,
+          2
+        ],
+        "native_greedy_p": 0.99794799915435,
+        "chosen_logit": 68.68110656738281,
+        "greedy_logit": 68.68110656738281,
+        "distance": 5,
+        "hamming_before": 10,
+        "hamming_after": 7
+      },
+      {
+        "state": [
+          7,
+          2,
+          4,
+          13,
+          23
+        ],
+        "gate": [
+          0,
+          4
+        ],
+        "forced": false,
+        "p": 0.9999999999999989,
+        "native_greedy_gate": [
+          0,
+          4
+        ],
+        "native_greedy_p": 0.9999999999999989,
+        "chosen_logit": 84.29166412353516,
+        "greedy_logit": 84.29166412353516,
+        "distance": 4,
+        "hamming_before": 7,
+        "hamming_after": 4
+      },
+      {
+        "state": [
+          7,
+          2,
+          4,
+          13,
+          16
+        ],
+        "gate": [
+          1,
+          0
+        ],
+        "forced": false,
+        "p": 0.9999999999197504,
+        "native_greedy_gate": [
+          1,
+          0
+        ],
+        "native_greedy_p": 0.9999999999197504,
+        "chosen_logit": 75.90190887451172,
+        "greedy_logit": 75.90190887451172,
+        "distance": 3,
+        "hamming_before": 4,
+        "hamming_after": 3
+      },
+      {
+        "state": [
+          5,
+          2,
+          4,
+          13,
+          16
+        ],
+        "gate": [
+          0,
+          3
+        ],
+        "forced": false,
+        "p": 0.9999999999721527,
+        "native_greedy_gate": [
+          0,
+          3
+        ],
+        "native_greedy_p": 0.9999999999721527,
+        "chosen_logit": 83.81892395019531,
+        "greedy_logit": 83.81892395019531,
+        "distance": 2,
+        "hamming_before": 3,
+        "hamming_after": 1
+      },
+      {
+        "state": [
+          5,
+          2,
+          4,
+          8,
+          16
+        ],
+        "gate": [
+          2,
+          0
+        ],
+        "forced": false,
+        "p": 1.0,
+        "native_greedy_gate": [
+          2,
+          0
+        ],
+        "native_greedy_p": 1.0,
+        "chosen_logit": 82.40583801269531,
+        "greedy_logit": 82.40583801269531,
+        "distance": 1,
+        "hamming_before": 1,
+        "hamming_after": 0
+      }
+    ],
+    "forced3_return": {
+      "rewards": [
+        -3.0,
+        -2.6,
+        -2.0,
+        -2.0,
+        -1.4,
+        -0.8,
+        -0.6,
+        -0.2,
+        1.0
+      ],
+      "discounted": -11.408980918714079
+    },
+    "greedy": [
+      10,
+      13,
+      1,
+      14,
+      11,
+      19,
+      18,
+      8,
+      6,
+      4
+    ],
+    "greedy_return": {
+      "rewards": [
+        -2.4,
+        -1.8,
+        -1.6,
+        -1.4,
+        -1.0,
+        -0.8,
+        -0.6,
+        -0.4,
+        -0.2,
+        1.0
+      ],
+      "discounted": -9.038712570125341
+    },
+    "config": {
+      "n": 5,
+      "topology": "all",
+      "edges": null,
+      "seed": 0,
+      "width": 256,
+      "layers": 9,
+      "architecture": "residual",
+      "observation": "matrix",
+      "activation": "elu",
+      "steps": 500000,
+      "batch_size": 64,
+      "simulations": 50,
+      "max_depth": null,
+      "max_steps": 100,
+      "reward": "informed",
+      "switch_fraction": 0.5,
+      "curriculum_steps": 0,
+      "curriculum_start": 1,
+      "switch_success_threshold": 0.0,
+      "switch_min_episodes": 1,
+      "discount": 0.99,
+      "value_lr": 0.0001,
+      "policy_lr": 4e-05,
+      "b1": 0.9,
+      "b2": 0.99,
+      "eps": 1e-05,
+      "weight_decay": 1e-06,
+      "target_update": 100,
+      "value_target": "maxq",
+      "value_scale": 0.1,
+      "maxvisit_init": 50.0,
+      "use_mixed_value": true,
+      "gumbel_scale": 1.0,
+      "q_rescale": true,
+      "q_epsilon": 1e-08,
+      "log_every": 100,
+      "checkpoint_every": 10000,
+      "terminal_mode": "identity-only"
+    }
+  },
+  "mix": {
+    "root": [
+      7,
+      24,
+      9,
+      19,
+      4
+    ],
+    "native_q": [
+      0.0034369149467904925,
+      0.23245849205902167,
+      0.6953620720632478,
+      0.8985413046119529
+    ],
+    "prefix": [
+      0.0034369149467904925,
+      0.23245849205902167,
+      0.2587012308553567,
+      0.3342916601530533
+    ],
+    "forced3": [
+      {
+        "state": [
+          7,
+          24,
+          9,
+          19,
+          4
+        ],
+        "gate": [
+          3,
+          4
+        ],
+        "forced": true,
+        "p": 0.01478506943905432,
+        "native_greedy_gate": [
+          2,
+          3
+        ],
+        "native_greedy_p": 0.9589226583739251,
+        "chosen_logit": 9.848481178283691,
+        "greedy_logit": 14.020673751831055,
+        "distance": 9,
+        "hamming_before": 14,
+        "hamming_after": 15
+      },
+      {
+        "state": [
+          7,
+          24,
+          9,
+          19,
+          23
+        ],
+        "gate": [
+          2,
+          3
+        ],
+        "forced": false,
+        "p": 0.8985596678084316,
+        "native_greedy_gate": [
+          2,
+          3
+        ],
+        "native_greedy_p": 0.8985596678084316,
+        "chosen_logit": 16.34848976135254,
+        "greedy_logit": 16.34848976135254,
+        "distance": 8,
+        "hamming_before": 15,
+        "hamming_after": 13
+      },
+      {
+        "state": [
+          7,
+          24,
+          9,
+          26,
+          23
+        ],
+        "gate": [
+          3,
+          1
+        ],
+        "forced": true,
+        "p": 0.773878806120715,
+        "native_greedy_gate": [
+          3,
+          1
+        ],
+        "native_greedy_p": 0.773878806120715,
+        "chosen_logit": 22.193016052246094,
+        "greedy_logit": 22.193016052246094,
+        "distance": 7,
+        "hamming_before": 13,
+        "hamming_after": 10
+      },
+      {
+        "state": [
+          7,
+          2,
+          9,
+          26,
+          23
+        ],
+        "gate": [
+          4,
+          3
+        ],
+        "forced": true,
+        "p": 0.33429849196301575,
+        "native_greedy_gate": [
+          0,
+          2
+        ],
+        "native_greedy_p": 0.6638258543761218,
+        "chosen_logit": 21.149206161499023,
+        "greedy_logit": 21.83519172668457,
+        "distance": 6,
+        "hamming_before": 10,
+        "hamming_after": 10
+      },
+      {
+        "state": [
+          7,
+          2,
+          9,
+          13,
+          23
+        ],
+        "gate": [
+          3,
+          2
+        ],
+        "forced": false,
+        "p": 0.9947101663273489,
+        "native_greedy_gate": [
+          3,
+          2
+        ],
+        "native_greedy_p": 0.9947101663273489,
+        "chosen_logit": 34.48903274536133,
+        "greedy_logit": 34.48903274536133,
+        "distance": 5,
+        "hamming_before": 10,
+        "hamming_after": 7
+      },
+      {
+        "state": [
+          7,
+          2,
+          4,
+          13,
+          23
+        ],
+        "gate": [
+          0,
+          4
+        ],
+        "forced": false,
+        "p": 0.9999963065016755,
+        "native_greedy_gate": [
+          0,
+          4
+        ],
+        "native_greedy_p": 0.9999963065016755,
+        "chosen_logit": 38.20325469970703,
+        "greedy_logit": 38.20325469970703,
+        "distance": 4,
+        "hamming_before": 7,
+        "hamming_after": 4
+      },
+      {
+        "state": [
+          7,
+          2,
+          4,
+          13,
+          16
+        ],
+        "gate": [
+          1,
+          0
+        ],
+        "forced": false,
+        "p": 0.9999999868637188,
+        "native_greedy_gate": [
+          1,
+          0
+        ],
+        "native_greedy_p": 0.9999999868637188,
+        "chosen_logit": 50.85679626464844,
+        "greedy_logit": 50.85679626464844,
+        "distance": 3,
+        "hamming_before": 4,
+        "hamming_after": 3
+      },
+      {
+        "state": [
+          5,
+          2,
+          4,
+          13,
+          16
+        ],
+        "gate": [
+          0,
+          3
+        ],
+        "forced": false,
+        "p": 0.9999838824044205,
+        "native_greedy_gate": [
+          0,
+          3
+        ],
+        "native_greedy_p": 0.9999838824044205,
+        "chosen_logit": 50.30956268310547,
+        "greedy_logit": 50.30956268310547,
+        "distance": 2,
+        "hamming_before": 3,
+        "hamming_after": 1
+      },
+      {
+        "state": [
+          5,
+          2,
+          4,
+          8,
+          16
+        ],
+        "gate": [
+          2,
+          0
+        ],
+        "forced": false,
+        "p": 0.9999999999941329,
+        "native_greedy_gate": [
+          2,
+          0
+        ],
+        "native_greedy_p": 0.9999999999941329,
+        "chosen_logit": 59.73318862915039,
+        "greedy_logit": 59.73318862915039,
+        "distance": 1,
+        "hamming_before": 1,
+        "hamming_after": 0
+      }
+    ],
+    "forced3_return": {
+      "rewards": [
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        1.0
+      ],
+      "discounted": -6.80278586278007
+    },
+    "greedy": [
+      10,
+      1,
+      13,
+      14,
+      11,
+      19,
+      18,
+      8,
+      4,
+      6
+    ],
+    "greedy_return": {
+      "rewards": [
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        1.0
+      ],
+      "discounted": -7.734758004152269
+    },
+    "config": {
+      "n": 5,
+      "topology": "all",
+      "edges": null,
+      "seed": 0,
+      "width": 256,
+      "layers": 9,
+      "architecture": "residual",
+      "observation": "matrix",
+      "activation": "elu",
+      "steps": 500000,
+      "batch_size": 64,
+      "simulations": 50,
+      "max_depth": null,
+      "max_steps": 100,
+      "reward": "mixed",
+      "switch_fraction": 0.5,
+      "curriculum_steps": 0,
+      "curriculum_start": 1,
+      "switch_success_threshold": 0.0,
+      "switch_min_episodes": 1,
+      "discount": 0.99,
+      "value_lr": 0.0001,
+      "policy_lr": 4e-05,
+      "b1": 0.9,
+      "b2": 0.99,
+      "eps": 1e-05,
+      "weight_decay": 1e-06,
+      "target_update": 100,
+      "value_target": "maxq",
+      "value_scale": 0.1,
+      "maxvisit_init": 50.0,
+      "use_mixed_value": true,
+      "gumbel_scale": 1.0,
+      "q_rescale": true,
+      "q_epsilon": 1e-08,
+      "log_every": 100,
+      "checkpoint_every": 10000,
+      "terminal_mode": "identity-only"
+    }
+  }
+}

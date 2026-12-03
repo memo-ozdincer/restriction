@@ -1,0 +1,141 @@
+{
+  "wall_seconds": 23.04422402381897,
+  "models": {
+    "mix": {
+      "meta": {
+        "sha": "5e7584b6b9f29c1c87c476e582f188573d80e8d5264f903a874022e23d1adb62",
+        "config": {
+          "n": 5,
+          "topology": "all",
+          "edges": null,
+          "seed": 0,
+          "width": 256,
+          "layers": 9,
+          "architecture": "residual",
+          "observation": "matrix",
+          "activation": "elu",
+          "steps": 500000,
+          "batch_size": 64,
+          "simulations": 50,
+          "max_depth": null,
+          "max_steps": 100,
+          "reward": "mixed",
+          "switch_fraction": 0.5,
+          "curriculum_steps": 0,
+          "curriculum_start": 1,
+          "switch_success_threshold": 0.0,
+          "switch_min_episodes": 1,
+          "discount": 0.99,
+          "value_lr": 0.0001,
+          "policy_lr": 4e-05,
+          "b1": 0.9,
+          "b2": 0.99,
+          "eps": 1e-05,
+          "weight_decay": 1e-06,
+          "target_update": 100,
+          "value_target": "maxq",
+          "value_scale": 0.1,
+          "maxvisit_init": 50.0,
+          "use_mixed_value": true,
+          "gumbel_scale": 1.0,
+          "q_rescale": true,
+          "q_epsilon": 1e-08,
+          "log_every": 100,
+          "checkpoint_every": 10000,
+          "terminal_mode": "identity-only"
+        },
+        "update": 500000,
+        "protocol": "two-environment-minus-one-reward-v4"
+      },
+      "network_unique_states": 191678,
+      "actual_proposals": 48000,
+      "mean_raw_length": 8.27,
+      "fixed_orientation_sweep": {
+        "1": {
+          "mean_opt": 76.21875,
+          "mean_gap": 0.2728125
+        },
+        "4": {
+          "mean_opt": 94.59375,
+          "mean_gap": 0.05437500000000001
+        },
+        "16": {
+          "mean_opt": 98.625,
+          "mean_gap": 0.013750000000000002
+        },
+        "50": {
+          "mean_opt": 99.84375,
+          "mean_gap": 0.0015625
+        }
+      }
+    },
+    "inf": {
+      "meta": {
+        "sha": "505a9623a08927b42dfc0b371980c03ea73c84b77569ae26947e9720d501e6f7",
+        "config": {
+          "n": 5,
+          "topology": "all",
+          "edges": null,
+          "seed": 0,
+          "width": 256,
+          "layers": 9,
+          "architecture": "residual",
+          "observation": "matrix",
+          "activation": "elu",
+          "steps": 500000,
+          "batch_size": 64,
+          "simulations": 50,
+          "max_depth": null,
+          "max_steps": 100,
+          "reward": "informed",
+          "switch_fraction": 0.5,
+          "curriculum_steps": 0,
+          "curriculum_start": 1,
+          "switch_success_threshold": 0.0,
+          "switch_min_episodes": 1,
+          "discount": 0.99,
+          "value_lr": 0.0001,
+          "policy_lr": 4e-05,
+          "b1": 0.9,
+          "b2": 0.99,
+          "eps": 1e-05,
+          "weight_decay": 1e-06,
+          "target_update": 100,
+          "value_target": "maxq",
+          "value_scale": 0.1,
+          "maxvisit_init": 50.0,
+          "use_mixed_value": true,
+          "gumbel_scale": 1.0,
+          "q_rescale": true,
+          "q_epsilon": 1e-08,
+          "log_every": 100,
+          "checkpoint_every": 10000,
+          "terminal_mode": "identity-only"
+        },
+        "update": 500000,
+        "protocol": "column-excess-informed-reward-v3"
+      },
+      "network_unique_states": 189016,
+      "actual_proposals": 48000,
+      "mean_raw_length": 8.5,
+      "fixed_orientation_sweep": {
+        "1": {
+          "mean_opt": 63.75,
+          "mean_gap": 0.45906250000000004
+        },
+        "4": {
+          "mean_opt": 87.375,
+          "mean_gap": 0.13343750000000001
+        },
+        "16": {
+          "mean_opt": 95.3125,
+          "mean_gap": 0.046875
+        },
+        "50": {
+          "mean_opt": 98.28125,
+          "mean_gap": 0.0171875
+        }
+      }
+    }
+  }
+}

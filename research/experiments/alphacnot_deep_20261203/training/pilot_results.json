@@ -1,0 +1,189 @@
+{
+  "meta": {
+    "sha": "5e7584b6b9f29c1c87c476e582f188573d80e8d5264f903a874022e23d1adb62",
+    "config": {
+      "n": 5,
+      "topology": "all",
+      "edges": null,
+      "seed": 0,
+      "width": 256,
+      "layers": 9,
+      "architecture": "residual",
+      "observation": "matrix",
+      "activation": "elu",
+      "steps": 500000,
+      "batch_size": 64,
+      "simulations": 50,
+      "max_depth": null,
+      "max_steps": 100,
+      "reward": "mixed",
+      "switch_fraction": 0.5,
+      "curriculum_steps": 0,
+      "curriculum_start": 1,
+      "switch_success_threshold": 0.0,
+      "switch_min_episodes": 1,
+      "discount": 0.99,
+      "value_lr": 0.0001,
+      "policy_lr": 4e-05,
+      "b1": 0.9,
+      "b2": 0.99,
+      "eps": 1e-05,
+      "weight_decay": 1e-06,
+      "target_update": 100,
+      "value_target": "maxq",
+      "value_scale": 0.1,
+      "maxvisit_init": 50.0,
+      "use_mixed_value": true,
+      "gumbel_scale": 1.0,
+      "q_rescale": true,
+      "q_epsilon": 1e-08,
+      "log_every": 100,
+      "checkpoint_every": 10000,
+      "terminal_mode": "identity-only"
+    },
+    "update": 500000,
+    "protocol": "two-environment-minus-one-reward-v4"
+  },
+  "scope": "current-source mixed reward controlled continuation, no historical exact reproduction",
+  "jax": "0.10.2",
+  "mctx": "0.0.71",
+  "np": "2.4.6",
+  "backend": "cpu",
+  "candidate_raw_draws": 4160,
+  "seed": 45230,
+  "eval_seed": 45231,
+  "training": {
+    "G1": {
+      "wall": 9.058860063552856,
+      "n_decisions": 4096,
+      "search_transitions": 204800,
+      "goal_count": 479,
+      "timeout_count": 0,
+      "collision_count": 0,
+      "completed_length_mean": 8.045929018789144,
+      "loss_first": 0.19263483583927155,
+      "loss_last": 0.026154976338148117
+    },
+    "G4": {
+      "wall": 10.076142072677612,
+      "n_decisions": 4096,
+      "search_transitions": 204800,
+      "goal_count": 443,
+      "timeout_count": 0,
+      "collision_count": 0,
+      "completed_length_mean": 8.663656884875847,
+      "loss_first": 0.32286879420280457,
+      "loss_last": 0.055176056921482086
+    },
+    "G8": {
+      "wall": 22.096198320388794,
+      "n_decisions": 4096,
+      "search_transitions": 204800,
+      "goal_count": 305,
+      "timeout_count": 0,
+      "collision_count": 0,
+      "completed_length_mean": 12.095081967213115,
+      "loss_first": 0.722133994102478,
+      "loss_last": 0.3804122805595398
+    }
+  },
+  "eval": {
+    "initial": {
+      "fresh": {
+        "n": 100,
+        "native_q0_mean": 0.7593883315566394,
+        "greedy_opt": 76,
+        "T4_50_opt": 97,
+        "mcts50_opt": 88,
+        "greedy_solved": 100,
+        "mcts_solved": 100,
+        "greedy_mean": 8.23,
+        "mcts_mean": 8.05
+      },
+      "gold": {
+        "n": 100,
+        "native_q0_mean": 0.7344400877553003,
+        "greedy_opt": 77,
+        "T4_50_opt": 97,
+        "mcts50_opt": 83,
+        "greedy_solved": 100,
+        "mcts_solved": 100,
+        "greedy_mean": 8.27,
+        "mcts_mean": 8.18
+      }
+    },
+    "G1": {
+      "fresh": {
+        "n": 100,
+        "native_q0_mean": 0.7581515772559319,
+        "greedy_opt": 79,
+        "T4_50_opt": 98,
+        "mcts50_opt": 88,
+        "greedy_solved": 100,
+        "mcts_solved": 100,
+        "greedy_mean": 8.2,
+        "mcts_mean": 8.06
+      },
+      "gold": {
+        "n": 100,
+        "native_q0_mean": 0.7344513111183104,
+        "greedy_opt": 76,
+        "T4_50_opt": 96,
+        "mcts50_opt": 84,
+        "greedy_solved": 100,
+        "mcts_solved": 100,
+        "greedy_mean": 8.28,
+        "mcts_mean": 8.18
+      }
+    },
+    "G4": {
+      "fresh": {
+        "n": 100,
+        "native_q0_mean": 0.7656805247413032,
+        "greedy_opt": 82,
+        "T4_50_opt": 97,
+        "mcts50_opt": 86,
+        "greedy_solved": 100,
+        "mcts_solved": 100,
+        "greedy_mean": 8.14,
+        "mcts_mean": 8.07
+      },
+      "gold": {
+        "n": 100,
+        "native_q0_mean": 0.719169768443138,
+        "greedy_opt": 74,
+        "T4_50_opt": 96,
+        "mcts50_opt": 86,
+        "greedy_solved": 100,
+        "mcts_solved": 100,
+        "greedy_mean": 8.31,
+        "mcts_mean": 8.15
+      }
+    },
+    "G8": {
+      "fresh": {
+        "n": 100,
+        "native_q0_mean": 0.7546652151136128,
+        "greedy_opt": 79,
+        "T4_50_opt": 95,
+        "mcts50_opt": 88,
+        "greedy_solved": 100,
+        "mcts_solved": 100,
+        "greedy_mean": 8.21,
+        "mcts_mean": 8.07
+      },
+      "gold": {
+        "n": 100,
+        "native_q0_mean": 0.7301824133935675,
+        "greedy_opt": 75,
+        "T4_50_opt": 96,
+        "mcts50_opt": 86,
+        "greedy_solved": 100,
+        "mcts_solved": 100,
+        "greedy_mean": 8.31,
+        "mcts_mean": 8.15
+      }
+    }
+  },
+  "wall": 71.56147313117981
+}

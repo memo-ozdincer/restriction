@@ -4435,3 +4435,21 @@ KL<.01/entropy<3 differ from released helper defaults KL<.5 and
 entropy<3+12/50. Predeclared evaluation reports both criteria as distinct
 non-oracle metrics, plus fixed-loop curves. No silent choice based on
 held-out performance. See respective pilot READMEs.
+
+### D-AlphaCNOT-20261203 — historical reward/protocol discrepancy
+
+Pinned public AlphaCNOT revision `d7107c5b3aee45b0d807260dca3f27dcb3b9a6a3`.
+Public legacy `main_train.py` default is 17,500 updates with Hamming/n
+informed penalty and identity reward +1. Released all-to-all five-wire
+checkpoints record 500,000 updates and protocol labels
+`column-excess-informed-reward-v3` / `two-environment-minus-one-reward-v4`.
+The historical exact trainer is unavailable; the protocol string by itself
+is not proof of a reward formula. Current public validation uses Hamming
+for informed and −1 per nonterminal step for final mixed phase. Frozen
+audits compare both plausible shaped definitions. Any continuation here
+uses current unshaped mixed reward as a controlled NEW experiment, not an
+exact historical reproduction. Resume original optimizer only if safely
+decoded and mapping validated; otherwise matched reset explicitly recorded.
+No Gold roots or exact optimal paths enter training. Prior source-style MCTS
+reproduced current validation source settings, not unverified historical
+training. See `research/experiments/alphacnot_deep_20261203/training/PLAN.md`.

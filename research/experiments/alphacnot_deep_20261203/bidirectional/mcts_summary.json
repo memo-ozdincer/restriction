@@ -1,0 +1,95 @@
+{
+  "wall_seconds": 29.89446496963501,
+  "models": {
+    "row50": {
+      "gold_opt": 84,
+      "fresh_opt": 115,
+      "gold_gap": 0.18,
+      "fresh_gap": 0.109375,
+      "active_nominal_head_pairs": 92922,
+      "padded_nominal_head_pairs": 127908,
+      "all_solved": 228
+    },
+    "col50": {
+      "gold_opt": 85,
+      "fresh_opt": 108,
+      "gold_gap": 0.15,
+      "fresh_gap": 0.15625,
+      "active_nominal_head_pairs": 93075,
+      "padded_nominal_head_pairs": 116280,
+      "all_solved": 228
+    },
+    "row100": {
+      "gold_opt": 86,
+      "fresh_opt": 119,
+      "gold_gap": 0.16,
+      "fresh_gap": 0.0703125,
+      "active_nominal_head_pairs": 183315,
+      "padded_nominal_head_pairs": 253308,
+      "all_solved": 228
+    },
+    "hybrid50": {
+      "gold_opt": 88,
+      "fresh_opt": 111,
+      "gold_gap": 0.12,
+      "fresh_gap": 0.140625,
+      "active_nominal_head_pairs": 185640,
+      "padded_nominal_head_pairs": 255816,
+      "all_solved": 228
+    }
+  },
+  "portfolio": {
+    "gold_opt": 94,
+    "fresh_opt": 122,
+    "gold_gap": 0.06,
+    "fresh_gap": 0.046875,
+    "active_nominal_head_pairs": 185997
+  },
+  "meta": {
+    "sha": "5e7584b6b9f29c1c87c476e582f188573d80e8d5264f903a874022e23d1adb62",
+    "config": {
+      "n": 5,
+      "topology": "all",
+      "edges": null,
+      "seed": 0,
+      "width": 256,
+      "layers": 9,
+      "architecture": "residual",
+      "observation": "matrix",
+      "activation": "elu",
+      "steps": 500000,
+      "batch_size": 64,
+      "simulations": 50,
+      "max_depth": null,
+      "max_steps": 100,
+      "reward": "mixed",
+      "switch_fraction": 0.5,
+      "curriculum_steps": 0,
+      "curriculum_start": 1,
+      "switch_success_threshold": 0.0,
+      "switch_min_episodes": 1,
+      "discount": 0.99,
+      "value_lr": 0.0001,
+      "policy_lr": 4e-05,
+      "b1": 0.9,
+      "b2": 0.99,
+      "eps": 1e-05,
+      "weight_decay": 1e-06,
+      "target_update": 100,
+      "value_target": "maxq",
+      "value_scale": 0.1,
+      "maxvisit_init": 50.0,
+      "use_mixed_value": true,
+      "gumbel_scale": 1.0,
+      "q_rescale": true,
+      "q_epsilon": 1e-08,
+      "log_every": 100,
+      "checkpoint_every": 10000,
+      "terminal_mode": "identity-only"
+    },
+    "update": 500000,
+    "protocol": "two-environment-minus-one-reward-v4"
+  },
+  "jax": "0.10.2",
+  "mctx": "0.0.71"
+}

@@ -2859,3 +2859,21 @@ suboptimal have q0<.001 and q2>.9; mixed4 of17. Strongest survivor.
 Boxoban prospective disjoint trap panel depth8 4/16 vs fixed43 0/16 and
 noise44 1/16, general advantage cut; narrow verified examples retained.
 Final tally ranks AlphaCNOT optimal-access question first, no GPU yet.
+
+### AlphaCNOT deep council (2026-12-03)
+[Full experiment ledger](research/experiments/alphacnot_deep_20261203/README.md).
+Three investigators and root tested frozen Gold5–8, actual external CNOTRL
+and equivariant Clifford checkpoints, current-source MCTS continuation,
+offline selected-action promotion, and true terminal-only policy gradients.
+Gold8 mixed valid mean gate count 22.71→18.78 with 50 algebraic frames;
+equal-call ordinary-temperature controls weaker, wire permutations explain
+most gain, existing inverse method vetoes novelty. Informed Gold21 reward
+mismatch documented (D-AlphaCNOT-20261203). Strongest surviving observation:
+538 rare optimal selected actions receive <1% MCTS target; terminal-only
+T4 finds 3071 rare optimal moves (1561 positive actual advantage), but
+median immediate untempered probability ratio .989, final .705. No robust
+held-out improvement from either continuation. External PPO exact access
+gap survives, simple frames solve all embedded GL3 roots; local Clifford
+frames complementary but not superior to matched T1 sampling. Keep raw
+trajectories and exposure-vs-consolidation question, cull new-method claims.
+CPU only, no cluster allocation.
