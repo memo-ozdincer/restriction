@@ -1,0 +1,13 @@
+/Users/memoozdincer/Documents/Research/human/rrl/research/experiments/original_method_council/historical_proofs/local_checks/01-b/candidate.lean:28:6: error: linarith failed to find a contradiction
+case a
+x y : ℕ
+h₀ : 0 < x ∧ 0 < y
+h₁ : x * y + (x + y) = 71
+h₂ : x ^ 2 * y + x * y ^ 2 = 880
+this✝ : x ≠ 0
+this : y ≠ 0
+h : x > 21
+a✝ : 22 * 21 > x * y
+⊢ False
+failed
+'aime_1991_p1' depends on axioms: [propext, sorryAx, Quot.sound, Classical.choice]

@@ -1,0 +1,21 @@
+/scratch/memoozd/rrl/proof-cross-original-20261202/exact_checks/00-reciprocal.lean:13:41: error: type mismatch
+  this
+has type
+  @OfNat.ofNat ℕ 1 (instOfNatNat 1) < z : Prop
+but is expected to have type
+  @OfNat.ofNat ℝ 1 One.toOfNat1 < ↑z : Prop
+/scratch/memoozd/rrl/proof-cross-original-20261202/exact_checks/00-reciprocal.lean:15:2: error: linarith failed to find a contradiction
+case h1.h
+x y z w : ℕ
+ht : 1 < x ∧ 1 < y ∧ 1 < z
+h0 : (↑w).log / (↑x).log = 24
+h1 : (↑w).log / (↑y).log = 40
+h2 : (↑w).log / (↑x * ↑y * ↑z).log = 12
+hx : ¬x = 0
+hy : ¬y = 0
+this : 0 < (↑z).log
+hw : True
+a✝ : (↑w).log < 60 * (↑z).log
+⊢ False
+failed
+'aime_1983_p1' depends on axioms: [propext, Classical.choice, Quot.sound, sorryAx]

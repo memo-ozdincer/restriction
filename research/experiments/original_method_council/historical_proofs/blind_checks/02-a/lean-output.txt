@@ -1,0 +1,36 @@
+/Users/memoozdincer/Documents/Research/human/rrl/research/experiments/original_method_council/historical_proofs/blind_checks/02-a/candidate.lean:26:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ a - 8*b - 8*c - 2*d - 2*e - 2*f ≤ 1
+  0 ≤ a - 8*b - 8*c ≤ 7
+  0 ≤ a - 8*b - 8*c - 2*d ≤ 1
+  -2 ≤ a - 8*b - 8*c - 2*d - 2*e - 2*f - 2*g + i - 8*j - 8*l - 2*n - 2*o - 2*p - 2*q - 2*r - 2*s ≤ -1
+  0 ≤ i - 8*j - 8*l - 2*n - 2*o ≤ 1
+  -2 ≤ a - 8*b - 8*c - 2*d - 2*e - 2*f - 2*g + i - 8*j - 8*l - 2*n - 2*o - 2*p - 2*q - 2*s ≤ -1
+  0 ≤ i - 8*j - 8*l ≤ 7
+  0 ≤ a - 8*b - 8*c - 2*d - 2*e ≤ 1
+  0 ≤ i - 8*j - 8*l - 2*n ≤ 1
+  0 ≤ a - 8*b - 8*c - 2*d - 2*e - 2*f - 2*g + i - 8*j - 8*l - 2*n - 2*o - 2*p ≤ 1
+  0 ≤ a - 8*b - 8*c - 2*d - 2*e - 2*f - 2*g ≤ 1
+  0 ≤ a - 8*b ≤ 7
+  0 ≤ a - 8*b - 8*c - 2*d - 2*e - 2*f - 2*g + i - 8*j - 8*l - 2*n - 2*o - 2*p - 2*q ≤ 1
+  0 ≤ i - 8*j ≤ 7
+where
+ a := k
+ b := k / 8
+ c := k % 8 / 8
+ d := k % 8 % 8 * (4 % 8) / 8
+ e := k % 8 % 8 * (4 % 8) % 8 / 8
+ f := (1 % 8 + k % 8 % 8 * (4 % 8) % 8 % 8) / 8
+ g := (1 % 8 + k % 8 % 8 * (4 % 8) % 8 % 8) % 8 / 8
+ i := k ^ 2
+ j := k ^ 2 / 8
+ l := k ^ 2 % 8 / 8
+ n := k ^ 2 % 8 % 8 * (4 % 8) / 8
+ o := k ^ 2 % 8 % 8 * (4 % 8) % 8 / 8
+ p := ((1 % 8 + k % 8 % 8 * (4 % 8) % 8 % 8) % 8 % 8 + k ^ 2 % 8 % 8 * (4 % 8) % 8 % 8) / 8
+ q := ((1 % 8 + k % 8 % 8 * (4 % 8) % 8 % 8) % 8 % 8 + k ^ 2 % 8 % 8 * (4 % 8) % 8 % 8) % 8 / 8
+ r := (↑m * 4) ^ 2 % 8 / 8
+ s := (((1 % 8 + k % 8 % 8 * (4 % 8) % 8 % 8) % 8 % 8 + k ^ 2 % 8 % 8 * (4 % 8) % 8 % 8) % 8 % 8 +
+    (↑m * 4) ^ 2 % 8 % 8) /
+  8
+'numbertheory_aoddbdiv4asqpbsqmod8eq1' depends on axioms: [propext, sorryAx]

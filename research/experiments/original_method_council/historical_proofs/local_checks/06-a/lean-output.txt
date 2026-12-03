@@ -1,0 +1,19 @@
+/Users/memoozdincer/Documents/Research/human/rrl/research/experiments/original_method_council/historical_proofs/local_checks/06-a/candidate.lean:25:59: error: don't know how to synthesize placeholder for argument 'n'
+context:
+x : ℝ
+n : ℕ
+h₀ : -1 < x
+k : ℕ
+hk : (succ 0).le k
+a_ih✝ : 1 + ↑k * x ≤ (1 + x) ^ k
+⊢ ℕ
+/Users/memoozdincer/Documents/Research/human/rrl/research/experiments/original_method_council/historical_proofs/local_checks/06-a/candidate.lean:21:38: error: unsolved goals
+case step
+x : ℝ
+n : ℕ
+h₀ : -1 < x
+k : ℕ
+hk : (succ 0).le k
+a_ih✝ : 1 + ↑k * x ≤ (1 + x) ^ k
+⊢ 1 + (↑k + 1) * x ≤ (1 + x) ^ k * (1 + x)
+'induction_1pxpownlt1pnx' depends on axioms: [propext, Classical.choice, Quot.sound, sorryAx]

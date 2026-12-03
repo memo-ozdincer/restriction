@@ -1,0 +1,33 @@
+/scratch/memoozd/rrl/proof-cross-original-20261202/exact_checks/00-a.lean:11:41: error: type mismatch
+  this
+has type
+  @OfNat.ofNat ℕ 1 (instOfNatNat 1) < x : Prop
+but is expected to have type
+  @OfNat.ofNat ℝ 1 One.toOfNat1 < ↑x : Prop
+/scratch/memoozd/rrl/proof-cross-original-20261202/exact_checks/00-a.lean:12:41: error: type mismatch
+  this
+has type
+  @OfNat.ofNat ℕ 1 (instOfNatNat 1) < y : Prop
+but is expected to have type
+  @OfNat.ofNat ℝ 1 One.toOfNat1 < ↑y : Prop
+/scratch/memoozd/rrl/proof-cross-original-20261202/exact_checks/00-a.lean:13:41: error: type mismatch
+  this
+has type
+  @OfNat.ofNat ℕ 1 (instOfNatNat 1) < z : Prop
+but is expected to have type
+  @OfNat.ofNat ℝ 1 One.toOfNat1 < ↑z : Prop
+/scratch/memoozd/rrl/proof-cross-original-20261202/exact_checks/00-a.lean:15:2: error: linarith failed to find a contradiction
+case h1.h
+x y z w : ℕ
+ht : 1 < x ∧ 1 < y ∧ 1 < z
+h2 : (↑w).log / (↑x * ↑y * ↑z).log = 12
+this✝¹ : 0 < (↑x).log
+this✝ : 0 < (↑y).log
+this : 0 < (↑z).log
+hw : True
+h0 : (↑w).log = 24 * (↑x).log
+h1 : (↑w).log = 40 * (↑y).log
+a✝ : (↑w).log < 60 * (↑z).log
+⊢ False
+failed
+'aime_1983_p1' depends on axioms: [propext, Classical.choice, Quot.sound, sorryAx]

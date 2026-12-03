@@ -1,0 +1,8 @@
+/scratch/memoozd/rrl/proof-cross-original-20261202/exact_checks/01-cross.lean:17:6: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  √16
+f : ℝ → ℝ
+h₀ : ∀ (x : ℝ), f x = x ^ 2 - 4 * √x + 1
+h₁✝ : √4 = 2
+h₁ : √16 = 4
+⊢ (16 - 4 * √4 + 1) ^ 2 - 4 * √(16 - 4 * √4 + 1) + 1 = 70
+'mathd_algebra_493' depends on axioms: [propext, Classical.choice, Quot.sound, sorryAx]

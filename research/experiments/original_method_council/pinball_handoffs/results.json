@@ -1,0 +1,3540 @@
+{
+  "source_root": "/Users/memoozdincer/Documents/hello123/game",
+  "source_sha256": {
+    "python/pseudo_hill/pinball.py": "69289404734de86034235e56381a8968773727d2056bd95868381171912af508",
+    "python/pseudo_hill/pinball_native.cpp": "18f64e77a490d1b2d23356c8f83081757fe22dcb8305ac30e3be27ca1d52ef91",
+    "python/pseudo_hill/pinball_start_distribution.py": "9e20bd6b247d3a3e9ee21dbb5b05c0053bb3890debc4701b7b811f443c340427",
+    "courses/pinball-hard/course.json": "fee2e7f51cb75626ce55073755a51c4e0ab7f3be4ccad6101fd7dcb5240b5cdc",
+    "runs/pinball-long-switch-01/study.py": "41f2c898506195de6c0db95ee759909f34c1a7a4e1775dadcfd279630df4166b"
+  },
+  "wall_seconds": 36.912964820861816,
+  "rows": [
+    {
+      "seed": 617001,
+      "pair": [
+        150,
+        200
+      ],
+      "source_sha256": "7bbba8d10cce07d74506d6069c1b9aca5c2c393607c69cc00847e27528ea3f93",
+      "diagonal_wins": [
+        40,
+        83
+      ],
+      "both_failed": 31,
+      "both_succeeded": 26,
+      "distinct_rescued": 30,
+      "cases": [
+        {
+          "direction": "150->200",
+          "cut": 80,
+          "wins": 45,
+          "both_fail_rescue": [
+            9,
+            22,
+            40,
+            44,
+            80,
+            83,
+            112
+          ],
+          "both_win_damage": [
+            5,
+            12,
+            19,
+            31,
+            54,
+            55,
+            63,
+            68,
+            81,
+            89,
+            97,
+            98,
+            106,
+            111
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 160,
+          "wins": 46,
+          "both_fail_rescue": [
+            9,
+            17,
+            32,
+            40,
+            46,
+            50,
+            51,
+            83,
+            113
+          ],
+          "both_win_damage": [
+            5,
+            19,
+            31,
+            54,
+            55,
+            62,
+            63,
+            70,
+            81,
+            106
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 240,
+          "wins": 39,
+          "both_fail_rescue": [
+            32,
+            66,
+            80,
+            100,
+            104,
+            119
+          ],
+          "both_win_damage": [
+            5,
+            19,
+            31,
+            45,
+            55,
+            62,
+            63,
+            68,
+            70,
+            75,
+            79,
+            92,
+            96,
+            98
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 320,
+          "wins": 43,
+          "both_fail_rescue": [
+            9,
+            17,
+            40,
+            66,
+            100,
+            112
+          ],
+          "both_win_damage": [
+            19,
+            31,
+            45,
+            54,
+            55,
+            62,
+            63,
+            68,
+            75,
+            92,
+            98,
+            106
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 400,
+          "wins": 44,
+          "both_fail_rescue": [
+            32,
+            40,
+            66,
+            80,
+            100,
+            101,
+            112
+          ],
+          "both_win_damage": [
+            45,
+            54,
+            55,
+            62,
+            63,
+            74,
+            75,
+            81,
+            106
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 480,
+          "wins": 44,
+          "both_fail_rescue": [
+            9,
+            17,
+            40,
+            66,
+            100
+          ],
+          "both_win_damage": [
+            19,
+            45,
+            63,
+            68,
+            75
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 80,
+          "wins": 101,
+          "both_fail_rescue": [
+            4,
+            9,
+            17,
+            22,
+            32,
+            34,
+            40,
+            44,
+            46,
+            50,
+            66,
+            67,
+            73,
+            80,
+            86,
+            91,
+            101,
+            104,
+            112,
+            113,
+            115,
+            119,
+            123
+          ],
+          "both_win_damage": [
+            3,
+            5,
+            31,
+            54,
+            70,
+            74,
+            98,
+            126
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 160,
+          "wins": 95,
+          "both_fail_rescue": [
+            4,
+            9,
+            17,
+            32,
+            34,
+            37,
+            40,
+            44,
+            50,
+            66,
+            67,
+            86,
+            91,
+            95,
+            100,
+            113,
+            119,
+            123
+          ],
+          "both_win_damage": [
+            54,
+            68,
+            70,
+            96,
+            97
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 240,
+          "wins": 91,
+          "both_fail_rescue": [
+            17,
+            32,
+            44,
+            46,
+            50,
+            52,
+            67,
+            80,
+            91,
+            100,
+            104,
+            107,
+            112,
+            119,
+            123
+          ],
+          "both_win_damage": [
+            89,
+            92,
+            111
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 320,
+          "wins": 86,
+          "both_fail_rescue": [
+            9,
+            37,
+            44,
+            50,
+            73,
+            80,
+            86,
+            91,
+            112,
+            123
+          ],
+          "both_win_damage": [
+            62,
+            74,
+            97,
+            111,
+            126
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 400,
+          "wins": 83,
+          "both_fail_rescue": [
+            9,
+            50,
+            52,
+            67,
+            83,
+            86,
+            100,
+            101,
+            123
+          ],
+          "both_win_damage": [
+            19,
+            31,
+            74,
+            75,
+            89,
+            97
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 480,
+          "wins": 83,
+          "both_fail_rescue": [
+            40,
+            44,
+            66
+          ],
+          "both_win_damage": [
+            74,
+            92,
+            97
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 617001,
+      "pair": [
+        60,
+        150
+      ],
+      "source_sha256": "7bbba8d10cce07d74506d6069c1b9aca5c2c393607c69cc00847e27528ea3f93",
+      "diagonal_wins": [
+        11,
+        40
+      ],
+      "both_failed": 82,
+      "both_succeeded": 5,
+      "distinct_rescued": 53,
+      "cases": [
+        {
+          "direction": "60->150",
+          "cut": 80,
+          "wins": 27,
+          "both_fail_rescue": [
+            7,
+            20,
+            21,
+            22,
+            23,
+            43,
+            49,
+            58,
+            71,
+            78,
+            86,
+            90,
+            104,
+            107,
+            110,
+            112,
+            114,
+            119,
+            120
+          ],
+          "both_win_damage": [
+            31,
+            59,
+            97,
+            125
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 160,
+          "wins": 27,
+          "both_fail_rescue": [
+            2,
+            32,
+            39,
+            52,
+            56,
+            71,
+            76,
+            85,
+            86,
+            90,
+            99,
+            105,
+            110,
+            114,
+            120
+          ],
+          "both_win_damage": [
+            31,
+            106
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 240,
+          "wins": 16,
+          "both_fail_rescue": [
+            2,
+            9,
+            47,
+            48,
+            71,
+            109,
+            112
+          ],
+          "both_win_damage": [
+            31,
+            106
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 320,
+          "wins": 19,
+          "both_fail_rescue": [
+            2,
+            10,
+            38,
+            39,
+            40,
+            48,
+            53,
+            58,
+            72,
+            99
+          ],
+          "both_win_damage": [
+            31,
+            106
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 400,
+          "wins": 15,
+          "both_fail_rescue": [
+            2,
+            64,
+            101,
+            110
+          ],
+          "both_win_damage": [
+            59,
+            97
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 480,
+          "wins": 12,
+          "both_fail_rescue": [
+            20,
+            109
+          ],
+          "both_win_damage": [
+            59
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 80,
+          "wins": 11,
+          "both_fail_rescue": [
+            9,
+            16,
+            47,
+            48,
+            108,
+            122
+          ],
+          "both_win_damage": [
+            31,
+            59,
+            97,
+            106,
+            125
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 160,
+          "wins": 31,
+          "both_fail_rescue": [
+            2,
+            9,
+            25,
+            32,
+            40,
+            95,
+            99,
+            100,
+            103,
+            122,
+            123
+          ],
+          "both_win_damage": [
+            97,
+            106
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 240,
+          "wins": 34,
+          "both_fail_rescue": [
+            9,
+            32,
+            40,
+            50,
+            52,
+            85,
+            90,
+            99,
+            100,
+            103,
+            104,
+            110
+          ],
+          "both_win_damage": [
+            31,
+            97,
+            106
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 320,
+          "wins": 30,
+          "both_fail_rescue": [
+            7,
+            53,
+            83,
+            100,
+            103,
+            110,
+            112,
+            118
+          ],
+          "both_win_damage": [
+            31,
+            106,
+            125
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 400,
+          "wins": 44,
+          "both_fail_rescue": [
+            2,
+            7,
+            9,
+            25,
+            32,
+            40,
+            43,
+            83,
+            85,
+            100,
+            104,
+            120,
+            121
+          ],
+          "both_win_damage": [
+            31,
+            106
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 480,
+          "wins": 42,
+          "both_fail_rescue": [
+            7,
+            32,
+            50,
+            65,
+            80,
+            104,
+            118,
+            121
+          ],
+          "both_win_damage": []
+        }
+      ]
+    },
+    {
+      "seed": 617002,
+      "pair": [
+        150,
+        200
+      ],
+      "source_sha256": "8e5a4f922d106ea52a9c2c09bad308471a8b90cbc83bb78a8b0803974bf3eb0c",
+      "diagonal_wins": [
+        9,
+        97
+      ],
+      "both_failed": 30,
+      "both_succeeded": 8,
+      "distinct_rescued": 28,
+      "cases": [
+        {
+          "direction": "150->200",
+          "cut": 80,
+          "wins": 11,
+          "both_fail_rescue": [
+            87,
+            96
+          ],
+          "both_win_damage": [
+            43,
+            48,
+            50,
+            72,
+            73,
+            79,
+            92,
+            122
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 160,
+          "wins": 12,
+          "both_fail_rescue": [
+            20,
+            46,
+            91
+          ],
+          "both_win_damage": [
+            43,
+            72,
+            73,
+            79,
+            92,
+            122
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 240,
+          "wins": 17,
+          "both_fail_rescue": [
+            28,
+            55,
+            65,
+            93,
+            113
+          ],
+          "both_win_damage": [
+            43,
+            48,
+            72,
+            73,
+            79,
+            122
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 320,
+          "wins": 14,
+          "both_fail_rescue": [
+            55,
+            93
+          ],
+          "both_win_damage": [
+            43,
+            48,
+            79,
+            92,
+            122
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 400,
+          "wins": 8,
+          "both_fail_rescue": [],
+          "both_win_damage": [
+            43,
+            73,
+            92
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 480,
+          "wins": 8,
+          "both_fail_rescue": [],
+          "both_win_damage": [
+            43,
+            48
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 80,
+          "wins": 68,
+          "both_fail_rescue": [
+            15,
+            17,
+            27,
+            37,
+            46,
+            52,
+            56,
+            57,
+            91,
+            93,
+            101,
+            102,
+            113,
+            126
+          ],
+          "both_win_damage": [
+            50,
+            72,
+            92
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 160,
+          "wins": 95,
+          "both_fail_rescue": [
+            0,
+            1,
+            17,
+            20,
+            28,
+            30,
+            55,
+            65,
+            71,
+            84,
+            96,
+            102,
+            104,
+            113,
+            126
+          ],
+          "both_win_damage": [
+            43,
+            72,
+            79
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 240,
+          "wins": 99,
+          "both_fail_rescue": [
+            0,
+            1,
+            9,
+            14,
+            15,
+            27,
+            57,
+            65,
+            71,
+            84,
+            101,
+            102,
+            104,
+            113,
+            126
+          ],
+          "both_win_damage": [
+            92
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 320,
+          "wins": 104,
+          "both_fail_rescue": [
+            1,
+            14,
+            17,
+            28,
+            30,
+            37,
+            55,
+            65,
+            71,
+            84,
+            91,
+            93,
+            101,
+            102,
+            113
+          ],
+          "both_win_damage": [
+            48
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 400,
+          "wins": 96,
+          "both_fail_rescue": [
+            1,
+            9,
+            15,
+            17,
+            28,
+            56,
+            65,
+            71,
+            101,
+            102,
+            113
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "200->150",
+          "cut": 480,
+          "wins": 102,
+          "both_fail_rescue": [
+            0,
+            1,
+            15,
+            30,
+            52,
+            65,
+            71,
+            101,
+            102,
+            113,
+            126
+          ],
+          "both_win_damage": []
+        }
+      ]
+    },
+    {
+      "seed": 617002,
+      "pair": [
+        60,
+        150
+      ],
+      "source_sha256": "8e5a4f922d106ea52a9c2c09bad308471a8b90cbc83bb78a8b0803974bf3eb0c",
+      "diagonal_wins": [
+        19,
+        9
+      ],
+      "both_failed": 101,
+      "both_succeeded": 1,
+      "distinct_rescued": 51,
+      "cases": [
+        {
+          "direction": "60->150",
+          "cut": 80,
+          "wins": 6,
+          "both_fail_rescue": [
+            7,
+            25,
+            93,
+            102,
+            114
+          ],
+          "both_win_damage": [
+            92
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 160,
+          "wins": 12,
+          "both_fail_rescue": [
+            6,
+            17,
+            19,
+            22,
+            63,
+            70,
+            81,
+            90,
+            108
+          ],
+          "both_win_damage": [
+            92
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 240,
+          "wins": 18,
+          "both_fail_rescue": [
+            17,
+            40,
+            45,
+            66,
+            70,
+            101,
+            125
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "60->150",
+          "cut": 320,
+          "wins": 16,
+          "both_fail_rescue": [
+            10,
+            45,
+            52,
+            63,
+            66,
+            94,
+            104
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "60->150",
+          "cut": 400,
+          "wins": 20,
+          "both_fail_rescue": [
+            1,
+            14,
+            66,
+            102,
+            117,
+            126
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "60->150",
+          "cut": 480,
+          "wins": 17,
+          "both_fail_rescue": [
+            94
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 80,
+          "wins": 16,
+          "both_fail_rescue": [
+            1,
+            15,
+            17,
+            20,
+            30,
+            31,
+            63,
+            64,
+            83,
+            90,
+            118,
+            127
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 160,
+          "wins": 15,
+          "both_fail_rescue": [
+            11,
+            28,
+            38,
+            49,
+            58,
+            81,
+            83,
+            84,
+            104,
+            111,
+            123
+          ],
+          "both_win_damage": [
+            92
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 240,
+          "wins": 12,
+          "both_fail_rescue": [
+            3,
+            7,
+            13,
+            55,
+            62,
+            63,
+            85,
+            86
+          ],
+          "both_win_damage": [
+            92
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 320,
+          "wins": 6,
+          "both_fail_rescue": [
+            7,
+            16
+          ],
+          "both_win_damage": [
+            92
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 400,
+          "wins": 11,
+          "both_fail_rescue": [
+            7,
+            62
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 480,
+          "wins": 11,
+          "both_fail_rescue": [
+            55,
+            120
+          ],
+          "both_win_damage": []
+        }
+      ]
+    },
+    {
+      "seed": 617003,
+      "pair": [
+        150,
+        200
+      ],
+      "source_sha256": "3bcbd247b52accc1c51a50f6418d4dc721321759efb75fe4372a43ea6f7473bf",
+      "diagonal_wins": [
+        13,
+        0
+      ],
+      "both_failed": 115,
+      "both_succeeded": 0,
+      "distinct_rescued": 37,
+      "cases": [
+        {
+          "direction": "150->200",
+          "cut": 80,
+          "wins": 0,
+          "both_fail_rescue": [],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->200",
+          "cut": 160,
+          "wins": 3,
+          "both_fail_rescue": [
+            1,
+            29
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->200",
+          "cut": 240,
+          "wins": 3,
+          "both_fail_rescue": [
+            1,
+            15
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->200",
+          "cut": 320,
+          "wins": 3,
+          "both_fail_rescue": [
+            26
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->200",
+          "cut": 400,
+          "wins": 7,
+          "both_fail_rescue": [
+            4
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->200",
+          "cut": 480,
+          "wins": 10,
+          "both_fail_rescue": [
+            15,
+            67
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "200->150",
+          "cut": 80,
+          "wins": 17,
+          "both_fail_rescue": [
+            11,
+            13,
+            36,
+            40,
+            49,
+            61,
+            62,
+            69,
+            77,
+            85,
+            94,
+            100,
+            107,
+            108,
+            122
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "200->150",
+          "cut": 160,
+          "wins": 11,
+          "both_fail_rescue": [
+            6,
+            7,
+            39,
+            57,
+            77,
+            83,
+            84,
+            85,
+            103,
+            112,
+            119
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "200->150",
+          "cut": 240,
+          "wins": 9,
+          "both_fail_rescue": [
+            16,
+            29,
+            38,
+            58,
+            83,
+            101,
+            107,
+            112
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "200->150",
+          "cut": 320,
+          "wins": 3,
+          "both_fail_rescue": [
+            34,
+            58,
+            107
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "200->150",
+          "cut": 400,
+          "wins": 7,
+          "both_fail_rescue": [
+            58,
+            77,
+            101,
+            103,
+            120
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "200->150",
+          "cut": 480,
+          "wins": 4,
+          "both_fail_rescue": [
+            34,
+            120,
+            126
+          ],
+          "both_win_damage": []
+        }
+      ]
+    },
+    {
+      "seed": 617003,
+      "pair": [
+        60,
+        150
+      ],
+      "source_sha256": "3bcbd247b52accc1c51a50f6418d4dc721321759efb75fe4372a43ea6f7473bf",
+      "diagonal_wins": [
+        4,
+        13
+      ],
+      "both_failed": 113,
+      "both_succeeded": 2,
+      "distinct_rescued": 52,
+      "cases": [
+        {
+          "direction": "60->150",
+          "cut": 80,
+          "wins": 13,
+          "both_fail_rescue": [
+            3,
+            10,
+            26,
+            28,
+            29,
+            38,
+            51,
+            82,
+            99,
+            107,
+            116,
+            118
+          ],
+          "both_win_damage": [
+            21,
+            45
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 160,
+          "wins": 6,
+          "both_fail_rescue": [
+            10,
+            56,
+            63,
+            64,
+            65,
+            80
+          ],
+          "both_win_damage": [
+            21,
+            45
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 240,
+          "wins": 3,
+          "both_fail_rescue": [
+            10,
+            118
+          ],
+          "both_win_damage": [
+            21,
+            45
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 320,
+          "wins": 5,
+          "both_fail_rescue": [
+            40,
+            63,
+            113,
+            123
+          ],
+          "both_win_damage": [
+            21
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 400,
+          "wins": 3,
+          "both_fail_rescue": [
+            29,
+            121
+          ],
+          "both_win_damage": [
+            45
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 480,
+          "wins": 2,
+          "both_fail_rescue": [
+            118
+          ],
+          "both_win_damage": [
+            21
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 80,
+          "wins": 14,
+          "both_fail_rescue": [
+            4,
+            12,
+            20,
+            22,
+            31,
+            36,
+            50,
+            57,
+            58,
+            84,
+            89,
+            98,
+            111,
+            112
+          ],
+          "both_win_damage": [
+            21,
+            45
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 160,
+          "wins": 10,
+          "both_fail_rescue": [
+            8,
+            10,
+            26,
+            27,
+            99,
+            106,
+            125
+          ],
+          "both_win_damage": [
+            45
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 240,
+          "wins": 15,
+          "both_fail_rescue": [
+            1,
+            2,
+            4,
+            15,
+            29,
+            34,
+            50,
+            73,
+            106,
+            114
+          ],
+          "both_win_damage": [
+            21
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 320,
+          "wins": 16,
+          "both_fail_rescue": [
+            15,
+            17,
+            19,
+            37,
+            61,
+            67,
+            114,
+            118
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 400,
+          "wins": 18,
+          "both_fail_rescue": [
+            4,
+            15,
+            27,
+            67,
+            88,
+            104,
+            114
+          ],
+          "both_win_damage": [
+            21
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 480,
+          "wins": 14,
+          "both_fail_rescue": [
+            4,
+            26,
+            34,
+            88
+          ],
+          "both_win_damage": []
+        }
+      ]
+    },
+    {
+      "seed": 617004,
+      "pair": [
+        150,
+        200
+      ],
+      "source_sha256": "a0169673790fbbd2bd3f530935edef7955f4e2d557ed57c9f145938a97e34484",
+      "diagonal_wins": [
+        0,
+        0
+      ],
+      "both_failed": 128,
+      "both_succeeded": 0,
+      "distinct_rescued": 4,
+      "cases": [
+        {
+          "direction": "150->200",
+          "cut": 80,
+          "wins": 2,
+          "both_fail_rescue": [
+            12,
+            86
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->200",
+          "cut": 160,
+          "wins": 0,
+          "both_fail_rescue": [],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->200",
+          "cut": 240,
+          "wins": 1,
+          "both_fail_rescue": [
+            12
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->200",
+          "cut": 320,
+          "wins": 0,
+          "both_fail_rescue": [],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->200",
+          "cut": 400,
+          "wins": 0,
+          "both_fail_rescue": [],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->200",
+          "cut": 480,
+          "wins": 0,
+          "both_fail_rescue": [],
+          "both_win_damage": []
+        },
+        {
+          "direction": "200->150",
+          "cut": 80,
+          "wins": 0,
+          "both_fail_rescue": [],
+          "both_win_damage": []
+        },
+        {
+          "direction": "200->150",
+          "cut": 160,
+          "wins": 0,
+          "both_fail_rescue": [],
+          "both_win_damage": []
+        },
+        {
+          "direction": "200->150",
+          "cut": 240,
+          "wins": 2,
+          "both_fail_rescue": [
+            41,
+            54
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "200->150",
+          "cut": 320,
+          "wins": 0,
+          "both_fail_rescue": [],
+          "both_win_damage": []
+        },
+        {
+          "direction": "200->150",
+          "cut": 400,
+          "wins": 0,
+          "both_fail_rescue": [],
+          "both_win_damage": []
+        },
+        {
+          "direction": "200->150",
+          "cut": 480,
+          "wins": 0,
+          "both_fail_rescue": [],
+          "both_win_damage": []
+        }
+      ]
+    },
+    {
+      "seed": 617004,
+      "pair": [
+        60,
+        150
+      ],
+      "source_sha256": "a0169673790fbbd2bd3f530935edef7955f4e2d557ed57c9f145938a97e34484",
+      "diagonal_wins": [
+        4,
+        0
+      ],
+      "both_failed": 124,
+      "both_succeeded": 0,
+      "distinct_rescued": 9,
+      "cases": [
+        {
+          "direction": "60->150",
+          "cut": 80,
+          "wins": 1,
+          "both_fail_rescue": [
+            3
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "60->150",
+          "cut": 160,
+          "wins": 0,
+          "both_fail_rescue": [],
+          "both_win_damage": []
+        },
+        {
+          "direction": "60->150",
+          "cut": 240,
+          "wins": 4,
+          "both_fail_rescue": [
+            0,
+            3,
+            74
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "60->150",
+          "cut": 320,
+          "wins": 2,
+          "both_fail_rescue": [
+            74
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "60->150",
+          "cut": 400,
+          "wins": 2,
+          "both_fail_rescue": [
+            74
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "60->150",
+          "cut": 480,
+          "wins": 4,
+          "both_fail_rescue": [
+            0,
+            74
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 80,
+          "wins": 2,
+          "both_fail_rescue": [
+            33,
+            71
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 160,
+          "wins": 1,
+          "both_fail_rescue": [
+            53
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 240,
+          "wins": 2,
+          "both_fail_rescue": [
+            96,
+            111
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 320,
+          "wins": 1,
+          "both_fail_rescue": [
+            12
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 400,
+          "wins": 0,
+          "both_fail_rescue": [],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 480,
+          "wins": 0,
+          "both_fail_rescue": [],
+          "both_win_damage": []
+        }
+      ]
+    },
+    {
+      "seed": 617005,
+      "pair": [
+        150,
+        200
+      ],
+      "source_sha256": "c23a0cb1638223dd6b710218914fa35691e4e7891b397fb643c7c0d268a2bfb3",
+      "diagonal_wins": [
+        26,
+        123
+      ],
+      "both_failed": 3,
+      "both_succeeded": 24,
+      "distinct_rescued": 2,
+      "cases": [
+        {
+          "direction": "150->200",
+          "cut": 80,
+          "wins": 26,
+          "both_fail_rescue": [
+            33
+          ],
+          "both_win_damage": [
+            4,
+            5,
+            6,
+            11,
+            12,
+            23,
+            31,
+            32,
+            34,
+            35,
+            46,
+            54,
+            66,
+            67,
+            74,
+            76,
+            106,
+            109,
+            115
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 160,
+          "wins": 21,
+          "both_fail_rescue": [],
+          "both_win_damage": [
+            1,
+            4,
+            5,
+            11,
+            31,
+            32,
+            34,
+            35,
+            66,
+            67,
+            72,
+            74,
+            106,
+            109,
+            115
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 240,
+          "wins": 28,
+          "both_fail_rescue": [],
+          "both_win_damage": [
+            5,
+            11,
+            31,
+            35,
+            66,
+            67,
+            74,
+            109
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 320,
+          "wins": 24,
+          "both_fail_rescue": [],
+          "both_win_damage": [
+            4,
+            31,
+            35,
+            66,
+            67,
+            106,
+            109
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 400,
+          "wins": 24,
+          "both_fail_rescue": [],
+          "both_win_damage": [
+            11,
+            35,
+            74,
+            109
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 480,
+          "wins": 26,
+          "both_fail_rescue": [],
+          "both_win_damage": [
+            35,
+            54,
+            109
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 80,
+          "wins": 101,
+          "both_fail_rescue": [],
+          "both_win_damage": [
+            21,
+            66
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 160,
+          "wins": 122,
+          "both_fail_rescue": [
+            56
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "200->150",
+          "cut": 240,
+          "wins": 124,
+          "both_fail_rescue": [
+            33,
+            56
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "200->150",
+          "cut": 320,
+          "wins": 121,
+          "both_fail_rescue": [],
+          "both_win_damage": [
+            67
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 400,
+          "wins": 122,
+          "both_fail_rescue": [],
+          "both_win_damage": []
+        },
+        {
+          "direction": "200->150",
+          "cut": 480,
+          "wins": 122,
+          "both_fail_rescue": [],
+          "both_win_damage": []
+        }
+      ]
+    },
+    {
+      "seed": 617005,
+      "pair": [
+        60,
+        150
+      ],
+      "source_sha256": "c23a0cb1638223dd6b710218914fa35691e4e7891b397fb643c7c0d268a2bfb3",
+      "diagonal_wins": [
+        14,
+        26
+      ],
+      "both_failed": 89,
+      "both_succeeded": 1,
+      "distinct_rescued": 55,
+      "cases": [
+        {
+          "direction": "60->150",
+          "cut": 80,
+          "wins": 18,
+          "both_fail_rescue": [
+            9,
+            22,
+            38,
+            39,
+            42,
+            47,
+            50,
+            73,
+            78,
+            84,
+            87,
+            90,
+            105
+          ],
+          "both_win_damage": [
+            23
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 160,
+          "wins": 16,
+          "both_fail_rescue": [
+            15,
+            25,
+            29,
+            36,
+            38,
+            42,
+            44,
+            53,
+            56,
+            60,
+            85,
+            87,
+            114,
+            123
+          ],
+          "both_win_damage": [
+            23
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 240,
+          "wins": 12,
+          "both_fail_rescue": [
+            22,
+            42,
+            45,
+            53,
+            70,
+            96
+          ],
+          "both_win_damage": [
+            23
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 320,
+          "wins": 12,
+          "both_fail_rescue": [
+            18,
+            30,
+            87,
+            116,
+            126
+          ],
+          "both_win_damage": [
+            23
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 400,
+          "wins": 18,
+          "both_fail_rescue": [
+            47,
+            73,
+            98,
+            103
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "60->150",
+          "cut": 480,
+          "wins": 13,
+          "both_fail_rescue": [
+            42
+          ],
+          "both_win_damage": [
+            23
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 80,
+          "wins": 21,
+          "both_fail_rescue": [
+            15,
+            20,
+            22,
+            27,
+            33,
+            41,
+            42,
+            82,
+            85,
+            87,
+            90,
+            96,
+            103,
+            116,
+            118,
+            125
+          ],
+          "both_win_damage": [
+            23
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 160,
+          "wins": 28,
+          "both_fail_rescue": [
+            13,
+            33,
+            38,
+            44,
+            58,
+            75,
+            77,
+            79,
+            82,
+            85,
+            86,
+            105,
+            116,
+            118,
+            120
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 240,
+          "wins": 25,
+          "both_fail_rescue": [
+            9,
+            42,
+            44,
+            56,
+            77,
+            79,
+            85,
+            96,
+            110,
+            118,
+            122
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 320,
+          "wins": 32,
+          "both_fail_rescue": [
+            9,
+            10,
+            41,
+            45,
+            56,
+            63,
+            73,
+            77,
+            82,
+            92,
+            96,
+            110
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 400,
+          "wins": 31,
+          "both_fail_rescue": [
+            19,
+            38,
+            41,
+            47,
+            64,
+            79,
+            85,
+            110,
+            118
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 480,
+          "wins": 28,
+          "both_fail_rescue": [
+            9,
+            49,
+            64,
+            70,
+            90
+          ],
+          "both_win_damage": []
+        }
+      ]
+    },
+    {
+      "seed": 617006,
+      "pair": [
+        150,
+        200
+      ],
+      "source_sha256": "6c35dcbd27a33e9b7c8be029047833c859efb56b31f2481bf4e914ea3d77af35",
+      "diagonal_wins": [
+        73,
+        112
+      ],
+      "both_failed": 3,
+      "both_succeeded": 60,
+      "distinct_rescued": 3,
+      "cases": [
+        {
+          "direction": "150->200",
+          "cut": 80,
+          "wins": 62,
+          "both_fail_rescue": [
+            14
+          ],
+          "both_win_damage": [
+            3,
+            5,
+            10,
+            11,
+            13,
+            20,
+            21,
+            23,
+            25,
+            40,
+            44,
+            51,
+            56,
+            65,
+            69,
+            70,
+            71,
+            73,
+            83,
+            89,
+            90,
+            93,
+            102,
+            105,
+            114,
+            126
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 160,
+          "wins": 64,
+          "both_fail_rescue": [],
+          "both_win_damage": [
+            16,
+            21,
+            23,
+            25,
+            27,
+            30,
+            31,
+            51,
+            70,
+            73,
+            80,
+            84,
+            88,
+            93,
+            100,
+            114
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 240,
+          "wins": 58,
+          "both_fail_rescue": [
+            121
+          ],
+          "both_win_damage": [
+            2,
+            21,
+            23,
+            25,
+            27,
+            34,
+            40,
+            54,
+            56,
+            65,
+            69,
+            71,
+            85,
+            100,
+            107,
+            114
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 320,
+          "wins": 73,
+          "both_fail_rescue": [
+            121
+          ],
+          "both_win_damage": [
+            2,
+            16,
+            25,
+            31,
+            52,
+            54,
+            56,
+            100,
+            126
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 400,
+          "wins": 75,
+          "both_fail_rescue": [
+            121
+          ],
+          "both_win_damage": [
+            2,
+            30,
+            31,
+            54,
+            56,
+            83,
+            107
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 480,
+          "wins": 78,
+          "both_fail_rescue": [
+            121,
+            127
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "200->150",
+          "cut": 80,
+          "wins": 98,
+          "both_fail_rescue": [
+            14,
+            121
+          ],
+          "both_win_damage": [
+            2,
+            4,
+            20,
+            23,
+            27,
+            30,
+            40,
+            56,
+            71,
+            89
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 160,
+          "wins": 108,
+          "both_fail_rescue": [
+            14,
+            121,
+            127
+          ],
+          "both_win_damage": [
+            4,
+            51,
+            63,
+            84,
+            93,
+            109,
+            126
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 240,
+          "wins": 113,
+          "both_fail_rescue": [
+            14,
+            121,
+            127
+          ],
+          "both_win_damage": [
+            4,
+            13,
+            51,
+            73,
+            88,
+            126
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 320,
+          "wins": 113,
+          "both_fail_rescue": [
+            121,
+            127
+          ],
+          "both_win_damage": [
+            27,
+            58,
+            103
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 400,
+          "wins": 113,
+          "both_fail_rescue": [
+            14
+          ],
+          "both_win_damage": [
+            4,
+            5,
+            39,
+            43,
+            103,
+            111
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 480,
+          "wins": 107,
+          "both_fail_rescue": [],
+          "both_win_damage": [
+            4,
+            5,
+            70,
+            103,
+            114
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 617006,
+      "pair": [
+        60,
+        150
+      ],
+      "source_sha256": "6c35dcbd27a33e9b7c8be029047833c859efb56b31f2481bf4e914ea3d77af35",
+      "diagonal_wins": [
+        5,
+        73
+      ],
+      "both_failed": 52,
+      "both_succeeded": 2,
+      "distinct_rescued": 38,
+      "cases": [
+        {
+          "direction": "60->150",
+          "cut": 80,
+          "wins": 17,
+          "both_fail_rescue": [
+            29,
+            36,
+            37,
+            59,
+            74,
+            78,
+            97,
+            98,
+            108,
+            121
+          ],
+          "both_win_damage": [
+            86
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 160,
+          "wins": 11,
+          "both_fail_rescue": [
+            14,
+            38,
+            61,
+            97,
+            108,
+            121
+          ],
+          "both_win_damage": [
+            86,
+            88
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 240,
+          "wins": 9,
+          "both_fail_rescue": [
+            15,
+            28,
+            36
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "60->150",
+          "cut": 320,
+          "wins": 9,
+          "both_fail_rescue": [
+            49,
+            76,
+            110
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "60->150",
+          "cut": 400,
+          "wins": 9,
+          "both_fail_rescue": [
+            78,
+            99,
+            115
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "60->150",
+          "cut": 480,
+          "wins": 5,
+          "both_fail_rescue": [
+            15
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 80,
+          "wins": 31,
+          "both_fail_rescue": [
+            1,
+            8,
+            14,
+            22,
+            26,
+            29,
+            36,
+            48,
+            62,
+            67,
+            95,
+            98,
+            99,
+            112,
+            113,
+            115,
+            120
+          ],
+          "both_win_damage": [
+            86,
+            88
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 160,
+          "wins": 43,
+          "both_fail_rescue": [
+            59,
+            75,
+            113,
+            121
+          ],
+          "both_win_damage": [
+            88
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 240,
+          "wins": 48,
+          "both_fail_rescue": [
+            26,
+            35,
+            38,
+            61,
+            68
+          ],
+          "both_win_damage": [
+            86
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 320,
+          "wins": 61,
+          "both_fail_rescue": [
+            14,
+            36,
+            59,
+            68,
+            94,
+            115,
+            121
+          ],
+          "both_win_damage": [
+            86
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 400,
+          "wins": 72,
+          "both_fail_rescue": [
+            24,
+            26,
+            28,
+            38,
+            49,
+            53,
+            59,
+            79
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 480,
+          "wins": 68,
+          "both_fail_rescue": [
+            68
+          ],
+          "both_win_damage": []
+        }
+      ]
+    },
+    {
+      "seed": 617007,
+      "pair": [
+        150,
+        200
+      ],
+      "source_sha256": "12ce761b357f8d618ba63b867eff849bf4aedbeb61366c23dc9b46a738e9bf0c",
+      "diagonal_wins": [
+        34,
+        45
+      ],
+      "both_failed": 59,
+      "both_succeeded": 10,
+      "distinct_rescued": 55,
+      "cases": [
+        {
+          "direction": "150->200",
+          "cut": 80,
+          "wins": 42,
+          "both_fail_rescue": [
+            30,
+            32,
+            35,
+            41,
+            44,
+            45,
+            54,
+            65,
+            69,
+            71,
+            85,
+            95,
+            97,
+            108,
+            112
+          ],
+          "both_win_damage": [
+            21,
+            46,
+            76,
+            107
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 160,
+          "wins": 41,
+          "both_fail_rescue": [
+            4,
+            13,
+            28,
+            29,
+            30,
+            32,
+            35,
+            36,
+            41,
+            45,
+            57,
+            66,
+            83,
+            84,
+            95,
+            103,
+            109,
+            112
+          ],
+          "both_win_damage": [
+            8,
+            21,
+            42,
+            46,
+            76,
+            119
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 240,
+          "wins": 58,
+          "both_fail_rescue": [
+            15,
+            23,
+            27,
+            32,
+            35,
+            54,
+            57,
+            65,
+            66,
+            69,
+            71,
+            80,
+            82,
+            84,
+            99,
+            103,
+            109,
+            110,
+            116
+          ],
+          "both_win_damage": [
+            21,
+            107
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 320,
+          "wins": 47,
+          "both_fail_rescue": [
+            27,
+            28,
+            35,
+            38,
+            41,
+            45,
+            53,
+            57,
+            69,
+            95,
+            97,
+            108,
+            115,
+            116
+          ],
+          "both_win_damage": [
+            8,
+            18,
+            21,
+            42,
+            92,
+            107
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 400,
+          "wins": 45,
+          "both_fail_rescue": [
+            15,
+            28,
+            38,
+            41,
+            45,
+            53,
+            56,
+            64,
+            66,
+            71,
+            83,
+            91,
+            95,
+            112,
+            116
+          ],
+          "both_win_damage": [
+            21,
+            46,
+            92,
+            107
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 480,
+          "wins": 38,
+          "both_fail_rescue": [
+            28,
+            41,
+            45,
+            59,
+            112
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "200->150",
+          "cut": 80,
+          "wins": 41,
+          "both_fail_rescue": [
+            13,
+            19,
+            22,
+            25,
+            30,
+            44,
+            53,
+            61,
+            64,
+            66,
+            68,
+            91,
+            97,
+            98,
+            109,
+            111,
+            113,
+            114,
+            125
+          ],
+          "both_win_damage": [
+            8,
+            21,
+            42,
+            76,
+            92,
+            107,
+            119
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 160,
+          "wins": 38,
+          "both_fail_rescue": [
+            25,
+            27,
+            29,
+            41,
+            48,
+            50,
+            57,
+            59,
+            60,
+            66,
+            74,
+            80,
+            91,
+            95,
+            97,
+            116
+          ],
+          "both_win_damage": [
+            42,
+            43,
+            46,
+            76,
+            92,
+            119
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 240,
+          "wins": 32,
+          "both_fail_rescue": [
+            22,
+            27,
+            29,
+            41,
+            44,
+            71,
+            74,
+            91,
+            95,
+            103,
+            116
+          ],
+          "both_win_damage": [
+            18,
+            42,
+            43,
+            46,
+            76,
+            119
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 320,
+          "wins": 42,
+          "both_fail_rescue": [
+            15,
+            27,
+            28,
+            48,
+            50,
+            54,
+            59,
+            60,
+            66,
+            112
+          ],
+          "both_win_damage": [
+            18,
+            43,
+            76,
+            119
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 400,
+          "wins": 40,
+          "both_fail_rescue": [
+            15,
+            25,
+            28,
+            48,
+            61,
+            65,
+            111
+          ],
+          "both_win_damage": [
+            18,
+            76,
+            92,
+            119
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 480,
+          "wins": 40,
+          "both_fail_rescue": [
+            85,
+            110
+          ],
+          "both_win_damage": [
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 617007,
+      "pair": [
+        60,
+        150
+      ],
+      "source_sha256": "12ce761b357f8d618ba63b867eff849bf4aedbeb61366c23dc9b46a738e9bf0c",
+      "diagonal_wins": [
+        0,
+        34
+      ],
+      "both_failed": 94,
+      "both_succeeded": 0,
+      "distinct_rescued": 68,
+      "cases": [
+        {
+          "direction": "60->150",
+          "cut": 80,
+          "wins": 14,
+          "both_fail_rescue": [
+            12,
+            15,
+            19,
+            30,
+            65,
+            86,
+            96,
+            98,
+            103,
+            112,
+            114
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "60->150",
+          "cut": 160,
+          "wins": 8,
+          "both_fail_rescue": [
+            47,
+            74,
+            75,
+            98,
+            108,
+            122,
+            127
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "60->150",
+          "cut": 240,
+          "wins": 4,
+          "both_fail_rescue": [
+            40,
+            109,
+            111,
+            127
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "60->150",
+          "cut": 320,
+          "wins": 0,
+          "both_fail_rescue": [],
+          "both_win_damage": []
+        },
+        {
+          "direction": "60->150",
+          "cut": 400,
+          "wins": 0,
+          "both_fail_rescue": [],
+          "both_win_damage": []
+        },
+        {
+          "direction": "60->150",
+          "cut": 480,
+          "wins": 0,
+          "both_fail_rescue": [],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 80,
+          "wins": 25,
+          "both_fail_rescue": [
+            3,
+            12,
+            15,
+            24,
+            28,
+            33,
+            40,
+            53,
+            66,
+            71,
+            75,
+            82,
+            91,
+            103,
+            109,
+            115
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 160,
+          "wins": 24,
+          "both_fail_rescue": [
+            4,
+            12,
+            23,
+            26,
+            29,
+            38,
+            40,
+            45,
+            55,
+            57,
+            62,
+            69,
+            75
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 240,
+          "wins": 38,
+          "both_fail_rescue": [
+            1,
+            20,
+            24,
+            27,
+            32,
+            39,
+            41,
+            44,
+            45,
+            55,
+            57,
+            58,
+            62,
+            85,
+            94,
+            95,
+            101,
+            103,
+            112,
+            115,
+            116,
+            120
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 320,
+          "wins": 38,
+          "both_fail_rescue": [
+            10,
+            12,
+            24,
+            40,
+            51,
+            54,
+            57,
+            60,
+            64,
+            69,
+            71,
+            84,
+            97,
+            99,
+            112,
+            115,
+            120,
+            127
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 400,
+          "wins": 42,
+          "both_fail_rescue": [
+            7,
+            14,
+            23,
+            24,
+            27,
+            29,
+            35,
+            41,
+            45,
+            47,
+            55,
+            58,
+            69,
+            73,
+            80,
+            84,
+            86,
+            95,
+            110,
+            111,
+            115
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 480,
+          "wins": 35,
+          "both_fail_rescue": [
+            14,
+            24,
+            28,
+            29,
+            35,
+            41,
+            55,
+            80,
+            84
+          ],
+          "both_win_damage": []
+        }
+      ]
+    },
+    {
+      "seed": 617008,
+      "pair": [
+        150,
+        200
+      ],
+      "source_sha256": "8a43f28195aa6196fca28ca67e06bfdab9e1c4113268f356f0e10854107989e6",
+      "diagonal_wins": [
+        21,
+        115
+      ],
+      "both_failed": 10,
+      "both_succeeded": 18,
+      "distinct_rescued": 10,
+      "cases": [
+        {
+          "direction": "150->200",
+          "cut": 80,
+          "wins": 24,
+          "both_fail_rescue": [],
+          "both_win_damage": [
+            0,
+            18,
+            34,
+            35,
+            39,
+            53,
+            60,
+            65,
+            76,
+            95,
+            100,
+            107,
+            116,
+            125
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 160,
+          "wins": 23,
+          "both_fail_rescue": [],
+          "both_win_damage": [
+            0,
+            18,
+            31,
+            35,
+            60,
+            95,
+            100,
+            116,
+            125
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 240,
+          "wins": 23,
+          "both_fail_rescue": [
+            7
+          ],
+          "both_win_damage": [
+            0,
+            31,
+            35,
+            53,
+            60,
+            95,
+            116,
+            118,
+            125
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 320,
+          "wins": 17,
+          "both_fail_rescue": [],
+          "both_win_damage": [
+            0,
+            18,
+            31,
+            53,
+            65,
+            95,
+            125
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 400,
+          "wins": 20,
+          "both_fail_rescue": [
+            75
+          ],
+          "both_win_damage": [
+            0,
+            31,
+            53,
+            95
+          ]
+        },
+        {
+          "direction": "150->200",
+          "cut": 480,
+          "wins": 23,
+          "both_fail_rescue": [
+            6
+          ],
+          "both_win_damage": [
+            0,
+            53
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 80,
+          "wins": 107,
+          "both_fail_rescue": [
+            5,
+            7,
+            15,
+            37,
+            74,
+            75,
+            77
+          ],
+          "both_win_damage": [
+            100,
+            107
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 160,
+          "wins": 117,
+          "both_fail_rescue": [
+            5,
+            6,
+            7,
+            15,
+            37,
+            58,
+            74,
+            75,
+            77,
+            98
+          ],
+          "both_win_damage": [
+            38,
+            95
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 240,
+          "wins": 115,
+          "both_fail_rescue": [
+            5,
+            6,
+            7,
+            15,
+            37,
+            58,
+            74,
+            75,
+            77,
+            98
+          ],
+          "both_win_damage": [
+            31
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 320,
+          "wins": 111,
+          "both_fail_rescue": [
+            5,
+            6,
+            7,
+            15,
+            77
+          ],
+          "both_win_damage": [
+            13,
+            100
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 400,
+          "wins": 119,
+          "both_fail_rescue": [
+            5,
+            6,
+            37,
+            58,
+            98
+          ],
+          "both_win_damage": [
+            100
+          ]
+        },
+        {
+          "direction": "200->150",
+          "cut": 480,
+          "wins": 113,
+          "both_fail_rescue": [
+            5,
+            6,
+            7
+          ],
+          "both_win_damage": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 617008,
+      "pair": [
+        60,
+        150
+      ],
+      "source_sha256": "8a43f28195aa6196fca28ca67e06bfdab9e1c4113268f356f0e10854107989e6",
+      "diagonal_wins": [
+        17,
+        21
+      ],
+      "both_failed": 93,
+      "both_succeeded": 3,
+      "distinct_rescued": 56,
+      "cases": [
+        {
+          "direction": "60->150",
+          "cut": 80,
+          "wins": 11,
+          "both_fail_rescue": [
+            9,
+            16,
+            36,
+            81,
+            90,
+            94,
+            97,
+            104,
+            114
+          ],
+          "both_win_damage": [
+            13,
+            28,
+            35
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 160,
+          "wins": 14,
+          "both_fail_rescue": [
+            1,
+            2,
+            6,
+            7,
+            14,
+            30,
+            50,
+            83,
+            109,
+            119
+          ],
+          "both_win_damage": [
+            13,
+            28,
+            35
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 240,
+          "wins": 9,
+          "both_fail_rescue": [
+            69,
+            83,
+            94
+          ],
+          "both_win_damage": [
+            13
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 320,
+          "wins": 11,
+          "both_fail_rescue": [
+            32,
+            49
+          ],
+          "both_win_damage": [
+            13
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 400,
+          "wins": 12,
+          "both_fail_rescue": [
+            85,
+            106
+          ],
+          "both_win_damage": [
+            13
+          ]
+        },
+        {
+          "direction": "60->150",
+          "cut": 480,
+          "wins": 13,
+          "both_fail_rescue": [
+            85
+          ],
+          "both_win_damage": [
+            13,
+            28
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 80,
+          "wins": 26,
+          "both_fail_rescue": [
+            11,
+            12,
+            16,
+            17,
+            25,
+            27,
+            32,
+            51,
+            67,
+            85,
+            91,
+            93,
+            94,
+            111,
+            120,
+            122,
+            123
+          ],
+          "both_win_damage": [
+            28,
+            35
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 160,
+          "wins": 26,
+          "both_fail_rescue": [
+            10,
+            11,
+            21,
+            29,
+            30,
+            32,
+            42,
+            44,
+            94,
+            101,
+            102,
+            106,
+            108,
+            109,
+            115,
+            122
+          ],
+          "both_win_damage": [
+            28,
+            35
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 240,
+          "wins": 23,
+          "both_fail_rescue": [
+            21,
+            23,
+            24,
+            32,
+            36,
+            94,
+            96,
+            99,
+            106,
+            108,
+            127
+          ],
+          "both_win_damage": [
+            28
+          ]
+        },
+        {
+          "direction": "150->60",
+          "cut": 320,
+          "wins": 27,
+          "both_fail_rescue": [
+            9,
+            11,
+            16,
+            17,
+            21,
+            32,
+            36,
+            44,
+            70,
+            75,
+            86,
+            99,
+            106,
+            114
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 400,
+          "wins": 24,
+          "both_fail_rescue": [
+            17,
+            21,
+            23,
+            40,
+            44,
+            93
+          ],
+          "both_win_damage": []
+        },
+        {
+          "direction": "150->60",
+          "cut": 480,
+          "wins": 24,
+          "both_fail_rescue": [
+            7,
+            11,
+            78,
+            86
+          ],
+          "both_win_damage": []
+        }
+      ]
+    }
+  ]
+}

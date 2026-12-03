@@ -1,0 +1,240 @@
+[
+  {
+    "theorem": "aime_1983_p1",
+    "statement": "theorem aime_1983_p1 (x y z w : ℕ) (ht : 1 < x ∧ 1 < y ∧ 1 < z) (hw : 0 ≤ w)\n    (h0 : Real.log w / Real.log x = 24) (h1 : Real.log w / Real.log y = 40)\n    (h2 : Real.log w / Real.log (x * y * z) = 12) : Real.log w / Real.log z = 60 := by\n",
+    "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+    "sources": [
+      {
+        "theorem_name": "aime_1983_p1",
+        "theorem_hash": "0bc88dfaec4c4e0b361de7f25f6b2e8f80ae71144735f2dbb9c15b6b77f4e081",
+        "candidate_index": 52,
+        "proposal_id": "e5fe8ccf3f77fe120e9fac4410692fb25e487a01a2a8b39374572f979c91f980",
+        "proof_hash": "dcfca590b6ad89262567ac86e367e48f047130f5776347fa0631e0da881ca22e"
+      },
+      {
+        "theorem_name": "aime_1983_p1",
+        "theorem_hash": "0bc88dfaec4c4e0b361de7f25f6b2e8f80ae71144735f2dbb9c15b6b77f4e081",
+        "candidate_index": 59,
+        "proposal_id": "8501f26eab2e7e3bf88d9ad36089ab3bc0220380b80d99a62216a964e65d2792",
+        "proof_hash": "a5147a53f0e840e605533bea7d5f246b191ecc142eeffe97c2ffc28a75dec2e4"
+      }
+    ],
+    "similarity": 0.4,
+    "top_level_blocks": [
+      2,
+      3
+    ],
+    "bodies": {
+      "a": "have : 0 < Real.log x := Real.log_pos (show 1 < x by linarith)\nhave : 0 < Real.log y := Real.log_pos (show 1 < y by linarith)\nhave : 0 < Real.log z := Real.log_pos (show 1 < z by linarith)\nfield_simp [*, Real.log_mul, Real.log_pow] at *\nlinarith",
+      "b": "have hx : x ≠ 0 := by linarith\nhave hy : y ≠ 0 := by linarith\nhave hz : z ≠ 0 := by linarith\nfield_simp [*, Real.log_mul, Real.log_pow] at *\nlinarith",
+      "cross": "have : 0 < Real.log x := Real.log_pos (show 1 < x by linarith)\nhave : 0 < Real.log y := Real.log_pos (show 1 < y by linarith)\nhave hz : z ≠ 0 := by linarith\nfield_simp [*, Real.log_mul, Real.log_pow] at *\nlinarith",
+      "reciprocal": "have hx : x ≠ 0 := by linarith\nhave hy : y ≠ 0 := by linarith\nhave : 0 < Real.log z := Real.log_pos (show 1 < z by linarith)\nfield_simp [*, Real.log_mul, Real.log_pow] at *\nlinarith"
+    },
+    "local": {
+      "a": {
+        "accepted": false,
+        "reason": "lean_rejected_or_axiom_audit",
+        "returncode": 1,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "elapsed_seconds": 6.228677542007063
+      },
+      "b": {
+        "accepted": false,
+        "reason": "lean_rejected_or_axiom_audit",
+        "returncode": 1,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "elapsed_seconds": 6.662087958015036
+      },
+      "cross": {
+        "accepted": false,
+        "reason": "lean_rejected_or_axiom_audit",
+        "returncode": 1,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "elapsed_seconds": 6.393500624981243
+      },
+      "reciprocal": {
+        "accepted": false,
+        "reason": "lean_rejected_or_axiom_audit",
+        "returncode": 1,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "elapsed_seconds": 6.523580499982927
+      }
+    }
+  },
+  {
+    "theorem": "mathd_algebra_493",
+    "statement": "theorem mathd_algebra_493 (f : ℝ → ℝ) (h₀ : ∀ x, f x = x ^ 2 - 4 * Real.sqrt x + 1) :\n    f (f 4) = 70 := by\n",
+    "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+    "sources": [
+      {
+        "theorem_name": "mathd_algebra_493",
+        "theorem_hash": "c0ebc53932f1167cb8ef685224912bafea018361aac954f5d19658079ecaa136",
+        "candidate_index": 17,
+        "proposal_id": "2d50215268649fe95be9a02055ad0484c751fcd1bdd9286d23846404d928ade2",
+        "proof_hash": "caf79f543bffe55841ebd5588d0a69a616d20c31b0b7a00aa89c210742164ebb"
+      },
+      {
+        "theorem_name": "mathd_algebra_493",
+        "theorem_hash": "c0ebc53932f1167cb8ef685224912bafea018361aac954f5d19658079ecaa136",
+        "candidate_index": 15,
+        "proposal_id": "57b0980259d22a8386716f8bcfc006809d56ded3c1aed36f1072550bef284d6c",
+        "proof_hash": "77f08701a8b9ca4f14fd1266efc0da3d6ab7281f4e84aa60a19b25fcffc77238"
+      }
+    ],
+    "similarity": 0.75,
+    "top_level_blocks": [
+      2,
+      5
+    ],
+    "bodies": {
+      "a": "have h₁ : Real.sqrt (4) = 2 := by\n  rw [Real.sqrt_eq_iff_mul_self_eq] <;> norm_num\nrw [h₀]\nnorm_num\nrw [h₀]\nnorm_num\nrw [h₁]\nnorm_num",
+      "b": "rw [h₀]\nnorm_num\nrw [h₀]\nnorm_num\nhave h₁ : Real.sqrt 16 = 4 := by\n  rw [Real.sqrt_eq_iff_mul_self_eq] <;> linarith\nrw [h₁]\nnorm_num",
+      "cross": "have h₁ : Real.sqrt (4) = 2 := by\n  rw [Real.sqrt_eq_iff_mul_self_eq] <;> norm_num\nrw [h₀]\nrw [h₀]\nnorm_num\nhave h₁ : Real.sqrt 16 = 4 := by\n  rw [Real.sqrt_eq_iff_mul_self_eq] <;> linarith\nrw [h₁]\nnorm_num",
+      "reciprocal": "rw [h₀]\nnorm_num\nnorm_num\nrw [h₀]\nnorm_num\nrw [h₁]\nnorm_num"
+    },
+    "local": {
+      "a": {
+        "accepted": false,
+        "reason": "lean_rejected_or_axiom_audit",
+        "returncode": 1,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "elapsed_seconds": 6.312547209032346
+      },
+      "b": {
+        "accepted": false,
+        "reason": "lean_rejected_or_axiom_audit",
+        "returncode": 1,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "elapsed_seconds": 6.287577500042971
+      },
+      "cross": {
+        "accepted": false,
+        "reason": "lean_rejected_or_axiom_audit",
+        "returncode": 1,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "elapsed_seconds": 1.4028105000033975
+      },
+      "reciprocal": {
+        "accepted": false,
+        "reason": "lean_rejected_or_axiom_audit",
+        "returncode": 1,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext",
+          "sorryAx"
+        ],
+        "elapsed_seconds": 1.4081983749638312
+      }
+    }
+  },
+  {
+    "theorem": "numbertheory_aoddbdiv4asqpbsqmod8eq1",
+    "statement": "theorem numbertheory_aoddbdiv4asqpbsqmod8eq1 (a : ℤ) (b : ℕ) (h₀ : Odd a) (h₁ : 4 ∣ b) :\n    (a ^ 2 + b ^ 2) % 8 = 1 := by\n",
+    "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+    "sources": [
+      {
+        "theorem_name": "numbertheory_aoddbdiv4asqpbsqmod8eq1",
+        "theorem_hash": "24ef4ef06a3fcee629ac575890fc337e840dcb8184cd6a0ca47ea36c6eb904a1",
+        "candidate_index": 7,
+        "proposal_id": "2652e027e62184694291b99a8be4f455bde7e0cd51313dfb95128b41e0a20927",
+        "proof_hash": "71ee7fbc61e2e26ffcb35284bc846ad2c55fe073db6042e719dff9f2b9359fc6"
+      },
+      {
+        "theorem_name": "numbertheory_aoddbdiv4asqpbsqmod8eq1",
+        "theorem_hash": "24ef4ef06a3fcee629ac575890fc337e840dcb8184cd6a0ca47ea36c6eb904a1",
+        "candidate_index": 38,
+        "proposal_id": "3359caf64db6514303d1e30fff982d62690229b2a0e4ffa660127b68f7d7fa5e",
+        "proof_hash": "fc2c8687e9c078a0ca79741e2315ea45c10e4301abe3ac18f91d7d23ba9c1620"
+      }
+    ],
+    "similarity": 0.8,
+    "top_level_blocks": [
+      3,
+      2
+    ],
+    "bodies": {
+      "a": "cases' h₀ with k hk; subst hk\ncases' h₁ with m hm; subst hm\nring_nf\nsimp [Int.add_emod, Int.mul_emod]\nomega",
+      "b": "cases' h₀ with k hk; subst hk\ncases' h₁ with m hm; subst hm\nsimp only [Nat.pow_succ, Nat.mul_succ, Nat.add_succ, Nat.pow_succ] at *\nring_nf\nomega",
+      "cross": "cases' h₀ with k hk; subst hk\ncases' h₁ with m hm; subst hm\nring_nf\nring_nf\nomega",
+      "reciprocal": "cases' h₀ with k hk; subst hk\ncases' h₁ with m hm; subst hm\nsimp only [Nat.pow_succ, Nat.mul_succ, Nat.add_succ, Nat.pow_succ] at *\nsimp [Int.add_emod, Int.mul_emod]\nomega"
+    },
+    "local": {
+      "a": {
+        "accepted": false,
+        "reason": "lean_rejected_or_axiom_audit",
+        "returncode": 1,
+        "axioms": [
+          "propext",
+          "sorryAx"
+        ],
+        "elapsed_seconds": 1.302458124991972
+      },
+      "b": {
+        "accepted": false,
+        "reason": "lean_rejected_or_axiom_audit",
+        "returncode": 1,
+        "axioms": [
+          "propext",
+          "sorryAx"
+        ],
+        "elapsed_seconds": 1.1380084999836981
+      },
+      "cross": {
+        "accepted": false,
+        "reason": "lean_rejected_or_axiom_audit",
+        "returncode": 1,
+        "axioms": [
+          "propext",
+          "sorryAx"
+        ],
+        "elapsed_seconds": 1.2069087499985471
+      },
+      "reciprocal": {
+        "accepted": false,
+        "reason": "lean_rejected_or_axiom_audit",
+        "returncode": 1,
+        "axioms": [
+          "propext",
+          "sorryAx"
+        ],
+        "elapsed_seconds": 1.068192916980479
+      }
+    }
+  }
+]

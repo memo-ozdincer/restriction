@@ -2750,3 +2750,30 @@ human-specified intermediate objects; avoid aggregate-only reasoning. See
 [original-method council](research/experiments/original_method_council/README.md)
 with verbatim user direction, all candidate/rejected mechanisms, individual
 raw evidence, literature checks, and controls in three domain reports.
+
+### Historical execution follow-up (2026-12-02)
+
+Council executed frozen actual-trajectory diagnostics spanning NAND certificate,
+5→256 arithmetic, historical C0/C1/RTU/RRL, latent pointer, reversible AC,
+and the original physical pinball switch runs. New exact one-sided NAND
+certificate for learned22p seed42: certified zero child + arbitrary other
+within global box suffices for invariant correct parent readout after two
+updates (original numerical bound). It does not establish a global 2D
+bound. Actual arithmetic paired carry distinctions vanish under ordinary
+but are retained then legitimately erased at overwrite under noise. Lean
+62 reference-guided cross-failure witnesses,12 matrices independently
+reverified; blind0/6 from three native-unsolved roots with exact original
+header, job3006956 complete71s. Frozen native latent case44 t550/t600 same
+wrong `[10,9,12,10]`, query crossing at hop2 entirely correct `[10,9,5,0]`;
+cut3 correct final despite both seam decoders wrong. Physical pinball case
+617003 both fail, same noise handoff at160 wins539; equal-attempt native
+resampling better than handoff union. AC cross13 vs shuffle36 vs fresh2037;
+selected exact root41245 seam distance2 but mature policy assigns pivotal
+entrance probability~3.6e-8 despite successor q~.99998. These are concrete
+complementarity and missing-access observations, not automatic new methods.
+Live in-flight pilot registered from observed native case, CPU job3006965
+completed25s: one-update handoffs create zero both-diagonal-fail new
+positive samples and zero homogeneous-diagonal→mixed groups, stop. No GPU.
+Mixed min/RPS exact paired child-vector clamp shows persistent parent
+incompatibility with equal correct child decodes; mixed training fixes
+the measured small panel. See [council execution index](research/experiments/original_method_council/README.md).

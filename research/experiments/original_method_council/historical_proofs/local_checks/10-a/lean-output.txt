@@ -1,0 +1,9 @@
+/Users/memoozdincer/Documents/Research/human/rrl/research/experiments/original_method_council/historical_proofs/local_checks/10-a/candidate.lean:25:6: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  20
+σ : ℝ ≃ ℝ
+h₀ : σ.symm (-15) = 0
+h₁ : σ.symm 0 = 3
+h₂ : σ.symm 3 = 9
+h₃ : σ.symm 9 = 20
+⊢ σ (σ (σ.symm (σ.symm 0))) = 0
+'mathd_algebra_451' depends on axioms: [propext, Classical.choice, Quot.sound, sorryAx]

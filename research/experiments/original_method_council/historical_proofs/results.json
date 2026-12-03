@@ -1,0 +1,2726 @@
+{
+  "source_hashes": {
+    "c0": {
+      "path": "artifacts/failed-proof-corpora/internal-recovery/restriction-rl/runs/eval128-c0-base-20260901-seed42-8dc7563-retry4-workers16-disk/artifacts/proofs/global_step_117.jsonl",
+      "sha256": "a7aacd3760ee0059bc0480c543032f5cc755ecfc122287b2f7062b9a53e5c1e4"
+    },
+    "c1": {
+      "path": "artifacts/failed-proof-corpora/internal-recovery/restriction-rl/runs/eval128-c1-grpo-default-20260901-seed42-8dc7563-retry9-workers16-disk/artifacts/proofs/global_step_117.jsonl",
+      "sha256": "d03ad1d485f1d3d26259dace1b47a2954b61166364b4ce2b09379ad9cdcafc58"
+    },
+    "c2": {
+      "path": "artifacts/failed-proof-corpora/internal-recovery/restriction-rl/runs/eval128-c2-unlikeliness-2-20260909-seed42-bc282d6-workers16/artifacts/proofs/global_step_117.jsonl",
+      "sha256": "c813d71f4058a9b38367a1faf41fa1849a7e4c0412035be11e42c306fe4c18d5"
+    },
+    "c3": {
+      "path": "artifacts/failed-proof-corpora/internal-recovery/restriction-rl/runs/eval128-c3-hardblock-restart-20260901-seed42-8dc7563-retry3-workers16-disk/artifacts/proofs/global_step_117.jsonl",
+      "sha256": "8c00295eaccbcd50f7da36caf0fb000173664bdb7e906e5050b787e3523f08c7"
+    }
+  },
+  "counts": {
+    "c0": {
+      "eligible_distinct_failed_bodies": 16642,
+      "known_reference_distinct_successes": 90951,
+      "distinct_theorems": 467,
+      "witness_success_bodies": 20,
+      "absent_from_arm64": 15,
+      "absent_from_arm128": 13,
+      "witness_theorems": 12
+    },
+    "c1": {
+      "eligible_distinct_failed_bodies": 12817,
+      "known_reference_distinct_successes": 90951,
+      "distinct_theorems": 467,
+      "witness_success_bodies": 9,
+      "absent_from_arm64": 5,
+      "absent_from_arm128": 4,
+      "witness_theorems": 8
+    },
+    "c2": {
+      "eligible_distinct_failed_bodies": 15569,
+      "known_reference_distinct_successes": 90951,
+      "distinct_theorems": 467,
+      "witness_success_bodies": 16,
+      "absent_from_arm64": 9,
+      "absent_from_arm128": 6,
+      "witness_theorems": 11
+    },
+    "c3": {
+      "eligible_distinct_failed_bodies": 15073,
+      "known_reference_distinct_successes": 90951,
+      "distinct_theorems": 467,
+      "witness_success_bodies": 17,
+      "absent_from_arm64": 14,
+      "absent_from_arm128": 10,
+      "witness_theorems": 9
+    }
+  },
+  "witnesses": [
+    {
+      "arm": "c2",
+      "theorem": "aime_1991_p1",
+      "statement": "theorem aime_1991_p1 (x y : ℕ) (h₀ : 0 < x ∧ 0 < y) (h₁ : x * y + (x + y) = 71)\n  (h₂ : x ^ 2 * y + x * y ^ 2 = 880) : x ^ 2 + y ^ 2 = 146 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c1",
+      "reference": {
+        "theorem_name": "aime_1991_p1",
+        "theorem_hash": "3361a80c23a0b70f83382e0dd76a5d8e20e3bcadf82ffe1444bdc5bdae0a6bf1",
+        "candidate_index": 44,
+        "proposal_id": "9fb99cc03a11681686e16cbac4af26de0440305c4c994c137122e347f6027424",
+        "proof_hash": "0c9a7bea2e5954c888a20564bfb4b830b1ebe9b54fc93370195e37986225bb7c"
+      },
+      "sources": [
+        {
+          "theorem_name": "aime_1991_p1",
+          "theorem_hash": "3361a80c23a0b70f83382e0dd76a5d8e20e3bcadf82ffe1444bdc5bdae0a6bf1",
+          "candidate_index": 3,
+          "proposal_id": "f737b454ab308cb8f26b92be16519c90396a398260055457fcf8afc477fcf144",
+          "proof_hash": "16f39de5e5d446a8b31f6f488eccd2c8173149afe79000ea16aec2dc7cfee23b"
+        },
+        {
+          "theorem_name": "aime_1991_p1",
+          "theorem_hash": "3361a80c23a0b70f83382e0dd76a5d8e20e3bcadf82ffe1444bdc5bdae0a6bf1",
+          "candidate_index": 11,
+          "proposal_id": "f14f6a660055634efde486f7be458b76b999b0c88c6acfe4bb645efd831e97bf",
+          "proof_hash": "545fd523fb690ebe0621dc7b15810c6c5f7481cf87bc1d1f2d94b17e070f457d"
+        }
+      ],
+      "prefix_source": "have x1 := h₀.1\nhave y1 := h₀.2\nhave x2 : 0 < x := h₀.1\nhave y2 : 0 < y := h₀.2\nhave x3 : x ≤ x * y := by nlinarith\nhave y3 : y ≤ x * y := by nlinarith\nring_nf at h1 h2 ⊢\nnlinarith",
+      "suffix_source": "have h₁' := h₁\nhave h₂' := h₂\nhave h₃ := h₀.2\nhave h₄ := h₀.1\nring_nf at *\nnlinarith",
+      "accepted": "have x1 := h₀.1\nhave y1 := h₀.2\nhave x2 : 0 < x := h₀.1\nhave y2 : 0 < y := h₀.2\nhave x3 : x ≤ x * y := by nlinarith\nhave y3 : y ≤ x * y := by nlinarith\nring_nf at *\nnlinarith",
+      "pre": "have x1 := h₀.1\nhave y1 := h₀.2\nhave x2 : 0 < x := h₀.1\nhave y2 : 0 < y := h₀.2\nhave x3 : x ≤ x * y := by nlinarith\nhave y3 : y ≤ x * y := by nlinarith",
+      "suf": "ring_nf at *\nnlinarith",
+      "top_level_blocks": [
+        6,
+        2
+      ],
+      "split_options": 2,
+      "absent64": false,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c2",
+      "theorem": "aime_1991_p1",
+      "statement": "theorem aime_1991_p1 (x y : ℕ) (h₀ : 0 < x ∧ 0 < y) (h₁ : x * y + (x + y) = 71)\n  (h₂ : x ^ 2 * y + x * y ^ 2 = 880) : x ^ 2 + y ^ 2 = 146 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c3",
+      "reference": {
+        "theorem_name": "aime_1991_p1",
+        "theorem_hash": "3361a80c23a0b70f83382e0dd76a5d8e20e3bcadf82ffe1444bdc5bdae0a6bf1",
+        "candidate_index": 74,
+        "proposal_id": "f4b0e6df5b6ca58fd6bf18ed781fe86e99df77d8f94b9feaa7544d4389dd71c3",
+        "proof_hash": "0a251bd8fcf42507e3f6d4ca1796002c1237d8468c0a2afce7d1c144d3372b48"
+      },
+      "sources": [
+        {
+          "theorem_name": "aime_1991_p1",
+          "theorem_hash": "3361a80c23a0b70f83382e0dd76a5d8e20e3bcadf82ffe1444bdc5bdae0a6bf1",
+          "candidate_index": 3,
+          "proposal_id": "f737b454ab308cb8f26b92be16519c90396a398260055457fcf8afc477fcf144",
+          "proof_hash": "16f39de5e5d446a8b31f6f488eccd2c8173149afe79000ea16aec2dc7cfee23b"
+        },
+        {
+          "theorem_name": "aime_1991_p1",
+          "theorem_hash": "3361a80c23a0b70f83382e0dd76a5d8e20e3bcadf82ffe1444bdc5bdae0a6bf1",
+          "candidate_index": 62,
+          "proposal_id": "497d3ae84ba300b0a466fbb856a2b1fa73f0072e7715a6944c92ee7ad8998666",
+          "proof_hash": "1f64db28bd3b01fbe71acca66bfa225951b17ad2747bd5fc0b295fd97179bfae"
+        }
+      ],
+      "prefix_source": "have x1 := h₀.1\nhave y1 := h₀.2\nhave x2 : 0 < x := h₀.1\nhave y2 : 0 < y := h₀.2\nhave x3 : x ≤ x * y := by nlinarith\nhave y3 : y ≤ x * y := by nlinarith\nring_nf at h1 h2 ⊢\nnlinarith",
+      "suffix_source": "have : x ≠ 0 := (h₀.1).ne'\nhave : y ≠ 0 := (h₀.2).ne'\nhave : x ≤ 21 := by\n  apply Nat.le_of_not_gt\n  intro h\n  have : x * y ≥ 22 * 21 := by\n    nlinarith\n  nlinarith\nhave : y ≤ 21 := by\n  apply Nat.le_of_not_gt\n  intro h\n  have : x * y ≥ 22 * 21 := by\n    nlinarith\n  nlinarith\nring_nf at h₁ h₂ ⊢\nnlinarith",
+      "accepted": "have x1 := h₀.1\nhave y1 := h₀.2\nhave x2 : 0 < x := h₀.1\nhave y2 : 0 < y := h₀.2\nhave x3 : x ≤ x * y := by nlinarith\nhave y3 : y ≤ x * y := by nlinarith\nring_nf at h₁ h₂ ⊢\nnlinarith",
+      "pre": "have x1 := h₀.1\nhave y1 := h₀.2\nhave x2 : 0 < x := h₀.1\nhave y2 : 0 < y := h₀.2\nhave x3 : x ≤ x * y := by nlinarith\nhave y3 : y ≤ x * y := by nlinarith",
+      "suf": "ring_nf at h₁ h₂ ⊢\nnlinarith",
+      "top_level_blocks": [
+        6,
+        2
+      ],
+      "split_options": 6,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c2",
+      "theorem": "algebra_9onxpypzleqsum2onxpy",
+      "statement": "theorem algebra_9onxpypzleqsum2onxpy (x y z : ℝ) (h₀ : 0 < x ∧ 0 < y ∧ 0 < z) :\n    9 / (x + y + z) ≤ 2 / (x + y) + 2 / (y + z) + 2 / (z + x) := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c2",
+      "reference": {
+        "theorem_name": "algebra_9onxpypzleqsum2onxpy",
+        "theorem_hash": "8ed1e3f705709aa0832ab8e948814a2f0e6284f38737cdc10c763dc89917214b",
+        "candidate_index": 89,
+        "proposal_id": "527e1e540b0886bf04e380b8b5c47d2aa3f6c956e771f82c5e57d1265835e34d",
+        "proof_hash": "d3ca79092df3f1db551e1fba99d3835b9850910e042d5b5238465e4f9a3718de"
+      },
+      "sources": [
+        {
+          "theorem_name": "algebra_9onxpypzleqsum2onxpy",
+          "theorem_hash": "8ed1e3f705709aa0832ab8e948814a2f0e6284f38737cdc10c763dc89917214b",
+          "candidate_index": 54,
+          "proposal_id": "2a07eb3b8ae8c1d5bfb2614789755baf4f3babd685af6c71de02cc5e1be704b9",
+          "proof_hash": "ff73a4a05310c2468fdcc5a25a8c4bc0e53c062a352934c1e7b3daa2cf7eab93"
+        },
+        {
+          "theorem_name": "algebra_9onxpypzleqsum2onxpy",
+          "theorem_hash": "8ed1e3f705709aa0832ab8e948814a2f0e6284f38737cdc10c763dc89917214b",
+          "candidate_index": 24,
+          "proposal_id": "79e13c6c83d545acfe2f51d2ecef81722fbe87bd794c5d0fbc74610f66e80106",
+          "proof_hash": "8fbc476cffe4383e74f9122f37e9afe4b4ba68516bccb84aa8d3cbca2156087b"
+        }
+      ],
+      "prefix_source": "have h₁ : x + y + z > 0 := by linarith\nhave h₂ : x + y > 0 := by linarith\nhave h₃ : y + z > 0 := by linarith\nhave h₄ : z + x > 0 := by linarith\nfield_simp [h₁, h₂, h₃, h₄]\nrw [div_le_div_iff (by positivity) (by positivity)]\nring_nf\nlinarith [sq_nonneg (x - y), sq_nonneg (y - z), sq_nonneg (z - x)]",
+      "suffix_source": "have : 0 < x ∧ 0 < y ∧ 0 < z := by assumption\nhave h₁ : 0 < x + y := by linarith\nhave h₂ : 0 < y + z := by linarith\nhave h₃ : 0 < z + x := by linarith\nfield_simp\nrw [div_le_div_iff (by positivity) (by positivity)]\nnlinarith [sq_nonneg (x - y), sq_nonneg (y - z), sq_nonneg (z - x)]",
+      "accepted": "have h₁ : x + y + z > 0 := by linarith\nhave h₂ : x + y > 0 := by linarith\nhave h₃ : y + z > 0 := by linarith\nhave h₄ : z + x > 0 := by linarith\nfield_simp [h₁, h₂, h₃, h₄]\nrw [div_le_div_iff (by positivity) (by positivity)]\nnlinarith [sq_nonneg (x - y), sq_nonneg (y - z), sq_nonneg (z - x)]",
+      "pre": "have h₁ : x + y + z > 0 := by linarith\nhave h₂ : x + y > 0 := by linarith\nhave h₃ : y + z > 0 := by linarith\nhave h₄ : z + x > 0 := by linarith\nfield_simp [h₁, h₂, h₃, h₄]",
+      "suf": "rw [div_le_div_iff (by positivity) (by positivity)]\nnlinarith [sq_nonneg (x - y), sq_nonneg (y - z), sq_nonneg (z - x)]",
+      "top_level_blocks": [
+        5,
+        2
+      ],
+      "split_options": 10,
+      "absent64": true,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c0",
+      "theorem": "algebra_manipexpr_apbeq2cceqiacpbceqm2",
+      "statement": "theorem algebra_manipexpr_apbeq2cceqiacpbceqm2 (a b c : ℂ) (h₀ : a + b = 2 * c)\n  (h₁ : c = Complex.I) : a * c + b * c = -2 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c1",
+      "reference": {
+        "theorem_name": "algebra_manipexpr_apbeq2cceqiacpbceqm2",
+        "theorem_hash": "be561aa11db249d915fa99c8b44a9538df7fa2c2b041366f3bf5f21632a83129",
+        "candidate_index": 49,
+        "proposal_id": "44aa0c8628363cafc10467e2774a05b22ad16624a5e3a1035ce98dfe2b454946",
+        "proof_hash": "1fa532e3f852323c0719b25c69bdeca4fc75cde94cde742833f486d295b4a963"
+      },
+      "sources": [
+        {
+          "theorem_name": "algebra_manipexpr_apbeq2cceqiacpbceqm2",
+          "theorem_hash": "be561aa11db249d915fa99c8b44a9538df7fa2c2b041366f3bf5f21632a83129",
+          "candidate_index": 35,
+          "proposal_id": "e53089003e410852c22a7f8d235f826d6cc681ba3baf04193d893ac21a6bb050",
+          "proof_hash": "fd0e6b63d7de97534ffe516974550d205439e7d0aa5e551a5e650cab16f7f6ed"
+        },
+        {
+          "theorem_name": "algebra_manipexpr_apbeq2cceqiacpbceqm2",
+          "theorem_hash": "be561aa11db249d915fa99c8b44a9538df7fa2c2b041366f3bf5f21632a83129",
+          "candidate_index": 54,
+          "proposal_id": "6a68734d73d181bbf1d69d59c837546beced36037a21ec80e7faa6d8bc52cbbe",
+          "proof_hash": "6d92f2da3aa6db04268bf97b44e14aa5a879cbb1246872493663971c24f5ffbb"
+        }
+      ],
+      "prefix_source": "rw [← add_mul] at *\nsimp_all only [mul_assoc]\nsimp [mul_comm]\nring_nf\nnorm_num",
+      "suffix_source": "simp only [← add_mul, h₀]\nrw [h₁, mul_assoc, Complex.I_mul_I]\nring_nf\nnorm_num",
+      "accepted": "rw [← add_mul] at *\nsimp_all only [mul_assoc]\nring_nf\nnorm_num",
+      "pre": "rw [← add_mul] at *\nsimp_all only [mul_assoc]",
+      "suf": "ring_nf\nnorm_num",
+      "top_level_blocks": [
+        2,
+        2
+      ],
+      "split_options": 2,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c2",
+      "theorem": "algebra_manipexpr_apbeq2cceqiacpbceqm2",
+      "statement": "theorem algebra_manipexpr_apbeq2cceqiacpbceqm2 (a b c : ℂ) (h₀ : a + b = 2 * c)\n  (h₁ : c = Complex.I) : a * c + b * c = -2 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c1",
+      "reference": {
+        "theorem_name": "algebra_manipexpr_apbeq2cceqiacpbceqm2",
+        "theorem_hash": "be561aa11db249d915fa99c8b44a9538df7fa2c2b041366f3bf5f21632a83129",
+        "candidate_index": 49,
+        "proposal_id": "44aa0c8628363cafc10467e2774a05b22ad16624a5e3a1035ce98dfe2b454946",
+        "proof_hash": "1fa532e3f852323c0719b25c69bdeca4fc75cde94cde742833f486d295b4a963"
+      },
+      "sources": [
+        {
+          "theorem_name": "algebra_manipexpr_apbeq2cceqiacpbceqm2",
+          "theorem_hash": "be561aa11db249d915fa99c8b44a9538df7fa2c2b041366f3bf5f21632a83129",
+          "candidate_index": 12,
+          "proposal_id": "d57ef22fa38a5f075e38b7e1e3bb645302114f32306e27b4e6dc728af33c4fc6",
+          "proof_hash": "54e32a5b7d247a0461635d468f39a968a1590c98d71b5fd90a63f6bc9a1a249b"
+        },
+        {
+          "theorem_name": "algebra_manipexpr_apbeq2cceqiacpbceqm2",
+          "theorem_hash": "be561aa11db249d915fa99c8b44a9538df7fa2c2b041366f3bf5f21632a83129",
+          "candidate_index": 48,
+          "proposal_id": "de6a2a8a7a89719aa1346d16d988f631170130e5171d2f1a1e0cb78569d8e4d5",
+          "proof_hash": "b8e4d78a7354577e4a31ab59e7de7984c1e304db7f70a1720eb019884d48d9ce"
+        }
+      ],
+      "prefix_source": "rw [← add_mul] at *\nsimp_all only [mul_assoc]\nsimp [mul_add, add_mul, mul_comm]\nring_nf\nnorm_num",
+      "suffix_source": "rw [← add_mul, h₀, h₁]\nsimp [add_mul]\nring_nf\nnorm_num",
+      "accepted": "rw [← add_mul] at *\nsimp_all only [mul_assoc]\nring_nf\nnorm_num",
+      "pre": "rw [← add_mul] at *\nsimp_all only [mul_assoc]",
+      "suf": "ring_nf\nnorm_num",
+      "top_level_blocks": [
+        2,
+        2
+      ],
+      "split_options": 8,
+      "absent64": true,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c3",
+      "theorem": "algebra_manipexpr_apbeq2cceqiacpbceqm2",
+      "statement": "theorem algebra_manipexpr_apbeq2cceqiacpbceqm2 (a b c : ℂ) (h₀ : a + b = 2 * c)\n  (h₁ : c = Complex.I) : a * c + b * c = -2 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c2",
+      "reference": {
+        "theorem_name": "algebra_manipexpr_apbeq2cceqiacpbceqm2",
+        "theorem_hash": "be561aa11db249d915fa99c8b44a9538df7fa2c2b041366f3bf5f21632a83129",
+        "candidate_index": 83,
+        "proposal_id": "74a16e7d8dc8f374e13ea0368dd4b1782823dee064a4c838661ad3c0b7ac2b19",
+        "proof_hash": "d5935fe1f67f7fcb3a91036b482a2cedf122afab3ba9ad91fcf5e70e25df382f"
+      },
+      "sources": [
+        {
+          "theorem_name": "algebra_manipexpr_apbeq2cceqiacpbceqm2",
+          "theorem_hash": "be561aa11db249d915fa99c8b44a9538df7fa2c2b041366f3bf5f21632a83129",
+          "candidate_index": 28,
+          "proposal_id": "c9f99ae623613c315a03f132278b54868f6d95118ccd45c8f5562aca3b134d2f",
+          "proof_hash": "fbe0f585030bad8483d1255c8e511d1816ce8ba34362f3f32a683517bc8919a9"
+        },
+        {
+          "theorem_name": "algebra_manipexpr_apbeq2cceqiacpbceqm2",
+          "theorem_hash": "be561aa11db249d915fa99c8b44a9538df7fa2c2b041366f3bf5f21632a83129",
+          "candidate_index": 50,
+          "proposal_id": "7497877686366183ae3ac057f43e96f7268001608aca58a28d39e02cf0635490",
+          "proof_hash": "6ddadc785a8d281d36c52c3bbd94ea35b0ea2fff19a89821b29c5ebd14f87c29"
+        }
+      ],
+      "prefix_source": "rw [← add_mul] at *\nsimp_all only [← add_mul, mul_assoc]\nnorm_num\nring_nf\nrw [Complex.I_sq]\nnorm_num",
+      "suffix_source": "rw [← add_mul, h₀, ← mul_assoc]\nsimp_all only [mul_neg, mul_one]\nring_nf\nnorm_num",
+      "accepted": "rw [← add_mul] at *\nsimp_all only [← add_mul, mul_assoc]\nring_nf\nnorm_num",
+      "pre": "rw [← add_mul] at *\nsimp_all only [← add_mul, mul_assoc]",
+      "suf": "ring_nf\nnorm_num",
+      "top_level_blocks": [
+        2,
+        2
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c0",
+      "theorem": "amc12b_2002_p7",
+      "statement": "theorem amc12b_2002_p7 (a b c : ℕ) (h₀ : 0 < a ∧ 0 < b ∧ 0 < c) (h₁ : b = a + 1) (h₂ : c = b + 1)\n    (h₃ : a * b * c = 8 * (a + b + c)) : a ^ 2 + (b ^ 2 + c ^ 2) = 77 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c1",
+      "reference": {
+        "theorem_name": "amc12b_2002_p7",
+        "theorem_hash": "82a056b6b753e6ad03f7a2f6d9fb01824bfea17410f8999b2c59b80b41550e46",
+        "candidate_index": 9,
+        "proposal_id": "5cbc982924eec49c28d543e9608d8d87c4659f40b9480545488ae111d8ec86dd",
+        "proof_hash": "c1a5c533328e8d1c3615b8045cc5b65e407376ad0569cf585ee417987d2ae949"
+      },
+      "sources": [
+        {
+          "theorem_name": "amc12b_2002_p7",
+          "theorem_hash": "82a056b6b753e6ad03f7a2f6d9fb01824bfea17410f8999b2c59b80b41550e46",
+          "candidate_index": 21,
+          "proposal_id": "e4e84448777d91aa449e3c7553b6bce005f9950eeabf29a74b2a3861bddc9f2c",
+          "proof_hash": "803442b47a4edb5351f1c1ee1622d37f4083646a7e135ffaebc58b764a7a5380"
+        },
+        {
+          "theorem_name": "amc12b_2002_p7",
+          "theorem_hash": "82a056b6b753e6ad03f7a2f6d9fb01824bfea17410f8999b2c59b80b41550e46",
+          "candidate_index": 12,
+          "proposal_id": "abb739726e9ad6b453e2595fab34879672f1a36cd30b6d2cbf309a691d3f3fec",
+          "proof_hash": "4eda7f0365f47bf587c33132ea77d32a24fd4fb30313853b818a5c4d1bf479f3"
+        }
+      ],
+      "prefix_source": "subst_vars\nnorm_num\nring_nf\nnorm_num\nomega",
+      "suffix_source": "simp only [h₁, h₂, mul_add, add_mul, mul_comm, mul_one, mul_assoc] at h₃\nnorm_num\nring_nf at h₃\nnlinarith",
+      "accepted": "subst_vars\nnorm_num\nring_nf at h₃\nnlinarith",
+      "pre": "subst_vars\nnorm_num",
+      "suf": "ring_nf at h₃\nnlinarith",
+      "top_level_blocks": [
+        2,
+        2
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c0",
+      "theorem": "amc12b_2002_p7",
+      "statement": "theorem amc12b_2002_p7 (a b c : ℕ) (h₀ : 0 < a ∧ 0 < b ∧ 0 < c) (h₁ : b = a + 1) (h₂ : c = b + 1)\n    (h₃ : a * b * c = 8 * (a + b + c)) : a ^ 2 + (b ^ 2 + c ^ 2) = 77 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c3",
+      "reference": {
+        "theorem_name": "amc12b_2002_p7",
+        "theorem_hash": "82a056b6b753e6ad03f7a2f6d9fb01824bfea17410f8999b2c59b80b41550e46",
+        "candidate_index": 87,
+        "proposal_id": "3faaa9aca713f9cb9793d47d6352b0589d4cda6c80583eb1a26328d3ee009031",
+        "proof_hash": "f9df23b80e9e409ce21e09a7183195b44c2fc1ac9c17265f21f65404422ef1ce"
+      },
+      "sources": [
+        {
+          "theorem_name": "amc12b_2002_p7",
+          "theorem_hash": "82a056b6b753e6ad03f7a2f6d9fb01824bfea17410f8999b2c59b80b41550e46",
+          "candidate_index": 21,
+          "proposal_id": "e4e84448777d91aa449e3c7553b6bce005f9950eeabf29a74b2a3861bddc9f2c",
+          "proof_hash": "803442b47a4edb5351f1c1ee1622d37f4083646a7e135ffaebc58b764a7a5380"
+        },
+        {
+          "theorem_name": "amc12b_2002_p7",
+          "theorem_hash": "82a056b6b753e6ad03f7a2f6d9fb01824bfea17410f8999b2c59b80b41550e46",
+          "candidate_index": 40,
+          "proposal_id": "21e19c7a553a2dc4421628f3879f28d5e76cc12713ff6b3d0a9d5e55936acb6e",
+          "proof_hash": "bed5b0b7452374a5cd66c0ec4bfe2ab8a1b563b125d62630277eff5c66262e3c"
+        }
+      ],
+      "prefix_source": "subst_vars\nnorm_num\nring_nf\nnorm_num\nomega",
+      "suffix_source": "rw [associative_mul] at h₃\nsimp only [h₁, h₂, h₃, add_assoc] at h₃\nring_nf at h₃\nring_nf\nnlinarith",
+      "accepted": "subst_vars\nnorm_num\nring_nf\nnlinarith",
+      "pre": "subst_vars\nnorm_num",
+      "suf": "ring_nf\nnlinarith",
+      "top_level_blocks": [
+        2,
+        2
+      ],
+      "split_options": 2,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c1",
+      "theorem": "amc12b_2002_p7",
+      "statement": "theorem amc12b_2002_p7 (a b c : ℕ) (h₀ : 0 < a ∧ 0 < b ∧ 0 < c) (h₁ : b = a + 1) (h₂ : c = b + 1)\n    (h₃ : a * b * c = 8 * (a + b + c)) : a ^ 2 + (b ^ 2 + c ^ 2) = 77 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "amc12b_2002_p7",
+        "theorem_hash": "82a056b6b753e6ad03f7a2f6d9fb01824bfea17410f8999b2c59b80b41550e46",
+        "candidate_index": 106,
+        "proposal_id": "a7b0908a6889d06b9c72344f35249aa4b03b78a5e083e01b0768ccfc7999583b",
+        "proof_hash": "a990f3ff1817c46cd57651ff16fb90489ff88d0d87f34f2a4cbb099889dfe1dc"
+      },
+      "sources": [
+        {
+          "theorem_name": "amc12b_2002_p7",
+          "theorem_hash": "82a056b6b753e6ad03f7a2f6d9fb01824bfea17410f8999b2c59b80b41550e46",
+          "candidate_index": 24,
+          "proposal_id": "f2d7a37f739b8f7178897cc3e142ec57951ae7079c6bbaa6f98ec8d460b35be4",
+          "proof_hash": "d2a6f057bba92ba48e09b7221d520169a2a5ac3681e9d7f23e2fd7b7f99a577c"
+        },
+        {
+          "theorem_name": "amc12b_2002_p7",
+          "theorem_hash": "82a056b6b753e6ad03f7a2f6d9fb01824bfea17410f8999b2c59b80b41550e46",
+          "candidate_index": 35,
+          "proposal_id": "b0f725a2dc016285f9093b09ef4b1a96ef30c797d527d9ac14ebe4a0f5b1bc00",
+          "proof_hash": "94ff8b727ae4963dd9e8c72187e4a002a0a12f3150e57da99316b112642a611b"
+        }
+      ],
+      "prefix_source": "subst h₁\nsubst h₂\nhave : a * (a + 1) * (a + 2) = 8 * (a + (a + 1) + (a + 2)) := by linarith\nring_nf at this\nhave : a = 2 := by linarith\nsubst this\nlinarith",
+      "suffix_source": "rw [h₂, h₁] at h₃\nsimp only [mul_assoc, mul_comm, mul_left_comm] at h₃\nring_nf at h₃\nring_nf\nnlinarith",
+      "accepted": "subst h₁\nsubst h₂\nring_nf at h₃\nring_nf\nnlinarith",
+      "pre": "subst h₁\nsubst h₂",
+      "suf": "ring_nf at h₃\nring_nf\nnlinarith",
+      "top_level_blocks": [
+        2,
+        3
+      ],
+      "split_options": 3,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c0",
+      "theorem": "amc12b_2020_p6",
+      "statement": "theorem amc12b_2020_p6 (n : ℕ) (h₀ : 9 ≤ n) : ∃ x : ℕ, (x : ℝ) ^ 2 = ((n + 2)! - (n + 1)!) / n ! := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c3",
+      "reference": {
+        "theorem_name": "amc12b_2020_p6",
+        "theorem_hash": "bde82d586b8cb535d41754bab39343ed011af1eec85ebc7956a150bb02ae9dab",
+        "candidate_index": 59,
+        "proposal_id": "223f7fa246decb9192f89ee3ef7076eb9b5990b5f688c98b51f5c1992e34ca22",
+        "proof_hash": "311860f4c1dfd644f9762a7ebb5d9c17e7c5730d30e3a83d78e4f328fa324512"
+      },
+      "sources": [
+        {
+          "theorem_name": "amc12b_2020_p6",
+          "theorem_hash": "bde82d586b8cb535d41754bab39343ed011af1eec85ebc7956a150bb02ae9dab",
+          "candidate_index": 34,
+          "proposal_id": "3a502ae97dedbd4106a44e616bd51515a73d1cc0eb2ce14b4bd3023efea4a30f",
+          "proof_hash": "5b6cd927b4da40fd2c914ead6518be7dcbb0968bea7b93a0c047385aac7e93d9"
+        },
+        {
+          "theorem_name": "amc12b_2020_p6",
+          "theorem_hash": "bde82d586b8cb535d41754bab39343ed011af1eec85ebc7956a150bb02ae9dab",
+          "candidate_index": 6,
+          "proposal_id": "8a59711bdc29b94ac835276d9658bee69c4929e318033572ec4d2ccf7648872f",
+          "proof_hash": "85a0123cd139ae3f18755451215ada1b6c2ff101b248b1a353ce78cf44065660"
+        }
+      ],
+      "prefix_source": "use (n + 2 - 1)\nnorm_num\nfield_simp [Factorial.factorial_ne_zero, h₀]\nring",
+      "suffix_source": "norm_num [Nat.factorial]\nuse (n + 2 : ℕ)\nfield_simp [Nat.factorial]\nring_nf\n<;> simp_all\n<;> linarith",
+      "accepted": "use (n + 2 - 1)\nnorm_num\nfield_simp [Nat.factorial]\nring_nf\n<;> simp_all\n<;> linarith",
+      "pre": "use (n + 2 - 1)\nnorm_num",
+      "suf": "field_simp [Nat.factorial]\nring_nf\n<;> simp_all\n<;> linarith",
+      "top_level_blocks": [
+        2,
+        4
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c0",
+      "theorem": "amc12b_2020_p6",
+      "statement": "theorem amc12b_2020_p6 (n : ℕ) (h₀ : 9 ≤ n) : ∃ x : ℕ, (x : ℝ) ^ 2 = ((n + 2)! - (n + 1)!) / n ! := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c3",
+      "reference": {
+        "theorem_name": "amc12b_2020_p6",
+        "theorem_hash": "bde82d586b8cb535d41754bab39343ed011af1eec85ebc7956a150bb02ae9dab",
+        "candidate_index": 124,
+        "proposal_id": "3c64baa68ae2bb8d34dc6232c5210b795d3fb78a5130f4dc2a9c27e5fb0378b9",
+        "proof_hash": "54fdcf1a52ce74b639950860b8d0b7875be86ec2ecb4c4076b0561924f0af2b3"
+      },
+      "sources": [
+        {
+          "theorem_name": "amc12b_2020_p6",
+          "theorem_hash": "bde82d586b8cb535d41754bab39343ed011af1eec85ebc7956a150bb02ae9dab",
+          "candidate_index": 48,
+          "proposal_id": "ecbf5df9ac3055046552d570c4ca89e4835f48dd0928dbe667d2ff4c155d8038",
+          "proof_hash": "bd62ff86eccfa55adbad9e473151a131e40d71c2143ba992c542d3ce0660a6cc"
+        },
+        {
+          "theorem_name": "amc12b_2020_p6",
+          "theorem_hash": "bde82d586b8cb535d41754bab39343ed011af1eec85ebc7956a150bb02ae9dab",
+          "candidate_index": 0,
+          "proposal_id": "f5f871cb7147be75f8e30371b3c58cb860be020353e10b31a0b6fc2379aa0548",
+          "proof_hash": "941a3261fabcf6f76e7bc5501911063140c0cd6d6fab5867dfd6d476698883c1"
+        }
+      ],
+      "prefix_source": "use (n + 1)\nnorm_num\nring_nf\nnorm_num [Nat.factorial]\nring_nf\nnorm_num [Nat.factorial]\nlinarith",
+      "suffix_source": "norm_num at h₀\nuse (n + 2 - 1) * (n + 1 - 1)\nnorm_num\nfield_simp [Nat.factorial]\nring_nf\n<;> norm_num\n<;> linarith",
+      "accepted": "use (n + 1)\nnorm_num\nfield_simp [Nat.factorial]\nring_nf\n<;> norm_num\n<;> linarith",
+      "pre": "use (n + 1)\nnorm_num",
+      "suf": "field_simp [Nat.factorial]\nring_nf\n<;> norm_num\n<;> linarith",
+      "top_level_blocks": [
+        2,
+        4
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c2",
+      "theorem": "amc12b_2020_p6",
+      "statement": "theorem amc12b_2020_p6 (n : ℕ) (h₀ : 9 ≤ n) : ∃ x : ℕ, (x : ℝ) ^ 2 = ((n + 2)! - (n + 1)!) / n ! := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c3",
+      "reference": {
+        "theorem_name": "amc12b_2020_p6",
+        "theorem_hash": "bde82d586b8cb535d41754bab39343ed011af1eec85ebc7956a150bb02ae9dab",
+        "candidate_index": 8,
+        "proposal_id": "e3eb1661d20adffdb8851005d137069c42f04d7a6b28bb819424cd4e8ff117c2",
+        "proof_hash": "0cbbc691bc256e85005d8c0088f992363673a793916896d14ea21ce6aef035ab"
+      },
+      "sources": [
+        {
+          "theorem_name": "amc12b_2020_p6",
+          "theorem_hash": "bde82d586b8cb535d41754bab39343ed011af1eec85ebc7956a150bb02ae9dab",
+          "candidate_index": 21,
+          "proposal_id": "1174e4ad0f731dd6f06f07d86374d3ba64c068cb602ee45876b8b275afe2ac36",
+          "proof_hash": "d82abef77c998142601ae893008e912687c8b16acf3209c16f341aacece40520"
+        },
+        {
+          "theorem_name": "amc12b_2020_p6",
+          "theorem_hash": "bde82d586b8cb535d41754bab39343ed011af1eec85ebc7956a150bb02ae9dab",
+          "candidate_index": 9,
+          "proposal_id": "0dd0560fef79873c949fa69549913d5750cd91b80413a7acd5654fb2d7d47239",
+          "proof_hash": "d95a3c3da7562c58a31e4ee0b3a1f49692c8da4a04941100d6a82bc262f385db"
+        }
+      ],
+      "prefix_source": "use (n + 2 - 1)\nnorm_num\nfield_simp [h₀]\nring\n<;> simp [h₀, Nat.factorial]\n<;> norm_num\n<;> linarith",
+      "suffix_source": "use ((n + 2) * (n + 1) - (n + 1)) / 2\nnorm_cast\nring_nf\nfield_simp [Nat.factorial]\nring_nf\n<;> simp\n<;> linarith",
+      "accepted": "use (n + 2 - 1)\nnorm_num\nfield_simp [Nat.factorial]\nring_nf\n<;> simp\n<;> linarith",
+      "pre": "use (n + 2 - 1)\nnorm_num",
+      "suf": "field_simp [Nat.factorial]\nring_nf\n<;> simp\n<;> linarith",
+      "top_level_blocks": [
+        2,
+        4
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c3",
+      "theorem": "imo_1984_p2",
+      "statement": "theorem imo_1984_p2 (a b : ℤ) (h₀ : 0 < a ∧ 0 < b) (h₁ : ¬7 ∣ a) (h₂ : ¬7 ∣ b) (h₃ : ¬7 ∣ a + b)\n  (h₄ : 7 ^ 7 ∣ (a + b) ^ 7 - a ^ 7 - b ^ 7) : 19 ≤ a + b := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c1",
+      "reference": {
+        "theorem_name": "imo_1984_p2",
+        "theorem_hash": "9aecb40a93960e1408674544983a6087a73931b8960e2384f7350e73358ef4d7",
+        "candidate_index": 24,
+        "proposal_id": "9b982542a7ac021fe536d8552d4500ec52d1067b99940a8b0e5f9fd3518721b0",
+        "proof_hash": "2fd67c6164ca134dac7699128115ff9c8e2982fa23d0b0a343e922d4c9661885"
+      },
+      "sources": [
+        {
+          "theorem_name": "imo_1984_p2",
+          "theorem_hash": "9aecb40a93960e1408674544983a6087a73931b8960e2384f7350e73358ef4d7",
+          "candidate_index": 26,
+          "proposal_id": "e11307b02abde01c93030a24201cca7408572ac73f8c11850681d5d13963c61b",
+          "proof_hash": "1306aa80b2ce0949222d1ce6a2dad07bcae78e8760cd5bb578d0c33659b14e5e"
+        },
+        {
+          "theorem_name": "imo_1984_p2",
+          "theorem_hash": "9aecb40a93960e1408674544983a6087a73931b8960e2384f7350e73358ef4d7",
+          "candidate_index": 34,
+          "proposal_id": "00ce923bcfba41c5dcb9b3861bc2ba26a7a3a7706e8097fd575574b7eb6974a2",
+          "proof_hash": "232e399d863dcf8b8b76c6234cb3d80fb3497572df86d88072996638bd08551d"
+        }
+      ],
+      "prefix_source": "rcases h₀ with ⟨ha, hb⟩\nnorm_num at h₁ h₂ h₃\ncontrapose! h₄\nhave ha' : a ≤ 18 := by linarith\nhave hb' : b ≤ 18 := by linarith\nhave ha'' : a ≥ 1 := by linarith\nhave hb'' : b ≥ 1 := by linarith\nsimp_all [dvd_iff_mod_eq_zero, Nat.mod_eq_of_lt]\nomega",
+      "suffix_source": "have := h₀.2.ne'\nnorm_num at this\nhave := h₀.1.ne'\nnorm_num at this\ncontrapose! h₄\nhave a_le_18 : a ≤ 18 := by linarith\nhave b_le_18 : b ≤ 18 := by linarith\ninterval_cases a <;> interval_cases b <;> norm_num\n<;> try contradiction",
+      "accepted": "rcases h₀ with ⟨ha, hb⟩\nnorm_num at h₁ h₂ h₃\ncontrapose! h₄\nhave ha' : a ≤ 18 := by linarith\nhave hb' : b ≤ 18 := by linarith\nhave ha'' : a ≥ 1 := by linarith\nhave hb'' : b ≥ 1 := by linarith\ninterval_cases a <;> interval_cases b <;> norm_num\n<;> try contradiction",
+      "pre": "rcases h₀ with ⟨ha, hb⟩\nnorm_num at h₁ h₂ h₃\ncontrapose! h₄\nhave ha' : a ≤ 18 := by linarith\nhave hb' : b ≤ 18 := by linarith\nhave ha'' : a ≥ 1 := by linarith\nhave hb'' : b ≥ 1 := by linarith",
+      "suf": "interval_cases a <;> interval_cases b <;> norm_num\n<;> try contradiction",
+      "top_level_blocks": [
+        7,
+        2
+      ],
+      "split_options": 3,
+      "absent64": false,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c3",
+      "theorem": "induction_11div10tonmn1ton",
+      "statement": "theorem induction_11div10tonmn1ton (n : ℕ) : 11 ∣ 10 ^ n - (-1 : ℤ) ^ n := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "induction_11div10tonmn1ton",
+        "theorem_hash": "2da3b0a38836b64364f64b5f9b2c0c814efa1fd0d3edd16fda586b0c22d6891e",
+        "candidate_index": 29,
+        "proposal_id": "e523a2706d4073ba5fdb2cc743326380b8684f87d93fa79c6ad1f9f3bc877942",
+        "proof_hash": "8ecfd576126d909671145d0dfe30d25d00ebd0c06e525d9c1fed13971086f844"
+      },
+      "sources": [
+        {
+          "theorem_name": "induction_11div10tonmn1ton",
+          "theorem_hash": "2da3b0a38836b64364f64b5f9b2c0c814efa1fd0d3edd16fda586b0c22d6891e",
+          "candidate_index": 37,
+          "proposal_id": "023399862137964c91a048525c321ff0bb6161a84dcb753e043e80e8ad5773a4",
+          "proof_hash": "a4548aa5145b39c07757152e484e4a6b240e1291cb1b5e9c6a4f99bdccb80a10"
+        },
+        {
+          "theorem_name": "induction_11div10tonmn1ton",
+          "theorem_hash": "2da3b0a38836b64364f64b5f9b2c0c814efa1fd0d3edd16fda586b0c22d6891e",
+          "candidate_index": 11,
+          "proposal_id": "4641e0ec939020d8e487d3c37d34349f309bb5c61299be7492dd7aa0e2c81cb9",
+          "proof_hash": "cd0a24be37c92f1a5c1b575c7a7afffd75fad915c8277a765efb4e15e23e2b72"
+        }
+      ],
+      "prefix_source": "induction' n with n ih\nnorm_num\nsimp [Nat.pow_succ, Int.mul_emod, ih, Int.emod_emod]\nomega",
+      "suffix_source": "induction' n with k ih\nnorm_num\nsimp [Nat.pow_succ, Int.mul_emod, Int.sub_emod, ih]\nnorm_num\nomega",
+      "accepted": "induction' n with n ih\nnorm_num\nnorm_num\nomega",
+      "pre": "induction' n with n ih\nnorm_num",
+      "suf": "norm_num\nomega",
+      "top_level_blocks": [
+        2,
+        2
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c3",
+      "theorem": "induction_11div10tonmn1ton",
+      "statement": "theorem induction_11div10tonmn1ton (n : ℕ) : 11 ∣ 10 ^ n - (-1 : ℤ) ^ n := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "induction_11div10tonmn1ton",
+        "theorem_hash": "2da3b0a38836b64364f64b5f9b2c0c814efa1fd0d3edd16fda586b0c22d6891e",
+        "candidate_index": 113,
+        "proposal_id": "32bd51b57fec04100718c74e3ca4c733d3a706b51fda692924ed96bbeffbd023",
+        "proof_hash": "11aa4c662c56fd6eccdf6ecc89b58455d7fe6f6173441185ade0ec3b3babb398"
+      },
+      "sources": [
+        {
+          "theorem_name": "induction_11div10tonmn1ton",
+          "theorem_hash": "2da3b0a38836b64364f64b5f9b2c0c814efa1fd0d3edd16fda586b0c22d6891e",
+          "candidate_index": 63,
+          "proposal_id": "6f36ae885537dc405d0797f9137f09e6e6381bef9443f3f26ebe655b756ff21c",
+          "proof_hash": "1fcbff3b9dab9e3f0ab50204c64ea81b7bd244c7a2c7e0cc3060599a7dcea911"
+        },
+        {
+          "theorem_name": "induction_11div10tonmn1ton",
+          "theorem_hash": "2da3b0a38836b64364f64b5f9b2c0c814efa1fd0d3edd16fda586b0c22d6891e",
+          "candidate_index": 11,
+          "proposal_id": "4641e0ec939020d8e487d3c37d34349f309bb5c61299be7492dd7aa0e2c81cb9",
+          "proof_hash": "cd0a24be37c92f1a5c1b575c7a7afffd75fad915c8277a765efb4e15e23e2b72"
+        }
+      ],
+      "prefix_source": "induction' n with n hn\nsimp\nhave h : 10 ^ (n + 1) - (-1) ^ (n + 1) = 10 * 10 ^ n - (-1) ^ n := by\n  ring\nrw [h]\nhave h2 : 10 * 10 ^ n - (-1) ^ n = 10 * (10 ^ n - (-1) ^ n) + 9 * (-1) ^ n := by\n  ring\nrw [h2]\napply dvd_add\napply dvd_mul_of_dvd_right\napply hn\nnorm_num",
+      "suffix_source": "induction' n with k ih\nnorm_num\nsimp [Nat.pow_succ, Int.mul_emod, Int.sub_emod, ih]\nnorm_num\nomega",
+      "accepted": "induction' n with n hn\nsimp\nnorm_num\nomega",
+      "pre": "induction' n with n hn\nsimp",
+      "suf": "norm_num\nomega",
+      "top_level_blocks": [
+        2,
+        2
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c3",
+      "theorem": "induction_1pxpownlt1pnx",
+      "statement": "theorem induction_1pxpownlt1pnx (x : ℝ) (n : ℕ) (h₀ : -1 < x) (h₁ : 0 < n) :\n    1 + ↑n * x ≤ (1 + x) ^ (n : ℕ) := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c2",
+      "reference": {
+        "theorem_name": "induction_1pxpownlt1pnx",
+        "theorem_hash": "5647231fd2a1ce9a85d1dec9c800945d24bab38a68d1061e7a8e6b435c66def4",
+        "candidate_index": 1,
+        "proposal_id": "ed9e80be30519d070970edafaa85f7cf4771c7b7d43e41a0b32ebc2e38dd56e2",
+        "proof_hash": "08e7fb229015e9d8012303a74fd9ebf8c5b764f67e058bd3f9f4bc478e3a0c4f"
+      },
+      "sources": [
+        {
+          "theorem_name": "induction_1pxpownlt1pnx",
+          "theorem_hash": "5647231fd2a1ce9a85d1dec9c800945d24bab38a68d1061e7a8e6b435c66def4",
+          "candidate_index": 15,
+          "proposal_id": "1f3b380b83b026e361f0dab57c7fbfe8e6ed0252f1271bbd4427f0c54a392fb0",
+          "proof_hash": "dfa1951884e5748f6580520894d1b0fbff77a21d304e337246be1205022ac9d5"
+        },
+        {
+          "theorem_name": "induction_1pxpownlt1pnx",
+          "theorem_hash": "5647231fd2a1ce9a85d1dec9c800945d24bab38a68d1061e7a8e6b435c66def4",
+          "candidate_index": 48,
+          "proposal_id": "f40a8b8e35c4feb710ffb1e824bd8bdb8404221e92393d763935218fc0d6088f",
+          "proof_hash": "a5073b23f49eba2d7076d0e25bb145be99ecaa78bca3874370527fb94f7090f7"
+        }
+      ],
+      "prefix_source": "induction' h₁ with k hk\nsimp_all\nsimp only [Nat.cast_succ, pow_succ, Nat.cast_add]\nnlinarith [hk, pow_nonneg (sub_nonneg.mpr (le_of_lt h₀)) _]",
+      "suffix_source": "induction' h₁ with n h₁\nsimp at h₁\nnorm_num at h₀\nsimp_all [Nat.succ_eq_add_one, pow_add, mul_add]\nnlinarith [sq_nonneg x]",
+      "accepted": "induction' h₁ with k hk\nsimp_all\nsimp_all [Nat.succ_eq_add_one, pow_add, mul_add]\nnlinarith [sq_nonneg x]",
+      "pre": "induction' h₁ with k hk\nsimp_all",
+      "suf": "simp_all [Nat.succ_eq_add_one, pow_add, mul_add]\nnlinarith [sq_nonneg x]",
+      "top_level_blocks": [
+        2,
+        2
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c0",
+      "theorem": "mathd_algebra_137",
+      "statement": "theorem mathd_algebra_137 (x : ℕ) (h₀ : ↑x + (4 : ℝ) / (100 : ℝ) * ↑x = 598) : x = 575 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "mathd_algebra_137",
+        "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+        "candidate_index": 79,
+        "proposal_id": "d5e01215a354ea214b0023787827ac09490b2854e4236169da51bc20d28d5b6d",
+        "proof_hash": "e3eb0ef323501984fd39bcc4a9b46b8cbf8c30a5eaf62c25aa5d59cd4b8a2b7f"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_137",
+          "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+          "candidate_index": 7,
+          "proposal_id": "bcfe8c73c67858c16877770830c8e90854f81af219e32700054e9df6ba0ba7c6",
+          "proof_hash": "c933bb2d4aff797b04c394efb3c813da84238dbd33085c969f5fe8fea95ade77"
+        },
+        {
+          "theorem_name": "mathd_algebra_137",
+          "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+          "candidate_index": 26,
+          "proposal_id": "ff5e39cba13fdc9e673f09a0d573ddd71c80cde8eabea45015c2d8e09a8823df",
+          "proof_hash": "d97db5a290401068e5a59fba47c81395da1f375d67f98e50040dcf8d769a66d6"
+        }
+      ],
+      "prefix_source": "rw [eq_comm] at h₀\nnorm_num [eq_comm] at h₀\nfield_simp at h₀\nnorm_num at h₀\nlinarith",
+      "suffix_source": "rw [div_mul_eq_mul_div _ _ (by norm_num : (100 : ℝ) ≠ 0)] at h₀\nnorm_num\nring_nf at h₀\nfield_simp at h₀\nnorm_cast at h₀\nlinarith",
+      "accepted": "rw [eq_comm] at h₀\nnorm_num [eq_comm] at h₀\nring_nf at h₀\nfield_simp at h₀\nnorm_cast at h₀\nlinarith",
+      "pre": "rw [eq_comm] at h₀\nnorm_num [eq_comm] at h₀",
+      "suf": "ring_nf at h₀\nfield_simp at h₀\nnorm_cast at h₀\nlinarith",
+      "top_level_blocks": [
+        2,
+        4
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c0",
+      "theorem": "mathd_algebra_137",
+      "statement": "theorem mathd_algebra_137 (x : ℕ) (h₀ : ↑x + (4 : ℝ) / (100 : ℝ) * ↑x = 598) : x = 575 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c1",
+      "reference": {
+        "theorem_name": "mathd_algebra_137",
+        "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+        "candidate_index": 0,
+        "proposal_id": "00566f7e61c9ca8107ea127449868b522a900776d0b347fc9b2343cff2cc7055",
+        "proof_hash": "9516f420114ffd8a11ec0494cac554e140c78515e1f20aee3a107553adc3212c"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_137",
+          "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+          "candidate_index": 2,
+          "proposal_id": "d46fb433c77fd0d51c33470021e2db7f797ec60e9f03ecdc81ac3c45a230191d",
+          "proof_hash": "3714fb1c537b1ce53e6e8abd232bdb863344c6e29973122b44c9417d0c0e853e"
+        },
+        {
+          "theorem_name": "mathd_algebra_137",
+          "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+          "candidate_index": 22,
+          "proposal_id": "c2e25f73df21e4dbc21b7f7798ffaf850710f3b8db62f0965c7d857d25e9d962",
+          "proof_hash": "425336fb5ec55e5cb38354d9a3349a03eafbebc7454cf4813d72a5e955f71b50"
+        }
+      ],
+      "prefix_source": "rw [eq_comm] at h₀\nring_nf at h₀\nfield_simp at h₀\nlinarith\n<;> norm_num\n<;> linarith",
+      "suffix_source": "rw [add_comm] at h₀\nfield_simp at h₀\nring_nf at h₀\nnorm_cast at h₀\napply_fun (fun x => x / 4) at h₀\nnorm_cast at h₀\nlinarith",
+      "accepted": "rw [eq_comm] at h₀\nring_nf at h₀\nfield_simp at h₀\nnorm_cast at h₀\nlinarith",
+      "pre": "rw [eq_comm] at h₀\nring_nf at h₀\nfield_simp at h₀",
+      "suf": "norm_cast at h₀\nlinarith",
+      "top_level_blocks": [
+        3,
+        2
+      ],
+      "split_options": 6,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c0",
+      "theorem": "mathd_algebra_137",
+      "statement": "theorem mathd_algebra_137 (x : ℕ) (h₀ : ↑x + (4 : ℝ) / (100 : ℝ) * ↑x = 598) : x = 575 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c1",
+      "reference": {
+        "theorem_name": "mathd_algebra_137",
+        "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+        "candidate_index": 10,
+        "proposal_id": "9f515d30de47be5e0342d91cfcf998266d3cbf612aec960309361f53535c1f8f",
+        "proof_hash": "1ee4946c3277cd55aac5fb2aade2d4d6116517ecc9878be49cda62ef98e0e79c"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_137",
+          "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+          "candidate_index": 22,
+          "proposal_id": "c2e25f73df21e4dbc21b7f7798ffaf850710f3b8db62f0965c7d857d25e9d962",
+          "proof_hash": "425336fb5ec55e5cb38354d9a3349a03eafbebc7454cf4813d72a5e955f71b50"
+        },
+        {
+          "theorem_name": "mathd_algebra_137",
+          "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+          "candidate_index": 26,
+          "proposal_id": "ff5e39cba13fdc9e673f09a0d573ddd71c80cde8eabea45015c2d8e09a8823df",
+          "proof_hash": "d97db5a290401068e5a59fba47c81395da1f375d67f98e50040dcf8d769a66d6"
+        }
+      ],
+      "prefix_source": "rw [add_comm] at h₀\nfield_simp at h₀\nring_nf at h₀\nnorm_cast at h₀\napply_fun (fun x => x / 4) at h₀\nnorm_cast at h₀\nlinarith",
+      "suffix_source": "rw [div_mul_eq_mul_div _ _ (by norm_num : (100 : ℝ) ≠ 0)] at h₀\nnorm_num\nring_nf at h₀\nfield_simp at h₀\nnorm_cast at h₀\nlinarith",
+      "accepted": "rw [add_comm] at h₀\nfield_simp at h₀\nring_nf at h₀\nnorm_cast at h₀\nlinarith",
+      "pre": "rw [add_comm] at h₀\nfield_simp at h₀\nring_nf at h₀",
+      "suf": "norm_cast at h₀\nlinarith",
+      "top_level_blocks": [
+        3,
+        2
+      ],
+      "split_options": 4,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c0",
+      "theorem": "mathd_algebra_137",
+      "statement": "theorem mathd_algebra_137 (x : ℕ) (h₀ : ↑x + (4 : ℝ) / (100 : ℝ) * ↑x = 598) : x = 575 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c2",
+      "reference": {
+        "theorem_name": "mathd_algebra_137",
+        "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+        "candidate_index": 45,
+        "proposal_id": "b999070c130ac6e9bc12bfcead3e2217c429b7db98523684d0bab2bd089d72e0",
+        "proof_hash": "0a6e412f8e7670382e9e8477240676b9a346095896ea1b29c367a49c1a76fce7"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_137",
+          "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+          "candidate_index": 21,
+          "proposal_id": "e46b2aa05aa0f392a2d1bbea22aa5b7727ee5323c4d6e34a7625506a96cfc848",
+          "proof_hash": "155ef52d9d4d498f16067d7703f6d976976be78afe96a69a55ec2abb319ce025"
+        },
+        {
+          "theorem_name": "mathd_algebra_137",
+          "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+          "candidate_index": 26,
+          "proposal_id": "ff5e39cba13fdc9e673f09a0d573ddd71c80cde8eabea45015c2d8e09a8823df",
+          "proof_hash": "d97db5a290401068e5a59fba47c81395da1f375d67f98e50040dcf8d769a66d6"
+        }
+      ],
+      "prefix_source": "rw [eq_comm] at h₀\nnorm_num at h₀\nnorm_num\nlinarith\n<;> simp_all\n<;> linarith",
+      "suffix_source": "rw [div_mul_eq_mul_div _ _ (by norm_num : (100 : ℝ) ≠ 0)] at h₀\nnorm_num\nring_nf at h₀\nfield_simp at h₀\nnorm_cast at h₀\nlinarith",
+      "accepted": "rw [eq_comm] at h₀\nnorm_num at h₀\nring_nf at h₀\nfield_simp at h₀\nnorm_cast at h₀\nlinarith",
+      "pre": "rw [eq_comm] at h₀\nnorm_num at h₀",
+      "suf": "ring_nf at h₀\nfield_simp at h₀\nnorm_cast at h₀\nlinarith",
+      "top_level_blocks": [
+        2,
+        4
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c0",
+      "theorem": "mathd_algebra_137",
+      "statement": "theorem mathd_algebra_137 (x : ℕ) (h₀ : ↑x + (4 : ℝ) / (100 : ℝ) * ↑x = 598) : x = 575 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c3",
+      "reference": {
+        "theorem_name": "mathd_algebra_137",
+        "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+        "candidate_index": 112,
+        "proposal_id": "1606952b3bfb065da1cfb175c63c3592b4e4b350a434f05fcb139d255755ab74",
+        "proof_hash": "5363534e8904e7feb3e982f7925630ec56753bb40904c019766b583df86215fe"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_137",
+          "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+          "candidate_index": 21,
+          "proposal_id": "e46b2aa05aa0f392a2d1bbea22aa5b7727ee5323c4d6e34a7625506a96cfc848",
+          "proof_hash": "155ef52d9d4d498f16067d7703f6d976976be78afe96a69a55ec2abb319ce025"
+        },
+        {
+          "theorem_name": "mathd_algebra_137",
+          "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+          "candidate_index": 26,
+          "proposal_id": "ff5e39cba13fdc9e673f09a0d573ddd71c80cde8eabea45015c2d8e09a8823df",
+          "proof_hash": "d97db5a290401068e5a59fba47c81395da1f375d67f98e50040dcf8d769a66d6"
+        }
+      ],
+      "prefix_source": "rw [eq_comm] at h₀\nnorm_num at h₀\nnorm_num\nlinarith\n<;> simp_all\n<;> linarith",
+      "suffix_source": "rw [div_mul_eq_mul_div _ _ (by norm_num : (100 : ℝ) ≠ 0)] at h₀\nnorm_num\nring_nf at h₀\nfield_simp at h₀\nnorm_cast at h₀\nlinarith",
+      "accepted": "rw [eq_comm] at h₀\nnorm_num at h₀\nnorm_num\nring_nf at h₀\nfield_simp at h₀\nnorm_cast at h₀\nlinarith",
+      "pre": "rw [eq_comm] at h₀\nnorm_num at h₀\nnorm_num",
+      "suf": "ring_nf at h₀\nfield_simp at h₀\nnorm_cast at h₀\nlinarith",
+      "top_level_blocks": [
+        3,
+        4
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c2",
+      "theorem": "mathd_algebra_137",
+      "statement": "theorem mathd_algebra_137 (x : ℕ) (h₀ : ↑x + (4 : ℝ) / (100 : ℝ) * ↑x = 598) : x = 575 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "mathd_algebra_137",
+        "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+        "candidate_index": 65,
+        "proposal_id": "9256847ab3ca601b37076fe6cdd8c20116e2d5dcf3f9566cb53f920dbfc2cf6f",
+        "proof_hash": "48081b4d371794c283e8a39a2d79184deb5a5839d97b803b3c6fc88f22b217e7"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_137",
+          "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+          "candidate_index": 60,
+          "proposal_id": "b64a5a688b65f8b888ee5f6841a1e1fe7874a285dd4191e2ae442fe4b3756cd6",
+          "proof_hash": "92e2017129b59f0d2381b87647256ed8dca1c70f1e56b75480c1f636b758212f"
+        },
+        {
+          "theorem_name": "mathd_algebra_137",
+          "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+          "candidate_index": 36,
+          "proposal_id": "36559b71871775b246705b5366b9deb4c591bcb7aea1c9b585af1e8674a7b9c3",
+          "proof_hash": "e7dfa0d95b151e398bc2a8b9dff011555838a7160efa63b54b386cf38e54f26f"
+        }
+      ],
+      "prefix_source": "norm_num at h₀\nnorm_num\nring_nf at h₀\nfield_simp at h₀\nnorm_num\nring_nf at h₀\nnorm_num\nomega",
+      "suffix_source": "rw [← mul_right_inj' (by norm_num : (100 : ℝ) ≠ 0)] at h₀\nnorm_num at h₀\nring_nf at h₀\nfield_simp at h₀\nnorm_cast at h₀\nlinarith",
+      "accepted": "norm_num at h₀\nnorm_num\nring_nf at h₀\nfield_simp at h₀\nnorm_cast at h₀\nlinarith",
+      "pre": "norm_num at h₀\nnorm_num\nring_nf at h₀",
+      "suf": "field_simp at h₀\nnorm_cast at h₀\nlinarith",
+      "top_level_blocks": [
+        3,
+        3
+      ],
+      "split_options": 6,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c2",
+      "theorem": "mathd_algebra_137",
+      "statement": "theorem mathd_algebra_137 (x : ℕ) (h₀ : ↑x + (4 : ℝ) / (100 : ℝ) * ↑x = 598) : x = 575 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "mathd_algebra_137",
+        "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+        "candidate_index": 105,
+        "proposal_id": "ab8ee46a08adcdb037d30c3e17c239e3c74658f7bcdd11fe2f1834ebdd1684dc",
+        "proof_hash": "d42ee8ba50810827a861de91167ae8d022f2d81b2932ee89ff24d5c5b42666cd"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_137",
+          "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+          "candidate_index": 59,
+          "proposal_id": "a837b356cd0078e297c4ca94d13f70cea7b2088e78614e20a4eb228878901d02",
+          "proof_hash": "cbc672eeb0c62a5f2913768b9d1f3bb24f5f63d245b6d80aa5c7090ed631b5a5"
+        },
+        {
+          "theorem_name": "mathd_algebra_137",
+          "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+          "candidate_index": 36,
+          "proposal_id": "36559b71871775b246705b5366b9deb4c591bcb7aea1c9b585af1e8674a7b9c3",
+          "proof_hash": "e7dfa0d95b151e398bc2a8b9dff011555838a7160efa63b54b386cf38e54f26f"
+        }
+      ],
+      "prefix_source": "rw [add_comm] at h₀\nnorm_cast at h₀\nfield_simp at h₀\nring_nf at h₀\nring_nf\nlinarith",
+      "suffix_source": "rw [← mul_right_inj' (by norm_num : (100 : ℝ) ≠ 0)] at h₀\nnorm_num at h₀\nring_nf at h₀\nfield_simp at h₀\nnorm_cast at h₀\nlinarith",
+      "accepted": "rw [add_comm] at h₀\nnorm_cast at h₀\nring_nf at h₀\nfield_simp at h₀\nnorm_cast at h₀\nlinarith",
+      "pre": "rw [add_comm] at h₀\nnorm_cast at h₀",
+      "suf": "ring_nf at h₀\nfield_simp at h₀\nnorm_cast at h₀\nlinarith",
+      "top_level_blocks": [
+        2,
+        4
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c2",
+      "theorem": "mathd_algebra_137",
+      "statement": "theorem mathd_algebra_137 (x : ℕ) (h₀ : ↑x + (4 : ℝ) / (100 : ℝ) * ↑x = 598) : x = 575 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c2",
+      "reference": {
+        "theorem_name": "mathd_algebra_137",
+        "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+        "candidate_index": 86,
+        "proposal_id": "a81598f8b6cd0a25cc028bad3923940b06ff61107df95d6838bf48714de42318",
+        "proof_hash": "98c23c6f73ff8cd50894f7d5f5b9d2f34f831f43127ae2e95b6ffeea26b9ffe6"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_137",
+          "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+          "candidate_index": 15,
+          "proposal_id": "de56359c397143dd7a328649af1c80d1cbb02dd3bc10b9568baacdb9abeda24a",
+          "proof_hash": "a8fd779a081d3ef2ce2c544aeba1dba46ea1c5b16a4384a80064c35767ed96a7"
+        },
+        {
+          "theorem_name": "mathd_algebra_137",
+          "theorem_hash": "0b7a996a1d032356d7e99a4bad004e5699921c204dc2200fcc814055f26df064",
+          "candidate_index": 36,
+          "proposal_id": "36559b71871775b246705b5366b9deb4c591bcb7aea1c9b585af1e8674a7b9c3",
+          "proof_hash": "e7dfa0d95b151e398bc2a8b9dff011555838a7160efa63b54b386cf38e54f26f"
+        }
+      ],
+      "prefix_source": "rw [eq_comm]\nring_nf at h₀ ⊢\nnorm_cast at h₀\nnorm_cast\nring_nf at h₀ ⊢\nlinarith",
+      "suffix_source": "rw [← mul_right_inj' (by norm_num : (100 : ℝ) ≠ 0)] at h₀\nnorm_num at h₀\nring_nf at h₀\nfield_simp at h₀\nnorm_cast at h₀\nlinarith",
+      "accepted": "rw [eq_comm]\nring_nf at h₀ ⊢\nfield_simp at h₀\nnorm_cast at h₀\nlinarith",
+      "pre": "rw [eq_comm]\nring_nf at h₀ ⊢",
+      "suf": "field_simp at h₀\nnorm_cast at h₀\nlinarith",
+      "top_level_blocks": [
+        2,
+        3
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c2",
+      "theorem": "mathd_algebra_151",
+      "statement": "theorem mathd_algebra_151 : Int.ceil (Real.sqrt 27) - Int.floor (Real.sqrt 26) = 1 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "mathd_algebra_151",
+        "theorem_hash": "f017d666435d48c8a8a4cb4c30ae4747a3e770a345a0493617559c208cc90897",
+        "candidate_index": 3,
+        "proposal_id": "b2c6cdefe7e8ed8c2cb9e606e9f3240fb1322e7d1635606e511ad70a03ef7bb8",
+        "proof_hash": "7eb89a3403ec4af6a926aa0592fe3c7a3b81b3142413cc30e6aad3316f461146"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_151",
+          "theorem_hash": "f017d666435d48c8a8a4cb4c30ae4747a3e770a345a0493617559c208cc90897",
+          "candidate_index": 5,
+          "proposal_id": "b1aabacd19177829b68850c2bd53956a38918b50163d7e12af701a742e3b8fba",
+          "proof_hash": "44e93395f161023da28bb85bb947c613a450239291f332f3acdb853b52cba37f"
+        },
+        {
+          "theorem_name": "mathd_algebra_151",
+          "theorem_hash": "f017d666435d48c8a8a4cb4c30ae4747a3e770a345a0493617559c208cc90897",
+          "candidate_index": 18,
+          "proposal_id": "529ea8a73f95ac78fe8ec672d744fe499716697f320728d16ab6c78b75e7cab7",
+          "proof_hash": "867ff7ba6dd8f1d5841afbbd7d05a257c41a61c0ef2884985812a9c80f465c1e"
+        }
+      ],
+      "prefix_source": "rw [show Int.ceil (Real.sqrt 27) = 6 by\n  norm_num\n  rw [Int.ceil_eq_iff]\n  exact ⟨by norm_num [Real.lt_sqrt, pow_two], by norm_num [Real.sqrt_le_iff, pow_two]⟩]\nnorm_num\nrw [Int.floor_eq_iff]\nexact ⟨by norm_num [Real.le_sqrt, pow_two], by norm_num [Real.sqrt_lt, pow_two]⟩",
+      "suffix_source": "rw [show Int.ceil (Real.sqrt 27) = 6 by\n  norm_num\n  rw [Int.ceil_eq_iff]\n  exact ⟨by norm_num [Real.le_sqrt, pow_two], by norm_num [Real.sqrt_lt, pow_two]⟩]\nnorm_num\nrw [show Int.floor (Real.sqrt 26) = 5 by\n  norm_num\n  rw [Int.floor_eq_iff]\n  exact ⟨by norm_num [Real.le_sqrt, pow_two], by norm_num [Real.sqrt_lt, pow_two]⟩]\nnorm_num\n<;> rfl",
+      "accepted": "rw [show Int.ceil (Real.sqrt 27) = 6 by\n  norm_num\n  rw [Int.ceil_eq_iff]\n  exact ⟨by norm_num [Real.lt_sqrt, pow_two], by norm_num [Real.sqrt_le_iff, pow_two]⟩]\nnorm_num\nrw [show Int.floor (Real.sqrt 26) = 5 by\n  norm_num\n  rw [Int.floor_eq_iff]\n  exact ⟨by norm_num [Real.le_sqrt, pow_two], by norm_num [Real.sqrt_lt, pow_two]⟩]\nnorm_num\n<;> rfl",
+      "pre": "rw [show Int.ceil (Real.sqrt 27) = 6 by\n  norm_num\n  rw [Int.ceil_eq_iff]\n  exact ⟨by norm_num [Real.lt_sqrt, pow_two], by norm_num [Real.sqrt_le_iff, pow_two]⟩]\nnorm_num",
+      "suf": "rw [show Int.floor (Real.sqrt 26) = 5 by\n  norm_num\n  rw [Int.floor_eq_iff]\n  exact ⟨by norm_num [Real.le_sqrt, pow_two], by norm_num [Real.sqrt_lt, pow_two]⟩]\nnorm_num\n<;> rfl",
+      "top_level_blocks": [
+        2,
+        3
+      ],
+      "split_options": 2,
+      "absent64": false,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c0",
+      "theorem": "mathd_algebra_160",
+      "statement": "theorem mathd_algebra_160 (n x : ℝ) (h₀ : n + x = 97) (h₁ : n + 5 * x = 265) : n + 2 * x = 139 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c3",
+      "reference": {
+        "theorem_name": "mathd_algebra_160",
+        "theorem_hash": "57bf95e24c370fe84b26d55a97a9fc70464b75a9d41595b2635aeda06738d903",
+        "candidate_index": 18,
+        "proposal_id": "ef84efafc8c415f6d87f9d3f4a49eb1cbd7a900c39e9dfaa1dc5c6d782a0be71",
+        "proof_hash": "99b6562b94fbf667878be070f0eb7cb613b64648edd1f0436f0e65606fa69c47"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_160",
+          "theorem_hash": "57bf95e24c370fe84b26d55a97a9fc70464b75a9d41595b2635aeda06738d903",
+          "candidate_index": 7,
+          "proposal_id": "0f751083d46138315871e60c5cc6212fd1c14924e0277434fb83eb4e4e1f0ce7",
+          "proof_hash": "e853abe21013ac177264d34f7a7873a975f8d769503dedf2d66077cf13f70b6e"
+        },
+        {
+          "theorem_name": "mathd_algebra_160",
+          "theorem_hash": "57bf95e24c370fe84b26d55a97a9fc70464b75a9d41595b2635aeda06738d903",
+          "candidate_index": 14,
+          "proposal_id": "3e652b61381c7ba9052983a5941d1a7764059bef4fb84614bb7944200c48c41a",
+          "proof_hash": "b10b969da80c2018920578082dd145483ac3ca15d1a51ec58669de1a9f141d3a"
+        }
+      ],
+      "prefix_source": "have : n + x = 97 := by linarith\nhave : n + 5 * x = 265 := by linarith\nhave : x = 32 := by linarith\nhave : n = 65 := by linarith\nhave : n + 2 * x = 139 := by linarith\nexact this",
+      "suffix_source": "have x_eq_49 : x = 49 := by linarith\nhave n_eq_48 : n = 48 := by linarith\nhave : n + 2 * x = 139 := by linarith\nlinarith",
+      "accepted": "have : n + x = 97 := by linarith\nhave : n + 5 * x = 265 := by linarith\nhave : n + 2 * x = 139 := by linarith\nlinarith",
+      "pre": "have : n + x = 97 := by linarith\nhave : n + 5 * x = 265 := by linarith",
+      "suf": "have : n + 2 * x = 139 := by linarith\nlinarith",
+      "top_level_blocks": [
+        2,
+        2
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c2",
+      "theorem": "mathd_algebra_160",
+      "statement": "theorem mathd_algebra_160 (n x : ℝ) (h₀ : n + x = 97) (h₁ : n + 5 * x = 265) : n + 2 * x = 139 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c2",
+      "reference": {
+        "theorem_name": "mathd_algebra_160",
+        "theorem_hash": "57bf95e24c370fe84b26d55a97a9fc70464b75a9d41595b2635aeda06738d903",
+        "candidate_index": 26,
+        "proposal_id": "f1b7a40ba06fc8331e824f532d0236ce11ef1cbff056c05644ecce3c464986b0",
+        "proof_hash": "82d8e9f4fe1b67f80ffece43aa121f5dfa55b93f2c6e15d6dd57e437569c7ff1"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_160",
+          "theorem_hash": "57bf95e24c370fe84b26d55a97a9fc70464b75a9d41595b2635aeda06738d903",
+          "candidate_index": 28,
+          "proposal_id": "f163f04094811523a72f71d0c05e8a05815e9a3466b29239e256935cbee7ecb7",
+          "proof_hash": "33c0d92abafa3ac2efe2630ff921c4b92d2d00fa5fd0e41eca9e34833d21dd72"
+        },
+        {
+          "theorem_name": "mathd_algebra_160",
+          "theorem_hash": "57bf95e24c370fe84b26d55a97a9fc70464b75a9d41595b2635aeda06738d903",
+          "candidate_index": 48,
+          "proposal_id": "7a9146b0e6f6b82f7f2fd6c24f1c0db6db670906a2963cfde8e19dc41f1fd5f4",
+          "proof_hash": "2ccf33824ae7561d81877302a1e824539d162f94e6acc555a42912134ae2d77a"
+        }
+      ],
+      "prefix_source": "have : n + x = 97 := h₀\nhave : n + 5 * x = 265 := h₁\nhave : n = 45 := by linarith\nhave : x = 52 := by linarith\nhave : n + 2 * x = 139 := by subst_vars; linarith\nexact this",
+      "suffix_source": "have : x = 18 := by\n  ring_nf\n  linarith\nsubst x\nring_nf\nlinarith",
+      "accepted": "have : n + x = 97 := h₀\nhave : n + 5 * x = 265 := h₁\nring_nf\nlinarith",
+      "pre": "have : n + x = 97 := h₀\nhave : n + 5 * x = 265 := h₁",
+      "suf": "ring_nf\nlinarith",
+      "top_level_blocks": [
+        2,
+        2
+      ],
+      "split_options": 1,
+      "absent64": false,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c0",
+      "theorem": "mathd_algebra_209",
+      "statement": "theorem mathd_algebra_209 (σ : Equiv ℝ ℝ) (h₀ : σ.2 2 = 10) (h₁ : σ.2 10 = 1) (h₂ : σ.2 1 = 2) :\n    σ.1 (σ.1 10) = 1 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "mathd_algebra_209",
+        "theorem_hash": "94633a0f0cde5d7fd1a3508277ff85e1995781c60e085fdfd4849196176ae3f4",
+        "candidate_index": 0,
+        "proposal_id": "a169b213e605eba1c3df9d1acc5910b2851b64e8b6b54c5a30c1822bbb99af3c",
+        "proof_hash": "e0e82491d7339d72936f0d4a8af374f6a724a86fcc5186aa19fd3d55d1e60109"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_209",
+          "theorem_hash": "94633a0f0cde5d7fd1a3508277ff85e1995781c60e085fdfd4849196176ae3f4",
+          "candidate_index": 8,
+          "proposal_id": "314dc3e5d8283d1933b15e912f131ea418d5404c4d38d70169e6198c94577a95",
+          "proof_hash": "47e97b8ab1592fe54767af8c6f456431969b1f87730d7dbe87eb5b2e62bffe5b"
+        },
+        {
+          "theorem_name": "mathd_algebra_209",
+          "theorem_hash": "94633a0f0cde5d7fd1a3508277ff85e1995781c60e085fdfd4849196176ae3f4",
+          "candidate_index": 1,
+          "proposal_id": "f06df5fed30dc9cf3fba0e75e8244fb1448081288076696b6459e51f4f620749",
+          "proof_hash": "b690270b929983dd1f80e06fa06cccf44f6a5e3e946517faa3b1d851f6ce2896"
+        }
+      ],
+      "prefix_source": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂\nsimp only [Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₀\nrw [← Equiv.apply_eq_iff_eq σ] at h₁\nsimp_all only [Equiv.apply_eq_iff_eq, Equiv.apply_eq_iff_eq_symm_apply]\nsimp_all",
+      "suffix_source": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂\nsimp_all only [Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₁\nrw [← Equiv.apply_eq_iff_eq σ] at h₂\nsimp_all",
+      "accepted": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂\nsimp only [Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₁\nrw [← Equiv.apply_eq_iff_eq σ] at h₂\nsimp_all",
+      "pre": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂\nsimp only [Equiv.toFun_as_coe]",
+      "suf": "rw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₁\nrw [← Equiv.apply_eq_iff_eq σ] at h₂\nsimp_all",
+      "top_level_blocks": [
+        2,
+        3
+      ],
+      "split_options": 5,
+      "absent64": false,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c1",
+      "theorem": "mathd_algebra_209",
+      "statement": "theorem mathd_algebra_209 (σ : Equiv ℝ ℝ) (h₀ : σ.2 2 = 10) (h₁ : σ.2 10 = 1) (h₂ : σ.2 1 = 2) :\n    σ.1 (σ.1 10) = 1 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c1",
+      "reference": {
+        "theorem_name": "mathd_algebra_209",
+        "theorem_hash": "94633a0f0cde5d7fd1a3508277ff85e1995781c60e085fdfd4849196176ae3f4",
+        "candidate_index": 13,
+        "proposal_id": "c9ab77c3ebc4e55f4f1983b299dccb519b5c55fa3382e0271849e3c18b3e8c0c",
+        "proof_hash": "f079a96601db24cc7d27a2bfbd32609ae67e3fb4d88ade2bf241653b275ed382"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_209",
+          "theorem_hash": "94633a0f0cde5d7fd1a3508277ff85e1995781c60e085fdfd4849196176ae3f4",
+          "candidate_index": 46,
+          "proposal_id": "a5b771643ba690ce796c1a8b9886ebe9636da4af742fcc9f7f12f755b12df12b",
+          "proof_hash": "303096100fbf63066b1a04389645b4b9e142a4552b5ab5ecdd1d89a84ff5c6a0"
+        },
+        {
+          "theorem_name": "mathd_algebra_209",
+          "theorem_hash": "94633a0f0cde5d7fd1a3508277ff85e1995781c60e085fdfd4849196176ae3f4",
+          "candidate_index": 5,
+          "proposal_id": "c02d2bcb933b0347505d313f60cfad36c675d1efb52e840b5fee88920ffbc336",
+          "proof_hash": "c88baaa4fcc82aa9155e610898f9a03915b9bee854aea5135885f57ae28da0a0"
+        }
+      ],
+      "prefix_source": "simp only [Equiv.invFun_as_coe, eq_comm] at *\nsimp only [Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq σ]\nsimp_all",
+      "suffix_source": "simp only [Equiv.invFun_as_coe, Equiv.toFun_as_coe] at h₀ h₁ h₂\nsimp only [Equiv.invFun_as_coe, Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₂\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₀\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₁\nsimp [h₁, h₂, h₀]",
+      "accepted": "simp only [Equiv.invFun_as_coe, eq_comm] at *\nsimp only [Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₂\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₀\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₁\nsimp [h₁, h₂, h₀]",
+      "pre": "simp only [Equiv.invFun_as_coe, eq_comm] at *\nsimp only [Equiv.toFun_as_coe]",
+      "suf": "rw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₂\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₀\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₁\nsimp [h₁, h₂, h₀]",
+      "top_level_blocks": [
+        2,
+        4
+      ],
+      "split_options": 2,
+      "absent64": false,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c3",
+      "theorem": "mathd_algebra_209",
+      "statement": "theorem mathd_algebra_209 (σ : Equiv ℝ ℝ) (h₀ : σ.2 2 = 10) (h₁ : σ.2 10 = 1) (h₂ : σ.2 1 = 2) :\n    σ.1 (σ.1 10) = 1 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "mathd_algebra_209",
+        "theorem_hash": "94633a0f0cde5d7fd1a3508277ff85e1995781c60e085fdfd4849196176ae3f4",
+        "candidate_index": 11,
+        "proposal_id": "d2d5731b98f2679b15d49ed0dc4b935b7abd5ab101a296bfb46325ec52f8b141",
+        "proof_hash": "7633353460b29b97bbf06b3ec3ed77aaf97c4725e48e2672f542174151094896"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_209",
+          "theorem_hash": "94633a0f0cde5d7fd1a3508277ff85e1995781c60e085fdfd4849196176ae3f4",
+          "candidate_index": 20,
+          "proposal_id": "decc0544fada00b317c7ae2e074eb1ac7aa48fab65751ba2e4a0c576bae89d21",
+          "proof_hash": "d82a8823fe0022cfaf051a1aa1465ed7dd1e94fdd8d1b7f61fb6c8717486522f"
+        },
+        {
+          "theorem_name": "mathd_algebra_209",
+          "theorem_hash": "94633a0f0cde5d7fd1a3508277ff85e1995781c60e085fdfd4849196176ae3f4",
+          "candidate_index": 53,
+          "proposal_id": "580974957c938a8ddc87875f578be6b191ba4b3ec4a14e969d529b5613ac3ad0",
+          "proof_hash": "1a3b8cf1bddede88be5eb6267e5398ac7b0c0d389a5a5f37fed1d19fbeecb837"
+        }
+      ],
+      "prefix_source": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂\nsimp only [Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₂\nrw [← Equiv.apply_eq_iff_eq σ] at h₁\nsimp_all only [Equiv.apply_eq_iff_eq, Equiv.apply_eq_iff_eq_symm_apply]\nsimp_all",
+      "suffix_source": "simp only [Equiv.symm_apply_eq, eq_comm] at h₀ h₁ h₂\nsimp only [Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₂\nrw [← Equiv.apply_eq_iff_eq σ] at h₁\nrw [← Equiv.apply_eq_iff_eq σ] at h₀\nsimp [h₂, h₁, h₀]",
+      "accepted": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂\nsimp only [Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₂\nrw [← Equiv.apply_eq_iff_eq σ] at h₁\nrw [← Equiv.apply_eq_iff_eq σ] at h₀\nsimp [h₂, h₁, h₀]",
+      "pre": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂\nsimp only [Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₂",
+      "suf": "rw [← Equiv.apply_eq_iff_eq σ] at h₁\nrw [← Equiv.apply_eq_iff_eq σ] at h₀\nsimp [h₂, h₁, h₀]",
+      "top_level_blocks": [
+        3,
+        3
+      ],
+      "split_options": 8,
+      "absent64": false,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c3",
+      "theorem": "mathd_algebra_209",
+      "statement": "theorem mathd_algebra_209 (σ : Equiv ℝ ℝ) (h₀ : σ.2 2 = 10) (h₁ : σ.2 10 = 1) (h₂ : σ.2 1 = 2) :\n    σ.1 (σ.1 10) = 1 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "mathd_algebra_209",
+        "theorem_hash": "94633a0f0cde5d7fd1a3508277ff85e1995781c60e085fdfd4849196176ae3f4",
+        "candidate_index": 84,
+        "proposal_id": "89bd16b95d582f78a01dee2f3b78e69c8a4b5ec8104dba130f80368e212691ed",
+        "proof_hash": "2102223460ee44d92db513ea5e7173ee00739b6ee5951a685cb41b8055bd3a09"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_209",
+          "theorem_hash": "94633a0f0cde5d7fd1a3508277ff85e1995781c60e085fdfd4849196176ae3f4",
+          "candidate_index": 29,
+          "proposal_id": "50c50eaf3d3caeceda187e825089441957dd03b9e771d8a863cc2f8d6e73675f",
+          "proof_hash": "6fd1f6eaaaccecfab6aeff1e5c22a2a78a16d50093073fcc2e588321a84d1953"
+        },
+        {
+          "theorem_name": "mathd_algebra_209",
+          "theorem_hash": "94633a0f0cde5d7fd1a3508277ff85e1995781c60e085fdfd4849196176ae3f4",
+          "candidate_index": 53,
+          "proposal_id": "580974957c938a8ddc87875f578be6b191ba4b3ec4a14e969d529b5613ac3ad0",
+          "proof_hash": "1a3b8cf1bddede88be5eb6267e5398ac7b0c0d389a5a5f37fed1d19fbeecb837"
+        }
+      ],
+      "prefix_source": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂ ⊢\nsimp only [Equiv.toFun_as_coe]\nsimp only [← Equiv.eq_symm_apply] At h₀ h₁ h₂\nsimp_all",
+      "suffix_source": "simp only [Equiv.symm_apply_eq, eq_comm] at h₀ h₁ h₂\nsimp only [Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₂\nrw [← Equiv.apply_eq_iff_eq σ] at h₁\nrw [← Equiv.apply_eq_iff_eq σ] at h₀\nsimp [h₂, h₁, h₀]",
+      "accepted": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂ ⊢\nsimp only [Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₂\nrw [← Equiv.apply_eq_iff_eq σ] at h₁\nrw [← Equiv.apply_eq_iff_eq σ] at h₀\nsimp [h₂, h₁, h₀]",
+      "pre": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂ ⊢\nsimp only [Equiv.toFun_as_coe]",
+      "suf": "rw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₂\nrw [← Equiv.apply_eq_iff_eq σ] at h₁\nrw [← Equiv.apply_eq_iff_eq σ] at h₀\nsimp [h₂, h₁, h₀]",
+      "top_level_blocks": [
+        2,
+        4
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c3",
+      "theorem": "mathd_algebra_209",
+      "statement": "theorem mathd_algebra_209 (σ : Equiv ℝ ℝ) (h₀ : σ.2 2 = 10) (h₁ : σ.2 10 = 1) (h₂ : σ.2 1 = 2) :\n    σ.1 (σ.1 10) = 1 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "mathd_algebra_209",
+        "theorem_hash": "94633a0f0cde5d7fd1a3508277ff85e1995781c60e085fdfd4849196176ae3f4",
+        "candidate_index": 93,
+        "proposal_id": "01a277340f7b2777f4f92f2433b6ec7b5d66e54f1f92c03b79a6f3696eaa328c",
+        "proof_hash": "cf7a2ad22949a49fc1b429fdb4b2fa85f7f8138ef504cfca7883c62d74016c78"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_209",
+          "theorem_hash": "94633a0f0cde5d7fd1a3508277ff85e1995781c60e085fdfd4849196176ae3f4",
+          "candidate_index": 1,
+          "proposal_id": "232d50b52bef7a49777b08e137463c52c75d9d959edb42d55ceec6df8abb6693",
+          "proof_hash": "03351707d2d47c9bd72bd0ae4acf2bea4694f2c82c8f50f446c3cfe7429e35c2"
+        },
+        {
+          "theorem_name": "mathd_algebra_209",
+          "theorem_hash": "94633a0f0cde5d7fd1a3508277ff85e1995781c60e085fdfd4849196176ae3f4",
+          "candidate_index": 50,
+          "proposal_id": "a793431a3893393a78560494122d3d914b23a5a64034a2804e59074c37fe1020",
+          "proof_hash": "2c61968a067d3f5d9762076813c8afd9796ca4a20ee6baa354511c08b6ddb484"
+        }
+      ],
+      "prefix_source": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂\nsimp only [Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq σ]\nsimp [h₁, h₂, h₀]",
+      "suffix_source": "simp only [Equiv.invFun_as_coe, Equiv.toFun_as_coe] at h₀ h₁ h₂\nsimp only [Equiv.invFun_as_coe, Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₀ h₁ h₂\nsimp_all",
+      "accepted": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂\nsimp only [Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₀ h₁ h₂\nsimp_all",
+      "pre": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂\nsimp only [Equiv.toFun_as_coe]",
+      "suf": "rw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₀ h₁ h₂\nsimp_all",
+      "top_level_blocks": [
+        2,
+        2
+      ],
+      "split_options": 6,
+      "absent64": true,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c3",
+      "theorem": "mathd_algebra_209",
+      "statement": "theorem mathd_algebra_209 (σ : Equiv ℝ ℝ) (h₀ : σ.2 2 = 10) (h₁ : σ.2 10 = 1) (h₂ : σ.2 1 = 2) :\n    σ.1 (σ.1 10) = 1 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c1",
+      "reference": {
+        "theorem_name": "mathd_algebra_209",
+        "theorem_hash": "94633a0f0cde5d7fd1a3508277ff85e1995781c60e085fdfd4849196176ae3f4",
+        "candidate_index": 118,
+        "proposal_id": "e74b9964afb5b864423fe446dd4a792da37837cc05b5d306017d21fcd455287c",
+        "proof_hash": "16e9aa0726adacb6bece3b7e0d72094a2c3de600d47937cf14137f2f482315bc"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_209",
+          "theorem_hash": "94633a0f0cde5d7fd1a3508277ff85e1995781c60e085fdfd4849196176ae3f4",
+          "candidate_index": 1,
+          "proposal_id": "232d50b52bef7a49777b08e137463c52c75d9d959edb42d55ceec6df8abb6693",
+          "proof_hash": "03351707d2d47c9bd72bd0ae4acf2bea4694f2c82c8f50f446c3cfe7429e35c2"
+        },
+        {
+          "theorem_name": "mathd_algebra_209",
+          "theorem_hash": "94633a0f0cde5d7fd1a3508277ff85e1995781c60e085fdfd4849196176ae3f4",
+          "candidate_index": 60,
+          "proposal_id": "97627aa246f9093bd377c1251e2c41e3a4b5879abdb6ba59b1e3cd5c5b115c45",
+          "proof_hash": "6f1bb5a9be7b37d4ecb903799de9abca7405e656cca44cad16d185b968baf7ba"
+        }
+      ],
+      "prefix_source": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂\nsimp only [Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq σ]\nsimp [h₁, h₂, h₀]",
+      "suffix_source": "simp only [Equiv.invFun_as_coe, Equiv.toFun_as_coe] at h₀ h₁ h₂ ⊢\nsimp only [Equiv.invFun_as_coe, Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₁\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₂\nsimp_all [Equiv.symm_apply_eq]",
+      "accepted": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂\nsimp only [Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₁\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₂\nsimp_all [Equiv.symm_apply_eq]",
+      "pre": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂\nsimp only [Equiv.toFun_as_coe]",
+      "suf": "rw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₁\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₂\nsimp_all [Equiv.symm_apply_eq]",
+      "top_level_blocks": [
+        2,
+        3
+      ],
+      "split_options": 6,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c3",
+      "theorem": "mathd_algebra_209",
+      "statement": "theorem mathd_algebra_209 (σ : Equiv ℝ ℝ) (h₀ : σ.2 2 = 10) (h₁ : σ.2 10 = 1) (h₂ : σ.2 1 = 2) :\n    σ.1 (σ.1 10) = 1 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c3",
+      "reference": {
+        "theorem_name": "mathd_algebra_209",
+        "theorem_hash": "94633a0f0cde5d7fd1a3508277ff85e1995781c60e085fdfd4849196176ae3f4",
+        "candidate_index": 104,
+        "proposal_id": "30f931010d35ff1bc2a8602feb8c92e4e1808ebde52b887cb66ccc6af19602e1",
+        "proof_hash": "f02eff20e22332e969d8ae8bb2ed5617c7b221f69abcb692ee40646c7e55dc2c"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_209",
+          "theorem_hash": "94633a0f0cde5d7fd1a3508277ff85e1995781c60e085fdfd4849196176ae3f4",
+          "candidate_index": 29,
+          "proposal_id": "50c50eaf3d3caeceda187e825089441957dd03b9e771d8a863cc2f8d6e73675f",
+          "proof_hash": "6fd1f6eaaaccecfab6aeff1e5c22a2a78a16d50093073fcc2e588321a84d1953"
+        },
+        {
+          "theorem_name": "mathd_algebra_209",
+          "theorem_hash": "94633a0f0cde5d7fd1a3508277ff85e1995781c60e085fdfd4849196176ae3f4",
+          "candidate_index": 50,
+          "proposal_id": "a793431a3893393a78560494122d3d914b23a5a64034a2804e59074c37fe1020",
+          "proof_hash": "2c61968a067d3f5d9762076813c8afd9796ca4a20ee6baa354511c08b6ddb484"
+        }
+      ],
+      "prefix_source": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂ ⊢\nsimp only [Equiv.toFun_as_coe]\nsimp only [← Equiv.eq_symm_apply] At h₀ h₁ h₂\nsimp_all",
+      "suffix_source": "simp only [Equiv.invFun_as_coe, Equiv.toFun_as_coe] at h₀ h₁ h₂\nsimp only [Equiv.invFun_as_coe, Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₀ h₁ h₂\nsimp_all",
+      "accepted": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂ ⊢\nsimp only [Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₀ h₁ h₂\nsimp_all",
+      "pre": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂ ⊢\nsimp only [Equiv.toFun_as_coe]",
+      "suf": "rw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₀ h₁ h₂\nsimp_all",
+      "top_level_blocks": [
+        2,
+        2
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c1",
+      "theorem": "mathd_algebra_275",
+      "statement": "theorem mathd_algebra_275 (x : ℝ) (h : ((11 : ℝ) ^ (1 / 4)) ^ (3 * x - 3) = 1 / 5) :\n    ((11 : ℝ) ^ (1 / 4)) ^ (6 * x + 2) = 121 / 25 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c1",
+      "reference": {
+        "theorem_name": "mathd_algebra_275",
+        "theorem_hash": "90f43e7bdacac3b82b6e33f9aa0c7395f8ea67f84133b71cf90d0152f682cd21",
+        "candidate_index": 107,
+        "proposal_id": "1eebfd729dfd6fbad67ee31722bb59c531e2d46ab4f4359dd79978aa14ff219e",
+        "proof_hash": "435ab6cbb3f81ef991bfea561a5cbce656a72854a190e1b959005fb03e7e7da7"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_275",
+          "theorem_hash": "90f43e7bdacac3b82b6e33f9aa0c7395f8ea67f84133b71cf90d0152f682cd21",
+          "candidate_index": 60,
+          "proposal_id": "25f7cc800dabbbc8a6472a8781c5e1aca6e82394ee96d1343708d619b3714a2f",
+          "proof_hash": "1f07a8d31243216ac74de2d2ca2966b62465ce1ee3da830ab53f8212156c8c97"
+        },
+        {
+          "theorem_name": "mathd_algebra_275",
+          "theorem_hash": "90f43e7bdacac3b82b6e33f9aa0c7395f8ea67f84133b71cf90d0152f682cd21",
+          "candidate_index": 62,
+          "proposal_id": "6cb4b08881ce698e0015eb3a017004e964f168688902d1081420e7b166422bd7",
+          "proof_hash": "4fd058636a3c778025c99dbb8f7d43378585bb4dfe885a08abd709080212afd1"
+        }
+      ],
+      "prefix_source": "norm_num\nhave h₁ : (11 : ℝ) ^ (1 / 4) ≠ 0 := by norm_num\nfield_simp [h₁] at h ⊢\nring_nf at h ⊢\nlinarith",
+      "suffix_source": "norm_num at h\nnorm_num\nhave : (11 : ℝ) ^ (1 / 4) ≠ 0 := by norm_num\nfield_simp [this] at h ⊢\nring_nf at h ⊢\nnorm_num at h ⊢",
+      "accepted": "norm_num\nhave h₁ : (11 : ℝ) ^ (1 / 4) ≠ 0 := by norm_num\nfield_simp [h₁] at h ⊢\nring_nf at h ⊢\nnorm_num at h ⊢",
+      "pre": "norm_num\nhave h₁ : (11 : ℝ) ^ (1 / 4) ≠ 0 := by norm_num\nfield_simp [h₁] at h ⊢",
+      "suf": "ring_nf at h ⊢\nnorm_num at h ⊢",
+      "top_level_blocks": [
+        3,
+        2
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c3",
+      "theorem": "mathd_algebra_33",
+      "statement": "theorem mathd_algebra_33 (x y z : ℝ) (h₀ : x ≠ 0) (h₁ : 2 * x = 5 * y) (h₂ : 7 * y = 10 * z) :\n    z / x = 7 / 25 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c1",
+      "reference": {
+        "theorem_name": "mathd_algebra_33",
+        "theorem_hash": "80278b6a37ea033c83dc18d12e0544f88019c7614e6a2f1b754894c5d94f1e43",
+        "candidate_index": 26,
+        "proposal_id": "d4e21bec6af48b43a8040d471f3d147662857697d6a76f9bdbd6b7e0c92a5e5a",
+        "proof_hash": "a214824c7e929d4ab42e7a1dcaffabf2878158b9e67ca68aa3c3cad1a2b19cba"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_33",
+          "theorem_hash": "80278b6a37ea033c83dc18d12e0544f88019c7614e6a2f1b754894c5d94f1e43",
+          "candidate_index": 26,
+          "proposal_id": "9c5d3d362f168d3913c6522dad0cfd2d67d9610b18a80025446ebd16dc0435f7",
+          "proof_hash": "eafd47e4fd53d3f8ad51f7c6a88437eb17b94137becc015b462d8f8d6f05742b"
+        },
+        {
+          "theorem_name": "mathd_algebra_33",
+          "theorem_hash": "80278b6a37ea033c83dc18d12e0544f88019c7614e6a2f1b754894c5d94f1e43",
+          "candidate_index": 45,
+          "proposal_id": "afd61e3a1ce1d8cf23d0abd22012f5c2cf450d192dd4c6588ff1c3c90a29b4b5",
+          "proof_hash": "10b98b90f6cfb7c15a2532b0a0c8b9abe1b34e7b842854df4a0cf7d7d6eec3d5"
+        }
+      ],
+      "prefix_source": "have : 2 * x = 5 * y := h₁\nhave : 7 * y = 10 * z := h₂\nhave : 2 * (2 * x) = 2 * (5 * y) := by linarith\nhave : 4 * x = 10 * y := by linarith\nhave : 4 * (4 * x) = 4 * (10 * y) := by linarith\nhave : 16 * x = 40 * y := by linarith\nhave : 16 * (7 * y) = 16 * (10 * z) := by linarith\nhave : 112 * y = 160 * z := by linarith\nhave : y = (160 / 112) * z := by linarith\nhave : y = (20 / 14) * z := by linarith\nhave : y = (10 / 7) * z := by linarith\nhave : x = (5 / 2) * y := by linarith\nhave : x = (5 / 2) * ((10 / 7) * z) := by linarith\nhave : x = (50 / 14) * z := by linarith\nhave : x = (25 / 7) * z := by linarith\nhave : z / x = z / ((25 / 7) * z) := by linarith\nhave : z / x = 7 / 25 := by linarith\nlinarith",
+      "suffix_source": "have hx : x = 25 * z / 35 := by linarith\nhave hy : y = 20 * z / 35 := by linarith\nhave hz : z = z := by linarith\nfield_simp\nlinarith",
+      "accepted": "have : 2 * x = 5 * y := h₁\nhave : 7 * y = 10 * z := h₂\nfield_simp\nlinarith",
+      "pre": "have : 2 * x = 5 * y := h₁\nhave : 7 * y = 10 * z := h₂",
+      "suf": "field_simp\nlinarith",
+      "top_level_blocks": [
+        2,
+        2
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c0",
+      "theorem": "mathd_algebra_421",
+      "statement": "theorem mathd_algebra_421 (a b c d : ℝ) (h₀ : b = a ^ 2 + 4 * a + 6)\n  (h₁ : b = 1 / 2 * a ^ 2 + a + 6) (h₂ : d = c ^ 2 + 4 * c + 6) (h₃ : d = 1 / 2 * c ^ 2 + c + 6)\n  (h₄ : a < c) : c - a = 6 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "mathd_algebra_421",
+        "theorem_hash": "06ceaf40fd377454c0d639a7e20372a8735f7a2c8447ddf78d27653d4220f2d3",
+        "candidate_index": 18,
+        "proposal_id": "0e6c1d56177a67f02f6a5d9533b50bf4112bf828315f3ca6489ff710f9a8b90f",
+        "proof_hash": "bc4b3d353067a9c5f3bf7726adec3cf4b660fb7ca41410717d4775e60cb9b96b"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_421",
+          "theorem_hash": "06ceaf40fd377454c0d639a7e20372a8735f7a2c8447ddf78d27653d4220f2d3",
+          "candidate_index": 49,
+          "proposal_id": "e209036564793d7890e0d42c8b225270b01b4247dfc9072b9ab8f9d4cb8087b2",
+          "proof_hash": "7b42487d5b3f8eca8111d766caacf606d792e81c6ce7c22a084db66523a58f36"
+        },
+        {
+          "theorem_name": "mathd_algebra_421",
+          "theorem_hash": "06ceaf40fd377454c0d639a7e20372a8735f7a2c8447ddf78d27653d4220f2d3",
+          "candidate_index": 33,
+          "proposal_id": "b0eb9c9b6c45f80bb2ca9b1a56ac953d1f2bbc47dc3f0afeaa3fa73c3878bc6c",
+          "proof_hash": "d3364c700d2ca858f1b76a042398ab91c094aeab97d47ae7177d056e1ec28116"
+        }
+      ],
+      "prefix_source": "simp only [h₁, h₃, h₂, h₀] at *\nfield_simp at *\nhave : c = a + 6 := by\n  nlinarith\nlinarith",
+      "suffix_source": "simp_all only [one_div, sub_eq_iff_eq_add]\nring_nf\nhave : a = -6 := by\n  nlinarith\nhave : c = 0 := by\n  nlinarith\nlinarith",
+      "accepted": "simp only [h₁, h₃, h₂, h₀] at *\nfield_simp at *\nhave : a = -6 := by\n  nlinarith\nhave : c = 0 := by\n  nlinarith\nlinarith",
+      "pre": "simp only [h₁, h₃, h₂, h₀] at *\nfield_simp at *",
+      "suf": "have : a = -6 := by\n  nlinarith\nhave : c = 0 := by\n  nlinarith\nlinarith",
+      "top_level_blocks": [
+        2,
+        3
+      ],
+      "split_options": 1,
+      "absent64": false,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c0",
+      "theorem": "mathd_algebra_451",
+      "statement": "theorem mathd_algebra_451 (σ : Equiv ℝ ℝ) (h₀ : σ.2 (-15) = 0) (h₁ : σ.2 0 = 3) (h₂ : σ.2 3 = 9)\n    (h₃ : σ.2 9 = 20) : σ.1 (σ.1 9) = 0 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "mathd_algebra_451",
+        "theorem_hash": "5eeb84eddbbae76b5a7f4250c2970103907ca1da249320ffffa35ee3aee5109e",
+        "candidate_index": 55,
+        "proposal_id": "f0a915726876ab1c03c69fa2818738051dd6b1c87faa8ebb1b8cc64fca2129d8",
+        "proof_hash": "91024d1d539d4653427d996ca85f95b6a10eccae081a196370e7991b4633f636"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_451",
+          "theorem_hash": "5eeb84eddbbae76b5a7f4250c2970103907ca1da249320ffffa35ee3aee5109e",
+          "candidate_index": 22,
+          "proposal_id": "5629147c2cc197e961c2b6aefac67e1f9846cf297a2000c193cf106a5476e057",
+          "proof_hash": "78f8202ca190f081fada1784a154508f3a0ee0e30e3f89c99f4bf4c0097403bb"
+        },
+        {
+          "theorem_name": "mathd_algebra_451",
+          "theorem_hash": "5eeb84eddbbae76b5a7f4250c2970103907ca1da249320ffffa35ee3aee5109e",
+          "candidate_index": 35,
+          "proposal_id": "16ec34661a93458e0aded6b99fcba26c9e4a7281a50ba645b57a4d5f35d426a6",
+          "proof_hash": "7baf1f6c27ed3e6065877fe8089dbd15802fb32f94d1c58f326554462ceb7900"
+        }
+      ],
+      "prefix_source": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂ h₃\nsimp only [Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₁\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₂\nsimp_all only [Equiv.apply_eq_iff_eq]\nsimp_all",
+      "suffix_source": "rw [Equiv.invFun_as_coe] at h₀ h₁ h₂ h₃\nsimp only [Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₂\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₃\nsimp_all only [Equiv.apply_symm_apply, Equiv.symm_apply_apply]",
+      "accepted": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂ h₃\nsimp only [Equiv.toFun_as_coe]\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₂\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₃\nsimp_all only [Equiv.apply_symm_apply, Equiv.symm_apply_apply]",
+      "pre": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂ h₃\nsimp only [Equiv.toFun_as_coe]",
+      "suf": "rw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₂\nrw [← Equiv.apply_eq_iff_eq_symm_apply σ] at h₃\nsimp_all only [Equiv.apply_symm_apply, Equiv.symm_apply_apply]",
+      "top_level_blocks": [
+        2,
+        3
+      ],
+      "split_options": 2,
+      "absent64": false,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c2",
+      "theorem": "mathd_algebra_451",
+      "statement": "theorem mathd_algebra_451 (σ : Equiv ℝ ℝ) (h₀ : σ.2 (-15) = 0) (h₁ : σ.2 0 = 3) (h₂ : σ.2 3 = 9)\n    (h₃ : σ.2 9 = 20) : σ.1 (σ.1 9) = 0 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "mathd_algebra_451",
+        "theorem_hash": "5eeb84eddbbae76b5a7f4250c2970103907ca1da249320ffffa35ee3aee5109e",
+        "candidate_index": 95,
+        "proposal_id": "bb5009ec3f86b8538b43361342968157b4590973fc893b54684ea81d4a16096c",
+        "proof_hash": "c46fb4684861cc114f88cb297962c3d5ff6be9256085ae3d1093d5406251b927"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_451",
+          "theorem_hash": "5eeb84eddbbae76b5a7f4250c2970103907ca1da249320ffffa35ee3aee5109e",
+          "candidate_index": 3,
+          "proposal_id": "414005d7a57c7ce8f089c509a114f58d3aaab2ded60babbf61760616acb08bcb",
+          "proof_hash": "060f31e1849232d6ff609374440c4f60ad4124efdcc1a0563ea3e892d4b10d2e"
+        },
+        {
+          "theorem_name": "mathd_algebra_451",
+          "theorem_hash": "5eeb84eddbbae76b5a7f4250c2970103907ca1da249320ffffa35ee3aee5109e",
+          "candidate_index": 18,
+          "proposal_id": "fc104215a31314a122703106ad4ca1e1c67d60bdc39faa965b03d24b94d228d2",
+          "proof_hash": "52ffc03051f19829baf9969719be89c8b03f465b973ca6e692bc0b49ae808d12"
+        }
+      ],
+      "prefix_source": "simp only [Equiv.toFun_as_coe, Equiv.invFun_as_coe] at *\nrw [← h₂]\nrw [← h₁]\nrw [← h₃]\nrw [← h₀]\nsimp",
+      "suffix_source": "simp only [Equiv.invFun_as_coe, eq_comm] at h₀ h₁ h₂ h₃\nsimp only [Equiv.toFun_as_coe]\nrw [← h₂]\nrw [← h₁]\nrw [← h₀]\nsimp",
+      "accepted": "simp only [Equiv.toFun_as_coe, Equiv.invFun_as_coe] at *\nrw [← h₂]\nrw [← h₁]\nrw [← h₀]\nsimp",
+      "pre": "simp only [Equiv.toFun_as_coe, Equiv.invFun_as_coe] at *\nrw [← h₂]",
+      "suf": "rw [← h₁]\nrw [← h₀]\nsimp",
+      "top_level_blocks": [
+        2,
+        3
+      ],
+      "split_options": 2,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c3",
+      "theorem": "mathd_algebra_478",
+      "statement": "theorem mathd_algebra_478 (b h v : ℝ) (h₀ : 0 < b ∧ 0 < h ∧ 0 < v) (h₁ : v = 1 / 3 * (b * h))\n    (h₂ : b = 30) (h₃ : h = 13 / 2) : v = 65 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "mathd_algebra_478",
+        "theorem_hash": "a3c544c2680d468e0d3622a8f7c48c88db6d3cb8129571869824c2ebdb4a1604",
+        "candidate_index": 56,
+        "proposal_id": "41b3c4fec9bce479be9138fc593d4805528a4975ee2e8c089c3d36a6af56dfac",
+        "proof_hash": "6f3a1ac94060eace808d4ff341be1fbd87cc5979ec0a40dcede678bd904aabdf"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_478",
+          "theorem_hash": "a3c544c2680d468e0d3622a8f7c48c88db6d3cb8129571869824c2ebdb4a1604",
+          "candidate_index": 5,
+          "proposal_id": "cbc830520033d9cd0edb70f749c176897916c55c07f71d2a02ed4849d33ba19c",
+          "proof_hash": "61d430256680cad84a9bbab3ec9f6ebc760228907311261622b9d2dd02a13f7d"
+        },
+        {
+          "theorem_name": "mathd_algebra_478",
+          "theorem_hash": "a3c544c2680d468e0d3622a8f7c48c88db6d3cb8129571869824c2ebdb4a1604",
+          "candidate_index": 0,
+          "proposal_id": "95730f308c1b410cc0d56173f4b615ca8508eb797f3ec291d974f6f545fd4d5e",
+          "proof_hash": "9c40f8402ad15d51b7daff306ad2da5953d2b2ac08554f5b29dbee04c0193dec"
+        }
+      ],
+      "prefix_source": "rw [h₂, h₃] at h₁\nnorm_num\nfield_simp\nlinarith",
+      "suffix_source": "rw [h₂, h₃] at h₁\nnorm_num at h₀\nnorm_num at h₁\nnorm_num\nrw [h₁]\nnorm_num",
+      "accepted": "rw [h₂, h₃] at h₁\nnorm_num\nnorm_num\nrw [h₁]\nnorm_num",
+      "pre": "rw [h₂, h₃] at h₁\nnorm_num",
+      "suf": "norm_num\nrw [h₁]\nnorm_num",
+      "top_level_blocks": [
+        2,
+        3
+      ],
+      "split_options": 4,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c3",
+      "theorem": "mathd_algebra_478",
+      "statement": "theorem mathd_algebra_478 (b h v : ℝ) (h₀ : 0 < b ∧ 0 < h ∧ 0 < v) (h₁ : v = 1 / 3 * (b * h))\n    (h₂ : b = 30) (h₃ : h = 13 / 2) : v = 65 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "mathd_algebra_478",
+        "theorem_hash": "a3c544c2680d468e0d3622a8f7c48c88db6d3cb8129571869824c2ebdb4a1604",
+        "candidate_index": 68,
+        "proposal_id": "ca3ea049ad2baa896d3bc16c848813f31e897228579b3b8c00b95fea44b61a02",
+        "proof_hash": "17c6ee19dc8ab3c14c546a0a4f99c8b3b073b59b2bd658357a000f5f9c9fdc5d"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_478",
+          "theorem_hash": "a3c544c2680d468e0d3622a8f7c48c88db6d3cb8129571869824c2ebdb4a1604",
+          "candidate_index": 33,
+          "proposal_id": "06de20fb5a41ded4afa0a396587a2cc1d854453f78b1d2b0c8c09d3869a14f81",
+          "proof_hash": "8610a3a2e2e4b4a7662864c880e27a54f4b62fab37e4cb21cded4b017ad958c0"
+        },
+        {
+          "theorem_name": "mathd_algebra_478",
+          "theorem_hash": "a3c544c2680d468e0d3622a8f7c48c88db6d3cb8129571869824c2ebdb4a1604",
+          "candidate_index": 44,
+          "proposal_id": "4aa467602d98f03bb92b381bae340ec79359e92076e5010e792f1a30c1dbe6c5",
+          "proof_hash": "69829c27b49171331077b29fe5ff216de7a50a0eca45b77a1d4c51aac7822285"
+        }
+      ],
+      "prefix_source": "rw [h₂] at h₁\nrw [h₃] at h₁\nnorm_num at h₁\nrw [h₁]\nnorm_num",
+      "suffix_source": "subst b\nfield_simp at h₃\nsubst h\nfield_simp at h₁\nnorm_num\nlinarith",
+      "accepted": "rw [h₂] at h₁\nrw [h₃] at h₁\nnorm_num at h₁\nnorm_num\nlinarith",
+      "pre": "rw [h₂] at h₁\nrw [h₃] at h₁\nnorm_num at h₁",
+      "suf": "norm_num\nlinarith",
+      "top_level_blocks": [
+        3,
+        2
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c3",
+      "theorem": "mathd_algebra_478",
+      "statement": "theorem mathd_algebra_478 (b h v : ℝ) (h₀ : 0 < b ∧ 0 < h ∧ 0 < v) (h₁ : v = 1 / 3 * (b * h))\n    (h₂ : b = 30) (h₃ : h = 13 / 2) : v = 65 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c1",
+      "reference": {
+        "theorem_name": "mathd_algebra_478",
+        "theorem_hash": "a3c544c2680d468e0d3622a8f7c48c88db6d3cb8129571869824c2ebdb4a1604",
+        "candidate_index": 40,
+        "proposal_id": "acca0190142d97765d56e53e89799cf4b89f846fd42453799cca2c72730644c6",
+        "proof_hash": "ffeaf08864ea7af612fc8c976a8471c00c1244149fda2fcf9511ad372b8b3bd5"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_478",
+          "theorem_hash": "a3c544c2680d468e0d3622a8f7c48c88db6d3cb8129571869824c2ebdb4a1604",
+          "candidate_index": 5,
+          "proposal_id": "cbc830520033d9cd0edb70f749c176897916c55c07f71d2a02ed4849d33ba19c",
+          "proof_hash": "61d430256680cad84a9bbab3ec9f6ebc760228907311261622b9d2dd02a13f7d"
+        },
+        {
+          "theorem_name": "mathd_algebra_478",
+          "theorem_hash": "a3c544c2680d468e0d3622a8f7c48c88db6d3cb8129571869824c2ebdb4a1604",
+          "candidate_index": 0,
+          "proposal_id": "95730f308c1b410cc0d56173f4b615ca8508eb797f3ec291d974f6f545fd4d5e",
+          "proof_hash": "9c40f8402ad15d51b7daff306ad2da5953d2b2ac08554f5b29dbee04c0193dec"
+        }
+      ],
+      "prefix_source": "rw [h₂, h₃] at h₁\nnorm_num\nfield_simp\nlinarith",
+      "suffix_source": "rw [h₂, h₃] at h₁\nnorm_num at h₀\nnorm_num at h₁\nnorm_num\nrw [h₁]\nnorm_num",
+      "accepted": "rw [h₂, h₃] at h₁\nnorm_num\nrw [h₁]\nnorm_num",
+      "pre": "rw [h₂, h₃] at h₁\nnorm_num",
+      "suf": "rw [h₁]\nnorm_num",
+      "top_level_blocks": [
+        2,
+        2
+      ],
+      "split_options": 4,
+      "absent64": false,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c2",
+      "theorem": "mathd_algebra_480",
+      "statement": "theorem mathd_algebra_480 (f : ℝ → ℝ) (h₀ : ∀ x < 0, f x = -x ^ 2 - 1)\n  (h₁ : ∀ x, 0 ≤ x ∧ x < 4 → f x = 2) (h₂ : ∀ x ≥ 4, f x = Real.sqrt x) : f Real.pi = 2 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "mathd_algebra_480",
+        "theorem_hash": "42048bf5f32373b5c01967f9dd84b7cfcd8a805a0190a0453097b7f37f6f0317",
+        "candidate_index": 4,
+        "proposal_id": "e11abde36c32a85da796780ac87e79325f04104433f9a57775e1e0f71c97952a",
+        "proof_hash": "d3742957958bd73d247c4a4a69ab4a92d360709aacd3d6b5a700ba37b05dd9ec"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_480",
+          "theorem_hash": "42048bf5f32373b5c01967f9dd84b7cfcd8a805a0190a0453097b7f37f6f0317",
+          "candidate_index": 36,
+          "proposal_id": "acaa81008eac4c5bd43f4bbc7591f766d8253bacc83ed03f7733c92fe0d5b81c",
+          "proof_hash": "4a250783a23eb8b8ca18b08d0f75406af2d3f36d290ae1fa995b1fa2dcb2410f"
+        },
+        {
+          "theorem_name": "mathd_algebra_480",
+          "theorem_hash": "42048bf5f32373b5c01967f9dd84b7cfcd8a805a0190a0453097b7f37f6f0317",
+          "candidate_index": 60,
+          "proposal_id": "812757e61a4eb81683fe2057eada0e03cd5dbf2d0c596a07d26a89bcc68535bf",
+          "proof_hash": "913d8a6a971b166e24a626a67fdb52000e54bcae110248f200e00159104866c9"
+        }
+      ],
+      "prefix_source": "have h₀₀ := Real.pi_pos\nrw [lt_iff_not_ge] at h₀₀\nrw [not_le] at h₀₀\nhave h₀₁ := Real.pi_le_four\nrw [le_iff_lt_or_eq] at h₀₁\ncases' h₀₁ with h₀₁ h₀₁\n· exact h₁ Real.pi (And.intro h₀₀ h₀₁)\n· rw [h₀₁, h₂, Real.sqrt_eq_iff_sq_eq]\n  all_goals norm_num",
+      "suffix_source": "have h₀₀ := Real.pi_pos.le\nrw [lt_iff_not_ge] at h₀₀\nrw [not_le] at h₀₀\nhave h₀₁ := Real.pi_le_four\nrw [le_iff_lt_or_eq] at h₀₁\ncases' h₀₁ with h₀₁ h₀₁\n· exact h₁ Real.pi (by constructor <;> linarith\n  )\n· rw [h₀₁, h₂, Real.sqrt_eq_iff_sq_eq] <;> linarith",
+      "accepted": "have h₀₀ := Real.pi_pos\nrw [lt_iff_not_ge] at h₀₀\nrw [not_le] at h₀₀\nhave h₀₁ := Real.pi_le_four\nrw [le_iff_lt_or_eq] at h₀₁\ncases' h₀₁ with h₀₁ h₀₁\n· exact h₁ Real.pi (by constructor <;> linarith\n  )\n· rw [h₀₁, h₂, Real.sqrt_eq_iff_sq_eq] <;> linarith",
+      "pre": "have h₀₀ := Real.pi_pos\nrw [lt_iff_not_ge] at h₀₀\nrw [not_le] at h₀₀\nhave h₀₁ := Real.pi_le_four",
+      "suf": "rw [le_iff_lt_or_eq] at h₀₁\ncases' h₀₁ with h₀₁ h₀₁\n· exact h₁ Real.pi (by constructor <;> linarith\n  )\n· rw [h₀₁, h₂, Real.sqrt_eq_iff_sq_eq] <;> linarith",
+      "top_level_blocks": [
+        4,
+        4
+      ],
+      "split_options": 5,
+      "absent64": false,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c1",
+      "theorem": "mathd_algebra_69",
+      "statement": "theorem mathd_algebra_69 (rows seats : ℕ) (h₀ : rows * seats = 450)\n  (h₁ : (rows + 5) * (seats - 3) = 450) : rows = 25 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "mathd_algebra_69",
+        "theorem_hash": "39bad0e44fba04ecde5ebb221bde1ba1509b91445d4043a3339741605244737e",
+        "candidate_index": 3,
+        "proposal_id": "728b8b7b760a03ed925f94dfea6c9722e36c151f0cd4f917f30bd27e01de37f6",
+        "proof_hash": "6113ed8e4df95f317b042d3979fcdbadddd46a38a876ee151112f90ce33e48e6"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_69",
+          "theorem_hash": "39bad0e44fba04ecde5ebb221bde1ba1509b91445d4043a3339741605244737e",
+          "candidate_index": 11,
+          "proposal_id": "9e2d024142e689c53a5a84be9c72ffd40d38acfd1221b3b05891baf9521b1a41",
+          "proof_hash": "cb2a873e428e8832b0d5d8ca3a274822053defb787e60710258edcb11aa071fa"
+        },
+        {
+          "theorem_name": "mathd_algebra_69",
+          "theorem_hash": "39bad0e44fba04ecde5ebb221bde1ba1509b91445d4043a3339741605244737e",
+          "candidate_index": 21,
+          "proposal_id": "df182ce48d12ab40633d628cb98bd0e8c2536bc443316a012658c994da3171d1",
+          "proof_hash": "fb51e3a5501923705fdb328f5bf8ec67b4951663d406524c2a9a69516034b55f"
+        }
+      ],
+      "prefix_source": "have h : seats - 3 ≠ 0 := by\n  intro h\n  rw [mul_comm,\n    h] at h₁\n  linarith\nhave h₁ : rows * seats = (rows + 5) * (seats - 3) := by\n  linarith\nhave h₂ : seats = rows + 5 := by\n  apply mul_left_cancel₀ h\n  linarith\nsubst h₂\nlinarith",
+      "suffix_source": "have h : seats - 3 > 0 := by\n  linarith\nhave h₁ : rows * seats = (rows + 5) * (seats - 3) := by\n  linarith\nhave h₂ : seats = seats - 3 + 3 := by\n  omega\nrw [h₂] at h₁\nnlinarith",
+      "accepted": "have h : seats - 3 ≠ 0 := by\n  intro h\n  rw [mul_comm,\n    h] at h₁\n  linarith\nhave h₁ : rows * seats = (rows + 5) * (seats - 3) := by\n  linarith\nhave h₂ : seats = seats - 3 + 3 := by\n  omega\nrw [h₂] at h₁\nnlinarith",
+      "pre": "have h : seats - 3 ≠ 0 := by\n  intro h\n  rw [mul_comm,\n    h] at h₁\n  linarith\nhave h₁ : rows * seats = (rows + 5) * (seats - 3) := by\n  linarith",
+      "suf": "have h₂ : seats = seats - 3 + 3 := by\n  omega\nrw [h₂] at h₁\nnlinarith",
+      "top_level_blocks": [
+        2,
+        3
+      ],
+      "split_options": 1,
+      "absent64": false,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c1",
+      "theorem": "mathd_algebra_89",
+      "statement": "theorem mathd_algebra_89 (b : ℝ) (h₀ : b ≠ 0) :\n  (7 * b ^ 3) ^ 2 * (4 * b ^ 2) ^ (-(3 : ℤ)) = 49 / 64 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c1",
+      "reference": {
+        "theorem_name": "mathd_algebra_89",
+        "theorem_hash": "2a221bf3b72d59204ce36a5e5d04985c4ff23d18e97d447e13b2d72ce923a445",
+        "candidate_index": 34,
+        "proposal_id": "6f6bae3dcd536ba56e18f2e045aba485a686362d04f1cee9c3e8b143d0a083fa",
+        "proof_hash": "56781e1c2e61867f0cec59428797bc8da742f9c8fb2cd640a5ea02f6e6948b64"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_algebra_89",
+          "theorem_hash": "2a221bf3b72d59204ce36a5e5d04985c4ff23d18e97d447e13b2d72ce923a445",
+          "candidate_index": 56,
+          "proposal_id": "71df00639ce6a9920423adc57eab7ddb936cd8bb059b778e53b60e74f52000e6",
+          "proof_hash": "949d433500159933ae6f57d60d8dda13284ef304401f1dd2959ab403c538283c"
+        },
+        {
+          "theorem_name": "mathd_algebra_89",
+          "theorem_hash": "2a221bf3b72d59204ce36a5e5d04985c4ff23d18e97d447e13b2d72ce923a445",
+          "candidate_index": 10,
+          "proposal_id": "af17130a363176432105dd95a281371e6d567e548788ae2e7bb5c8bf7f364b1d",
+          "proof_hash": "5975fa4d1f61df52937f0e6f456eaca4bad28e22fbf2c1fb3279fd39df4024f7"
+        }
+      ],
+      "prefix_source": "norm_cast\nfield_simp [h₀, pow_mul]\nring_nf\nnorm_cast\nring",
+      "suffix_source": "norm_cast\nfield_simp\nnorm_cast\nring\nnorm_cast\nfield_simp\nnorm_cast\nring",
+      "accepted": "norm_cast\nfield_simp [h₀, pow_mul]\nnorm_cast\nring",
+      "pre": "norm_cast\nfield_simp [h₀, pow_mul]",
+      "suf": "norm_cast\nring",
+      "top_level_blocks": [
+        2,
+        2
+      ],
+      "split_options": 3,
+      "absent64": false,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c1",
+      "theorem": "mathd_numbertheory_135",
+      "statement": "theorem mathd_numbertheory_135 (n A B C : ℕ) (h₀ : n = 3 ^ 17 + 3 ^ 10) (h₁ : 11 ∣ n + 1)\n    (h₂ : [A, B, C].Pairwise (· ≠ ·)) (h₃ : {A, B, C} ⊂ Finset.Icc 0 9) (h₄ : Odd A ∧ Odd C)\n    (h₅ : ¬3 ∣ B) (h₆ : Nat.digits 10 n = [B, A, B, C, C, A, C, B, A]) :\n    100 * A + 10 * B + C = 129 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c2",
+      "reference": {
+        "theorem_name": "mathd_numbertheory_135",
+        "theorem_hash": "0119718f2c6010b0cd1bc324ae15eb184de47ce3213be54884101187f812d46d",
+        "candidate_index": 122,
+        "proposal_id": "af036268ae0b84ada4c2d78b2ffa6a59086e0c4f82bee3ca00e5996cb8e7031c",
+        "proof_hash": "246904b4141bdd1fa12f1c6789d82a0ef80dd88cfc20779d0646a0ffe9a742e6"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_numbertheory_135",
+          "theorem_hash": "0119718f2c6010b0cd1bc324ae15eb184de47ce3213be54884101187f812d46d",
+          "candidate_index": 52,
+          "proposal_id": "2476e89e96b8cf4bc72cf9a59fb9a9353c30cc362172c6e54df543aaec827a6c",
+          "proof_hash": "fde122a334e8d98145eb082c122400898340d94081464b145a17e91df510f4d7"
+        },
+        {
+          "theorem_name": "mathd_numbertheory_135",
+          "theorem_hash": "0119718f2c6010b0cd1bc324ae15eb184de47ce3213be54884101187f812d46d",
+          "candidate_index": 10,
+          "proposal_id": "2863947c9c5068d02d66cc42bfe8e2c105c3b0c5256dc18bc8fd4ae519103788",
+          "proof_hash": "597b9a8ab7e6871594c0ea2029d413ad6c8269b237fb15683f83f226c3b8a47c"
+        }
+      ],
+      "prefix_source": "norm_num at h₀\nnorm_num at h₆\nnorm_num\nomega",
+      "suffix_source": "norm_num\nnorm_num [Finset.Icc] at h₃\nnorm_num [Nat.digits] at h₆\nsimp_all\nomega",
+      "accepted": "norm_num at h₀\nnorm_num at h₆\nsimp_all\nomega",
+      "pre": "norm_num at h₀\nnorm_num at h₆",
+      "suf": "simp_all\nomega",
+      "top_level_blocks": [
+        2,
+        2
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c1",
+      "theorem": "mathd_numbertheory_150",
+      "statement": "theorem mathd_numbertheory_150 (n : ℕ) (h₀ : ¬Nat.Prime (7 + 30 * n)) : 6 ≤ n := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c3",
+      "reference": {
+        "theorem_name": "mathd_numbertheory_150",
+        "theorem_hash": "e1e8bc13df9715a1fbe249d240be63ea91c88a3c45e03d23a53f4f2f7180950a",
+        "candidate_index": 105,
+        "proposal_id": "ea58e5ceca7e61273d50319469a1d71b7b5cb99c40bcb4516b025a851938e040",
+        "proof_hash": "5317857b55d4cd748dcbf041bfc3e9c062b14c642cd05479dcfc3cd200f93852"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_numbertheory_150",
+          "theorem_hash": "e1e8bc13df9715a1fbe249d240be63ea91c88a3c45e03d23a53f4f2f7180950a",
+          "candidate_index": 49,
+          "proposal_id": "6ba4f668dd5bb40a70407d874ede17acf1e6cd242f989be0efcbdcf3392b4b44",
+          "proof_hash": "83c2ec4a43ac073d89d5d5f2776ebe210e67f741e28ed613aaf173dc9503f382"
+        },
+        {
+          "theorem_name": "mathd_numbertheory_150",
+          "theorem_hash": "e1e8bc13df9715a1fbe249d240be63ea91c88a3c45e03d23a53f4f2f7180950a",
+          "candidate_index": 51,
+          "proposal_id": "2f00c0e520508fd46b265396c4636e537e399954040963c5b82bd7c86d7b5d00",
+          "proof_hash": "f083b2377e8ea5507353d2196d43945767a44b4322ee42d8ec9fe66c0a5b6062"
+        }
+      ],
+      "prefix_source": "by_contra! hn\nnorm_num at h₀\nrevert n\ndecide",
+      "suffix_source": "pb : 0 < 30 := by norm_num\napply le_of_not_gt\nintro hn\nnorm_num at hn\nrevert h₀\nrevert n\ndecide",
+      "accepted": "by_contra! hn\nnorm_num at h₀\nrevert h₀\nrevert n\ndecide",
+      "pre": "by_contra! hn\nnorm_num at h₀",
+      "suf": "revert h₀\nrevert n\ndecide",
+      "top_level_blocks": [
+        2,
+        3
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c1",
+      "theorem": "mathd_numbertheory_150",
+      "statement": "theorem mathd_numbertheory_150 (n : ℕ) (h₀ : ¬Nat.Prime (7 + 30 * n)) : 6 ≤ n := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c3",
+      "reference": {
+        "theorem_name": "mathd_numbertheory_150",
+        "theorem_hash": "e1e8bc13df9715a1fbe249d240be63ea91c88a3c45e03d23a53f4f2f7180950a",
+        "candidate_index": 106,
+        "proposal_id": "fc65fd7b37898f2806d9fd570b9bb9502e5b7f2f9be54c7e43fdb620b1916d24",
+        "proof_hash": "a13acd1c5e93636cf778cd480c935c4776268dc6542c99120f295d3f3719c6ec"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_numbertheory_150",
+          "theorem_hash": "e1e8bc13df9715a1fbe249d240be63ea91c88a3c45e03d23a53f4f2f7180950a",
+          "candidate_index": 39,
+          "proposal_id": "5a36bb3385fa32dbe7928f9866e7b32f381860a36dece295f8da6243e5adbedf",
+          "proof_hash": "72850e2857d233fbee4ee4f3b39fcddaf7bb33ad3df258293f429e0d367f07bb"
+        },
+        {
+          "theorem_name": "mathd_numbertheory_150",
+          "theorem_hash": "e1e8bc13df9715a1fbe249d240be63ea91c88a3c45e03d23a53f4f2f7180950a",
+          "candidate_index": 51,
+          "proposal_id": "2f00c0e520508fd46b265396c4636e537e399954040963c5b82bd7c86d7b5d00",
+          "proof_hash": "f083b2377e8ea5507353d2196d43945767a44b4322ee42d8ec9fe66c0a5b6062"
+        }
+      ],
+      "prefix_source": "apply le_of_not_gt\nintro hn\nnorm_num at hn\nlinarith [Nat.Prime 37]",
+      "suffix_source": "pb : 0 < 30 := by norm_num\napply le_of_not_gt\nintro hn\nnorm_num at hn\nrevert h₀\nrevert n\ndecide",
+      "accepted": "apply le_of_not_gt\nintro hn\nnorm_num at hn\nrevert h₀\nrevert n\ndecide",
+      "pre": "apply le_of_not_gt\nintro hn",
+      "suf": "norm_num at hn\nrevert h₀\nrevert n\ndecide",
+      "top_level_blocks": [
+        2,
+        4
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c2",
+      "theorem": "mathd_numbertheory_150",
+      "statement": "theorem mathd_numbertheory_150 (n : ℕ) (h₀ : ¬Nat.Prime (7 + 30 * n)) : 6 ≤ n := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c3",
+      "reference": {
+        "theorem_name": "mathd_numbertheory_150",
+        "theorem_hash": "e1e8bc13df9715a1fbe249d240be63ea91c88a3c45e03d23a53f4f2f7180950a",
+        "candidate_index": 105,
+        "proposal_id": "ea58e5ceca7e61273d50319469a1d71b7b5cb99c40bcb4516b025a851938e040",
+        "proof_hash": "5317857b55d4cd748dcbf041bfc3e9c062b14c642cd05479dcfc3cd200f93852"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_numbertheory_150",
+          "theorem_hash": "e1e8bc13df9715a1fbe249d240be63ea91c88a3c45e03d23a53f4f2f7180950a",
+          "candidate_index": 62,
+          "proposal_id": "383a2aecb5f1bdd8af640c453f10f2b8abb0f335157ef08dc82d6d87820e4647",
+          "proof_hash": "d0e824fdbde9227891664bf032ace1802da20ed110570df0a17195822f8c320c"
+        },
+        {
+          "theorem_name": "mathd_numbertheory_150",
+          "theorem_hash": "e1e8bc13df9715a1fbe249d240be63ea91c88a3c45e03d23a53f4f2f7180950a",
+          "candidate_index": 17,
+          "proposal_id": "08ff00d65f62ff9b647de91527db782ece2df94966bfd77db63dc3064ef72543",
+          "proof_hash": "da7e93a34fb12de136dea1661186ecf3b172923194a79809a127acab3d992f48"
+        }
+      ],
+      "prefix_source": "by_contra! hn\nnorm_num at h₀\nrevert n h₀\ndecide\n<;> simp_all",
+      "suffix_source": "have : ∀ x : ℕ, x < 6 → (7 + 30 * x) % 3 = 1 → ¬Nat.Prime (7 + 30 * x) := by\n  intro x h₁ h₂\n  exact h₀\nby_contra! h₁\nrevert h₀\nrevert n\ndecide",
+      "accepted": "by_contra! hn\nnorm_num at h₀\nrevert h₀\nrevert n\ndecide",
+      "pre": "by_contra! hn\nnorm_num at h₀",
+      "suf": "revert h₀\nrevert n\ndecide",
+      "top_level_blocks": [
+        2,
+        3
+      ],
+      "split_options": 2,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c3",
+      "theorem": "mathd_numbertheory_150",
+      "statement": "theorem mathd_numbertheory_150 (n : ℕ) (h₀ : ¬Nat.Prime (7 + 30 * n)) : 6 ≤ n := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c1",
+      "reference": {
+        "theorem_name": "mathd_numbertheory_150",
+        "theorem_hash": "e1e8bc13df9715a1fbe249d240be63ea91c88a3c45e03d23a53f4f2f7180950a",
+        "candidate_index": 9,
+        "proposal_id": "cd05e6dd4f15b7dba31d4b815aa4998850e8e66a73f1f973cd5ca040ba0a1ceb",
+        "proof_hash": "3780383d03b66b4fb0bb4c7774352dfb8d8c160084ca833b37717c90a51b475a"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_numbertheory_150",
+          "theorem_hash": "e1e8bc13df9715a1fbe249d240be63ea91c88a3c45e03d23a53f4f2f7180950a",
+          "candidate_index": 34,
+          "proposal_id": "58e86c091b1e2441fd6e2891c94518c2e987cba726217f116d477ff8f797850b",
+          "proof_hash": "98a5bf378e499145ead18c05fd112abb9adc60b61077aacd2873093bf1d566d7"
+        },
+        {
+          "theorem_name": "mathd_numbertheory_150",
+          "theorem_hash": "e1e8bc13df9715a1fbe249d240be63ea91c88a3c45e03d23a53f4f2f7180950a",
+          "candidate_index": 20,
+          "proposal_id": "6ef3ad1bde3c479ecd0919722639f3b5f3b8a875f81f1c60e758b59614546823",
+          "proof_hash": "d9ccb5a33bcae948e31c20a662b0be68f99b2cec2a1e59d482cfd73dc02fad31"
+        }
+      ],
+      "prefix_source": "by_contra! h\nnorm_num at h\nrcases h₀ with (h₀ | h₀) <;> simp_all [Nat.Prime]\n<;> omega",
+      "suffix_source": "by_contra! h\nhave := h₀\nrw [Nat.prime_iff] at this\nrevert this\nrevert h₀\nrevert n\ndecide",
+      "accepted": "by_contra! h\nnorm_num at h\nrevert h₀\nrevert n\ndecide",
+      "pre": "by_contra! h\nnorm_num at h",
+      "suf": "revert h₀\nrevert n\ndecide",
+      "top_level_blocks": [
+        2,
+        3
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c3",
+      "theorem": "mathd_numbertheory_150",
+      "statement": "theorem mathd_numbertheory_150 (n : ℕ) (h₀ : ¬Nat.Prime (7 + 30 * n)) : 6 ≤ n := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c3",
+      "reference": {
+        "theorem_name": "mathd_numbertheory_150",
+        "theorem_hash": "e1e8bc13df9715a1fbe249d240be63ea91c88a3c45e03d23a53f4f2f7180950a",
+        "candidate_index": 105,
+        "proposal_id": "ea58e5ceca7e61273d50319469a1d71b7b5cb99c40bcb4516b025a851938e040",
+        "proof_hash": "5317857b55d4cd748dcbf041bfc3e9c062b14c642cd05479dcfc3cd200f93852"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_numbertheory_150",
+          "theorem_hash": "e1e8bc13df9715a1fbe249d240be63ea91c88a3c45e03d23a53f4f2f7180950a",
+          "candidate_index": 2,
+          "proposal_id": "6e437c2cbae35c693d4c26d758a5be539443871439dc28cce769fa617a546ade",
+          "proof_hash": "8d4056c445df6e2e42ce5ca079d398e838ab5329b5091685a435b519a833b197"
+        },
+        {
+          "theorem_name": "mathd_numbertheory_150",
+          "theorem_hash": "e1e8bc13df9715a1fbe249d240be63ea91c88a3c45e03d23a53f4f2f7180950a",
+          "candidate_index": 20,
+          "proposal_id": "6ef3ad1bde3c479ecd0919722639f3b5f3b8a875f81f1c60e758b59614546823",
+          "proof_hash": "d9ccb5a33bcae948e31c20a662b0be68f99b2cec2a1e59d482cfd73dc02fad31"
+        }
+      ],
+      "prefix_source": "by_contra! hn\nnorm_num at h₀\nrevert n h₀\ndecide",
+      "suffix_source": "by_contra! h\nhave := h₀\nrw [Nat.prime_iff] at this\nrevert this\nrevert h₀\nrevert n\ndecide",
+      "accepted": "by_contra! hn\nnorm_num at h₀\nrevert h₀\nrevert n\ndecide",
+      "pre": "by_contra! hn\nnorm_num at h₀",
+      "suf": "revert h₀\nrevert n\ndecide",
+      "top_level_blocks": [
+        2,
+        3
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c0",
+      "theorem": "mathd_numbertheory_233",
+      "statement": "theorem mathd_numbertheory_233 (b : ZMod (11 ^ 2)) (h₀ : b = 24⁻¹) : b = 116 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c1",
+      "reference": {
+        "theorem_name": "mathd_numbertheory_233",
+        "theorem_hash": "9b400e1efa1c624119949f369187a0944cae591b806c8f8fb1324638e18e501b",
+        "candidate_index": 104,
+        "proposal_id": "fa483418da9abf2e1b3946285acd9d76aededa98e5e1b1c472a1ce00f21ae653",
+        "proof_hash": "da1a5b6bbbe3f2f3316aa6c083a700ed5a63cb917860a3302ca17039a02adfcc"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_numbertheory_233",
+          "theorem_hash": "9b400e1efa1c624119949f369187a0944cae591b806c8f8fb1324638e18e501b",
+          "candidate_index": 12,
+          "proposal_id": "5e90cd5d1d37c6708f1177976fa5c2def09b52c5c9913274306bff14981d8443",
+          "proof_hash": "3364e4a2ef3a6efbd5289da413f131088afc80c338823e49bbc4338f6ba81993"
+        },
+        {
+          "theorem_name": "mathd_numbertheory_233",
+          "theorem_hash": "9b400e1efa1c624119949f369187a0944cae591b806c8f8fb1324638e18e501b",
+          "candidate_index": 32,
+          "proposal_id": "0a10f3a61cb697614cccee2fdf33f2fbb7fe681981157e764a91f13afd713c2b",
+          "proof_hash": "5b003c246a68d05ad551b79379670b4db5ae02a2e6ac16b4097ce92491fff049"
+        }
+      ],
+      "prefix_source": "norm_num\nrw [h₀]\nnorm_num\nrw [← mul_right_inj' (by norm_num : (2 : ZMod (11 ^ 2)) ≠ 0)]\nnorm_num\nrfl",
+      "suffix_source": "have : (11 ^ 2 : ℕ) = 121 := by norm_num\nsubst this\nhave h₁ : (24 : ZMod 121) ≠ 0 := by norm_num\nrw [inv_eq_of_mul_eq_one_right h₁]\nnorm_num\nrfl",
+      "accepted": "norm_num\nrw [h₀]\nnorm_num\nnorm_num\nrfl",
+      "pre": "norm_num\nrw [h₀]\nnorm_num",
+      "suf": "norm_num\nrfl",
+      "top_level_blocks": [
+        3,
+        2
+      ],
+      "split_options": 10,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c3",
+      "theorem": "mathd_numbertheory_233",
+      "statement": "theorem mathd_numbertheory_233 (b : ZMod (11 ^ 2)) (h₀ : b = 24⁻¹) : b = 116 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c1",
+      "reference": {
+        "theorem_name": "mathd_numbertheory_233",
+        "theorem_hash": "9b400e1efa1c624119949f369187a0944cae591b806c8f8fb1324638e18e501b",
+        "candidate_index": 9,
+        "proposal_id": "b4e24efa1d1854b030b403575170038dc6ec86edac73b87ea2657dee7a8f1d34",
+        "proof_hash": "ccbd4764a5c7361770bef28b62a5413cdc643860e119952346118c4680983ef6"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_numbertheory_233",
+          "theorem_hash": "9b400e1efa1c624119949f369187a0944cae591b806c8f8fb1324638e18e501b",
+          "candidate_index": 63,
+          "proposal_id": "6e39017e00396082855fbabb69735dd41142c48c735424595bb91823938ce2f5",
+          "proof_hash": "876ccef23a98fd149919c92164a28daf572cdc363aaa3234838bc15be1be1f49"
+        },
+        {
+          "theorem_name": "mathd_numbertheory_233",
+          "theorem_hash": "9b400e1efa1c624119949f369187a0944cae591b806c8f8fb1324638e18e501b",
+          "candidate_index": 48,
+          "proposal_id": "90357295b9b6ac553a723c2c904fad4cd7b7c6fe8bd7e39f894b2ff68f50e9c1",
+          "proof_hash": "04a9015ca2f63d935b131c5b76608cf3e12645ea91d96f2cb931d6e534b3ecf9"
+        }
+      ],
+      "prefix_source": "norm_cast at h₀\nrw [h₀]\nnorm_cast\nrfl",
+      "suffix_source": "norm_num\nnorm_cast at h₀ ⊢\nnorm_num at h₀ ⊢\nrw [h₀]\nnorm_cast\nnorm_num\nrfl",
+      "accepted": "norm_cast at h₀\nrw [h₀]\nnorm_num\nrfl",
+      "pre": "norm_cast at h₀\nrw [h₀]",
+      "suf": "norm_num\nrfl",
+      "top_level_blocks": [
+        2,
+        2
+      ],
+      "split_options": 2,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c0",
+      "theorem": "mathd_numbertheory_321",
+      "statement": "theorem mathd_numbertheory_321 (n : ZMod 1399) (h₁ : n = 160⁻¹) : n = 1058 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "mathd_numbertheory_321",
+        "theorem_hash": "80dd0bbd2eeb0ab2c368370395a588ddd5a9140f658b6b64ba473576df93d05d",
+        "candidate_index": 33,
+        "proposal_id": "85faf9e2fdf1196b59a362ecc92d1c5388053cb6c6a6a33e3da3f73d5a74f29c",
+        "proof_hash": "5935e7a2f8b710541a90c3d4896f9e35c1ad80228bf5df99a5a2cbe5876d7890"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_numbertheory_321",
+          "theorem_hash": "80dd0bbd2eeb0ab2c368370395a588ddd5a9140f658b6b64ba473576df93d05d",
+          "candidate_index": 18,
+          "proposal_id": "1d7f9f3058f43b843c0a9941022a794dd8a16c66dfc94df23a6427e73eb9edf7",
+          "proof_hash": "1543b98a9e1c6226b90bec3403e04d5a6c5b151e64b8e3eae49db5acf1d1ca75"
+        },
+        {
+          "theorem_name": "mathd_numbertheory_321",
+          "theorem_hash": "80dd0bbd2eeb0ab2c368370395a588ddd5a9140f658b6b64ba473576df93d05d",
+          "candidate_index": 24,
+          "proposal_id": "17a9fb021b0c8bc3f3167340029d46a050dbc11d7452f38152dd02f5455c65fa",
+          "proof_hash": "06c9a4f1ffd010c06704630959e465087526aab25928bf0ad20f0cdc6b38a660"
+        }
+      ],
+      "prefix_source": "rw [h₁]\napply Eq.symm\nrw [← mul_right_inj' two_ne_zero]\nnorm_num\nrfl",
+      "suffix_source": "have : 160 * 1058 = 160 * 1058 := by rfl\nsimp_all only [ZMod.intCast_eq_intCast_iff, Int.ofNat_eq_coe, Int.cast_ofNat,\n  Int.cast_mul, Int.cast_add, Int.cast_one, Int.cast_sub, Int.cast_succ, Int.cast_zero]\nnorm_num\nrfl",
+      "accepted": "rw [h₁]\napply Eq.symm\nnorm_num\nrfl",
+      "pre": "rw [h₁]\napply Eq.symm",
+      "suf": "norm_num\nrfl",
+      "top_level_blocks": [
+        2,
+        2
+      ],
+      "split_options": 6,
+      "absent64": false,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c0",
+      "theorem": "mathd_numbertheory_321",
+      "statement": "theorem mathd_numbertheory_321 (n : ZMod 1399) (h₁ : n = 160⁻¹) : n = 1058 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "mathd_numbertheory_321",
+        "theorem_hash": "80dd0bbd2eeb0ab2c368370395a588ddd5a9140f658b6b64ba473576df93d05d",
+        "candidate_index": 104,
+        "proposal_id": "4c753819ea017c2ce04ed8f9df958d95a0b99871127a15ea12793888c601c4ba",
+        "proof_hash": "e9d0b1e5861cbc5161e713d68f9668db902be12b8758a939bdf500e2893bce58"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_numbertheory_321",
+          "theorem_hash": "80dd0bbd2eeb0ab2c368370395a588ddd5a9140f658b6b64ba473576df93d05d",
+          "candidate_index": 49,
+          "proposal_id": "3455ed5b85cb9d96852f2c58e2e8a5c0b3383250ae05e7460f4cc4660baedefb",
+          "proof_hash": "391608c989aed8c197033fb3550293c4bae283df52b9937116f74e1c61c431e8"
+        },
+        {
+          "theorem_name": "mathd_numbertheory_321",
+          "theorem_hash": "80dd0bbd2eeb0ab2c368370395a588ddd5a9140f658b6b64ba473576df93d05d",
+          "candidate_index": 24,
+          "proposal_id": "17a9fb021b0c8bc3f3167340029d46a050dbc11d7452f38152dd02f5455c65fa",
+          "proof_hash": "06c9a4f1ffd010c06704630959e465087526aab25928bf0ad20f0cdc6b38a660"
+        }
+      ],
+      "prefix_source": "norm_num\nrw [h₁]\nnorm_num\napply Eq.symm\nrw [← mul_right_inj' two_ne_zero]\nnorm_num\nring_nf\nrfl",
+      "suffix_source": "have : 160 * 1058 = 160 * 1058 := by rfl\nsimp_all only [ZMod.intCast_eq_intCast_iff, Int.ofNat_eq_coe, Int.cast_ofNat,\n  Int.cast_mul, Int.cast_add, Int.cast_one, Int.cast_sub, Int.cast_succ, Int.cast_zero]\nnorm_num\nrfl",
+      "accepted": "norm_num\nrw [h₁]\nnorm_num\nrfl",
+      "pre": "norm_num\nrw [h₁]",
+      "suf": "norm_num\nrfl",
+      "top_level_blocks": [
+        2,
+        2
+      ],
+      "split_options": 7,
+      "absent64": true,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c0",
+      "theorem": "mathd_numbertheory_321",
+      "statement": "theorem mathd_numbertheory_321 (n : ZMod 1399) (h₁ : n = 160⁻¹) : n = 1058 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c3",
+      "reference": {
+        "theorem_name": "mathd_numbertheory_321",
+        "theorem_hash": "80dd0bbd2eeb0ab2c368370395a588ddd5a9140f658b6b64ba473576df93d05d",
+        "candidate_index": 61,
+        "proposal_id": "706b77ce6635eb680b2d6f7649d97cfdc3e8b37b68a369b67d3c8a162762399a",
+        "proof_hash": "8e09a7f9e53ee709cf6f15b67a234cfdd952c535a8244e1198ec1dfde3838fb4"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_numbertheory_321",
+          "theorem_hash": "80dd0bbd2eeb0ab2c368370395a588ddd5a9140f658b6b64ba473576df93d05d",
+          "candidate_index": 49,
+          "proposal_id": "3455ed5b85cb9d96852f2c58e2e8a5c0b3383250ae05e7460f4cc4660baedefb",
+          "proof_hash": "391608c989aed8c197033fb3550293c4bae283df52b9937116f74e1c61c431e8"
+        },
+        {
+          "theorem_name": "mathd_numbertheory_321",
+          "theorem_hash": "80dd0bbd2eeb0ab2c368370395a588ddd5a9140f658b6b64ba473576df93d05d",
+          "candidate_index": 24,
+          "proposal_id": "17a9fb021b0c8bc3f3167340029d46a050dbc11d7452f38152dd02f5455c65fa",
+          "proof_hash": "06c9a4f1ffd010c06704630959e465087526aab25928bf0ad20f0cdc6b38a660"
+        }
+      ],
+      "prefix_source": "norm_num\nrw [h₁]\nnorm_num\napply Eq.symm\nrw [← mul_right_inj' two_ne_zero]\nnorm_num\nring_nf\nrfl",
+      "suffix_source": "have : 160 * 1058 = 160 * 1058 := by rfl\nsimp_all only [ZMod.intCast_eq_intCast_iff, Int.ofNat_eq_coe, Int.cast_ofNat,\n  Int.cast_mul, Int.cast_add, Int.cast_one, Int.cast_sub, Int.cast_succ, Int.cast_zero]\nnorm_num\nrfl",
+      "accepted": "norm_num\nrw [h₁]\nnorm_num\nnorm_num\nrfl",
+      "pre": "norm_num\nrw [h₁]\nnorm_num",
+      "suf": "norm_num\nrfl",
+      "top_level_blocks": [
+        3,
+        2
+      ],
+      "split_options": 7,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c2",
+      "theorem": "mathd_numbertheory_321",
+      "statement": "theorem mathd_numbertheory_321 (n : ZMod 1399) (h₁ : n = 160⁻¹) : n = 1058 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "mathd_numbertheory_321",
+        "theorem_hash": "80dd0bbd2eeb0ab2c368370395a588ddd5a9140f658b6b64ba473576df93d05d",
+        "candidate_index": 1,
+        "proposal_id": "ae7991bf338c55bcc2775c57a196c13b9e1477167af3573b57cdc1eebe64263f",
+        "proof_hash": "82875e186e3843dc6e132196a22f49cca48a3a3eac0cfd7a1dff23d323c938c0"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_numbertheory_321",
+          "theorem_hash": "80dd0bbd2eeb0ab2c368370395a588ddd5a9140f658b6b64ba473576df93d05d",
+          "candidate_index": 13,
+          "proposal_id": "ce211af539184c0337be0e11848103c92d34497e81fda073f25c76bbec90f56d",
+          "proof_hash": "7dae4732b5e7e295d94340b62799828a94249b50efcf1b7d64d2cf5a4a7140ef"
+        },
+        {
+          "theorem_name": "mathd_numbertheory_321",
+          "theorem_hash": "80dd0bbd2eeb0ab2c368370395a588ddd5a9140f658b6b64ba473576df93d05d",
+          "candidate_index": 32,
+          "proposal_id": "96c701ba317c4bd638963a516b6067a951a193c924fbe8e2d384bd1e09334c6b",
+          "proof_hash": "67402db00843086c39b5e845ffc7636975a7ea4f3ed3cf71253a00a15e27395b"
+        }
+      ],
+      "prefix_source": "rw [h₁]\napply Eq.symm\napply Eq.symm\nrw [mul_comm]\napply Eq.symm\nnorm_cast",
+      "suffix_source": "have h₂ : (160 : ZMod 1399) ≠ 0 := by\n  norm_num\nnorm_num at h₁\nrw [h₁]\nnorm_num\nrfl",
+      "accepted": "rw [h₁]\napply Eq.symm\napply Eq.symm\nnorm_num\nrfl",
+      "pre": "rw [h₁]\napply Eq.symm\napply Eq.symm",
+      "suf": "norm_num\nrfl",
+      "top_level_blocks": [
+        3,
+        2
+      ],
+      "split_options": 3,
+      "absent64": false,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c2",
+      "theorem": "mathd_numbertheory_321",
+      "statement": "theorem mathd_numbertheory_321 (n : ZMod 1399) (h₁ : n = 160⁻¹) : n = 1058 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "mathd_numbertheory_321",
+        "theorem_hash": "80dd0bbd2eeb0ab2c368370395a588ddd5a9140f658b6b64ba473576df93d05d",
+        "candidate_index": 33,
+        "proposal_id": "85faf9e2fdf1196b59a362ecc92d1c5388053cb6c6a6a33e3da3f73d5a74f29c",
+        "proof_hash": "5935e7a2f8b710541a90c3d4896f9e35c1ad80228bf5df99a5a2cbe5876d7890"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_numbertheory_321",
+          "theorem_hash": "80dd0bbd2eeb0ab2c368370395a588ddd5a9140f658b6b64ba473576df93d05d",
+          "candidate_index": 13,
+          "proposal_id": "ce211af539184c0337be0e11848103c92d34497e81fda073f25c76bbec90f56d",
+          "proof_hash": "7dae4732b5e7e295d94340b62799828a94249b50efcf1b7d64d2cf5a4a7140ef"
+        },
+        {
+          "theorem_name": "mathd_numbertheory_321",
+          "theorem_hash": "80dd0bbd2eeb0ab2c368370395a588ddd5a9140f658b6b64ba473576df93d05d",
+          "candidate_index": 32,
+          "proposal_id": "96c701ba317c4bd638963a516b6067a951a193c924fbe8e2d384bd1e09334c6b",
+          "proof_hash": "67402db00843086c39b5e845ffc7636975a7ea4f3ed3cf71253a00a15e27395b"
+        }
+      ],
+      "prefix_source": "rw [h₁]\napply Eq.symm\napply Eq.symm\nrw [mul_comm]\napply Eq.symm\nnorm_cast",
+      "suffix_source": "have h₂ : (160 : ZMod 1399) ≠ 0 := by\n  norm_num\nnorm_num at h₁\nrw [h₁]\nnorm_num\nrfl",
+      "accepted": "rw [h₁]\napply Eq.symm\nnorm_num\nrfl",
+      "pre": "rw [h₁]\napply Eq.symm",
+      "suf": "norm_num\nrfl",
+      "top_level_blocks": [
+        2,
+        2
+      ],
+      "split_options": 3,
+      "absent64": false,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c2",
+      "theorem": "mathd_numbertheory_321",
+      "statement": "theorem mathd_numbertheory_321 (n : ZMod 1399) (h₁ : n = 160⁻¹) : n = 1058 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "mathd_numbertheory_321",
+        "theorem_hash": "80dd0bbd2eeb0ab2c368370395a588ddd5a9140f658b6b64ba473576df93d05d",
+        "candidate_index": 104,
+        "proposal_id": "4c753819ea017c2ce04ed8f9df958d95a0b99871127a15ea12793888c601c4ba",
+        "proof_hash": "e9d0b1e5861cbc5161e713d68f9668db902be12b8758a939bdf500e2893bce58"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_numbertheory_321",
+          "theorem_hash": "80dd0bbd2eeb0ab2c368370395a588ddd5a9140f658b6b64ba473576df93d05d",
+          "candidate_index": 60,
+          "proposal_id": "eacc811e2d2209251b9cde6b379ddce4b297fa01e6310193aa668260731f7484",
+          "proof_hash": "67c359975f5591e7ad3beb9f8f5b77933f88548be8124d63b280e0da6c35ff82"
+        },
+        {
+          "theorem_name": "mathd_numbertheory_321",
+          "theorem_hash": "80dd0bbd2eeb0ab2c368370395a588ddd5a9140f658b6b64ba473576df93d05d",
+          "candidate_index": 32,
+          "proposal_id": "96c701ba317c4bd638963a516b6067a951a193c924fbe8e2d384bd1e09334c6b",
+          "proof_hash": "67402db00843086c39b5e845ffc7636975a7ea4f3ed3cf71253a00a15e27395b"
+        }
+      ],
+      "prefix_source": "norm_num\nrw [h₁]\nhave : (160 : ZMod 1399) ≠ 0 := by norm_num\nrw [inv_eq_of_mul_eq_one_right this]\nnorm_num\nrfl",
+      "suffix_source": "have h₂ : (160 : ZMod 1399) ≠ 0 := by\n  norm_num\nnorm_num at h₁\nrw [h₁]\nnorm_num\nrfl",
+      "accepted": "norm_num\nrw [h₁]\nnorm_num\nrfl",
+      "pre": "norm_num\nrw [h₁]",
+      "suf": "norm_num\nrfl",
+      "top_level_blocks": [
+        2,
+        2
+      ],
+      "split_options": 2,
+      "absent64": false,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c0",
+      "theorem": "mathd_numbertheory_353",
+      "statement": "theorem mathd_numbertheory_353 (s : ℕ) (h₀ : s = ∑ k in Finset.Icc 2010 4018, k) : s % 2009 = 0 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c3",
+      "reference": {
+        "theorem_name": "mathd_numbertheory_353",
+        "theorem_hash": "87be57349b0a0365889ddb43f08de493645fe03529bd8318c13008bfcd8bc099",
+        "candidate_index": 73,
+        "proposal_id": "a831b50a247befcccbc01f2b303c520fbe9965492bd082a7ea62852328996635",
+        "proof_hash": "a406cd9a292f966eb4af713257e9dc87249f02984483642a037871d725ba96c1"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_numbertheory_353",
+          "theorem_hash": "87be57349b0a0365889ddb43f08de493645fe03529bd8318c13008bfcd8bc099",
+          "candidate_index": 48,
+          "proposal_id": "2891348c35b05c6179196802f757e83ee7932938483762446ab049cb9ff7cf0e",
+          "proof_hash": "e2de064c710857397617ee3e540991b1f60d42a191caf0f89ac7e940a0ea71db"
+        },
+        {
+          "theorem_name": "mathd_numbertheory_353",
+          "theorem_hash": "87be57349b0a0365889ddb43f08de493645fe03529bd8318c13008bfcd8bc099",
+          "candidate_index": 32,
+          "proposal_id": "7acaf36e1a6452d86a8982921b1a5bf9265275668846085da2f0aad5982260c2",
+          "proof_hash": "86cc4c1ad9b8bde8f2684d32aa3acfb9848e4787ed3733fbf5a8ffb399bdb4cb"
+        }
+      ],
+      "prefix_source": "norm_num at h₀\nrw [h₀]\ndecide\n<;> rfl",
+      "suffix_source": "simp only [Finset.Icc, Finset.sum_range, add_right_eq_self, add_left_eq_self, add_zero,\n  Finset.sum_range, add_right_eq_self, add_left_eq_self, add_zero, add_zero, add_zero] at h₀\nnorm_num at h₀\napply Eq.symm\nnorm_num\nrfl",
+      "accepted": "norm_num at h₀\nrw [h₀]\napply Eq.symm\nnorm_num\nrfl",
+      "pre": "norm_num at h₀\nrw [h₀]",
+      "suf": "apply Eq.symm\nnorm_num\nrfl",
+      "top_level_blocks": [
+        2,
+        3
+      ],
+      "split_options": 1,
+      "absent64": true,
+      "absent128": true,
+      "unsolved128": false
+    },
+    {
+      "arm": "c1",
+      "theorem": "mathd_numbertheory_765",
+      "statement": "theorem mathd_numbertheory_765 (x : ℤ) (h₀ : x < 0) (h₁ : 24 * x % 1199 = 15) : x ≤ -449 := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c1",
+      "reference": {
+        "theorem_name": "mathd_numbertheory_765",
+        "theorem_hash": "3f0b91904db5c07495b14659755e2d53ae66555798d09ddf590755624100a456",
+        "candidate_index": 56,
+        "proposal_id": "14c5df141b03fcfd1d0b8f5205c1717741eb1544e13a0bc13ac858a910fa5801",
+        "proof_hash": "23133ef278c2358062eb329dda8fb47667e62cdb46394dc5489183f8de29e4bc"
+      },
+      "sources": [
+        {
+          "theorem_name": "mathd_numbertheory_765",
+          "theorem_hash": "3f0b91904db5c07495b14659755e2d53ae66555798d09ddf590755624100a456",
+          "candidate_index": 58,
+          "proposal_id": "a351780eb944f96f486dd461b02285c2e70f13b67b29f01113eaf21d7025f230",
+          "proof_hash": "860b2b7b368353a9321f7f231a52fceaa59df5d5b5dd8440272638f97bfc94a0"
+        },
+        {
+          "theorem_name": "mathd_numbertheory_765",
+          "theorem_hash": "3f0b91904db5c07495b14659755e2d53ae66555798d09ddf590755624100a456",
+          "candidate_index": 48,
+          "proposal_id": "d51ffe90756e132a8f0c90306ffcd59bde48e5da65738a8601559635c232692b",
+          "proof_hash": "eab3a044cd9c13913619ad1b309f590161aa8028efdca20cb2d2107c4da915a6"
+        }
+      ],
+      "prefix_source": "apply le_of_not_lt\nintro h\nnorm_num [mul_mod, Int.mod_eq_of_lt h₀] at h₁\nomega",
+      "suffix_source": "norm_num\nrw [← Int.mod_add_div (24 * x) 1199] at h₁\nnorm_num at h₁\nomega",
+      "accepted": "apply le_of_not_lt\nintro h\nnorm_num at h₁\nomega",
+      "pre": "apply le_of_not_lt\nintro h",
+      "suf": "norm_num at h₁\nomega",
+      "top_level_blocks": [
+        2,
+        2
+      ],
+      "split_options": 1,
+      "absent64": false,
+      "absent128": false,
+      "unsolved128": false
+    },
+    {
+      "arm": "c0",
+      "theorem": "numbertheory_notequiv2i2jasqbsqdiv8",
+      "statement": "theorem numbertheory_notequiv2i2jasqbsqdiv8 :\n    ¬∀ a b : ℤ, (∃ i j, a = 2 * i ∧ b = 2 * j) ↔ ∃ k, a ^ 2 + b ^ 2 = 8 * k := by\n",
+      "context": "import MiniF2F.Minif2fImport\n  open BigOperators Real Nat Topology\n",
+      "reference_arm": "c0",
+      "reference": {
+        "theorem_name": "numbertheory_notequiv2i2jasqbsqdiv8",
+        "theorem_hash": "76e29e7ba6795bcb71dbfbf8b9898931b4a6e7c507146b7bf76c755431146bee",
+        "candidate_index": 47,
+        "proposal_id": "3bd7b9940eca590be0bfdef4ce0fd2d20705c29a1c2b4e7497afce6a1de42556",
+        "proof_hash": "f7595ac2732b3745d04677311bb58d4ce3738d3c39f3f3f34c2936825819b400"
+      },
+      "sources": [
+        {
+          "theorem_name": "numbertheory_notequiv2i2jasqbsqdiv8",
+          "theorem_hash": "76e29e7ba6795bcb71dbfbf8b9898931b4a6e7c507146b7bf76c755431146bee",
+          "candidate_index": 18,
+          "proposal_id": "aee93a9c26f0c5b69911e2dbb83d0f67d64d3c0056196350f1635f982d673c15",
+          "proof_hash": "2797146ccea8ffd101d8dc116e8a70d767216172947a168c08436910b7536574"
+        },
+        {
+          "theorem_name": "numbertheory_notequiv2i2jasqbsqdiv8",
+          "theorem_hash": "76e29e7ba6795bcb71dbfbf8b9898931b4a6e7c507146b7bf76c755431146bee",
+          "candidate_index": 27,
+          "proposal_id": "f7f7701835d68a08c5c63f009e99c492957322313a23784438232cce3f37dde6",
+          "proof_hash": "7219543665e5ca5573e0f803b47152cda642a0ef34b9b3943267aaf8203692e6"
+        }
+      ],
+      "prefix_source": "intro h\nhave h₁ := h 0 2\nhave h₂ := h 0 4\nsimp_all",
+      "suffix_source": "intro h\nhave h₁ := h 2 2\nsimp at h₁\ncases h₁ with\n| intro k hk =>\n  have h₂ := hk\n  simp at h₂\n  omega",
+      "accepted": "intro h\nhave h₁ := h 0 2\nsimp at h₁\ncases h₁ with\n| intro k hk =>\n  have h₂ := hk\n  simp at h₂\n  omega",
+      "pre": "intro h\nhave h₁ := h 0 2",
+      "suf": "simp at h₁\ncases h₁ with\n| intro k hk =>\n  have h₂ := hk\n  simp at h₂\n  omega",
+      "top_level_blocks": [
+        2,
+        3
+      ],
+      "split_options": 2,
+      "absent64": false,
+      "absent128": false,
+      "unsolved128": false
+    }
+  ]
+}

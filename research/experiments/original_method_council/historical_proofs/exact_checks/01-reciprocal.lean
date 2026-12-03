@@ -1,0 +1,17 @@
+import Mathlib
+import Aesop
+
+set_option maxHeartbeats 0
+
+open BigOperators Real Nat Topology Rat
+
+theorem mathd_algebra_493 (f : ℝ → ℝ) (h₀ : ∀ x, f x = x ^ 2 - 4 * Real.sqrt x + 1) :
+    f (f 4) = 70 := by
+  rw [h₀]
+  norm_num
+  norm_num
+  rw [h₀]
+  norm_num
+  rw [h₁]
+  norm_num
+#print axioms mathd_algebra_493

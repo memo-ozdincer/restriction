@@ -1,0 +1,61 @@
+/Users/memoozdincer/Documents/Research/human/rrl/research/experiments/original_method_council/historical_proofs/local_checks/09-reciprocal/candidate.lean:22:34: error: linarith failed to find a contradiction
+case h1.h
+x y z : ℝ
+h₀ : x ≠ 0
+h₁ : 2 * x = 5 * y
+h₂ : 7 * y = 10 * z
+a✝ : x < 25 * z / 35
+⊢ False
+failed
+/Users/memoozdincer/Documents/Research/human/rrl/research/experiments/original_method_council/historical_proofs/local_checks/09-reciprocal/candidate.lean:38:42: error: linarith failed to find a contradiction
+case h1.h
+x y z : ℝ
+h₀ : x ≠ 0
+h₁ : 2 * x = 5 * y
+h₂ : 7 * y = 10 * z
+hx : x = 25 * z / 35
+hy : y = 20 * z / 35
+hz : z = z
+this✝¹¹ : 2 * (2 * x) = 2 * (5 * y)
+this✝¹⁰ : 4 * x = 10 * y
+this✝⁹ : 4 * (4 * x) = 4 * (10 * y)
+this✝⁸ : 16 * x = 40 * y
+this✝⁷ : 16 * (7 * y) = 16 * (10 * z)
+this✝⁶ : 112 * y = 160 * z
+this✝⁵ : y = 160 / 112 * z
+this✝⁴ : y = 20 / 14 * z
+this✝³ : y = 10 / 7 * z
+this✝² : x = 5 / 2 * y
+this✝¹ : x = 5 / 2 * (10 / 7 * z)
+this✝ : x = 50 / 14 * z
+this : x = 25 / 7 * z
+a✝ : z / x < z / (25 / 7 * z)
+⊢ False
+failed
+/Users/memoozdincer/Documents/Research/human/rrl/research/experiments/original_method_council/historical_proofs/local_checks/09-reciprocal/candidate.lean:39:30: error: linarith failed to find a contradiction
+case h1.h
+x y z : ℝ
+h₀ : x ≠ 0
+h₁ : 2 * x = 5 * y
+h₂ : 7 * y = 10 * z
+hx : x = 25 * z / 35
+hy : y = 20 * z / 35
+hz : z = z
+this✝¹² : 2 * (2 * x) = 2 * (5 * y)
+this✝¹¹ : 4 * x = 10 * y
+this✝¹⁰ : 4 * (4 * x) = 4 * (10 * y)
+this✝⁹ : 16 * x = 40 * y
+this✝⁸ : 16 * (7 * y) = 16 * (10 * z)
+this✝⁷ : 112 * y = 160 * z
+this✝⁶ : y = 160 / 112 * z
+this✝⁵ : y = 20 / 14 * z
+this✝⁴ : y = 10 / 7 * z
+this✝³ : x = 5 / 2 * y
+this✝² : x = 5 / 2 * (10 / 7 * z)
+this✝¹ : x = 50 / 14 * z
+this✝ : x = 25 / 7 * z
+this : z / x = z / (25 / 7 * z)
+a✝ : z / x < 7 / 25
+⊢ False
+failed
+'mathd_algebra_33' depends on axioms: [propext, Classical.choice, Quot.sound, sorryAx]
