@@ -3,6 +3,10 @@
 Last updated 2026-12-03
 
 
+## Using timing freedom to certify real routes
+
+Exact four-wire routing costs can lower-bound the swap cost remaining in a larger circuit. On QASMBench’s ten-wire adder the method certified the 21-swap optimum in 810 A* expansions, against 713,309 with the same search and a geometry bound. The SAT circuit also benefited; setup outweighed the smaller pruning gains on the DNN and HHL examples. On the next published adder, width 28, the bound was loose. All counts use fixed input placement, a line and a prescribed gate order. [Study, exact paths and controls](research/experiments/consequence_routing/README.md).
+
 ## Open problems and solver weak points
 
 A complete 95-schedule sorting-network census revises the earlier necessity claim. A single retiming recovers the gate lost by pruning. On the published 159-word constant-weight code, two-word exchanges opened 14 new components with 211,756 states, all exhausted without an immediate improvement. An independently certified Sokoban deadlock precedes the apparent 25/27 near miss by 80 pushes. The native solver recreated the four-box trap in all eight fresh seeds. Pruning yielded zero solves, as did 20 alternatives from immediately before the certified failure. Blind action voting in the frozen circuit policy improved on greedy decoding, but full-rollout portfolios and ordinary beam search found more optimal circuits. [Cross-domain evidence and limits](research/OPEN_PROBLEM_CONTRIBUTION_2026-12-03.md).
