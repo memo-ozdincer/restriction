@@ -12,7 +12,7 @@ constexpr Map identity=1ULL+(1ULL<<7)+(1ULL<<14)+(1ULL<<21)+(1ULL<<28)+(1ULL<<35
 Map apply(Map m,int c,int t){ return m^(((m>>(6*c))&63ULL)<<(6*t));}
 struct Entry{uint8_t gate,depth;};
 using Ball=unordered_map<Map,Entry>;
-struct Stats{uint64_t calls=0,lookups=0,excluded=0;};
+struct Stats{uint64_t calls=0,lookups=0,excluded=0,nodes=0,lmc=0;};
 Ball build(){
  Ball ball;vector<Map> layer={identity};ball.emplace(identity,Entry{0,0});ball.reserve(300000);
  for(int d=1;d<=4;++d){
@@ -51,8 +51,25 @@ bool solve(Map m,int cap,const Ball& ball,Stats& st,Seq& path){
  return false;
 }
 #include "bound.hpp"
-bool descend(Map m,int budget,int prev,bool hard,const Ball& ball,Stats& st,Seq& witness) {
- if (bound<6>(m,hard)>budget){st.excluded++;return false;}
+#include "lmc.hpp"
+std::unordered_map<Map,int> lmc_cache;
+bool prune_budget(Map m,int budget,int mode,Stats& st){
+ if(mode<4)return bound<6>(m,mode==3)>budget;
+ auto mt=transpose_map<6>(m);
+ if(std::max(directional_bound<6>(m,false),directional_bound<6>(mt,false))>budget)return true;
+ if(mode==4 || mode==6 || mode==8){
+   if(std::max(directional_bound<6>(m,true),directional_bound<6>(mt,true))>budget)return true;
+   if(mode==4)return false;
+ }
+ if(mode>=7){auto it=lmc_cache.find(m);if(it!=lmc_cache.end())return it->second>budget;}
+ ++st.lmc;
+ int v=lmc_bound<6>(m,mt);
+ if(mode>=7)lmc_cache.emplace(m,v);
+ return v>budget;
+}
+bool descend(Map m,int budget,int prev,int mode,const Ball& ball,Stats& st,Seq& witness) {
+ ++st.nodes;
+ if (prune_budget(m,budget,mode,st)){st.excluded++;return false;}
  if (budget<=4){
    st.lookups++;
    auto it=ball.find(m);
@@ -64,14 +81,14 @@ bool descend(Map m,int budget,int prev,bool hard,const Ball& ball,Stats& st,Seq&
  for(int c=0;c<6;c++)for(int t=0;t<6;t++)if(c!=t){
    int g=8*c+t;
    if(g==prev || (g<prev && c!=prev%8 && t!=prev/8))continue;
-   if(descend(apply(m,c,t),budget-1,g,hard,ball,st,witness)){witness.push_back(g);return true;}
+   if(descend(apply(m,c,t),budget-1,g,mode,ball,st,witness)){witness.push_back(g);return true;}
  }
  return false;
 }
-bool deep_solve(Map m,int cap,bool hard,const Ball& ball,Stats& st,Seq& witness){
+bool deep_solve(Map m,int cap,int mode,const Ball& ball,Stats& st,Seq& witness){
  ++st.calls;
  for(int d=std::min(cap,4);d<=cap;d++)
-   if(descend(m,d,-1,hard,ball,st,witness))return true;
+   if(descend(m,d,-1,mode,ball,st,witness))return true;
  return false;
 }
 struct Edit{Seq picked,insert;int gain=0;};
@@ -97,7 +114,7 @@ Edit sweep(const Seq& seq,int mode,const Ball& ball,Stats& st){
        int lb=max(rows,__builtin_popcount(unsigned(cols)));
        if(lb>cap){st.excluded++;continue;}
      }
-     if(mode>=2){if(!deep_solve(m,cap,mode==3,ball,st,witness))continue;}
+     if(mode>=2){if(!deep_solve(m,cap,mode,ball,st,witness))continue;}
      else if(!solve(m,cap,ball,st,witness))continue;
      Seq projected;for(int w:witness)projected.push_back(8*global[w/8]+global[w%8]);
      best={Seq(selection.begin(),selection.begin()+length),move(projected),length-int(witness.size())};
@@ -110,7 +127,7 @@ int main(){
  cout<<"READY "<<ball.size()<<" "<<chrono::duration<double>(Clock::now()-start).count()<<endl;
  int mode,n;
  while(cin>>mode>>n){
-   Seq seq(n);for(auto&g:seq)cin>>g;Stats st;auto t=Clock::now();int edits=0;
+   lmc_cache.clear();Seq seq(n);for(auto&g:seq)cin>>g;Stats st;auto t=Clock::now();int edits=0;
    while(true){
      Edit e=sweep(seq,mode,ball,st);if(!e.gain)break;
      Seq next;size_t j=0;
@@ -121,6 +138,7 @@ int main(){
      seq=move(next);edits++;
    }
    cout<<edits<<" "<<st.calls<<" "<<st.lookups<<" "<<st.excluded<<" "<<chrono::duration<double>(Clock::now()-t).count();
+   if(mode>=4)cout<<" "<<st.nodes<<" "<<st.lmc;
    for(int g:seq)cout<<" "<<g;cout<<endl;
  }
 }

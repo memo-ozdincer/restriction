@@ -49,4 +49,20 @@ python3 six.py --deep --after-reverse
 
 Bu, Fan and Joo's LMC bound is stronger overall than missing-control alone. We transcribed Theorem 5.3 and exhaustively compared both with BFS on all 20,160 four-wire maps. We did not locate an author implementation. The theorem's transpose-strengthened form matched 13,684 optima (67.88%). Using one orientation for the middle-gate term reproduced every cell of the authors' Figure XI, including 13,648 exact bounds (67.70%). These two versions differ on 36 five-gate maps. This diagnoses how to reproduce the table without making assumptions about the authors' code. [Minimum Synthesis Cost of CNOT Circuits](https://arxiv.org/pdf/2408.07898)
 
-The pointwise maximum of missing-control and LMC matched **15,844 optima (78.59%)** under either version. Against the stronger, literal theorem, missing-control was strictly higher on 2,256 maps and lower on 5,784. It certified 2,160 optima that LMC missed. For example, using row bitmasks [1, 6, 5, 11], LMC gives 3, missing-control gives 4, and BFS proves 4. Run `python3 published.py` to reproduce the full comparisons. This establishes complementary certificates for four wires. The six-wire timing comparison above used changed-wire pruning as the control, so the runtime advantage against LMC and other published approaches remains open.
+The pointwise maximum of missing-control and LMC matched **15,844 optima (78.59%)** under either version. Against the stronger, literal theorem, missing-control was strictly higher on 2,256 maps and lower on 5,784. It certified 2,160 optima that LMC missed. For example, using row bitmasks [1, 6, 5, 11], LMC gives 3, missing-control gives 4, and BFS proves 4. Run `python3 published.py` to reproduce the full comparisons. This establishes complementary certificates for four wires. The next comparison measures the runtime consequence against LMC on the same real six-wire searches.
+
+### Does combining the bounds help a working compiler?
+
+All solvers saw the same 773 drafts, tested the same windows, returned exactly the same gate sequences as the registered radius-eight corpus and agreed with each target on all 256 inputs. We implemented the literal LMC theorem in C++ with bitpacked support graphs and binary elimination. The four-wire C++ verification independently matches the Python enumeration's exact counts. All arms first test the inexpensive changed-wire bound. In the combined arm the missing-control test can prune a search node before the solver pays for the LMC test.
+
+| Bound, after shared cheap test | Search nodes | Expensive LMC evaluations | BFS hash lookups | Native seconds, forward / reversed arm order |
+|---|---:|---:|---:|---:|
+| Missing-control | 2,159,676 | 0 | 4,733 | 0.092 / 0.070 |
+| LMC | 4,548,646 | 1,883,360 | 29,144 | 0.311 / 0.313 |
+| Missing-control then LMC | 1,024,045 | 65,141 | 2,081 | 0.058 / 0.058 |
+| LMC, per-draft cache | 4,548,646 | 1,409,495 | 29,144 | 0.299 / 0.294 |
+| Missing-control then LMC, per-draft cache | 1,024,045 | 50,416 | 2,081 | 0.057 / 0.057 |
+
+Against cached LMC, the combined search took about one-fifth the native time and reduced independently measured end-to-end time from 0.342–0.346 s to 0.085–0.086 s. Here LMC by itself certifies more global four-wire optima, yet missing-control is better at excluding the six-wire states encountered by this local compiler. The bounds together work best. These timings concern the C++ implementation and frozen proposal distribution measured here. No comparison to a tuned external synthesis package was performed.
+
+Run `python3 benchmark_lmc.py` for paired timings, pointwise equality against the saved corpus, and full circuit verification. Per-draft counters live in `benchmark_lmc.json.gz`. The cache resets once per draft and is shared across all windows in that draft.
