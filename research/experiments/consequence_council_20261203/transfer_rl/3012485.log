@@ -1,0 +1,51 @@
+tri0004
+2026-12-03T14:45:22-05:00
+853bec360d196323dbf27737b7f00909b4a4c4bcbb48bfe97900b11cbcc2c965  run.py
+f1234a723b6982fcf48139908a15812d0c6434d894d2de0d780f12b7b182befc  baseline.py
+aa47b269ca0717728f24db417678c07fa766e7248f1cd315c7928017d99fa30d  PLAN.md
+9e753b26d70b651b486f21b65ebe72136fab0feaee020007857c1efdd53e3350  sweep.sbatch
+2eaae4c8dee635d22ab2da24a1aa6bdb0f5aa182e9268567431b14dacfd6e977  checkpoint-0.npz
+10290da9cca66e3fab94a2ccdae02d53145fa78361025d6a734debc75c0cff98  checkpoint-1024.npz
+61675337f4ae86c1a1fd4ed21ae8589fb54964350c82f586edfb6d1988f8e684  roots.json
+fae47639d993cc91f074d0b642a5f2bb251d31b15cea9df496d672c01fb2efec  Test_L3_R1.txt
+670962534dfc77c7fc9633ece26960391a3d0a960f786a4c41a51bf3fa4ada6f  official_analysis.txt
+3ee682a2dca1c2bd0538d0bf5e24394f502115e25200d2ec21ac204b77e7c765  old_results.json
+
+scontrol show job 3012485
+JobId=3012485 JobName=connect4-interface-transfer
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12237162 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:30 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-12-03T14:44:43 EligibleTime=2026-12-03T14:44:43
+   AccrueTime=2026-12-03T14:44:43
+   StartTime=2026-12-03T14:45:17 EndTime=2026-12-03T14:45:47 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T14:45:17 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login01:1758940
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0004
+   BatchHost=tri0004
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/consequence-connect4-interface-20261203-01/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/consequence-connect4-interface-20261203-01 --output=/scratch/memoozd/rrl/consequence-connect4-interface-20261203-01/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/consequence-connect4-interface-20261203-01 --output=/scratch/memoozd/rrl/consequence-connect4-interface-20261203-01/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/consequence-connect4-interface-20261203-01
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/consequence-connect4-interface-20261203-01 --output=/scratch/memoozd/rrl/consequence-connect4-interface-20261203-01/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/consequence-connect4-interface-20261203-01/3012485.log
+   TresPerTask=cpu=192
+
+sacct -j 3012485
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3012485      connect4-+ def-zhiji+   00:00:30                         00:00:00   00:00:00      0:0 
+3012485.bat+      batch def-zhiji+   00:00:30                         00:00:00   00:00:00      0:0 
+3012485.ext+     extern def-zhiji+   00:00:30                         00:00:00   00:00:00      0:0 
+
