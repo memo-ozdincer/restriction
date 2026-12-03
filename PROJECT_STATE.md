@@ -2848,5 +2848,9 @@ heuristics. Boxoban two standard4-box levels from1–2-box frozen policy
 survive exact nonincrease support and depth8 controls, entropy-rank
 controls; A* still solves easily. AlphaCNOT actual Gold4 benchmark saturated;
 Gold5 exact optimality access gap extreme, public network Gold21 native
-p~7.6e-18→.999999897 under two oracle choices, full solver control pending.
-Other pending circuit/Boxoban follow-ups recorded in ledger.
+p~7.6e-18→.999999897 under two oracle choices, source-style MCTS16/50/256 all10 gates on Gold21 both modes, exact9;
+full100 Gold5 at50 mixed83/100 optimal, informed65/100. Informed21 of35
+suboptimal have q0<.001 and q2>.9; mixed4 of17. Strongest survivor.
+Boxoban prospective disjoint trap panel depth8 4/16 vs fixed43 0/16 and
+noise44 1/16, general advantage cut; narrow verified examples retained.
+Final tally ranks AlphaCNOT optimal-access question first, no GPU yet.

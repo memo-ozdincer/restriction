@@ -1,0 +1,70 @@
+{
+  "wall": 5.88102126121521,
+  "files": {
+    "controls_raw.jsonl": {
+      "rows": 5120,
+      "verified_edits": 122880,
+      "means": {
+        "greedy_noop": 15.4267578125,
+        "long_window": 15.408203125,
+        "learned_lengths": 15.38671875,
+        "learned_tie_noop": 14.787109375,
+        "lookahead_best": 14.935546875
+      }
+    },
+    "greedy_raw.jsonl": {
+      "rows": 4096,
+      "verified_edits": 98304,
+      "means": {
+        "native": 14.970703125,
+        "greedy": 15.6416015625,
+        "learned_tie": 14.8037109375,
+        "lookahead": 15.0361328125
+      }
+    },
+    "wider5_raw.jsonl": {
+      "rows": 2560,
+      "verified_edits": 61440,
+      "means": {
+        "native": 19.3671875,
+        "greedy": 19.78515625,
+        "lengths": 19.646484375,
+        "learned_tie": 19.15625,
+        "lookahead": 19.46484375
+      }
+    },
+    "wider6_raw.jsonl": {
+      "rows": 2560,
+      "verified_edits": 61440,
+      "means": {
+        "native": 21.634765625,
+        "greedy": 21.626953125,
+        "lengths": 21.609375,
+        "learned_tie": 21.55078125,
+        "lookahead": 21.09375
+      }
+    },
+    "wider8_line_raw.jsonl": {
+      "rows": 2560,
+      "verified_edits": 61440,
+      "means": {
+        "native": 20.453125,
+        "greedy": 20.63671875,
+        "lengths": 20.578125,
+        "learned_tie": 20.36328125,
+        "lookahead": 20.53515625
+      }
+    },
+    "wider8_raw.jsonl": {
+      "rows": 2560,
+      "verified_edits": 61440,
+      "means": {
+        "native": 23.234375,
+        "greedy": 23.19921875,
+        "lengths": 23.185546875,
+        "learned_tie": 23.125,
+        "lookahead": 22.80859375
+      }
+    }
+  }
+}
