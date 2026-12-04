@@ -76,6 +76,30 @@ Generated from `findings.json` by `python3 scripts/project/frontier.py markdown`
 
 [RESULTS.md](../../research/experiments/frontier_tac_optimizer_replay_20261203/RESULTS.md) · [records.json](../../research/experiments/frontier_tac_optimizer_replay_20261203/results/records.json) · [root_trajectories.npz](../../research/experiments/frontier_tac_optimizer_replay_20261203/results/root_trajectories.npz)
 
+### F40 — Inherited coast acts through core; positive and negative moment components differ
+
+**Disposition:** frozen_evidence. Actual signed pre13 zero-coast rare10.10/broad63.56%; core-only9.69/64.32, readout-only1.10/88.29. Norm-matched cleared m does not recreate rare gains or immediate collapse. Actual-history positive moment component10.01/82.90; negative1.10/63.08. Full training-gradient projection k32×1.5 gives9.28/89.08, > matched random, fails literal8/91 gate.
+
+**Limit:** Algebraic first moment components along actual signed path, same actual preconditioner; not alternate histories. Selected reused checkpoint; saturated normalized gradients and finite basis. No causal dimension or general optimizer claim.
+
+[RESULTS.md](../../research/experiments/frontier_tac_gradient_projection_20261203/RESULTS.md) · [records.json](../../research/experiments/frontier_tac_gradient_projection_20261203/results/records.json)
+
+### F41 — Combined positive moment and retention projection preserve tail acquisition at selected checkpoint
+
+**Disposition:** frozen_evidence. 120 locked conditions, exact same training gradient basis. k32×1.5 rare11.7422899%, broad90.9986642%; frozen1.1016/92.2796, actual coast10.099/63.562, positive component10.010/82.902. Keeps all8 original newly greedy roots and adds2; broad greedy net−57 vs actual−6055. 512 unvisited-ID diagnostics retain89.78 vs frozen91.83.
+
+**Limit:** Literal 8/91 gate FAIL by 0.0013358pp broad; no rounding or further selected tuning. All states reused aggregate universe, no independent checkpoint replication. Large partial separation remains; future fixed prospective recipe requires separate registration.
+
+[RESULTS.md](../../research/experiments/frontier_tac_positive_projection_20261203/RESULTS.md) · [projection_frontier.png](../../research/experiments/frontier_tac_positive_projection_20261203/projection_frontier.png) · [records.json](../../research/experiments/frontier_tac_positive_projection_20261203/results/records.json)
+
+### F44 — Retrospective Kohli directional portfolio adds complementary correct outputs
+
+**Disposition:** frozen_evidence. No new inference: from F36 archived four FP32 checkpoints, original union at any exit1–16 is119/140 long roots; original+actual coast122, opposite124, both126, all matched random119. At fixed exit16 original116, both124, random116.
+
+**Limit:** Retrospective oracle union; 36 directional+original model passes versus4 original, no inference efficiency or independent generalization. Stronger competitive coast harvest gate F42 failed.
+
+[PORTFOLIO_DIAGNOSTIC.md](../../research/experiments/frontier_f01_g1a_20261203/PORTFOLIO_DIAGNOSTIC.md) · [portfolio_diagnostic.json](../../research/experiments/frontier_f01_g1a_20261203/portfolio_diagnostic.json)
+
 ## 1B — [latent](02_latent_interfaces.md) (active)
 
 ### F08 — Primitive competence vs reuse
@@ -117,6 +141,14 @@ Generated from `findings.json` by `python3 scripts/project/frontier.py markdown`
 **Limit:** Prompt continuation confound (unfinished REPL output), no qualified semantic/native causal swap, no drift inference. Retire this checkpoint/task combination; use pre-existing native competent model/task rather than another prompt lottery.
 
 [RESULTS.md](../../research/experiments/frontier_l0_ouro_repaired_20261203/RESULTS.md) · [summary.json](../../research/experiments/frontier_l0_ouro_repaired_20261203/summary.json)
+
+### F43 — Native recurrent state role and commitment distinguish stable execution from reuse
+
+**Disposition:** frozen_evidence. Released Kohli 28.52M, short native142/144. Early PAD swap corrected by context. Late loop8 different answer PAD donor92/94 persists; standalone prefix PAD midpoint retained144/144 both suffixes. Early whole causal prefix block differing donor90/94, same semantic93/94 factual, random0/94 donor. Late prefix change ignored; rewinding only PAD to own loop2 at loop8 gives0/144 factual and0/94 donor, norm matched same; random139/144 factual.
+
+**Limit:** Whole block retains token history, not compressed state proof. Long 8+8 native126/144 unqualified; only1 genuine wrong-prefix dual-suffix event. Selective-stability deficiency gate FAIL; simple rewind FAIL, no equivalence training. Age-specific contextual incompatibility, not general architectural impossibility.
+
+[RESULTS.md](../../research/experiments/frontier_kohli_native_stability_20261203/RESULTS.md) · [prefix_block_summary.json](../../research/experiments/frontier_kohli_native_stability_20261203/prefix_block_summary.json) · [reopen_summary.json](../../research/experiments/frontier_kohli_native_stability_20261203/reopen_summary.json)
 
 ## 1C — [tail](03_tail_acquisition.md) (control_first)
 
@@ -183,6 +215,14 @@ Generated from `findings.json` by `python3 scripts/project/frontier.py markdown`
 **Limit:** Both-floors ≥5pp gate fails; looser-floor local advantage remains, not universal tie. Reused test envelopes are retrospective maxima, not deployable selection. No conclusion about online failure-conditioned exploration.
 
 [RESULTS.md](../../research/experiments/frontier_tac1b_20261203/RESULTS.md) · [observed_pareto.png](../../research/experiments/frontier_tac1b_20261203/observed_pareto.png) · [summary.json](../../research/experiments/frontier_tac1b_20261203/summary.json)
+
+### F42 — Disposable optimizer coast harvest loses competitive access gate
+
+**Disposition:** culled. Five prospective checkpoints,64 training roots,15,360 complete proposals/family; coast12 roots vs ordinary21, signed T8 26, symmetry34,kbest40; zero beyond rival union. Matched last-update extrapolation emits exactly same sampled actions on all18,432 paths incl selected witness; identical distill rare13.68/broad96.91 versus best eligible signed T4 17.34/96.49.
+
+**Limit:** Matched complete proposals not matched neural/search work; kbest partial expansions charged. Equal paths under common uniforms, not proven equal weights or logits. Prior RISE and RLVR extrapolation overlap; no GPU/Lean advance.
+
+[RESULTS.md](../../research/experiments/frontier_overcook_20261203/RESULTS.md) · [proposals.npz](../../research/experiments/frontier_overcook_20261203/results/proposals.npz) · [distill.json](../../research/experiments/frontier_overcook_20261203/results/distill.json)
 
 ## 2A — [portfolio](04_portfolio_engineering.md) (package)
 

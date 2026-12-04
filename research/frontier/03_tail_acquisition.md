@@ -131,3 +131,6 @@ TAC-1 earns Tier 1 because it resolves a real empirical ambiguity with fast cont
 
 ## Second revision — offline signed claim culled
 [F37 full Pareto result](../experiments/frontier_tac1b_20261203/RESULTS.md): 4,830 observed checkpoints, exact shared-run replay. Signed exceeds matched positive by5.45pp at 96.8% broad, only .60pp at97.5%; fails both-floors gate. All six hero roots from F35 already solved by stronger controls. Preserve local advantage, retire general offline signed claim; next tail direction is online failure-conditioned exploration vs matched positive update, with equal physical proposals and strong search/unique-sampling controls. No Lean training justified by offline evidence.
+
+## Third round: disposable coast harvest culled (F42)
+[Equal complete-proposal access/distillation](../experiments/frontier_overcook_20261203/RESULTS.md): zero incremental roots, all18,432 coast vs last-update-extrap actions identical under shared random quantiles, best eligible T4 distill beats coast. Strong search rival advantage; no Lean weight-excavator escalation. Online rejected-proof exploration remains separate.

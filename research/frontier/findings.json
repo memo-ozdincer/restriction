@@ -558,6 +558,85 @@
         "research/experiments/frontier_l0_ouro_repaired_20261203/RESULTS.md",
         "research/experiments/frontier_l0_ouro_repaired_20261203/summary.json"
       ]
+    },
+    {
+      "id": "F40",
+      "title": "Inherited coast acts through core; positive and negative moment components differ",
+      "track": "optimizer",
+      "secondary": [
+        "tail"
+      ],
+      "status": "frozen_evidence",
+      "summary": "Actual signed pre13 zero-coast rare10.10/broad63.56%; core-only9.69/64.32, readout-only1.10/88.29. Norm-matched cleared m does not recreate rare gains or immediate collapse. Actual-history positive moment component10.01/82.90; negative1.10/63.08. Full training-gradient projection k32×1.5 gives9.28/89.08, > matched random, fails literal8/91 gate.",
+      "limit": "Algebraic first moment components along actual signed path, same actual preconditioner; not alternate histories. Selected reused checkpoint; saturated normalized gradients and finite basis. No causal dimension or general optimizer claim.",
+      "sources": [
+        "research/experiments/frontier_tac_gradient_projection_20261203/RESULTS.md",
+        "research/experiments/frontier_tac_gradient_projection_20261203/results/records.json"
+      ]
+    },
+    {
+      "id": "F41",
+      "title": "Combined positive moment and retention projection preserve tail acquisition at selected checkpoint",
+      "track": "optimizer",
+      "secondary": [
+        "tail"
+      ],
+      "status": "frozen_evidence",
+      "summary": "120 locked conditions, exact same training gradient basis. k32×1.5 rare11.7422899%, broad90.9986642%; frozen1.1016/92.2796, actual coast10.099/63.562, positive component10.010/82.902. Keeps all8 original newly greedy roots and adds2; broad greedy net−57 vs actual−6055. 512 unvisited-ID diagnostics retain89.78 vs frozen91.83.",
+      "limit": "Literal 8/91 gate FAIL by 0.0013358pp broad; no rounding or further selected tuning. All states reused aggregate universe, no independent checkpoint replication. Large partial separation remains; future fixed prospective recipe requires separate registration.",
+      "sources": [
+        "research/experiments/frontier_tac_positive_projection_20261203/RESULTS.md",
+        "research/experiments/frontier_tac_positive_projection_20261203/projection_frontier.png",
+        "research/experiments/frontier_tac_positive_projection_20261203/results/records.json"
+      ]
+    },
+    {
+      "id": "F42",
+      "title": "Disposable optimizer coast harvest loses competitive access gate",
+      "track": "tail",
+      "secondary": [
+        "optimizer"
+      ],
+      "status": "culled",
+      "summary": "Five prospective checkpoints,64 training roots,15,360 complete proposals/family; coast12 roots vs ordinary21, signed T8 26, symmetry34,kbest40; zero beyond rival union. Matched last-update extrapolation emits exactly same sampled actions on all18,432 paths incl selected witness; identical distill rare13.68/broad96.91 versus best eligible signed T4 17.34/96.49.",
+      "limit": "Matched complete proposals not matched neural/search work; kbest partial expansions charged. Equal paths under common uniforms, not proven equal weights or logits. Prior RISE and RLVR extrapolation overlap; no GPU/Lean advance.",
+      "sources": [
+        "research/experiments/frontier_overcook_20261203/RESULTS.md",
+        "research/experiments/frontier_overcook_20261203/results/proposals.npz",
+        "research/experiments/frontier_overcook_20261203/results/distill.json"
+      ]
+    },
+    {
+      "id": "F43",
+      "title": "Native recurrent state role and commitment distinguish stable execution from reuse",
+      "track": "latent",
+      "secondary": [
+        "optimizer"
+      ],
+      "status": "frozen_evidence",
+      "summary": "Released Kohli 28.52M, short native142/144. Early PAD swap corrected by context. Late loop8 different answer PAD donor92/94 persists; standalone prefix PAD midpoint retained144/144 both suffixes. Early whole causal prefix block differing donor90/94, same semantic93/94 factual, random0/94 donor. Late prefix change ignored; rewinding only PAD to own loop2 at loop8 gives0/144 factual and0/94 donor, norm matched same; random139/144 factual.",
+      "limit": "Whole block retains token history, not compressed state proof. Long 8+8 native126/144 unqualified; only1 genuine wrong-prefix dual-suffix event. Selective-stability deficiency gate FAIL; simple rewind FAIL, no equivalence training. Age-specific contextual incompatibility, not general architectural impossibility.",
+      "sources": [
+        "research/experiments/frontier_kohli_native_stability_20261203/RESULTS.md",
+        "research/experiments/frontier_kohli_native_stability_20261203/prefix_block_summary.json",
+        "research/experiments/frontier_kohli_native_stability_20261203/reopen_summary.json"
+      ]
+    },
+    {
+      "id": "F44",
+      "title": "Retrospective Kohli directional portfolio adds complementary correct outputs",
+      "track": "optimizer",
+      "secondary": [
+        "tail",
+        "latent"
+      ],
+      "status": "frozen_evidence",
+      "summary": "No new inference: from F36 archived four FP32 checkpoints, original union at any exit1–16 is119/140 long roots; original+actual coast122, opposite124, both126, all matched random119. At fixed exit16 original116, both124, random116.",
+      "limit": "Retrospective oracle union; 36 directional+original model passes versus4 original, no inference efficiency or independent generalization. Stronger competitive coast harvest gate F42 failed.",
+      "sources": [
+        "research/experiments/frontier_f01_g1a_20261203/PORTFOLIO_DIAGNOSTIC.md",
+        "research/experiments/frontier_f01_g1a_20261203/portfolio_diagnostic.json"
+      ]
     }
   ]
 }

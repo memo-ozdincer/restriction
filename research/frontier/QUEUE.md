@@ -32,3 +32,10 @@ No further allocations from this round.
 
 ## Third revision — active exploratory gates
 [Registration](panel_20261203/THIRD_REVISION.md): transport attribution + geometric separation, disposable overcook-and-harvest + matched consolidation, native-competent selective stability. All OPEN pending verified outcomes; new Lean/GPU excavation conditional on a successful CPU consequence.
+
+### Third-round verified closure
+- **Transport projection FAIL, substantial partial separation** ([audit](../experiments/frontier_tac_gradient_projection_20261203/RESULTS.md), CPU3014538; [combined](../experiments/frontier_tac_positive_projection_20261203/RESULTS.md), CPU3014557). Actual-history positive component plus projection rare11.7423/broad90.998664, misses91 by.001336pp. Freeze selected checkpoint tuning; only prospective fixed-recipe/disjoint checkpoint assessment would be informative.
+- **Overcook harvest FAIL / CULL** ([results](../experiments/frontier_overcook_20261203/RESULTS.md), CPU3014543): no incremental roots vs strong rivals, finite-difference extrap exact sampled paths, weaker distill than T4. Do not escalate to Lean/GPU.
+- **Kohli native prefix causal PASS / deficiency FAIL / simple rewind FAIL** ([results](../experiments/frontier_kohli_native_stability_20261203/RESULTS.md), local MPS): early native semantic prefix transport robust; late committed PAD preserves donor midpoint without reuse; own early PAD reset at late age destroys correct outputs. No transverse training or architecture launch from this evidence.
+- [Retrospective Kohli portfolio](../experiments/frontier_f01_g1a_20261203/PORTFOLIO_DIAGNOSTIC.md) corroborates complementary access, not compute advantage. [Direct prior art](panel_20261203/THIRD_PRIOR_ART.md): RLVR trajectory extrapolation, RISE, gradient projection and semantic stability overlap.
+No further compute from this round.

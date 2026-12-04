@@ -91,3 +91,6 @@ User proposal: train internal hidden-state noise or bounded perturbations betwee
 
 ## Second revision — repaired native assay unqualified (F39)
 [Repaired gate](../experiments/frontier_l0_ouro_repaired_20261203/RESULTS.md) used fresh locked arithmetic and a variable-tracking fallback, whitespace-safe full-vocab generation. All native panels below15%; prefix competence alone insufficient (REPL short188/192 prefix,4/192 full). Incomplete output formatting confounds suffix robustness; no causal interventions. Retire this particular Ouro assay, not the selective stability hypothesis. Next choose released task/checkpoint with established native competence; no speculative split-stream training.
+
+## Third round: native role-specific stability (F43)
+[Released Kohli native assays](../experiments/frontier_kohli_native_stability_20261203/RESULTS.md): short native142/144, early causal prefix transplant changes semantics90/94 and same semantics93/94 retained. Early PAD changes overwritten, late answer PAD donor sticks (92/94); standalone midpoint retained144/144 without suffix execution. Simple rewind own early PAD at late age yields0/144 factual despite random139/144. Native deficiency condition fails; no equivalence contraction training. Time/role matters, not merely global geometry.
