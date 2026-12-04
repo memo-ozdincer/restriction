@@ -1,5 +1,7 @@
 # Research frontier — December 3, 2026
 
+**Governing big-picture charter:** [Capability geometry and stability–composability](RESEARCH_CHARTER.md). Individual optimizer/latent mechanisms are narrow experimental probes, not research goals.
+
 **Start here, not at the chronological project log.** Current branch: `work/coding-state-exposure`. The released Lean trainer remains a controlled historical baseline, not the place to implement unrelated frontier experiments.
 
 **Latest design panel:** [focused experiment selection and critique](panel_20261203/README.md).

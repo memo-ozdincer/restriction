@@ -1,0 +1,61 @@
+tri0002
+2026-12-03T21:18:49-05:00
+/scratch/memoozd/rrl/frontier-tac1a-20261203/source/train.py: OK
+/scratch/memoozd/rrl/frontier-tac1a-20261203/source/base_train.py: OK
+/scratch/memoozd/rrl/frontier-tac1a-20261203/source/evaluate.py: OK
+/scratch/memoozd/rrl/frontier-tac1a-20261203/source/train.npz: OK
+/scratch/memoozd/rrl/frontier-tac1a-20261203/source/eval.npz: OK
+/scratch/memoozd/rrl/frontier-tac1a-20261203/source/failure/raw.npz: OK
+/scratch/memoozd/rrl/frontier-tac1a-20261203/source/failure/initial.npz: OK
+/scratch/memoozd/rrl/frontier-tac1a-20261203/source/failure/summary.json: OK
+/scratch/memoozd/rrl/frontier-tac1a-20261203/results/bank.npz: OK
+/scratch/memoozd/rrl/frontier-tac1a-20261203/results/pos_3/final.npz: OK
+/scratch/memoozd/rrl/frontier-tac1a-20261203/results/pos_3/report.json: OK
+/scratch/memoozd/rrl/frontier-tac1a-20261203/results/signed_3/final.npz: OK
+/scratch/memoozd/rrl/frontier-tac1a-20261203/results/signed_3/report.json: OK
+/scratch/memoozd/rrl/frontier-tac-optimizer-replay-20261203/results/replay.json: OK
+/scratch/memoozd/rrl/frontier-tac1a-20261203/results/signed_1/final.npz: OK
+/scratch/memoozd/rrl/frontier-tac1a-20261203/results/signed_1/report.json: OK
+PLAN.md: OK
+run.py: OK
+run.sbatch: OK
+2026-12-03T21:19:46-05:00
+
+scontrol show job 3014740
+JobId=3014740 JobName=tac-proj-val
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12216547 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:01 TimeLimit=00:20:00 TimeMin=N/A
+   SubmitTime=2026-12-03T21:18:44 EligibleTime=2026-12-03T21:18:44
+   AccrueTime=2026-12-03T21:18:44
+   StartTime=2026-12-03T21:18:45 EndTime=2026-12-03T21:19:46 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T21:18:45 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login04:925141
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0002
+   BatchHost=tri0002
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/frontier-tac-projection-validation-20261203/run.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/frontier-tac-projection-validation-20261203 --output=/scratch/memoozd/rrl/frontier-tac-projection-validation-20261203/%j.log run.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/frontier-tac-projection-validation-20261203 --output=/scratch/memoozd/rrl/frontier-tac-projection-validation-20261203/%j.log run.sbatch
+   WorkDir=/scratch/memoozd/rrl/frontier-tac-projection-validation-20261203
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/frontier-tac-projection-validation-20261203 --output=/scratch/memoozd/rrl/frontier-tac-projection-validation-20261203/%j.log run.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/frontier-tac-projection-validation-20261203/3014740.log
+   TresPerTask=cpu=192
+
+sacct -j 3014740
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3014740      tac-proj-+ def-zhiji+   00:01:01                         00:00:00   00:00:00      0:0 
+3014740.bat+      batch def-zhiji+   00:01:01                         00:00:00   00:00:00      0:0 
+3014740.ext+     extern def-zhiji+   00:01:01                         00:00:00   00:00:00      0:0 
+
