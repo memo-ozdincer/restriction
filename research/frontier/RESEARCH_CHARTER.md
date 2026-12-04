@@ -73,3 +73,6 @@ Neither track is a claim that all existing methods fail or that established ingr
 
 ## Reality-check reorientation (December 3, 2026)
 [Council decision](panel_20261203/REALITY_CHECK_DECISION.md). Flagship B emphasizes dynamic neural algorithms with actual incremental exactness and compute, not presumed common-mode law. Track A capability-basin question remains open; matched portfolio audit does not justify scaling. Functional projection is a possible discriminating probe, not a new dense-optimizer program. Track C deferred until Paper 1 submission. Preserve manuscript scope locks and moratorium on single-checkpoint micro-witnesses.
+
+## Focus lock
+[Dynamic reasoning flagship specification](DYNAMIC_REASONING_FLAGSHIP.md): graphs are exact scientific testbed for invalidation rather than a classical-solver race. Sparse executed work and transfer to interruptible looped reasoning under streaming evidence are mandatory. Track A functional-space projection parked; AlphaBound deferred until Paper 1 submission. One timeboxed calibration only; no paper scope expansion.

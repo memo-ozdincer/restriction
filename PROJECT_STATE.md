@@ -3021,3 +3021,6 @@ Paper1 remains untouched, full PDF already complete. Paper2 final hybrid sprint 
 ### Paper 1 checkpoint v1 → moonshot council (2026-12-03)
 
 User reopens Paper1 toward higher scientific consequence, independent of venue. Prior full manuscript immutable remote tag `paper1-checkpoint-v1` points to actual PDF-bearing commit801aec77 (evidence milestone7daebf01 precedes PDF). [Council report and gates](research/manuscripts/paper1_compile_before_select/MOONSHOT_COUNCIL_2026-12-03.md): reviewers' weak systems scope, candidate-specific unrestricted-bound obstruction (same semantic target), actual compiler partial-evaluation and shared-subcomputation certificate acquisition, residual-first work asymmetry, proof-carrying missing-control obligation strengthening, optional physical placement contracts. All proposals untested; no new runs. Paper2 remains frozen. No generic runtime or scale-only sweep until consequence gate.
+
+### Flagship focus lock (2026-12-03)
+[Design](research/frontier/DYNAMIC_REASONING_FLAGSHIP.md): non-monotone invalidation, actual sparse work and explicit interruptible looped reasoning transfer. User requests design sign-off before implementation/training; only one bounded frozen calibration launched on Kohli/Deep Thinking. Track A parked, AlphaBound deferred until Paper 1 submission; Paper 1/2 scope locks unchanged.

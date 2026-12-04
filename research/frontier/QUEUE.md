@@ -53,3 +53,6 @@ No further compute from this round.
 
 ## Reality-check checkpoint — no new compute
 [Council decision](panel_20261203/REALITY_CHECK_DECISION.md) and three independent reviews completed. No model runs launched; existing data arithmetic only. Common-mode theory unproven, dynamic revision finite/dependency-local, matched optimizer portfolio advantage .269pp retrospective. Recommended frozen native calibration and dependency-matched restart gate; dynamic graph consequence is flagship target, not unconditional launch. AlphaBound deferred; manuscript scopes unchanged.
+
+## Focus lock — calibration only, flagship design review
+Run the one bounded CPU Experiment A native age/role calibration on Kohli and Deep Thinking; train-only fit and fixed controls, no tuning, ≤48h. [Flagship design spec](DYNAMIC_REASONING_FLAGSHIP.md) replaces dynamic graph speed-race: non-monotone deletions, actual sparse work, neural streaming-revision transfer. DESIGN REVIEW ONLY, no B implementation or training before sign-off. Track A functional projection PARKED; AlphaBound deferred until Paper 1 submission. Paper 1/2 scope locks unchanged.
