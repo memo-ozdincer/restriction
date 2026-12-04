@@ -20,3 +20,6 @@ Each gate is OPEN, PASS, FAIL, BLOCKED, or SUPERSEDED; the default is OPEN (unru
 - **F01-G1a FAIL (scale threshold)**: [verified results](../experiments/frontier_f01_g1a_20261203/RESULTS.md), CPU3014045/3014054. All four eligible; 0/4 ≥10pp actual selective loss. Short invariant; directional effects include gains. Freeze GPU escalation.
 - **Cross-frontier replay now eligible, not launched**: [raw TAC witness](../experiments/frontier_tac1a_20261203/CROSS_FRONTIER.md), high-LR signed retention harm versus matched positive. Same-weight/moment counterfactual replay is a discriminating follow-up, not an optimizer race.
 - **Latent assay repair ready, not launched**: [future protocol](../experiments/frontier_l0_ouro_20261203/REVISED_ASSAY.md). No split-stream/soft-anchor architecture training.
+
+## Second revision — next executed gates
+[Second gate registration](panel_20261203/SECOND_REVISION.md). TAC-1b retention-matched positive-only vs signed vs RFT, pre-update-13 causal replay, and repaired frozen Ouro qualification run in parallel. All initially OPEN; no GPU optimizer race or architecture training.
