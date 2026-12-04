@@ -13,3 +13,6 @@ REMOTE
 ```
 
 Verified on 2026-12-03: trig-login01, association def-zhijing, H100 resources. For the single-H100 pilot the site submission wrapper accepted `--partition=debug --gpus-per-node=1` (job 1474638). Although sinfo lists debug_s4h, the wrapper rejected explicitly requesting that partition. Availability and limits can change. Prefer def-zhijing per the project contract. Register the experiment, stage its named files on scratch, reuse a compatible environment and run inference or training inside the allocation. Use sacct for the resulting allocation, exit code and elapsed time. A successful SSH login alone establishes no accelerator reservation.
+
+## Environment preference (2026-12-03)
+Use `uv` on Trillium for new Python environments and execution. For exact historical replay, preserve the pinned interpreter/package versions (use `uv run --no-project --python <pinned-python>` where appropriate rather than silently resolving new packages). Never record Hugging Face download credentials in source, scheduler logs, manifests, shell history, or Git; use authenticated pinned caches when available and transient credential handling only when an authorized download actually requires it.
