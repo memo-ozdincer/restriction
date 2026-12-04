@@ -1,5 +1,7 @@
 # Research frontier — December 3, 2026
 
+**Track II (2026-12-04):** [charter](TRACK_II_CHARTER.md) · [current status](TRACK_II_STATUS.md). Two flagships, one first-contact wedge each; this controls Track II execution.
+
 **Latest strategic directive:** [Moonshot council charter](moonshot_reorientation_20261203/CHARTER.md) supersedes the exclusive focus lock and approval sequencing below; historical evidence and manuscript locks are unchanged.
 
 **Governing big-picture charter:** [Capability geometry and stability–composability](RESEARCH_CHARTER.md). Individual optimizer/latent mechanisms are narrow experimental probes, not research goals.

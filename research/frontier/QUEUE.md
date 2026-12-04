@@ -63,3 +63,6 @@ Run the one bounded CPU Experiment A native age/role calibration on Kohli and De
 ## Moonshot strategic reset — council commissioned
 
 [New charter](moonshot_reorientation_20261203/CHARTER.md): reverse the exclusive graph-first focus and manuscript-dependent embargo on independent discovery. Three independent exploratory panels commissioned; no training launched by this decision alone. Existing results and specific failed recipes remain recorded above. New experiments need their own discovery-first registration, not permission from an unrelated historical gate.
+
+## Track II reorientation (2026-12-04)
+[Charter](TRACK_II_CHARTER.md) and [status](TRACK_II_STATUS.md) establish exactly two first-contact wedges: II-A certified residual-to-bound discovery on exact routing with the 28-qubit adder challenge; II-B distributional certified code obstructions with matched LNS and held-out larger barriers. Certified relaxations and compiled-basin discovery are supporting tools, not third pillars. Independent registration required; no launches. Historical decisions and manuscript scopes retained.
