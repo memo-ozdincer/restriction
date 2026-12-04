@@ -71,3 +71,7 @@ Every item below is tied to a specific **consequence upgrade** in the Abstract/I
 
 ## First execution correction
 W2 evidence: [exact break-even expression and counterexample](analysis/THEORY.md), [finite-pool curves](analysis/RESULTS.md). The original three-scalar phase law is insufficient even under equal cost and deterministic finishers. Use joint score distribution and prospective calibration instead; no universal law claim.
+
+W3 initial evidence: [archive diversity autopsy](../../experiments/paper1_portfolio_autopsy_20261203/RESULTS.md) finds no meaningful commutation-class collapse; do not build a diversity bonus on that premise. Focus new portfolio objective on verified best-of-K quality and wall instead, if tested. [Primary-source positioning](analysis/POSITIONING.md).
+
+W4.2 first dimension extension [VERIFIED]: [complete GL5 census](../../experiments/paper1_gl5_bounds_20261203/RESULTS.md) proves 924,180 newly tight optima beyond literal BFJ (23.76→33.00%, no violations over all 9,999,360). Printed BFJ GL5 histogram discrepancy documented; exact distance histogram matches. Next meaningful step is practical higher-n exact-search gain, not additional tiny BFS.

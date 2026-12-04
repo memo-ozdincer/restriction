@@ -4462,3 +4462,6 @@ Access council frozen AlphaCNOT L4/Y4 checkpoint files are legacy packaged schem
 
 ### D-Access-proof-20261203 — duplicate theorem occurrence in retrospective access audit
 The original matched evaluation archive has 59,904 rows, 467 theorem/context groups, including mathd_algebra_141 twice (256 rows, candidate indices0..127 repeated). Initial new audit asserted exactly128 per group and stopped. Preserve prior track_near_misses.py convention: first128 in original file order, then candidate-index order, verify original hashes, theorem/context/environment fixed. This is an evaluation-only audit; never construct a training blocklist. No new verifier calls or model changes.
+
+### Manuscript work, 2026-12-03 — BFJ GL5 benchmark discrepancy
+The literal Theorem 5.3 C++ transcription yields 2,376,038 tight GL5 cases, single-orientation variant 2,344,718, versus published Figure XII 2,313,398. Exact distance histogram matches all 9,999,360 states. We do not silently tune the baseline to reproduce the publication. Preserve both transcriptions and compare missing-control against the stronger literal theorem (combined 3,300,218 tight, zero violations). [Details](experiments/paper1_gl5_bounds_20261203/RESULTS.md).
