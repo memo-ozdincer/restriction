@@ -50,3 +50,6 @@ No further compute from this round.
 - **Ouro official native competence PASS, late prefill deficit FAIL** ([results](../experiments/frontier_ouro_official_edit_20261203/RESULTS.md), GPU1481585 plus no-inference operational retry): both early/late8/8 edited; not post-answer test.
 - **Deep Thinking dynamic premise revision: large deficit FAIL, isolated exact hysteresis** ([results](../experiments/frontier_dt_premise_change_20261203/RESULTS.md), CPU3014775):191/192 settled edits recover, generally faster than restart, one root two ages never revise. Strong counterexample to universal stability–composability incompatibility.
 [General charter](RESEARCH_CHARTER.md) governs future work, not the now-culled optimizer or universal latch hypotheses. No additional jobs from this round.
+
+## Reality-check checkpoint — no new compute
+[Council decision](panel_20261203/REALITY_CHECK_DECISION.md) and three independent reviews completed. No model runs launched; existing data arithmetic only. Common-mode theory unproven, dynamic revision finite/dependency-local, matched optimizer portfolio advantage .269pp retrospective. Recommended frozen native calibration and dependency-matched restart gate; dynamic graph consequence is flagship target, not unconditional launch. AlphaBound deferred; manuscript scopes unchanged.

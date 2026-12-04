@@ -1,0 +1,246 @@
+{
+  "all12": {
+    "n": 12,
+    "train_proposals": 3932160,
+    "union": 0.2902839184895684,
+    "best_repeated": 0.2637303745061574,
+    "oracle_max": 0.2846770021317529,
+    "q90": 24
+  },
+  "812603": {
+    "n": 6,
+    "train_proposals": 1966080,
+    "union": 0.27077631170394484,
+    "best_repeated": 0.2580384210000752,
+    "oracle_max": 0.2695637237071224,
+    "q90": 24
+  },
+  "947221": {
+    "n": 6,
+    "train_proposals": 1966080,
+    "union": 0.2687994739072517,
+    "best_repeated": 0.25339195440911516,
+    "oracle_max": 0.26362397170799673,
+    "q90": 22
+  },
+  "bothmemless": {
+    "n": 2,
+    "train_proposals": 655360,
+    "union": 0.2453343163105989,
+    "best_repeated": 0.24090157585455305,
+    "oracle_max": 0.24488456237113315,
+    "q90": 22
+  },
+  "dual": {
+    "n": 2,
+    "train_proposals": 655360,
+    "union": 0.1903388844239785,
+    "best_repeated": 0.18445453960831446,
+    "oracle_max": 0.19000506215029553,
+    "q90": 16
+  },
+  "firstonly": {
+    "n": 2,
+    "train_proposals": 655360,
+    "union": 0.2740559414355181,
+    "best_repeated": 0.2470196449389612,
+    "oracle_max": 0.27364404681905546,
+    "q90": 22
+  },
+  "negmemless": {
+    "n": 2,
+    "train_proposals": 655360,
+    "union": 0.24344586363178003,
+    "best_repeated": 0.23601183500639641,
+    "oracle_max": 0.24321281072545034,
+    "q90": 22
+  },
+  "pos": {
+    "n": 2,
+    "train_proposals": 655360,
+    "union": 0.245177688313175,
+    "best_repeated": 0.24001287784230627,
+    "oracle_max": 0.2442458380971406,
+    "q90": 22
+  },
+  "signed": {
+    "n": 2,
+    "train_proposals": 655360,
+    "union": 0.24235112082321494,
+    "best_repeated": 0.24205311777536245,
+    "oracle_max": 0.2411046735519193,
+    "q90": 19
+  },
+  "pairs": {
+    "same_optimizer": {
+      "n": 6,
+      "mean": 0.24011730248971094,
+      "best": [
+        0.2740559414355181,
+        "firstonly-812603",
+        "firstonly-947221"
+      ]
+    },
+    "mixed_same_seed": {
+      "n": 30,
+      "mean": 0.23982363250270675,
+      "best": [
+        0.26492702881751046,
+        "firstonly-812603",
+        "signed-812603"
+      ]
+    },
+    "mixed_cross_seed": {
+      "n": 30,
+      "mean": 0.2454370471034604,
+      "best": [
+        0.27674437569249977,
+        "firstonly-812603",
+        "signed-947221"
+      ]
+    }
+  },
+  "root13609": {
+    "bothmemless-812603": {
+      "groups": 8,
+      "hits": []
+    },
+    "bothmemless-947221": {
+      "groups": 4,
+      "hits": []
+    },
+    "dual-812603": {
+      "groups": 8,
+      "hits": [
+        {
+          "update": 89,
+          "group": 4,
+          "hits": 1,
+          "first_path": [
+            5,
+            11,
+            2,
+            10,
+            8,
+            3
+          ]
+        },
+        {
+          "update": 110,
+          "group": 3,
+          "hits": 5,
+          "first_path": [
+            5,
+            11,
+            2,
+            10,
+            8,
+            3
+          ]
+        },
+        {
+          "update": 126,
+          "group": 3,
+          "hits": 102,
+          "first_path": [
+            5,
+            11,
+            2,
+            10,
+            8,
+            3
+          ]
+        },
+        {
+          "update": 128,
+          "group": 6,
+          "hits": 109,
+          "first_path": [
+            5,
+            11,
+            2,
+            10,
+            8,
+            3
+          ]
+        }
+      ]
+    },
+    "dual-947221": {
+      "groups": 4,
+      "hits": [
+        {
+          "update": 137,
+          "group": 1,
+          "hits": 1,
+          "first_path": [
+            5,
+            11,
+            2,
+            10,
+            8,
+            3
+          ]
+        },
+        {
+          "update": 147,
+          "group": 0,
+          "hits": 89,
+          "first_path": [
+            5,
+            11,
+            2,
+            10,
+            8,
+            3
+          ]
+        },
+        {
+          "update": 155,
+          "group": 4,
+          "hits": 120,
+          "first_path": [
+            5,
+            11,
+            2,
+            10,
+            8,
+            3
+          ]
+        }
+      ]
+    },
+    "firstonly-812603": {
+      "groups": 8,
+      "hits": []
+    },
+    "firstonly-947221": {
+      "groups": 4,
+      "hits": []
+    },
+    "negmemless-812603": {
+      "groups": 8,
+      "hits": []
+    },
+    "negmemless-947221": {
+      "groups": 4,
+      "hits": []
+    },
+    "pos-812603": {
+      "groups": 8,
+      "hits": []
+    },
+    "pos-947221": {
+      "groups": 4,
+      "hits": []
+    },
+    "signed-812603": {
+      "groups": 8,
+      "hits": []
+    },
+    "signed-947221": {
+      "groups": 4,
+      "hits": []
+    }
+  }
+}

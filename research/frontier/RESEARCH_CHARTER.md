@@ -70,3 +70,6 @@ Neither track is a claim that all existing methods fail or that established ingr
 > Use the narrow probes (**disjoint-anchor check**, **dual-moment Adam**, **20-minute Kohli clock/attention diagnostic**) purely as **cheap, fast falsification lenses** to tell us *what the geometry actually is*—while keeping the **research question** at the general level:
 > * **Track A:** *How do we directly edit and compose a model's algorithmic capability distribution without destructive interference—and why does removing destructive components unlock new capabilities?*
 > * **Track B:** *How do we resolve the Stability–Composability Dilemma so a latent reasoner can simultaneously **compute**, **hold**, **compose**, and **revise** representations without absorbing latches?*
+
+## Reality-check reorientation (December 3, 2026)
+[Council decision](panel_20261203/REALITY_CHECK_DECISION.md). Flagship B emphasizes dynamic neural algorithms with actual incremental exactness and compute, not presumed common-mode law. Track A capability-basin question remains open; matched portfolio audit does not justify scaling. Functional projection is a possible discriminating probe, not a new dense-optimizer program. Track C deferred until Paper 1 submission. Preserve manuscript scope locks and moratorium on single-checkpoint micro-witnesses.
