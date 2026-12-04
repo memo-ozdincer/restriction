@@ -1,0 +1,268 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs,graphicx,enumitem,xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\setlist{nosep}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\R}{\mathbb R}
+\newcommand{\norm}[1]{\left\lVert#1\right\rVert_\infty}
+\title{Performing and Preserving Computation:\\Inductive Certificates for Learned Recurrent Algorithms}
+\author{Manuscript draft --- authorship and affiliations to be confirmed}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Empirical length extrapolation does not imply that a learned recurrent algorithm reaches and retains the right answer. We separate these two obligations: native transient reachability and indefinite persistence, and verify them on unchanged learned weights using finite inductive certificates. For a 22-parameter terminal-reward network executing supplied NAND graphs, exact rational interval checks imply stable correct greedy output by tick \(15+5D\), for every finite acyclic graph of depth \(D\), under independent bounded disturbances; an automated procedure certifies 11 of 63 archived policies (11 of 26 meeting empirical qualification), including hidden width 32. In two learned 16-dimensional adder models, a history-indexed trace induction certifies every width and both initial carries for mixed operand words with at most two consecutive carry-propagating symbols, while a slanted-phase induction proves an unbounded homogeneous carry wave in a model that also admits two certified wrong invariant regions. On an 80,448-parameter Progressive Deep Thinking network, a spatial certificate proves indefinite strict correctness conditional on entry for all-zero inputs at every length at least 161; despite a nominal masked one-step infinity norm near 9.94, a certified twelve-step return preserves a correct neighborhood, and the native pre-boundary interior is separately certified to enter an unresolved exact-tie region. A small learned continuous looped Transformer further admits exact native-entry and multistep-persistence certificates on all four length-two words, although its wider training competence gate fails. These examples establish that universal correct attraction is not necessary for native computation, and that a sufficient persistence proof need not require one-step contraction; they neither certify unrestricted addition nor prove arbitrary-length native entry for Deep Thinking.
+\end{abstract}
+
+\section{Introduction}
+A recurrent model can compute on instances much larger than those seen during training by reusing its transition operator. That ability raises two distinct questions: does the actual initial state reach a correct representation, and will continued application of the transition retain correctness? Finite evaluation, even at very large depth, only answers both questions on a bounded set of trajectories. A decoder that is correct now may be wrong later, and a stable representation may encode a wrong answer.
+
+Prior work obtains length extrapolation through shared computation, progressive training, or discrete representations, and exact verification of recurrent systems has long used invariants and abstraction~\cite{omlin,oliva,jacoby,cai,dnar,deep}. A tempting sufficient condition for correct inductive execution is therefore a single correct attraction region for every admissible incoming state. But such a condition can be unnecessarily strong: it quantifies over impossible combinations of internal histories, and it can exclude reliable systems whose valid computation crosses transient or expansive states. Even global stability does not identify the correct attractor.
+
+We make the distinction operational. Certify \emph{entry} along native histories, then \emph{persistence} under the allowed subsequent dynamics. For supplied graphs, finite semantic regions and causal depth induction suffice in some learned networks. For an adder whose computation graph of carries is not supplied, trace modes and a space--time induction retain the context needed to prove entry. For a learned convolutional recurrent model, a multistep norm certificate gives persistence without demanding single-step contraction. Its spatial locality makes a separate arbitrary-length conditional result possible. These are complementary verification arguments, not a new training algorithm or a claim that every recurrent model behaves this way.
+
+Our contributions are:
+\begin{enumerate}[leftmargin=*]
+\item An exact interval certificate of arbitrary finite DAG execution for actual terminal-trained weights, and a fully enumerated automated certification census with failure cases.
+\item Native arbitrary-width adder certificates for explicit input languages, including an unbounded propagation wave that coexists with wrong invariant regions under the same local transition and context. A history-indexed proof covers independently variable mixed operand choices.
+\item Multistep return certificates for an actual learned standard progressive recurrent architecture, with a tiled conditional persistence result and a distinct native unresolved interior. This exposes the gap between preserving a computed state and reaching it from native initialization. A final bounded attention bridge checks the same obligations on a small trained looped Transformer.
+\end{enumerate}
+All positive statements concern greedy real-valued recurrence with precisely specified perturbation quantifiers. Neither numerical evidence nor a failed proof search is used as a theorem.
+
+\section{Verification problem and proof obligations}
+\label{sec:method}
+Let a frozen model evolve synchronously, \(h(t+1)=F_x(h(t))+e(t)\), with fixed supplied input \(x\), chosen native initialization \(h_x(0)\), and optional \(\norm{e(t)}\le\epsilon\). Correctness at a coordinate is a strict signed-logit inequality for its mathematical target. Exact execution means every required coordinate satisfies that inequality; for a supplied graph, the designated value at each node can also be checked. We use strict margins rather than ties.
+
+A certificate consists of a family of regions, quantified conditions on predecessor state or input context, and a finite set of inclusions between these regions. The regions need not exhaust the state space. We check existence of a native initialization region, finite entry (under the disturbances specified in the particular theorem), and persistence. A numerical proposal may locate boxes, masks, or near-fixed points using sampled trajectories. The subsequent verifier checks the serialized candidate against the original stored coefficients rather than its proposing trajectories.
+
+\paragraph{Exact interval arithmetic.}
+Stored binary32 parameters are treated as exact dyadic rational numbers. Serialized decimal box endpoints are exact rationals. Affine maps use sign-split interval multiplication and addition; tanh is enclosed by monotonicity and \(\tanh z=(\exp(2z)-1)/(\exp(2z)+1)\), directed decimal conversion, correctly rounded \texttt{Decimal.exp} expanded by an adjacent decimal on the appropriate side, and outward rational rounding to denominator \(10^{16}\). The permitted disturbance is added independently to each endpoint. Every sign test and inclusion is rational. The checker rejects an inverted readout and selected corrupted invariant regions. The machine-arithmetic corollaries, where stated, require explicit rounding and activation error bounds; no unconditional GPU/BLAS/libm implementation guarantee is asserted.
+
+\paragraph{Multistep return.}
+For a center \(c\) and envelope radius \(R\), suppose \(F_x(c+d)-c=A d+u(d)\), where \(\norm{u(d)+e}\le\eta\) for all \(\norm{d}\le R\), and rigorous upper bounds \(a_i\ge\norm{A^i}\) with \(a_0=1\) are available. For a starting radius \(r\le R\), verify
+\begin{equation}
+ a_i r+\eta\sum_{j=0}^{i-1}a_j\le R\quad(1\le i\le k),\qquad
+ a_k r+\eta\sum_{j=0}^{k-1}a_j\le r .
+ \label{eq:return}
+\end{equation}
+An ordinary induction proves that every intermediate iterate remains inside the envelope and every \(k\)th iterate returns to the starting ball. If the output is strictly correct on the envelope, correctness holds indefinitely. No condition \(\norm{A}<1\) is required. This sufficient condition allows bounded center residual and ambiguous activations; it is not a claim about all trajectories or all Jacobians. A separate entry certificate is needed to attach it to the native computation.
+
+\section{Supplied acyclic computation: exact depth induction}
+\label{sec:nand}
+The local executor has hidden dimension \(H\). Each supplied NAND gate or leaf has an observed discrete tag; a gate receives the sum of the two preceding hidden vectors, not their decoded values. The synchronous update is
+\begin{equation}
+ h_v(t+1)=\tanh\left(h_v(t)S+(h_a(t)+h_b(t))N+o_v\right)+e_v(t),
+ \label{eq:nand}
+\end{equation}
+where the neighbor term is zero for leaves, and \(o_v\) is the learned tag offset. The two-logit readout is greedy. Training uses small expression trees; inference retains the original recurrence, with no external topological evaluation or special halt rule.
+
+\begin{theorem}[Archived terminal-reward NAND executor]\label{thm:nand}
+For the archived noise-trained seed42 \(H=2\), 22-parameter checkpoint, initialize every node anywhere in \([-1.00002,1.00002]^2\). Let every update have independent coordinatewise additive disturbance of magnitude at most \(10^{-5}\). For any finite directed acyclic NAND graph, including arbitrary fanout and repeated operands, every node at depth \(d\) has a strictly correct greedy real-valued readout at every tick \(t\ge15+5d\).
+\end{theorem}
+\begin{proof}
+The exact checker verifies that the global initialization box remains invariant. It checks the two leaf invariant boxes and finite entry from the global box at ticks five and fifteen respectively. There are three gate boxes, indexed by the unordered correct child values. For all 25 ordered pairs of predecessor regions, it verifies target-box invariance and entry from any parent state in the global box in at most five updates (three for pair 00, five for 01, four for 11), under every time-varying child state in the appropriate fixed boxes and the stated disturbances. Every region has positive correct readout margin; the smallest verified margin is 0.1782021167. If all predecessors of a depth-\(d\) gate enter by \(15+5(d-1)\), that gate enters within five more synchronous updates and stays. Depth induction proves the theorem; treating repeated operands as independently varying only enlarges the checked region.
+\end{proof}
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/nand_regions.pdf}
+\caption{Learned two-dimensional NAND representations. Numerical vector fields and sample paths illustrate the dynamics at fixed representative predecessor centers. The checked rectangular regions and entry inclusions, not the plotted paths, establish Theorem~\ref{thm:nand} for all admissible variations of the predecessor states.}
+\end{figure}
+
+No hand-constructed replacement network is used. The finite time bound is conservative and refers to the longest depth, not a particular empirical evaluation horizon. For example, at depth 44 the theorem guarantees 235 ticks, even though a previous finite replay observed a correct answer by tick 45.
+
+\subsection{Automated synthesis and census}
+We use a deterministic candidate construction: collect states from small numerically evaluated DAGs grouped by correct mathematical values, hull and inflate the coordinate ranges, and apply finite monotone interval widening over the grammar rules. All such annotations are for the verifier, never model supervision. The checker validates every production; failure to obtain an inclusion is not a witnessed wrong model trajectory.
+
+\begin{table}[htbp]\centering\small
+\caption{Complete registered NAND census. Each main cell has three archived seeds; entries are empirically qualified / certified. Empirical qualification is exact native 128/128 and irregular 256-leaf OOD 64/64. Three extra width16 lower-dose noise-RL checkpoints qualify/certify 0/0.}
+\label{tab:census}
+\begin{tabular}{rrrrr}\toprule
+Hidden width & Ordinary RL & Ordinary CE & Noise RL & Noise CE\\\midrule
+2 & 0/0 & 0/0 & 3/2 & 3/2\\
+4 & 0/0 & 0/0 & 2/1 & 2/1\\
+8 & 0/0 & 0/0 & 3/2 & 3/2\\
+16 & 0/0 & 0/0 & 3/0 & 3/0\\
+32 & 0/0 & 0/0 & 2/0 & 2/1\\\midrule
+Total & 0/0 & 0/0 & 13/5 & 13/6\\\bottomrule
+\end{tabular}
+\end{table}
+The complete original archived panel comprises 63 networks, of which 26 meet the empirical qualification and 11 admit an exact certificate (Table~\ref{tab:census}). Nine certificates permit arbitrary bounded initialization at all nodes. In two, leaf entry is from the native zero state, while internal gate entry remains from the full global box once children settle. The width32 terminal-label CE checkpoint (2,242 parameters) certifies \(32+8D\) at disturbance \(10^{-4}\) in the zero-source variant, with a 8.73453 minimum exact margin. Five certified policies use terminal reward and six use terminal labels. Every positive certificate is replayed independently of numerical box synthesis; all inverted trained readouts are rejected.
+
+This census is not a randomized comparison of certifiability conditional on matched empirical skill. None of the archived ordinary policies qualified. Certification failure may mean an inadequate box abstraction, not an arithmetic failure. In particular, the earlier 15-of-26 qualified but uncertified networks remain unresolved by this verifier.
+
+\section{Native execution without supplied gates: carry waves and history}
+\label{sec:adder}
+We now remove the supplied NAND decomposition: a learned local spatial chain receives the two operand bits at each position and an incoming source-carry tag. This still supplies bit order and a one-sided communication topology, but no intermediate carry or sum labels during execution. At position \(j\ge1\),
+\begin{equation}
+ h_j(t+1)=\tanh\left(h_j(t)S+h_{j-1}(t)N+o_j\right)+e_j(t).
+ \label{eq:adder}
+\end{equation}
+The source has no predecessor. Sum and carry are independently decoded from the 16-dimensional state. Each input pair is one of \(00,01,10,11\); the true carry transition is \(c' = \lfloor(a+b+c)/2\rfloor\), with true sum \((a+b+c)\bmod 2\). Pairs 00 and 11 reset the carry (kill and generate), whereas 01 and 10 propagate it. The models were obtained by three matched continuations of one competent base checkpoint trained on widths at most five; this is not three independently acquired base skills.
+
+\subsection{A native proof and a same-context counterexample to attraction}
+\begin{theorem}[Slanted-phase certificate]\label{thm:wave}
+For the archived stream2 learned controller with every operand tag equal to 10 and source carry 1, start every hidden coordinate at zero. For every width \(W\ge1\) and independent disturbances \(\norm{e_j(t)}\le10^{-5}\), every sum bit and the final carry have strictly correct signs at every tick \(t\ge\max(49,W+24)\).
+\end{theorem}
+\begin{proof}
+The proof uses one-sided causality. A pre-wave region \(U\) is entered after 24 homogeneous updates from zero with no source influence and satisfies \(F(U,U)\subset U\). Thus for \(j>t\ge24\) the state is in \(U\) even for independently varying disturbances. Check the actual finite prefix positions 0 through 24 from zero until tick 49 with exact time-indexed enclosures and verified stationary tails.
+
+For \(j\ge24\), introduce phase \(p=t-j\). The certified boxes \(B_0,\ldots,B_{24}\) represent phases zero through 24, with \(B_{24}\) covering all later phases. The checked boundary trajectories are included. The relevant predecessor has phase \(p\), while the previous self has phase \(p-1\). The exact checker establishes
+\[
+ F(U,B_0)\subset B_0,\quad F(B_{p-1},B_p)\subset B_p\ (1\le p\le24),\quad
+ F(B_{24},B_{24})\subset B_{24}.
+\]
+Every inclusion accounts for the stated disturbances. Induction in ordinary time, simultaneously across positions, proves the phase claim. At \(t\ge W+24\) every suffix bit is in the terminal phase; the finite prefix has entered by tick 49. The strict margins in those sets prove correctness.
+\end{proof}
+Five of eight registered homogeneous stream/tag/initial-carry combinations close this finite proof, with three failed abstractions. The delayed-carry stream2 case is particularly informative: its pre-wave bulk initially represents the wrong carry and sum; the source-carry boundary propagates a correction.
+
+\begin{proposition}[Coexisting wrong invariant regions]\label{prop:wrong}
+For the identical learned stream2 local update, operand tag 10, and every predecessor state in the correct terminal phase region \(B_{24}\) of Theorem~\ref{thm:wave}, two other nonempty parent boxes are invariant under all allowed disturbances, and contain only wrongly decoded states.
+\end{proposition}
+\begin{proof}
+Check both exact rational box inclusions against the same \(B_{24}\) and update. Correct sum and carry signs should be negative and positive. The first box has sum logit in [8.49510,8.49883], carry in [10.60879,10.61142]; the second has sum in [10.61651,10.62023], carry in [-14.19632,-14.19243] (displayed rounded enclosures). Both sums are wrong; the second carry is wrong too. Invariance implies indefinite incorrect output when initialized in either box.
+\end{proof}
+An auxiliary numerical probe from 4,096 arbitrary parent starts with the predecessor fixed at the correct terminal center ends wrong on 914 starts; this is a count at a specific distribution and not the invariant proof or a global basin-volume estimate. The same-context proposition refutes the requirement that local reliable execution must attract every possible hidden state to a correct output. Theorem~\ref{thm:wave}, in contrast, proves correctness for the native-zero computation.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/native_wave.pdf}
+\caption{Native carry-wave mechanism and same-context wrong regions. The finite width64 trace illustrates a propagating correction; the rational phase tubes and invariant boxes establish the separate arbitrary-width theorem and counterexample. No global-attraction premise is needed.}
+\end{figure}
+
+\subsection{Mixed operands: finite trace languages}
+Direct semantic boxes conditioned solely on the current true carry lose correlations among upstream transients and include inappropriate hidden states. Several finite candidates fail at the very first bit's entry, even when stationary readout margins are positive. Refining the proof by recent input/carry pairs and time-indexed predecessor trajectories yields a stronger finite abstraction.
+
+\begin{theorem}[Mixed bounded propagation]\label{thm:mixed}
+For both archived 16D learned adder models, either initial carry, and \emph{every} finite word over \(\{00,01,10,11\}\) with at most two consecutive carry-propagating tags (01 or 10), the actual native-zero recurrence in Eq.~\ref{eq:adder} has correct sum and carry signs forever from tick 48, under arbitrary independent coordinatewise per-update disturbances of magnitude at most \(10^{-5}\).
+\end{theorem}
+\begin{proof}
+Define a finite grammar automaton whose mode records the last three pairs (operand tag, incoming true carry), including the initial source and short prefixes. Its transitions append any of the four tags unless that would create a third successive propagation symbol, compute the outgoing mathematical carry, and truncate the history. The checker constructs all 133 reachable modes and 492 directed edges for each model/carry panel, independent of the proposed boxes.
+
+For each mode \(q\), store a time-indexed tube \(Z_q(0{:}48)\) and terminal box \(C_q\). For each edge \(q\to q'\) labeled by tag \(a\), independently store an intermediate tube \(X_{q,a}\). Check zero initialization, the source transitions, and for every time,
+\[
+ F_a(X_{q,a}(t),Z_q(t))\subset X_{q,a}(t+1),\qquad
+ X_{q,a}(t)\subset Z_{q'}(t).
+\]
+Check \(Z_q(48)\subset C_q\), \(F_a(C_{q'},C_q)\subset C_{q'}\) for every edge, and the source tail inclusion. All transition checks are exact with the specified perturbations. Induct on the grammar position for the complete finite time trace and then on time for the stationary tails. Each non-source terminal box has positive correct sum and carry margins, with the worst exceeding 8.98. A finite word corresponds to a finite walk of this automaton; hence no bound on width enters the proof.
+\end{proof}
+All four independent model/carry certificates pass serialized replay. Subsets of this language also admit much smaller certificates: arbitrary concatenations (and truncations) of blocks \((00,11)\) and \((00,10,11,01)\) use just three block-end modes and six edges. Such variable-choice languages contain exponentially many words, rather than a finite set of periodic strings. The theorem covers arbitrary reset positions and either propagating symbol within the explicit run bound. It does not cover unrestricted propagation lengths.
+
+
+\subsection{Why the two native proof families do not simply compose}
+The homogeneous and bounded-propagation certificates do not automatically cover all mixed words. In the only model/carry panel for which both homogeneous tag certificates pass (stream2, carry0), all 54 direct cross-tag pre-wave, phase and tail region-inclusion checks fail with strict rational corner witnesses. More decisively, exact native reachable states violate the homogeneous proof sets. For the prespecified width26 word \((10)^{25}01\), at tick24 the last position is outside the homogeneous 01 pre-wave box in all 16 coordinates, with a single-coordinate gap greater than 1.7177755. For \((01)^{25}10\), 15 of 16 coordinates are outside the corresponding 10 box. Both witnesses use native-zero initialization, no disturbance, and exact interval enclosures of the real trajectory. Neither is a wrong arithmetic output witness.
+
+Both tags implement the same semantic carry operation, yet the hidden transient distinguishes their histories strongly. Thus the state abstraction must retain more than the outgoing true carry or last tag. All twelve registered numerical slanted suffix screens (depths 2 through 7, both streams, up to 32,768 modes and 131,072 edges) wrap before the carry wave, failing every phase-four readout separation test. This is an abstraction failure, not an impossibility theorem for more relational methods. We stop rather than assume the homogeneous wave and mixed finite histories can be stitched without a new invariant.
+
+\section{Standard learned recurrence: Deep Thinking}
+\label{sec:dt}
+To investigate the distinction beyond tiny tanh models, we use the public Deep Thinking input-recall residual convolutional architecture and prefix parity benchmark~\cite{deep,dtfirst}. The from-scratch width64 network has 80,448 learned parameters and a fixed shared recurrent block of five radius-one convolutions. Input recall is fixed; the head has radius three. We do not claim to certify the original released width400 model, whose frozen robustness is an additional empirical control.
+
+\begin{table}[htbp]\centering\small
+\caption{Matched active-work prefix-parity comparison, one paired initialization, trained on length32. Persistent tick is the first tick after which every bit remains correct through the registered finite horizon.}
+\label{tab:dt}
+\begin{tabular}{lrrrr}\toprule
+ & Native /128 & Length512 /64 at237 & Median tick512 & Median tick1024\\\midrule
+Ordinary &128&0&447&888.5\\
+Progressive &128&64&156&312.5\\
+Noise &124&2&436.5&853\\
+Gain penalty &128&0&479&963.5\\
+Progressive + noise &\multicolumn{4}{c}{Nonfinite training loss}\\\bottomrule
+\end{tabular}
+\end{table}
+The standard progressive recipe strongly outperforms simple hidden-state noise in time-to-correctness (Table~\ref{tab:dt}); all four completed arms eventually solve all registered length512 and1024 cases. Progressive is faster than noisy on all 80 paired long roots. The gain hinge was zero at every recorded interval; its outcome does not refute active Jacobian regularization in general. In a distinct frozen width400 continuation, ordinary clean training is at least as robust empirically as noise at twice-state-norm perturbations. Noise is not the verification method. We certify the actual learned progressive width64 weights, without changing the model.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/progressive.pdf}
+\caption{Strong empirical baseline: matched active-work length extrapolation on the public Deep Thinking prefix-parity task. Progressive training beats simple noise on time to persistent correct output. Curves are finite observations, not formal region certificates.}
+\end{figure}
+
+\subsection{Native finite entry and conditional arbitrary-length persistence}
+Four fixed length-eight words (00000000,11111111,01010101,10011010) have independently certified native entry at tick128 into return regions, with induction periods16 or32. The finite native trace uses exact dyadic weights and arbitrary-integer forward propagation on a \(2^{-2067}\) lattice; conservative rounding and Lipschitz error recurrences enclose the exact real path. No pre-entry disturbances are assumed. Three words permit independent \(10^{-10}\) disturbances after entry; the all-zero word's finite certificate permits zero. Nominal single-step derivative norms span 9.30--15.15; powers are below 0.40 by sixteen steps in the numerical starting analysis. The return proof checks exact norm enclosures and strict output margin rather than relying on empirical eigenvalues.
+
+\begin{theorem}[Tiled solved-state persistence]\label{thm:dt}
+For the actual archived Progressive network and the all-zero input of any length \(L\ge161\), there exists an explicitly defined dyadic tiled center \(c_L\) such that from every hidden state within infinity distance \(10^{-8}\) of it, the exact real recurrence retains strictly correct outputs forever under independent coordinatewise additive disturbances at most \(10^{-10}\) per tick. It returns to the starting ball every twelve ticks.
+\end{theorem}
+\begin{proof}
+Construct the center from the first and last 64 sites of a refined length512 state and copies of its homogeneous central site. Exact dyadic center calculations bound the nominal one-step residual by \(6.876\times10^{-16}\). All nominal nonambiguous masks are checked inside the outer envelope \(R=1.6\times10^{-7}\); ambiguous ReLU contributions are bounded via their preactivation envelope and output gain. The nominal masked matrix powers have rigorous induced infinity-norm bounds (one step at most 9.936285, twelve steps at most 0.428362643); the certified numerical error also tightly encloses the nominal one-step norm near 9.93628. Ambiguous ReLU contributions are accounted for separately, so this is not a claim about the full-map Jacobian at every point. Eq.~\ref{eq:return} gives a worst intermediate deviation at most \(9.9463\times10^{-8}\) and return deviation at most \(7.5330\times10^{-9}\). The readout margin exceeds 5.23544 throughout the envelope.
+
+To transfer the checks to arbitrary \(L\), observe that all non-bulk activation masks lie within 16 boundary sites (allow 20), and a row of the nominal \(A^i\) depends only on positions within radius \(5i\). For \(i\le12\), each edge-affected local mask context and every homogeneous interior context of length \(L\ge161\) is represented at length161, up to translation and padding. Center and head checks have the same locality. The checked norm, residual, sensitivity, and margin bounds therefore apply at every permitted length. Multistep return establishes indefinite persistence.
+\end{proof}
+The matrix checker uses sparse binary64 products with conservative exact rational induced-norm residual bounds and a subnormal guard, using standard IEEE multiply/add or FMA assumptions. Exact packed integer arithmetic is used in other finite certificates. Numerical checker arithmetic is distinguished from the verified exact-real model recurrence; the minuscule allowable perturbations do not imply ordinary FP32 inference is within them. A proof of native entry for every \(L\) is still required.
+
+\subsection{The native interior waits for computation}
+The same network exhibits a different certified state before the boundary reaches the interior. Its strict-margin correctness is not uniform in a fixed number of iterations as length grows.
+
+\begin{theorem}[Unresolved homogeneous native regime]\label{thm:tie}
+For native homogeneous zero input on the infinite line, the translation-invariant 64-dimensional recurrence enters a rigorously certified invariant-return region by tick256. Under exact dynamics with no disturbance the two logits remain exactly tied indefinitely thereafter. At finite length, every site at distance at least \(5t+4\) from both boundaries at tick \(t\ge256\) has the same tied output.
+\end{theorem}
+\begin{proof}
+In the translation-invariant subspace each convolution reduces to the sum of its spatial taps. Exact dyadic projection and 256 recurrent ticks with arbitrary-precision integers on a \(2^{-3299}\) lattice certify entry into the radius \(10^{-12}\) ball; total distance plus rounding bound is at most \(7.105\times10^{-15}\). A 32-step return proof using Eq.~\ref{eq:return} (outer radius \(1.6\times10^{-11}\)) encloses the entire recurrence and ensures exact sign separation of all first-head preactivations: every one is negative by at least 0.0070821. ReLU therefore zeros them; the bias-free subsequent head yields exactly tied logits. The proof is for homogeneous states and disturbances zero, not arbitrary independent spatial noise. For a finite input the entire causal cone has radius at most \(1+5t+3\), accounting for input projection and head. If it misses the boundaries, the trajectory is indistinguishable from the infinite-line homogeneous solution. This proves the sitewise statement.
+\end{proof}
+For all-zero input a class-zero tie-breaking convention happens to output the correct greedy class; the theorem is about unresolved \emph{margin}, not a proof of incorrect greedy classification. The two formal regions are distinct. Numerical width512 traces show boundary-driven movement from the tied interior to positive output margin. The observed wave is not a verified small-period traveling template. Arbitrary-length native entry into Theorem~\ref{thm:dt}'s solved tiled region remains open.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/dt_geometry.pdf}
+\caption{Distinct regimes of the same learned Progressive model. Left: rigorously enclosed nominal power norms of the two local linearizations; the solved tiled region returns in twelve steps while the homogeneous unresolved region requires a longer certified return. Right: fraction of strictly correct positions in archived all-zero native traces (finite, numerical observations). The stationary proof does not establish the boundary-wave transition.}
+\end{figure}
+
+
+\section{A bounded bridge to continuous attention}
+\label{sec:attention}
+Can a similar multistep return proof handle ordinary learned softmax/LayerNorm dynamics rather than a piecewise-affine convolution? A final pre-registered sprint trains two tiny shared-layer Transformers from random initialization on prefix parity, using a linear input embedding of the bit and first-token marker, causal radius-one single-head scaled dot-product attention, post-residual LayerNorm, a width-doubled ReLU feed-forward layer, and a second post-residual LayerNorm. The input embedding is recalled each tick. Attention over the two permitted keys is algebraically a logistic weight on their score difference. We keep all learned weights unchanged. Training widths 2--5 and horizons 6--12 are sampled uniformly, terminal BCE only, 2,000 AdamW updates with batch64 and one seed; widths4 and8 contain 189 and633 parameters respectively.
+
+Both policies fail the registered width-five competence gate (27/32 and 28/32 exact at tick12; 27/32 and 20/32 at tick48). In particular, prolonged looping can degrade accuracy. Consequently we do not claim that this training obtained a generally capable length-extrapolating Transformer. The predeclared certificate fallback is width2, for which the hidden-width8 model solves every word at ticks12,24,48.
+
+\begin{theorem}[Learned continuous attention, fixed length]\label{thm:attention}
+For the frozen 633-parameter shared-layer network and each of the four length-two binary input words, the exact real native recurrence enters a strictly correct return neighborhood by tick64 with no pre-entry disturbances; the resulting state remains exactly correct forever under independent coordinatewise post-entry disturbances up to \(10^{-10}\). The individual verified entry times are 24,48,64,48 and return periods 2,4,8,8.
+\end{theorem}
+\begin{proof}
+Represent all archived parameters as exact dyadics, with the exact represented numerical constants for scaling and LayerNorm epsilon. Use arbitrary-precision Arb interval arithmetic for exp, square root and division, and interval automatic differentiation for the complete recurrence including attention, both normalizations, residual paths, and ReLU. Enclose the derivative of every state in each outer neighborhood by a matrix interval \(\mathcal J\). For points in that convex neighborhood, the mean-value identity gives \(F(c+d)-F(c)=J_d d\) for some \(J_d\in\mathcal J\), including bounded ReLU slopes if needed. Interval matrix products of \(\mathcal J\) enclose all time-varying products of such matrices, not merely powers of a fitted point Jacobian. Bound their infinity norms by \(a_i\) and use Eq.~\ref{eq:return} with \(\eta=\norm{F(c)-c}+10^{-10}\). Certified strict head inequalities apply throughout the envelope. Independently check the finite native entry trajectory from the exact input encoding using 4,096-bit Arb balls; all four entered the corresponding starting balls. A separate replay reads and checks the serialized candidate centers, radii and periods at higher precision and rejects a corrupted period-one certificate.
+\end{proof}
+\begin{table}[htbp]\centering\small
+\caption{Frozen hidden-width8 looped Transformer certificate, all four length-two words. Derivative lower bounds and interval-product norm upper bounds are conservatively rounded. Return and strict-head inequalities are exact interval comparisons.}
+\label{tab:attention}
+\begin{tabular}{lrrrrr}\toprule
+Input & Native entry tick & Return period & Starting radius & One-step norm lower & Return norm upper\\\midrule
+00 &24&2&\(2.5\times10^{-6}\)&1.496&0.9955\\
+01 &48&4&\(2.5\times10^{-5}\)&2.171&0.7190\\
+10 &64&8&\(10^{-7}\)&4.661&0.9075\\
+11 &48&8&\(2.5\times10^{-6}\)&2.705&0.5032\\\bottomrule
+\end{tabular}
+\end{table}
+All ReLU preactivations are strictly separated from zero at the exact centers and throughout the certified outer boxes. The actual local one-step derivative norm lower bounds exceed one, whereas the certified varying-product return norms are below one (Table~\ref{tab:attention}). This narrow theorem demonstrates that continuous learned attention and LayerNorm can support the proof method, without replacing them with discrete hard attention. The tested length is inside the training distribution, not arbitrary-length extrapolation. There is no certified wrong attractor or unresolved boundary regime here; we make no such claim on the basis of the failed competence check. The proof covers the real-valued map with stored coefficients, not actual floating-point inference.
+
+\section{Discussion and related work}
+The examples expose two separate proof obligations. Wrong invariant regions do not imply wrong native execution. A large nominal single-step linear norm does not preclude multistep return. A tight finite box may describe a correct fixed region while failing to include the original native transient. A successful inductive proof can preserve finite mode information and time or spatial phase instead of requiring all hidden states to be interchangeable. These are sufficient verification strategies; the examples do not establish that every trained network is noncontractive or has multiple attractors.
+
+Constructive stable encodings for recurrent automata~\cite{omlin}, noisy recurrent stability~\cite{jim}, and learned finite-state extraction and perturbation experiments~\cite{oliva}, and invariant inference for trained recurrent neural networks~\cite{jacoby} are direct predecessors. Recursive neural program interpreters demonstrate formal correctness of learned recursive algorithms~\cite{cai}; discrete neural algorithmic reasoning uses structured transitions to obtain exact generalization~\cite{dnar}. Recent studies analyze learned streaming-parity automata~\cite{parity}, prove trained structured hard-attention circuit evaluators correct~\cite{ito}, and verify extracted discrete arithmetic transducers~\cite{papazov}. The latter transfers correctness to neural execution under additional stability or leakage conditions. In contrast, our certificates directly enclose the actual frozen continuous maps on explicit input domains. We do not claim priority for RNN verification, induction, automaton extraction, length generalization, or regularization by noise. Rather, our contribution is the combined exact witness on unchanged continuous learned weights, the explicit counterexample to universal correct attraction in a native adder, and a locality-based multistep certificate coupled to an exact pre-wave obstruction in a standard learned architecture.
+
+Expected perturbation loss can be small despite wrong pockets of arbitrarily small positive measure. Neither noise training nor empirical perturbation recovery proves invariance over every allowed disturbance. The 109-operation historical census has aggregate benefit on small tables but weak results for larger state alphabets; it does not support a universal mechanism. The direct Deep Thinking comparison favors progressive training. Our proof procedure is deliberately method-agnostic. 
+
+\paragraph{Limitations.}
+The original NAND theorem assumes a supplied DAG and exact greedy readout. The adder theorem assumes the prescribed bitwise topology and a restricted operand language; not all inputs at arbitrary widths are covered. The demonstrated adder learning starts from one selected competent base, not independently trained large-model populations. The tiled Deep Thinking result concerns one trained width64 model and all-zero input, conditional on entry. The native finite entry result covers four specific length-eight words; the unresolved homogeneous result does not establish transition to the solved region. Checker arithmetic assumptions and model roundoff budgets are explicit. The small continuous-attention certificate is exhaustive only at its two-token fallback length, and the wider competence gate failed. No claim is made about unrestricted attention architectures, arbitrary programs, or modern large language model reasoning. A failed certificate is not license to conclude incorrect output; certification rates depend on the chosen abstraction and candidate construction.
+
+\section{Conclusion}
+A model that has learned to calculate must both reach a useful state and keep its output correct under further computation. Our verified examples show why the two properties deserve separate abstraction and proof: native mixed-input execution can coexist with other wrong invariant regions, and a boundary-driven learned recurrence can have an unresolved invariant interior and an expansive but multistep-stable solved state. The distinction lets certification capture some useful forms of learned computation without assuming global correct attraction.
+
+\appendix
+\section{Certificate census and machine arithmetic}
+The complete panel, exact certificate endpoints, source hashes, and failed candidates are indexed in the artifact manifest. For the 22-parameter NAND theorem, conservative binary32 scalar affine error is at most \(2.299\times10^{-6}\), leaving \(7.701\times10^{-6}\) for tanh implementation error in the \(10^{-5}\) disturbance budget; logit rounding and categorical probability decoding have separate sufficient bounds. For the width32 certificate with \(10^{-4}\) allowance the corresponding remaining tanh budget is \(4.67\times10^{-5}\). These are conditional machine corollaries, not tests of a platform library. Exact coefficient conversion, directed endpoint calculation, and serialized replay make the mathematical statements auditable.
+
+\section{Experimental provenance}
+All training and empirical comparisons precede the verification experiments and use their originally archived inputs. The NAND training comparison includes terminal-reward RL and terminal-label CE; the learned local arithmetic model uses operand positions and terminal exact reward; the Deep Thinking model uses terminal supervision and the progressive suffix procedure. Training weights are not modified during verification. Full per-seed outcomes, all candidate failures, and experimental registrations are linked in the artifact manifest. Some older bulk checkpoint archives require restored pinned storage; their checksums and paths are recorded. The compact proof endpoint and verification artifacts are tracked; we do not imply every bulk data blob is public.
+
+\begin{thebibliography}{20}
+\bibitem{omlin} C. W. Omlin and C. L. Giles. Stable encoding of large finite-state automata in recurrent neural networks with sigmoid discriminants. \emph{Neural Computation}, 1996.
+\bibitem{oliva} C. Oliva and L. F. Lago-Fern\'andez. Stability of internal states in recurrent neural networks trained on regular languages. \url{https://arxiv.org/abs/2006.10828}, 2021.
+\bibitem{jacoby} Y. Jacoby, C. Barrett, and G. Katz. Verifying recurrent neural networks using invariant inference. \url{https://arxiv.org/abs/2004.02462}, 2020.
+\bibitem{cai} J. Cai, R. Shin, and D. Song. Making neural programming architectures generalize via recursion. \url{https://arxiv.org/abs/1704.06611}, 2017.
+\bibitem{dnar} G. Rodionov and L. Prokhorenkova. Discrete neural algorithmic reasoning. \url{https://proceedings.mlr.press/v267/rodionov25a.html}, 2025.
+\bibitem{deep} A. Bansal et al. End-to-end algorithm synthesis with recurrent networks: logical extrapolation without overthinking. \url{https://arxiv.org/abs/2202.05826}, 2022.
+\bibitem{dtfirst} A. Schwarzschild et al. Can you learn an algorithm? Generalizing from easy to hard problems with recurrent networks. NeurIPS, 2021.
+\bibitem{jim} K. C. Jim, C. L. Giles, and B. G. Horne. An analysis of noise in recurrent neural networks: convergence and generalization. \emph{IEEE Transactions on Neural Networks}, 7(6):1424--1438, 1996. \url{https://doi.org/10.1109/72.548170}.
+\bibitem{parity} L. Van Rossem and A. M. Saxe. Algorithm development in neural networks: insights from the streaming parity task. ICML, 2025. \url{https://proceedings.mlr.press/v267/van-rossem25a.html}.
+\bibitem{ito} T. Ito, R. Puri, M. Campbell, and P. Ram. Universal Transformers for circuit computations: perfect length generalization in tiny Transformers. \url{https://arxiv.org/abs/2608.31067}, 2026.
+\bibitem{papazov} H. Papazov, F. D'Angelo, and N. Flammarion. Differentiable exact learning. \url{https://arxiv.org/abs/2611.21486}, 2026.
+\end{thebibliography}
+\end{document}

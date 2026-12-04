@@ -88,3 +88,7 @@ W1b mechanistic advance [VERIFIED]: [wrong invariant regions and exact native-pr
 ## Third-cycle checkpoint
 
 The two selected pushes have yielded meaningful partial arbitrary-width results; see [evidence packet](SELECTED_EVIDENCE.md). Preserve the mathematical distinction: regular-language native correctness on the learned adder, spatially uniform conditional return on Deep Thinking, and a separate native unresolved pre-wave theorem. Neither should be presented as arbitrary mixed-operand or arbitrary-length native full correctness. The paper can make a meaningful method-agnostic verification contribution now. Any next computational expansion needs a registered proof obligation with a credible route around the observed history-merging and traveling-wave barriers, not another scale sweep.
+
+## Scope lock after final sprint
+
+This wishlist is now historical, not a live compute queue. The registered final hybrid addition gate fails with exact native-state counterexamples to reuse of old proof sets; preserve the proven languages. The attention bridge is limited to its actual verified domain; no claim of arbitrary-length Transformer execution. CEGAR fine-tuning is optional future research and was not run. See [scope lock](SCOPE_LOCK.md).

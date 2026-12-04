@@ -1,0 +1,20 @@
+# Reproducibility index — frozen Paper 2 manuscript
+
+Original source directories, registrations and checkpoint identities are preserved. Numerical proposal trajectories are not proof premises; the serialized exact certificate endpoints are.
+
+| Manuscript section | Evidence / reproduction |
+|---|---|
+| NAND 15+5D | [Theorem, checker and arithmetic assumptions](../../experiments/noise_nand_timing_certificate/CERTIFICATE.md); [certificate endpoints](../../experiments/noise_nand_timing_certificate/certificate.json) |
+| NAND automatic certification census | [Results and complete panel](../../experiments/paper2_automated_certification_20261203/RESULTS.md); [source checker](../../experiments/paper2_automated_certification_20261203/synthesize.py); [capacity archive restoration](../../experiments/noise_capacity_comparison/ARCHIVES.md) |
+| Adder training and finite evaluation | [Paired frozen results](../../experiments/noise_addition_selected/RESULTS.md); [first native proof and counterexamples](../../experiments/paper2_automated_certification_20261203/adder_entry_diagnostic/RESULTS.md) |
+| Homogeneous wave, wrong invariant regions and Figure 2 | [Exact theorem and replay](../../experiments/paper2_native_transient_induction_20261203/RESULTS.md) |
+| Mixed bounded carry propagation | [Proof, exact verifier and replay](../../experiments/paper2_relational_trace_20261203/RESULTS.md); [artifact SHA256 manifest](../../experiments/paper2_relational_trace_20261203/SHA256SUMS) |
+| Hybrid proof obstruction | [Exact native switching witnesses and failed numerical screens](../../experiments/paper2_hybrid_wave_20261203/RESULTS.md) |
+| Progressive benchmark and Figure 3 | [Matched active-work comparison](../../experiments/paper2_deep_thinking_w2_20261203/RESULTS.md); [released-model frozen control](../../experiments/paper2_deep_thinking_w2_20261203/frozen_recovery/RESULTS.md) |
+| Deep Thinking finite native entry | [Four input exact proof](../../experiments/paper2_progressive_native_invariants_20261203/RESULTS.md) |
+| Deep Thinking arbitrary-length conditional and native tie | [Exact results and scripts](../../experiments/paper2_dt_window_20261203/RESULTS.md); [source hashes](../../experiments/paper2_dt_window_20261203/SHA256SUMS); [raw traces and bounds](../../experiments/paper2_dt_window_20261203/) |
+| Final attention bridge | [Registered proof sprint](../../experiments/paper2_looped_transformer_cert_20261203/PLAN.md); [outcome and exact replay](../../experiments/paper2_looped_transformer_cert_20261203/RESULTS.md); [serialized verifier outcomes](../../experiments/paper2_looped_transformer_cert_20261203/replay.json) |
+| Training-negative boundaries | [Operation census](../../experiments/noise_finite_operation_tables/RESULTS.md); [negative control summary](../../experiments/noise_supervised_negative_controls/RESULTS.md) |
+| Prior art and exact claim audit | [Source audit](SOURCE_AUDIT.md); [positioning](analysis/POSITIONING.md) |
+
+Figures are copied byte-for-byte from their already tracked source PDFs, except the Deep Thinking geometry figure, which is reproduced with `python3 figures/make_geometry.py` from archived JSON (Matplotlib and NumPy, no model calls). Use originals' source scripts for the three archived diagrams. The trained width64 Deep Thinking dyadic weights are in the compact window-certificate artifact; bulk model archives for earlier studies may remain in prior release or scratch inventories. The links document what is required and where it lives, not a promise that all bulk files have been uploaded. Upstream software and datasets retain their respective licenses. 
