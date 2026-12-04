@@ -1,0 +1,1 @@
+Trillium CPU job3014988, def-zhijing compute, 192 allocated CPU one node 30min cap, three frozen workers (64/16/16 threads). Scratch /scratch/memoozd/rrl/frontier-dt-role-age-mean-20261203. Inputs code/model/source/data and prior raw masks verified SHA256 before launch. uv pinned prior CPU interpreter and scratch cache. No GPU/training.
