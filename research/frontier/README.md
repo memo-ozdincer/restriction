@@ -2,6 +2,8 @@
 
 **Start here, not at the chronological project log.** Current branch: `work/coding-state-exposure`. The released Lean trainer remains a controlled historical baseline, not the place to implement unrelated frontier experiments.
 
+**Latest design panel:** [focused experiment selection and critique](panel_20261203/README.md).
+
 ## Active research contracts
 
 | Priority | Track | Status | First decision |

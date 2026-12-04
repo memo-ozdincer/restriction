@@ -1,5 +1,7 @@
 # Next gates — no jobs submitted by this consolidation
 
+**December 3 design panel refinement:** [ranked fourteen candidate experiments and three selected gates](panel_20261203/README.md). TAC-1a and prospective Kohli F01-G1a are CPU-first; Ouro L-0a is a bounded frozen GPU qualification, followed by a native-interface checkpoint gate before architecture training. All remain OPEN; this is a design recommendation, not a submitted job.
+
 | Order | Gate | Required before launch | Decision |
 |---|---|---|---|
 | A | Optimizer-only drift on a genuine recurrent/looped model | Audit actual checkpoint plus optimizer state, existing Ouro/Kohli experiments, fresh paired short/long inputs, FP32 master and exact zero-gradient versus skipped update; count actual displacement and decay | If selective loss is reproducible, then compare interventions against ordinary optimizer; if absent or rounding explains it, stop scale and revise hypothesis. |

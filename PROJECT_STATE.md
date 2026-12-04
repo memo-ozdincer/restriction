@@ -2973,3 +2973,6 @@ Three parallel investigators plus root, authenticated both Trillium clusters. CP
 
 ### Frontier consolidation (2026-12-03)
 [Research frontier](research/frontier/README.md), [strategic decision](research/frontier/STRATEGY.md), [queue](research/frontier/QUEUE.md), [34-finding registry](research/frontier/findings.json). Three active Tier-1 tracks (optimizer retention, latent interfaces, tail acquisition with matched-hit controls); two engineering package tracks; Tier-3 frozen/culls. Existing experiment directories, verified sources, released trainer and historical artifacts unchanged. No experiments launched in consolidation.
+
+### Frontier experimental design council (2026-12-03)
+[Panel](research/frontier/panel_20261203/README.md): three independent reviews + chair, fourteen designs, three initial gates. TAC-1a same-hit matched positive/signed×anchor factorial on actual CNOT (behavior likelihood reconstruction required for clipped arm); F01-G1a prospective authenticated Kohli CPU coast, FP32 with structured per-tensor controls; L-0a cached Ouro frozen external interface with exact task/native/direct-work/norm controls, then L-0b native intervention before architecture. No jobs submitted; all gates OPEN.
