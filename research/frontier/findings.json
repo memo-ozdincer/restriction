@@ -482,6 +482,22 @@
         "research/experiments/selection_review/README.md",
         "research/experiments/selection_gfni/README.md"
       ]
+    },
+    {
+      "id": "F35",
+      "title": "Fixed-bank signed credit survives a locked retention-capped LR grid",
+      "track": "tail",
+      "secondary": [
+        "optimizer"
+      ],
+      "status": "active_gate",
+      "summary": "Actual AlphaCNOT archive: 327,680 verified proposals, 15 offline replay arms, three locked LR points. Best eligible anchored signed rare q16.19% / all q96.80% versus anchored root-balanced RFT 8.55% / 96.51% and anchored positive-only 3.14% / 97.84%; signed rescues six q≥.9 held-out roots vs RFT. Preregistered finite-grid pass.",
+      "limit": "One archive and seed; higher-LR anchored positive-only and RFT obtain 22.59% and 23.90% rare q while narrowly missing retention by 0.34 and 0.61pp. Not a continuous Pareto result, on-policy experiment or proof of general RL superiority.",
+      "sources": [
+        "research/experiments/frontier_tac1a_20261203/RESULTS.md",
+        "research/experiments/frontier_tac1a_20261203/paired_roots.csv",
+        "research/experiments/frontier_tac1a_20261203/diagnostics.json"
+      ]
     }
   ]
 }

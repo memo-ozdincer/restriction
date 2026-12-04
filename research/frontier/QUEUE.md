@@ -13,3 +13,8 @@ A and B can run in parallel on distinct allocations if prerequisites genuinely p
 
 ## Required outcome classification
 Each gate is OPEN, PASS, FAIL, BLOCKED, or SUPERSEDED; the default is OPEN (unrun), not a promised effect. On completion append the actual result and artifact links to owner track; preserve failure data and update finding registry only if new evidence changes interpretation. Record an explicit next decision (advance, freeze, or cull).
+
+## Revised gate execution (2026-12-03)
+- **TAC-1a PASS (finite registered grid)**: [results](../experiments/frontier_tac1a_20261203/RESULTS.md), CPU3014047. Advance narrowed offline signed-credit question; calibrate retention and confirm disjoint before large training.
+- **L-0 BLOCKED (unqualified readout)**: [results](../experiments/frontier_l0_ouro_20261203/RESULTS.md), GPU1481095. No native intervention or architecture work; output-format and semantic-marker assay needs repair.
+- **F01-G1a OPEN**: [registration](../experiments/frontier_f01_g1a_20261203/PLAN.md). Original replay exact, retrying snapshot loader technical failure; no results yet.

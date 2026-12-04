@@ -144,6 +144,14 @@ Generated from `findings.json` by `python3 scripts/project/frontier.py markdown`
 
 [RESULTS.md](../../research/experiments/access_council_20261203/proof_failure_access/RESULTS.md)
 
+### F35 — Fixed-bank signed credit survives a locked retention-capped LR grid
+
+**Disposition:** active_gate. Actual AlphaCNOT archive: 327,680 verified proposals, 15 offline replay arms, three locked LR points. Best eligible anchored signed rare q16.19% / all q96.80% versus anchored root-balanced RFT 8.55% / 96.51% and anchored positive-only 3.14% / 97.84%; signed rescues six q≥.9 held-out roots vs RFT. Preregistered finite-grid pass.
+
+**Limit:** One archive and seed; higher-LR anchored positive-only and RFT obtain 22.59% and 23.90% rare q while narrowly missing retention by 0.34 and 0.61pp. Not a continuous Pareto result, on-policy experiment or proof of general RL superiority.
+
+[RESULTS.md](../../research/experiments/frontier_tac1a_20261203/RESULTS.md) · [paired_roots.csv](../../research/experiments/frontier_tac1a_20261203/paired_roots.csv) · [diagnostics.json](../../research/experiments/frontier_tac1a_20261203/diagnostics.json)
+
 ## 2A — [portfolio](04_portfolio_engineering.md) (package)
 
 ### F28 — Compile before select
@@ -285,3 +293,4 @@ Generated from `findings.json` by `python3 scripts/project/frontier.py markdown`
 **Limit:** Other computational domains negative; four seeds.
 
 [ALCHEMY_DISCOVERY_2026-11-27.md](../../research/ALCHEMY_DISCOVERY_2026-11-27.md)
+

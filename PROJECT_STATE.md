@@ -2979,3 +2979,6 @@ Three parallel investigators plus root, authenticated both Trillium clusters. CP
 
 ### Frontier gate revision (2026-12-03)
 [Registered corrections](research/frontier/panel_20261203/REVISION.md): offline TAC signed-credit scope and locked LR Pareto sweep, prospective FP32 optimizer coast with disproportionate-depth gate and directional branches, native Ouro competence before independent swaps/dual-suffix tests. Three delegated implementations in progress; no verified new results yet.
+
+### Revised frontier gates — interim verified results
+TAC-1a CPU3014047 offline signed+anchor passes finite-grid 5pp/2pp threshold (rare16.19 vs RFT8.55, all96.80); highest-LR controls narrowly breach retention, no continuous frontier or online claim. [Raw reports](research/experiments/frontier_tac1a_20261203/RESULTS.md). L-0 H1001481095 unqualified (384/384 standalone-space next-token predictions; literal question-mark intermediate); no causal interventions. [Results](research/experiments/frontier_l0_ouro_20261203/RESULTS.md). F01-G1a CPU3014045 exact original optimizer replay, snapshot loader technical retry pending; no causal result.
