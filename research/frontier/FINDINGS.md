@@ -68,6 +68,14 @@ Generated from `findings.json` by `python3 scripts/project/frontier.py markdown`
 
 [RESULTS.md](../../research/experiments/frontier_f01_g1a_20261203/RESULTS.md) · [summary.json](../../research/experiments/frontier_f01_g1a_20261203/summary.json)
 
+### F38 — Inherited optimizer momentum reproduces simultaneous tail acquisition and broad forgetting
+
+**Disposition:** active_gate. Selected actual TAC high-LR signed pre-update13, both original trajectories authenticated bitwise. From same weights/moments, full signed and literal zero gradient immediately broad q92.28→79.93%; after 10 extra zero steps 61.34/63.56% broad and 9.89/10.10% rare vs frozen1.10%. Same seven rare roots cross q≥.9, same eight new greedy solutions. Clear first moment in signed arm retains91.95% broad but rare1.10%; matched random controls preserve broad, opposite improves broad and loses rare.
+
+**Limit:** Selected witness, not prospective generalization or proof of low dimension; current negative term not necessary, earlier negative history causality unresolved. Clearing moments suppresses tail gains; no generic optimizer fix. F01 scale failure remains.
+
+[RESULTS.md](../../research/experiments/frontier_tac_optimizer_replay_20261203/RESULTS.md) · [records.json](../../research/experiments/frontier_tac_optimizer_replay_20261203/results/records.json) · [root_trajectories.npz](../../research/experiments/frontier_tac_optimizer_replay_20261203/results/root_trajectories.npz)
+
 ## 1B — [latent](02_latent_interfaces.md) (active)
 
 ### F08 — Primitive competence vs reuse
@@ -101,6 +109,14 @@ Generated from `findings.json` by `python3 scripts/project/frontier.py markdown`
 **Limit:** Not evidence of parallel hypotheses or universal superposition.
 
 [RESULTS.md](../../research/experiments/consequence_council_20261203/latent/RESULTS.md)
+
+### F39 — Native competence boundary for repaired Ouro latent assay
+
+**Disposition:** frozen_evidence. Whitespace-safe full-vocabulary decoding on fresh locked arithmetic and REPL fallback panels; all native accuracy <15%. Incomplete equality short prefix192/192 but full28/192; REPL short prefix188/192 but full4/192, 89/96 histories return unchanged intermediate across both suffixes.
+
+**Limit:** Prompt continuation confound (unfinished REPL output), no qualified semantic/native causal swap, no drift inference. Retire this checkpoint/task combination; use pre-existing native competent model/task rather than another prompt lottery.
+
+[RESULTS.md](../../research/experiments/frontier_l0_ouro_repaired_20261203/RESULTS.md) · [summary.json](../../research/experiments/frontier_l0_ouro_repaired_20261203/summary.json)
 
 ## 1C — [tail](03_tail_acquisition.md) (control_first)
 
@@ -154,11 +170,19 @@ Generated from `findings.json` by `python3 scripts/project/frontier.py markdown`
 
 ### F35 — Fixed-bank signed credit survives a locked retention-capped LR grid
 
-**Disposition:** active_gate. Actual AlphaCNOT archive: 327,680 verified proposals, 15 offline replay arms, three locked LR points. Best eligible anchored signed rare q16.19% / all q96.80% versus anchored root-balanced RFT 8.55% / 96.51% and anchored positive-only 3.14% / 97.84%; signed rescues six q≥.9 held-out roots vs RFT. Preregistered finite-grid pass.
+**Disposition:** frozen_evidence. Actual AlphaCNOT archive: 327,680 verified proposals, 15 offline replay arms, three locked LR points. Best eligible anchored signed rare q16.19% / all q96.80% versus anchored root-balanced RFT 8.55% / 96.51% and anchored positive-only 3.14% / 97.84%; signed rescues six q≥.9 held-out roots vs RFT. Preregistered finite-grid pass.
 
-**Limit:** One archive and seed; higher-LR anchored positive-only and RFT obtain 22.59% and 23.90% rare q while narrowly missing retention by 0.34 and 0.61pp. Not a continuous Pareto result, on-policy experiment or proof of general RL superiority.
+**Limit:** One archive and seed; higher-LR anchored positive-only and RFT obtain 22.59% and 23.90% rare q while narrowly missing retention by 0.34 and 0.61pp. Not a continuous Pareto result, on-policy experiment or proof of general RL superiority. Superseded as an advancement gate by F37; offline general superiority culled.
 
 [RESULTS.md](../../research/experiments/frontier_tac1a_20261203/RESULTS.md) · [paired_roots.csv](../../research/experiments/frontier_tac1a_20261203/paired_roots.csv) · [diagnostics.json](../../research/experiments/frontier_tac1a_20261203/diagnostics.json)
+
+### F37 — Full fixed-bank retention envelope culls robust offline signed superiority
+
+**Disposition:** culled. 30 anchored arms ×161 checkpoints on identical bank; 6 shared runs exact bitwise replay. Best observed signed/positive/RFT rare q at broad≥96.8%: 16.09/10.65/7.67%; at ≥97.5%: 6.10/5.50/4.65%. All six original hero roots also q≥.9 in positive and RFT LR1.
+
+**Limit:** Both-floors ≥5pp gate fails; looser-floor local advantage remains, not universal tie. Reused test envelopes are retrospective maxima, not deployable selection. No conclusion about online failure-conditioned exploration.
+
+[RESULTS.md](../../research/experiments/frontier_tac1b_20261203/RESULTS.md) · [observed_pareto.png](../../research/experiments/frontier_tac1b_20261203/observed_pareto.png) · [summary.json](../../research/experiments/frontier_tac1b_20261203/summary.json)
 
 ## 2A — [portfolio](04_portfolio_engineering.md) (package)
 
