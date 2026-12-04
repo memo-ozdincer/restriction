@@ -1,0 +1,58 @@
+tri0441
+2026-12-03T21:21:27-05:00
+PLAN.md: OK
+run.py: OK
+run.sbatch: OK
+base_commit.txt: OK
+base_dirty.txt: OK
+input.sha256: OK
+final.sha256: OK
+train.py: OK
+base_train.py: OK
+evaluate.py: OK
+train.npz: OK
+eval.npz: OK
+failure/raw.npz: OK
+failure/initial.npz: OK
+failure/summary.json: OK
+failure/final.npz: OK
+3.11.5 (main, Oct 28 2026, 12:48:11) [GCC 12.3.1 20230526] 2.4.2
+
+scontrol show job 3014752
+JobId=3014752 JobName=online-dualmoment
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2216547 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=NonZeroExitCode Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=1:0
+   RunTime=00:01:39 TimeLimit=00:40:00 TimeMin=N/A
+   SubmitTime=2026-12-03T21:20:38 EligibleTime=2026-12-03T21:20:38
+   AccrueTime=2026-12-03T21:20:38
+   StartTime=2026-12-03T21:21:22 EndTime=2026-12-03T21:23:01 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T21:21:22 Scheduler=Main
+   Partition=compute AllocNode:Sid=tri-login04:949603
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0441
+   BatchHost=tri0441
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/frontier-online-dualmoment-20261203/run.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/frontier-online-dualmoment-20261203 --output=/scratch/memoozd/rrl/frontier-online-dualmoment-20261203/%j.log run.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/frontier-online-dualmoment-20261203 --output=/scratch/memoozd/rrl/frontier-online-dualmoment-20261203/%j.log run.sbatch
+   WorkDir=/scratch/memoozd/rrl/frontier-online-dualmoment-20261203
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/frontier-online-dualmoment-20261203 --output=/scratch/memoozd/rrl/frontier-online-dualmoment-20261203/%j.log run.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/frontier-online-dualmoment-20261203/3014752.log
+   TresPerTask=cpu=192
+
+sacct -j 3014752
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3014752      online-du+ def-zhiji+   00:01:39                         00:00:00   00:00:00      0:0 
+3014752.bat+      batch def-zhiji+   00:01:39                         00:00:00   00:00:00      0:0 
+3014752.ext+     extern def-zhiji+   00:01:39                         00:00:00   00:00:00      0:0 
+

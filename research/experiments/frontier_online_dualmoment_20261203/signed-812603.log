@@ -1,0 +1,16 @@
+signed 812603 20 rare 0.00994033402266667 all 0.9820664053296351 time 11.433407246004208
+signed 812603 40 rare 0.07687850480001439 all 0.9681301670472745 time 22.657325192005374
+signed 812603 60 rare 0.0773236304533923 all 0.9615462041133558 time 33.94052960400586
+signed 812603 80 rare 0.08848640500275076 all 0.9576904727634528 time 45.157227472998784
+signed 812603 100 rare 0.10634512377089494 all 0.9561962375971129 time 56.35195410900633
+signed 812603 120 rare 0.1413522261222669 all 0.9553060457939936 time 67.53897341000265
+signed 812603 140 rare 0.16185196080586112 all 0.9603027149015807 time 78.70218602300156
+signed 812603 160 rare 0.19312523849799218 all 0.9627504039861317 time 89.91540234000422
+Traceback (most recent call last):
+  File "/scratch/memoozd/rrl/frontier-online-dualmoment-20261203/run.py", line 65, in <module>
+    a=argparse.ArgumentParser();a.add_argument('--source',type=Path,required=True);a.add_argument('--out',type=Path,required=True);a.add_argument('--mode',choices=MODES,required=True);a.add_argument('--seed',type=int,required=True);p=a.parse_args();p.out.mkdir(parents=True,exist_ok=False);main(p.source.resolve(),p.out,p.mode,p.seed)
+                                                                                                                                                                                                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/memoozd/rrl/frontier-online-dualmoment-20261203/run.py", line 61, in main
+    a=np.load(src/'failure/raw.npz');assert all(np.array_equal(a[k],x) for k,x in [('actions',allac),('roots',allroots),('budgets',allbud),('success',allsuccess),('valid',allvalid)])
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

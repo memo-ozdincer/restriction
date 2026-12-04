@@ -1,0 +1,47 @@
+signed 812603 20 rare 0.00994033402266667 all 0.9820664053296351 time 11.438698493991978
+signed 812603 40 rare 0.07687850480001439 all 0.9681301670472745 time 22.700337649992434
+signed 812603 60 rare 0.0773236304533923 all 0.9615462041133558 time 34.04466605099151
+signed 812603 80 rare 0.08848640500275076 all 0.9576904727634528 time 45.30535146698821
+signed 812603 100 rare 0.10634512377089494 all 0.9561962375971129 time 56.45865644898731
+signed 812603 120 rare 0.1413522261222669 all 0.9553060457939936 time 67.59301805798896
+signed 812603 140 rare 0.16185196080586112 all 0.9603027149015807 time 78.74220130199683
+signed 812603 160 rare 0.19312523849799218 all 0.9627504039861317 time 89.919289655998
+
+scontrol show job 3014763
+JobId=3014763 JobName=dual-recovery
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2216547 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:37 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-12-03T21:24:20 EligibleTime=2026-12-03T21:24:20
+   AccrueTime=2026-12-03T21:24:20
+   StartTime=2026-12-03T21:24:20 EndTime=2026-12-03T21:25:57 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T21:24:20 Scheduler=Main
+   Partition=compute AllocNode:Sid=tri-login04:1000525
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0494
+   BatchHost=tri0494
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/frontier-online-dualmoment-20261203/recover.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/frontier-online-dualmoment-20261203 --output=/scratch/memoozd/rrl/frontier-online-dualmoment-20261203/%j.log recover.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/frontier-online-dualmoment-20261203 --output=/scratch/memoozd/rrl/frontier-online-dualmoment-20261203/%j.log recover.sbatch
+   WorkDir=/scratch/memoozd/rrl/frontier-online-dualmoment-20261203
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/frontier-online-dualmoment-20261203 --output=/scratch/memoozd/rrl/frontier-online-dualmoment-20261203/%j.log recover.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/frontier-online-dualmoment-20261203/3014763.log
+   TresPerTask=cpu=192
+
+sacct -j 3014763
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3014763      dual-reco+ def-zhiji+   00:01:37                         00:00:00   00:00:00      0:0 
+3014763.bat+      batch def-zhiji+   00:01:37                         00:00:00   00:00:00      0:0 
+3014763.ext+     extern def-zhiji+   00:01:37                         00:00:00   00:00:00      0:0 
+
