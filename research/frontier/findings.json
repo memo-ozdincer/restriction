@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "tracks": {
     "optimizer": {
       "priority": "1A",
@@ -45,7 +45,12 @@
       "sources": [
         "research/NOISE_SYSTEMATIC_STUDY_2026-11-30.md",
         "research/experiments/noise_capacity_comparison/RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "Archive prior art; keep as F02 empirical supporting evidence",
+        "audit": "research/frontier/originality_audit_20261204/neural.md"
+      }
     },
     {
       "id": "F02",
@@ -57,7 +62,13 @@
       "limit": "Finite DAG semantics; not global contraction or universal noise mechanism.",
       "sources": [
         "research/experiments/noise_nand_timing_certificate/CERTIFICATE.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "retained_candidate",
+        "verdict": "Retain candidate",
+        "audit": "research/frontier/originality_audit_20261204/neural.md",
+        "retained_claim": "Exact post-training certificate for continuous terminal-RL NAND weights: arbitrary finite DAGs, bounded initialization and disturbances, 15+5D permanent correctness; automated census and native adder proofs extend this contribution."
+      }
     },
     {
       "id": "F03",
@@ -69,7 +80,12 @@
       "limit": "No measured work saving; coarse halting only if future motivated.",
       "sources": [
         "research/experiments/original_method_council/historical_arithmetic.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "Archive prior art",
+        "audit": "research/frontier/originality_audit_20261204/neural.md"
+      }
     },
     {
       "id": "F04",
@@ -82,7 +98,12 @@
       "sources": [
         "research/NOISE_EXTRAPOLATION_RESULTS_2026-11-30.md",
         "research/experiments/noise_direct_long/RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "Archive prior art",
+        "audit": "research/frontier/originality_audit_20261204/neural.md"
+      }
     },
     {
       "id": "F05",
@@ -95,7 +116,12 @@
       "sources": [
         "research/NOISE_SYSTEMATIC_STUDY_2026-11-30.md",
         "research/experiments/noise_composition_discovery/RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "Archive prior art / supporting boundary",
+        "audit": "research/frontier/originality_audit_20261204/neural.md"
+      }
     },
     {
       "id": "F06",
@@ -108,7 +134,13 @@
       "sources": [
         "research/FRAGILITY_RESEARCH_2026-11-30.md",
         "research/experiments/fragility_weight_geometry/README.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "retained_candidate",
+        "verdict": "Retain narrowly, merge evidence from F07; no automatic optimizer relaunch",
+        "audit": "research/frontier/originality_audit_20261204/neural.md",
+        "retained_claim": "Selected causal witness: five literal zero-gradient Adam steps erase long extrapolation despite matched-norm random controls. Prior optimizer forgetting is established; prospective scale gate failed."
+      }
     },
     {
       "id": "F07",
@@ -121,7 +153,12 @@
       "sources": [
         "research/experiments/fragility_acquisition_optimizer/RESULTS.md",
         "research/experiments/fragility_checkpoint_selector/RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "Archive standalone / merge as F06 support",
+        "audit": "research/frontier/originality_audit_20261204/neural.md"
+      }
     },
     {
       "id": "F08",
@@ -135,7 +172,12 @@
       "limit": "Only qualified operations; not universal, noise not unique.",
       "sources": [
         "research/experiments/noise_competent_fork/RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "Archive prior art",
+        "audit": "research/frontier/originality_audit_20261204/neural.md"
+      }
     },
     {
       "id": "F09",
@@ -150,7 +192,12 @@
       "sources": [
         "research/FRAGILITY_RESEARCH_2026-11-30.md",
         "research/experiments/fragility_readout_transfer/RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "Archive prior art / insufficient",
+        "audit": "research/frontier/originality_audit_20261204/neural.md"
+      }
     },
     {
       "id": "F10",
@@ -162,7 +209,12 @@
       "limit": "Selected head retrieval only, not native whole network or RL.",
       "sources": [
         "research/experiments/moonshot_council_20261203/reuse_collision_pilot/RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "Archive as proof primitive",
+        "audit": "research/frontier/originality_audit_20261204/neural.md"
+      }
     },
     {
       "id": "F11",
@@ -174,7 +226,12 @@
       "limit": "Classical indexed composition cheaper; not native autonomous reasoning.",
       "sources": [
         "research/experiments/moonshot_council_20261203/reuse_collision_pilot/RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "Archive prior art / insufficient",
+        "audit": "research/frontier/originality_audit_20261204/neural.md"
+      }
     },
     {
       "id": "F12",
@@ -187,7 +244,12 @@
       "sources": [
         "research/experiments/moonshot_council_20261203/reuse_llm_pilot/RESULTS.md",
         "research/experiments/moonshot_council_20261203/reuse_llm_pilot/atomic_transfer/RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "Archive prior art",
+        "audit": "research/frontier/originality_audit_20261204/neural.md"
+      }
     },
     {
       "id": "F13",
@@ -199,7 +261,12 @@
       "limit": "Not evidence of parallel hypotheses or universal superposition.",
       "sources": [
         "research/experiments/consequence_council_20261203/latent/RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "Archive prior art / clue",
+        "audit": "research/frontier/originality_audit_20261204/neural.md"
+      }
     },
     {
       "id": "F14",
@@ -213,7 +280,12 @@
       "limit": "All n64 L64 fail; discrete carry stronger; no chooser gate.",
       "sources": [
         "research/experiments/access_council_20261203/latent/RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "Archive failed",
+        "audit": "research/frontier/originality_audit_20261204/neural.md"
+      }
     },
     {
       "id": "F15",
@@ -226,7 +298,12 @@
       "sources": [
         "research/experiments/moonshot_council_20261203/reuse_rl_primitive/RESULTS.md",
         "research/experiments/consequence_council_20261203/rl/RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE — prior art",
+        "audit": "research/frontier/originality_audit_20261204/tail.md"
+      }
     },
     {
       "id": "F16",
@@ -239,7 +316,12 @@
       "sources": [
         "research/experiments/consequence_council_20261203/rl/RESULTS.md",
         "research/experiments/consequence_council_20261203/transfer_rl/RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE — prior art",
+        "audit": "research/frontier/originality_audit_20261204/tail.md"
+      }
     },
     {
       "id": "F17",
@@ -251,7 +333,12 @@
       "limit": "Broad competence collapse; original symmetry frames dominate search.",
       "sources": [
         "research/experiments/consequence_council_20261203/benchmark/reset/RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE — insufficient",
+        "audit": "research/frontier/originality_audit_20261204/tail.md"
+      }
     },
     {
       "id": "F18",
@@ -264,7 +351,12 @@
       "sources": [
         "research/experiments/access_council_20261203/rl/RESULTS.md",
         "research/experiments/access_council_20261203/importance_access/RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE — prior art",
+        "audit": "research/frontier/originality_audit_20261204/tail.md"
+      }
     },
     {
       "id": "F19",
@@ -277,7 +369,12 @@
       "sources": [
         "research/experiments/access_council_20261203/cnot_failure/training/RESULTS.md",
         "research/experiments/access_council_20261203/cnot_failure/RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE — failed competitive gate",
+        "audit": "research/frontier/originality_audit_20261204/tail.md"
+      }
     },
     {
       "id": "F20",
@@ -292,7 +389,12 @@
       "sources": [
         "research/experiments/access_council_20261203/permutation_train/RESULTS.md",
         "research/experiments/access_council_20261203/topk_first/RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE — prior art/insufficient",
+        "audit": "research/frontier/originality_audit_20261204/tail.md"
+      }
     },
     {
       "id": "F21",
@@ -306,7 +408,12 @@
       "limit": "Direct matched longer training wins, incorrect pseudo semantics.",
       "sources": [
         "research/experiments/consequence_council_20261203/latent/RELABEL_RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE — failed",
+        "audit": "research/frontier/originality_audit_20261204/tail.md"
+      }
     },
     {
       "id": "F22",
@@ -321,7 +428,12 @@
       "sources": [
         "research/RRL_SELECTIVE_SHARPENING_2026-11-26.md",
         "research/CAPABILITY_RETENTION.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE — insufficient",
+        "audit": "research/frontier/originality_audit_20261204/tail.md"
+      }
     },
     {
       "id": "F23",
@@ -333,7 +445,12 @@
       "limit": "Retrospective pass@32 unchanged; no actual generation saving, no test blocks.",
       "sources": [
         "research/experiments/access_council_20261203/proof_failure_access/RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE — prior art/insufficient",
+        "audit": "research/frontier/originality_audit_20261204/tail.md"
+      }
     },
     {
       "id": "F24",
@@ -347,7 +464,12 @@
       "limit": "Finite support not erased mathematical capability.",
       "sources": [
         "research/NEAR_MISS_TRACKING_2026-11-25.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE — insufficient",
+        "audit": "research/frontier/originality_audit_20261204/tail.md"
+      }
     },
     {
       "id": "F25",
@@ -359,7 +481,12 @@
       "limit": "Authored invariant, no autonomous discovery or learned transfer.",
       "sources": [
         "research/REPAIRED_LIBRARY_RESULT_2026-11-19.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE — prior art",
+        "audit": "research/frontier/originality_audit_20261204/tail.md"
+      }
     },
     {
       "id": "F26",
@@ -371,7 +498,12 @@
       "limit": "Separate project; no broad math transfer.",
       "sources": [
         "research/STATE_EXPOSURE_RLVR_2026-11-26.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE — prior art",
+        "audit": "research/frontier/originality_audit_20261204/tail.md"
+      }
     },
     {
       "id": "F27",
@@ -383,7 +515,12 @@
       "limit": "Other computational domains negative; four seeds.",
       "sources": [
         "research/ALCHEMY_DISCOVERY_2026-11-27.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE — prior art/insufficient",
+        "audit": "research/frontier/originality_audit_20261204/tail.md"
+      }
     },
     {
       "id": "F28",
@@ -398,7 +535,12 @@
         "research/experiments/consequence_circuit/README.md",
         "research/experiments/selection_training/README.md",
         "research/experiments/selection_allocation/README.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE — known principle / engineering application. No original general reasoning mechanism.",
+        "audit": "research/frontier/originality_audit_20261204/combinatorial.md"
+      }
     },
     {
       "id": "F29",
@@ -411,7 +553,13 @@
       "sources": [
         "research/experiments/selection_safe_prune/README.md",
         "research/SELECTION_CONSEQUENCES_2026-12-03.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "retained_candidate",
+        "verdict": "RETAIN — narrow mathematical candidate, provisional priority. Strongest original candidate here.",
+        "audit": "research/frontier/originality_audit_20261204/combinatorial.md",
+        "retained_claim": "Specific missing-control lower bound and complementarity to literal published BFJ: 924,180 additional exact GL5 optima."
+      }
     },
     {
       "id": "F30",
@@ -427,7 +575,12 @@
         "research/experiments/selection_sat_transfer/README.md",
         "research/experiments/selection_transfer_tours/README.md",
         "research/experiments/selection_racing_tours/README.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE — insufficient general consequence, valuable negative controls.",
+        "audit": "research/frontier/originality_audit_20261204/combinatorial.md"
+      }
     },
     {
       "id": "F31",
@@ -439,7 +592,12 @@
       "limit": "Not literal large-model zero-gradient coast confirmation; no tied sign reversal.",
       "sources": [
         "research/experiments/alphacnot_latent_council_20261203/LAUNCH_RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "Archive failed / correction",
+        "audit": "research/frontier/originality_audit_20261204/neural.md"
+      }
     },
     {
       "id": "F32",
@@ -451,7 +609,13 @@
       "limit": "Fixed placement, topology and order; 28-wire bound loose.",
       "sources": [
         "research/experiments/consequence_routing/README.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "retained_candidate",
+        "verdict": "RETAIN only theorem/boundary as narrow mathematical candidate. Archive 881× performance headline as domain application.",
+        "audit": "research/frontier/originality_audit_20261204/combinatorial.md",
+        "retained_claim": "Only the universal just-in-time optimality theorem for at most four wires and explicit five-wire counterexample; the 881x projected-bound speedup is archived as established abstraction technique applied to routing."
+      }
     },
     {
       "id": "F33",
@@ -463,7 +627,13 @@
       "limit": "No record improvement; local not global impossibility.",
       "sources": [
         "research/OPEN_PROBLEM_CONTRIBUTION_2026-12-03.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "retained_candidate",
+        "verdict": "RETAIN only strong code obstruction as narrow mathematical candidate. Archive generic barrier claim/other local experiments. No record.",
+        "audit": "research/frontier/originality_audit_20261204/combinatorial.md",
+        "retained_claim": "Only the conditional protected-word obstruction for the specific 159-word binary code; no record improvement or new general barrier-crossing mechanism."
+      }
     },
     {
       "id": "F34",
@@ -481,7 +651,12 @@
         "research/experiments/selection_applications/README.md",
         "research/experiments/selection_review/README.md",
         "research/experiments/selection_gfni/README.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE — engineering and controls. Distinct follow-up constrained certificate is useful, but best-first admissible selection is not a new general algorithm.",
+        "audit": "research/frontier/originality_audit_20261204/combinatorial.md"
+      }
     },
     {
       "id": "F35",
@@ -497,7 +672,12 @@
         "research/experiments/frontier_tac1a_20261203/RESULTS.md",
         "research/experiments/frontier_tac1a_20261203/paired_roots.csv",
         "research/experiments/frontier_tac1a_20261203/diagnostics.json"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE — superseded",
+        "audit": "research/frontier/originality_audit_20261204/tail.md"
+      }
     },
     {
       "id": "F36",
@@ -512,7 +692,12 @@
       "sources": [
         "research/experiments/frontier_f01_g1a_20261203/RESULTS.md",
         "research/experiments/frontier_f01_g1a_20261203/summary.json"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "Archive failed / F06 control",
+        "audit": "research/frontier/originality_audit_20261204/neural.md"
+      }
     },
     {
       "id": "F37",
@@ -528,7 +713,12 @@
         "research/experiments/frontier_tac1b_20261203/RESULTS.md",
         "research/experiments/frontier_tac1b_20261203/observed_pareto.png",
         "research/experiments/frontier_tac1b_20261203/summary.json"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE — failed",
+        "audit": "research/frontier/originality_audit_20261204/tail.md"
+      }
     },
     {
       "id": "F38",
@@ -544,7 +734,13 @@
         "research/experiments/frontier_tac_optimizer_replay_20261203/RESULTS.md",
         "research/experiments/frontier_tac_optimizer_replay_20261203/results/records.json",
         "research/experiments/frontier_tac_optimizer_replay_20261203/results/root_trajectories.npz"
-      ]
+      ],
+      "originality": {
+        "disposition": "retained_candidate",
+        "verdict": "RETAIN — narrowly distinctive candidate, not cleared",
+        "audit": "research/frontier/originality_audit_20261204/tail.md",
+        "retained_claim": "Selected authenticated replay: inherited optimizer momentum alone simultaneously unlocks eight greedy solutions and destroys established competence; not a novel general optimizer-forgetting phenomenon."
+      }
     },
     {
       "id": "F39",
@@ -557,7 +753,12 @@
       "sources": [
         "research/experiments/frontier_l0_ouro_repaired_20261203/RESULTS.md",
         "research/experiments/frontier_l0_ouro_repaired_20261203/summary.json"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "Archive failed",
+        "audit": "research/frontier/originality_audit_20261204/neural.md"
+      }
     },
     {
       "id": "F40",
@@ -572,7 +773,12 @@
       "sources": [
         "research/experiments/frontier_tac_gradient_projection_20261203/RESULTS.md",
         "research/experiments/frontier_tac_gradient_projection_20261203/results/records.json"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE as subordinate evidence to F38 — not independent novelty",
+        "audit": "research/frontier/originality_audit_20261204/tail.md"
+      }
     },
     {
       "id": "F41",
@@ -588,7 +794,12 @@
         "research/experiments/frontier_tac_positive_projection_20261203/RESULTS.md",
         "research/experiments/frontier_tac_positive_projection_20261203/projection_frontier.png",
         "research/experiments/frontier_tac_positive_projection_20261203/results/records.json"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE — failed prospective successor",
+        "audit": "research/frontier/originality_audit_20261204/tail.md"
+      }
     },
     {
       "id": "F42",
@@ -604,7 +815,12 @@
         "research/experiments/frontier_overcook_20261203/RESULTS.md",
         "research/experiments/frontier_overcook_20261203/results/proposals.npz",
         "research/experiments/frontier_overcook_20261203/results/distill.json"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE — failed",
+        "audit": "research/frontier/originality_audit_20261204/tail.md"
+      }
     },
     {
       "id": "F43",
@@ -620,7 +836,12 @@
         "research/experiments/frontier_kohli_native_stability_20261203/RESULTS.md",
         "research/experiments/frontier_kohli_native_stability_20261203/prefix_block_summary.json",
         "research/experiments/frontier_kohli_native_stability_20261203/reopen_summary.json"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "Archive prior art / insufficient",
+        "audit": "research/frontier/originality_audit_20261204/neural.md"
+      }
     },
     {
       "id": "F44",
@@ -636,7 +857,12 @@
       "sources": [
         "research/experiments/frontier_f01_g1a_20261203/PORTFOLIO_DIAGNOSTIC.md",
         "research/experiments/frontier_f01_g1a_20261203/portfolio_diagnostic.json"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "Archive insufficient",
+        "audit": "research/frontier/originality_audit_20261204/neural.md"
+      }
     },
     {
       "id": "F45",
@@ -650,7 +876,12 @@
       "limit": "Formal cross-LR gate FAIL. Scored IDs disjoint from anchor closure but strict descendant-disjoint subset empty; reused universe. Useful interference suppression witnesses, not universally effective projection or causal algorithm identification.",
       "sources": [
         "research/experiments/frontier_tac_projection_validation_20261203/RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE — failed",
+        "audit": "research/frontier/originality_audit_20261204/tail.md"
+      }
     },
     {
       "id": "F46",
@@ -665,7 +896,12 @@
       "sources": [
         "research/experiments/frontier_online_dualmoment_20261203/RESULTS.md",
         "research/experiments/frontier_online_dualmoment_20261203/summary.json"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "ARCHIVE — failed",
+        "audit": "research/frontier/originality_audit_20261204/tail.md"
+      }
     },
     {
       "id": "F47",
@@ -679,7 +915,12 @@
         "research/experiments/frontier_kohli_phase_20261203/RESULTS.md",
         "research/experiments/frontier_kohli_phase_20261203/multistage_result.json",
         "research/experiments/frontier_kohli_common_mode_20261203/RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "Archive insufficient / prior overlap",
+        "audit": "research/frontier/originality_audit_20261204/neural.md"
+      }
     },
     {
       "id": "F48",
@@ -692,7 +933,12 @@
       "sources": [
         "research/experiments/frontier_ouro_official_edit_20261203/RESULTS.md",
         "research/experiments/frontier_ouro_official_edit_20261203/result.json"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "Archive failed / positive control",
+        "audit": "research/frontier/originality_audit_20261204/neural.md"
+      }
     },
     {
       "id": "F49",
@@ -705,7 +951,13 @@
       "sources": [
         "research/experiments/frontier_dt_premise_change_20261203/RESULTS.md",
         "research/experiments/frontier_dt_role_age_mean_20261203/RESULTS.md"
-      ]
+      ],
+      "originality": {
+        "disposition": "archived",
+        "verdict": "Archive insufficient / preserve boundary witness",
+        "audit": "research/frontier/originality_audit_20261204/neural.md"
+      }
     }
-  ]
+  ],
+  "originality_audit": "research/frontier/originality_audit_20261204/README.md"
 }

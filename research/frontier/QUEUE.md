@@ -66,3 +66,7 @@ Run the one bounded CPU Experiment A native age/role calibration on Kohli and De
 
 ## Track II reorientation (2026-12-04)
 [Charter](TRACK_II_CHARTER.md) and [status](TRACK_II_STATUS.md) establish exactly two first-contact wedges: II-A certified residual-to-bound discovery on exact routing with the 28-qubit adder challenge; II-B distributional certified code obstructions with matched LNS and held-out larger barriers. Certified relaxations and compiled-basin discovery are supporting tools, not third pillars. Independent registration required; no launches. Historical decisions and manuscript scopes retained.
+
+## Originality audit (2026-12-04)
+
+[Decision](originality_audit_20261204/README.md): six retained provisional claims; 43 archived as standalone findings. Historical gate labels do not authorize reruns. Track I/II wedges are untested proposals, not achievements. No new compute.

@@ -1,4 +1,6 @@
 # Track I — Beyond independent rollouts
+
+**Originality audit (2026-12-04):** [retained shortlist and archive](originality_audit_20261204/README.md). Archived observations in this charter are motivating evidence/controls, not novel contributions. Proposed first-contact experiments remain untested. No archived finding alone warrants a new run.
 2026-12-04 | Governing charter for Track I, not a result report. Companion: Track II (independent mathematical discovery). [Council evidence](moonshot_reorientation_20261203/DECISION.md) | [Finding index](FINDINGS.md).
 
 ## Reality table: two flagships, two first-contact experiments

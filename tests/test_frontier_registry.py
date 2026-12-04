@@ -19,6 +19,13 @@ class FrontierTests(unittest.TestCase):
         errs=frontier.validate(d)
         self.assertTrue(any("Duplicate" in e for e in errs))
         self.assertTrue(any("unknown track" in e for e in errs))
+    def test_originality_verdicts_complete(self):
+        d=frontier.load()
+        retained={r["id"] for r in d["findings"] if r["originality"]["disposition"]=="retained_candidate"}
+        self.assertEqual(retained,{"F02","F06","F29","F32","F33","F38"})
+        self.assertEqual(sum(r["originality"]["disposition"]=="archived" for r in d["findings"]),43)
+        d["findings"][0].pop("originality")
+        self.assertTrue(any("originality" in e for e in frontier.validate(d)))
     def test_missing_source_rejected(self):
         d=copy.deepcopy(frontier.load())
         d["findings"][0]["sources"]=["not-present.md"]

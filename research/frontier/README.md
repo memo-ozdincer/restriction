@@ -1,4 +1,8 @@
-# Research frontier — December 3, 2026
+# Research frontier — December 4, 2026
+
+**[Originality audit and retained shortlist](originality_audit_20261204/README.md): six of 49 numbered findings retained as provisional candidates; 43 archived.** [Full findings archive](FINDINGS.md). Historical experimental statuses do not authorize new work.
+
+**Track I:** [charter](TRACK_I_CHARTER.md). Its two first-contact proposals remain untested.
 
 **Track II (2026-12-04):** [charter](TRACK_II_CHARTER.md) · [current status](TRACK_II_STATUS.md). Two flagships, one first-contact wedge each; this controls Track II execution.
 
@@ -10,7 +14,7 @@
 
 **Latest design panel:** [focused experiment selection and critique](panel_20261203/README.md).
 
-## Active research contracts
+## Historical research contracts (superseded by Track I/II charters and originality audit)
 
 | Priority | Track | Status | First decision |
 |---|---|---|---|
@@ -27,7 +31,9 @@
 
 - [Code map and launch discipline](CODE_MAP.md): where to find frozen checkpoints, actual trainers, verifiers, and approved experimental seams.
 - [Experiment registration template](EXPERIMENT_TEMPLATE.md): prerequisite for new execution.
-- `python3 scripts/project/frontier.py list` — show tracks and findings.
+- `python3 scripts/project/frontier.py list --originality retained_candidate` — shortlist.
+- `python3 scripts/project/frontier.py list --originality archived` — historical evidence.
+- `python3 scripts/project/frontier.py list` — all original tracks and findings.
 - `python3 scripts/project/frontier.py show F06` — exact witness, caveat and source entrypoints.
 - `python3 scripts/project/frontier.py check` — validate IDs, track ownership, and referenced local files.
 

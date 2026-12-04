@@ -3039,3 +3039,6 @@ User rejects premature narrowing, requests fresh council and preservation of bro
 
 ### Track II charter and execution reorientation (2026-12-04)
 [Track II charter](research/frontier/TRACK_II_CHARTER.md) and [status](research/frontier/TRACK_II_STATUS.md) incorporate user critique: two flagships, one concrete first-contact wedge each, strongest prior-art and classical controls, independently certified bounds/obstructions first, distributional barrier learning and held-out larger instances, certified structural relaxations as supporting tool only. No new runs; historical evidence and manuscript artifacts preserved.
+
+### Originality audit (2026-12-04)
+Three independent reviewers audited all 49 IDs, plus Paper 1/2 followups. [Decision and source-linked reports](research/frontier/originality_audit_20261204/README.md). Retained candidates F02,F06,F29,F32 (timing theorem only),F33 (specific protected-word obstruction only),F38. Other 43 archived as standalone originality claims, not deleted; historical results and statuses preserved. Paper 2 native bounded-propagate addition/wrong invariant regions retained as unnumbered technical cluster. No priority or SOTA proof. Track I/II hypotheses remain untested; no new compute. Registry and generated view now separate originality dispositions.
