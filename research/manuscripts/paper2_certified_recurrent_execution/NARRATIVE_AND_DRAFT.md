@@ -63,3 +63,9 @@ We observe that several trained recurrent policies admit **bounded, finite-time 
 
 ## Revision after first experiments
 The abstract now reflects automated census and actual strong Deep Thinking boundary. Remove unsupported priority claim on invariant certification, do not equate hidden noise with unique contraction, and distinguish original 22-param theorem and larger empirical models. Further changes to the intro/claims must follow the [new evidence packet](SELECTED_EVIDENCE.md) and [primary-source audit](analysis/POSITIONING.md).
+
+## Third-cycle narrative correction: reachable execution, not global convergence
+
+The paper's proposed central claim is now a separation of **native correctness**, **arbitrary-state attraction**, and **one-step contraction**. These are different properties. Along the same learned adder transition map, the earlier homogeneous delayed-carry theorem coexists with certified wrong invariant regions. Arbitrary-width native correctness therefore does not require global correct attraction. The Deep Thinking certificate uses a multistep return region despite a strongly expansive single-step Jacobian norm; one-step contraction is not required for the sufficient verification condition. Do not generalize these witnesses into a claim that every reliable learned algorithm is noncontractive.
+
+The next theorem layer extends the native adder beyond one fixed repeated operand pair to correlated, finite trace languages. The Deep Thinking spatial certificate is a distinct **conditional persistence** result, not a universal native-entry proof. Full arbitrary mixed-input addition and arbitrary-length native entry on Deep Thinking remain separate open problems. Paper scope and figure captions must make these distinctions explicit. Method-agnostic training baselines remain central: progressive training is stronger on the registered standard benchmark, so noise is a historical route to the weights, not the thesis.
