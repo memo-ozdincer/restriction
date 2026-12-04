@@ -24,3 +24,7 @@ The main paper can now be a tight Algorithms/Quantum/EDA paper. No new Lean envi
 - Park W1 Lean, portfolio RL, more width8 tuning, and generic ML universal claim. Higher-n exact global search optional independent future algorithms project; no blocker for this paper.
 - Finish manuscript prose, independent theorem/implementation review, full prior-art clearance on missing-control bound and scheduling (no priority claim yet), release clean reproducer with dependency/license and data provenance, explicit chosen venue and authorship. A submission requires those writing steps and user venue approval; no external submission made.
 - All scope statements link to verified evidence packet; raw and negative results preserved.
+
+## Manuscript package
+
+Complete draft, compiled PDF, three vector figures, and independent source audit are indexed in [README.md](README.md). No additional experimental compute was run.

@@ -1,0 +1,72 @@
+# Independent source and claim audit — locked Paper 1
+
+Scope: frozen evidence, no additional experiments. This audit supports manuscript wording, not a claim of priority clearance, journal acceptance or independent reproduction of every recorded run.
+
+## Related work (manuscript-ready)
+
+Linear reversible synthesis seeks to implement a fixed invertible binary matrix using CNOT gates, equivalently elementary row additions over GF(2). Efficient constructive synthesis has a long history: Patel, Markov and Hayes obtained an asymptotically optimal worst-case gate-count construction up to constant factors [1]. Exact synthesis and local rewriting complement such constructions: small Clifford circuit databases [2], symbolic/template matching [3], and recent exact and heuristic CNOT/Clifford synthesis algorithms [4] offer different regimes of tractability. Topology-constrained synthesis [5] is a related but distinct objective. Our setting is ancilla-free CNOT count with fixed labels and all-to-all interactions, except where explicitly identified as a separate experiment. We do not claim asymptotic synthesis improvements or that our implementation dominates public classical synthesis.
+
+Bu, Fan and Joo introduced polynomial-time link–middle–cut (LMC) lower bounds and studied their tightness against exhaustive small-matrix optima [6]. Subsequent work investigates additive-complexity lower bounds for explicit families [7] and extends LMC-style lower bounds to Clifford synthesis [8]. Our complementary missing-control bound counts mandatory writes and distinct unavailable control forms; we quantify its contribution against a literal, strengthened-by-transposition LMC implementation on the same complete populations of labeled GL(4,2) and GL(5,2). This is a specific finite-instance complementarity result, not a claim to the strongest possible bound among all recent methods or a priority claim over every control-support argument.
+
+Learned synthesis offers a second source of candidate circuits; AlphaCNOT [9] is our frozen neural proposer. The contribution here is not a new neural architecture or a trained model that beats classical methods. Classical local optimization is established [3], as are compiler autotuning and adaptive pass allocation [10]. Our empirical question is how to allocate scarce proposal and finishing work when final verified quality can reverse the ordering of initial candidates. The evidence shows rank reversal among both neural and classical proposals and supports calibration on their joint raw/finished quality distribution for a specified hardware budget. We additionally prove that deterministic constrained finishing allows admissible lower bounds to be refined before expensive proposal evaluation, preserving the exact chosen shortlist. Best-first branch-and-bound, lexical tie breaking and order statistics are standard tools; the domain-specific contributions are the complementary lower bound, its coupling to explicit immutable interfaces, and the measured allocation trade-offs.
+
+### Primary references
+
+1. Patel, K. N., Markov, I. L., Hayes, J. P. *Efficient Synthesis of Linear Reversible Circuits*. Quantum Information and Computation 8(3–4), 282–294 (2008). https://arxiv.org/abs/quant-ph/0302002
+2. Bravyi, S., Latone, J. A., Maslov, D. *6-qubit optimal Clifford circuits* (2022). https://arxiv.org/abs/2012.06074
+3. Bravyi, S., Shaydulin, R., Hu, S., Maslov, D. *Clifford circuit optimization with templates and symbolic Pauli gates*. Quantum 5, 580 (2021). https://quantum-journal.org/papers/q-2021-11-16-580/
+4. Webster, M., Koutsioumpas, S., Browne, D. E. *Heuristic and Optimal Synthesis of CNOT and Clifford Circuits*. Quantum 10, 2212 (2026). https://quantum-journal.org/papers/q-2026-09-21-2212/
+5. Kissinger, A., Meijer van de Griend, A. *CNOT circuit extraction for topologically-constrained quantum memories*. Quantum Information and Computation 20(7–8) (2020). https://doi.org/10.26421/QIC20.7-8-4
+6. Bu, K., Fan, Y., Joo, H. *Minimum Synthesis Cost of CNOT Circuits*. arXiv:2408.07898 (2024); Quantum Information Processing (2025). https://arxiv.org/abs/2408.07898 ; https://doi.org/10.1007/s11128-025-04831-5
+7. Jørgensen, S. F. *Lower bounds for the CNOT-complexity of linear reversible operators*. arXiv:2607.22248 (2026). https://arxiv.org/abs/2607.22248
+8. Jørgensen, S. F. *Link–middle–cut lower bounds for Clifford circuit synthesis*. arXiv:2609.16208 (2026). https://arxiv.org/abs/2609.16208
+9. *AlphaCNOT*. arXiv:2604.13812 (2026). https://arxiv.org/abs/2604.13812
+10. Hasanat, M. A., Ludmir, J., Patel, T., Roy, R. B. *TuniQ: Autotuning Compilation Passes for Quantum Workloads at Scale for Effectiveness and Efficiency*. arXiv:2605.11375 (2026). https://arxiv.org/abs/2605.11375
+
+Metadata for references [4], [6] and [9] should be imported from publisher/arXiv BibTeX rather than relying on these abbreviated notes.
+
+## Mathematical review
+
+### Missing-control bound
+
+Let r be the number of nonidentity rows of M. For one direction, define D to be the distinct vectors M_i XOR e_i for changed rows i whose difference is absent from both the initial and final row sets. For any circuit realizing M, designate the last write to each changed row mandatory; every other write is extra. Choose a representative changed row for each distinct member of D. If that representative was written more than once, charge an extra write to it. These charges are injective because the representative rows are distinct. Otherwise, its single write must add the corresponding difference as a control row, which cannot exist initially or finally. The control form must have been produced by an extra write, since it is not a final row form. Charges of this second type can also be made injective: one write produces only one row form, and D is a set of distinct forms. An extra write can receive at most one charge of each type. Thus |D| ≤ 2(number of extra writes), and the lower bound r + ceil(|D|/2) follows. Transposition reverses order and transposes each elementary addition, preserving CNOT count. The maximum of direct and transpose bounds, and of any other admissible bounds such as LMC, remains admissible.
+
+This proof supports fixed-labeled, ancilla-free, unit-cost row addition; free relabeling, a richer gate library or ancillas would require a different argument. A finite exact-distance census tests the implementation but is not the reason the universal admissibility inequality holds. Equality with a precomputed optimum establishes tightness, not an algorithm which independently constructs optimal circuits.
+
+### Constrained finished shortlist theorem
+
+The registered candidate list and unique indices are fixed, and score keys are (final gate count, fixed index). Each known segment has a frozen contiguous chunk partition. A separately compiled chunk implements the same padded binary map and thus costs at least its admissible integer lower bound. The residual has its own bound. Unit-count frame transport preserves length. Summing these bounds gives an admissible coarse key; replacing chunk bounds with known deterministic compiled lengths yields an admissible refined key. All emitted circuits are exact linear maps. Invalid candidates have infinite final cost and their processing cost is counted.
+
+With at least K valid completed candidates, if the smallest pending key is no smaller than the Kth completed score key, no unfinished candidate can strictly precede that incumbent. Hence the selected identities equal exhaustive constrained evaluation. Exact circuit sequence equality additionally requires the same deterministic compiler and proposal output for each indexed frame independent of execution schedule. Duplicate frames count as distinct indexed candidates. This is standard branch-and-bound correctness specialized to an additive, immutable compilation interface. It says nothing about an unrestricted finisher that rewrites across chunks, about optimal residual generation, or about global CNOT optimality.
+
+### Order-statistics boundary
+
+The expressions in [analysis/THEORY.md](analysis/THEORY.md) are valid with i.i.d. proposals, constant per-operation costs, and the stated raw-tie convention, with at least one affordable draft. The counterexample is exact: at cost g=f=1, budget B=4, raw-first chooses the three types with probabilities (19,7,1)/27, whereas finish-first chooses them with probabilities (3,5,1)/9. Expected raw-selected minus finish-selected cost equals (10A−8B−2C)/27, negative for X=(5,4.9,25) and positive for Y=(5,0,5.1). Equal inversion rate, equal finisher variance, and equal cost ratio do not determine the winner. Real framed proposals are correlated; the empirical scheduler instead calibrates a finite family of schedules. Do not extrapolate the i.i.d. expression into a universal optimal-allocation theorem.
+
+## Evidence wording and reviewer traps
+
+| Tempting claim | Defensible locked wording |
+|---|---|
+| We newly solved 924,180 optimal CNOT problems. | The maximum of our bound and literal transposition-enhanced LMC equals the **known exact distance** on 924,180 additional GL(5,2) maps (3,300,218 vs 2,376,038; 33.00% vs 23.76%). |
+| The baseline paper is wrong. | Its published GL5 exact-distance histogram matches ours; our literal LMC reproduction differs in tightness from the reported count. On the same enumerated population we use the stronger direct/transpose maximum, report the single-orientation and published values, and retain the discrepancy without assigning cause. |
+| 6.2× faster synthesis. | 6.2× fewer neural decisions at similar gate quality on the locked GL8 comparison. This is not a wall-clock or universal speedup. |
+| Neural portfolio is the state of the art. | Public classical portfolios were faster and yielded fewer gates on the locked GL8 and 108-map higher-width panels. Classical rank inversion is observed too. A neural win is not required for the scheduling hypothesis. |
+| All three compute-budget gains are neural wins. | Prospective isolated-CPU calibration chose joint schedules that improved the registered restricted comparator by 0.802/0.672/0.302 mean gates for three budgets. Two selected schedules were classical-only. The shared-host calibration failed its feasibility criterion and remains reported. |
+| Certified pruning doubles the speed of unrestricted production synthesis. | Against exhaustive evaluation under the **same constrained** objective, three live width-64 maps retained every ordered top-eight finalist (24/24), with wall time 14.169→7.119 s (1.99×), neural decisions 3,162→855. All 15 archived roots also matched. |
+| No accuracy tradeoff from constrained compilation. | Compared with unrestricted finishing the best constrained costs sum to 3,705 vs 3,690 (+0.41%) on the three live maps, and 5,474 vs 5,425 (+0.90%) across 15 archived roots. The older unrestricted heuristic raw-top-eight attained unrestricted best quality on 14/15 roots and may be cheaper. We preserve selected identities, a different guarantee. |
+| Exact synthesis is globally optimal for width 64. | Exact GF(2) verifier guarantees equivalent functionality, not minimum gate count. Selection is exact **within a deterministic constrained candidate set**. |
+
+### Limitations (manuscript-ready)
+
+The empirical findings are contingent on the proposer, finisher, objective and hardware. The locked classical competitors outperform the neural portfolio on mean gate counts and wall time for the tested small and medium widths. The benefits of calibration are relative to the registered restricted schedule family and budgets; there is no universal schedule decision boundary from inversion frequency, cost ratio and finisher variance alone. Finisher stochasticity is particularly hazardous: the SAT repeat-seed comparison illustrates selection on favorable continuation luck, while the small TSP comparison does not establish a robust advantage. The compiled-reward training runs also failed to establish a training improvement. These controls motivate a narrower deterministic synthesis result rather than a cross-domain learning principle.
+
+The missing-control bound assumes fixed labeled linear reversible operations and complements rather than subsumes existing bounds. Its census demonstrates tightness at sizes four and five; neither its tightness fraction nor search speed scales by theorem. The large-width shortlist certificate is algorithmic, not an optimality certificate for the returned gates. It relies on an immutable chunk/residual decomposition, independently executable deterministic finishers, and a fixed collection of proposals. Removing these restrictions permits cross-boundary cancellations and may lower gate count, but can invalidate the bound. The measured price of restricting the finisher is reported. The 1.99× wall-time result comprises three live roots and a particular environment; the 15-root replay provides additional identity validation but not 15 independent timing trials. No claim is made about superiority to the older cheap raw-shortlist heuristic or universal neural advantage.
+
+### Publication checklist (no new compute)
+
+- In hero figure distinguish empirical calibration from the later certified constrained algorithm; no arrows suggesting the 6.2× run used the certificate.
+- Main result table must include all locked strongest classical comparators, the failed shared-host feasibility panel, both raw and constrained objectives and denominators. Keep ratio-of-sums distinct from mean of per-root relative gains.
+- Include direct and transposed LMC comparisons plus the published value; cite complete exact-distance histogram. State that the additional tight bounds are not additionally solved instances.
+- Provide exact finite populations, checksums, seeds, immutable frame/index rules, invalid-candidate handling, compiler invocation/version, map verifier and parameter accounting in release manifest; do not imply inaccessible checkpoints are publicly archived.
+- Prior-art audit did not establish priority for control-form counting or post-finisher scheduling across all fields. Frame the paper around the explicit mathematical inequality, the finite population comparison, complete shortlist certificate and measured system trade-off, not sweeping “first” claims.
+- No additional experiments warranted by this review under the user's scope lock. Manuscript export and external submission are separate actions.

@@ -1,0 +1,257 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs,graphicx,enumitem,xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\setlist{nosep}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\E}{\mathbb E}
+\title{Optimize Before You Select:\\Cost-Calibrated Portfolios and Certified Two-Stage Selection in Linear Reversible Synthesis}
+\author{Manuscript draft --- authorship and affiliations to be confirmed}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A synthesis pipeline that generates candidates and improves them must decide which candidates merit downstream work. Raw length need not rank candidates by their finished length. We study this discrepancy with frozen neural and classical CNOT proposers, develop a complementary admissible lower bound, and use it to certify selection of finished circuits under an explicit compiler interface. On 100 locked eight-wire matrices, finishing eight neural proposals before selecting achieves 18.26 gates on average versus 18.31 for finishing the raw winner of fifty, with 6.2 times fewer logical neural decisions. A stronger public classical portfolio obtains 18.02 gates and is faster in a same-host comparison; rank inversion is not exclusive to neural proposals. On three fresh held-out panels, a prospectively calibrated allocation between proposal generation and finishing satisfies three warm-wall budgets and improves over restricted schedules by 0.802, 0.672 and 0.302 gates. Our missing-control bound, combined with a literal implementation of the published LMC bound, is tight on 3,300,218 of all 9,999,360 five-wire matrices, 924,180 more than LMC alone, with no violations. A two-stage admissible scheduler preserves exact finished top-eight identities of a deterministic fixed-chunk compiler while reducing measured end-to-end time from 14.169 to 7.119 seconds on three 64-wire targets. This compiler interface incurs a 0.41\% gate-count increase relative to unrestricted compile-all on these targets. We distinguish exact guarantees under that interface from empirical quality and hardware-dependent speed.
+\end{abstract}
+
+\section{Introduction}
+Linear reversible synthesis converts an invertible binary transformation into elementary controlled-NOT (CNOT) operations. It is a particularly transparent model of synthesis: correctness is algebraic, candidate length is measurable, and verification does not require sampling. Classical methods range from efficient elimination to exact search, while learned policies generate alternative elimination trajectories~\cite{pmh,webster,alpha}. A proposer identifies a legal sequence; a postprocessor exploits local equivalences that the proposer may miss.
+
+A decision in such systems is how to divide computation between generating additional drafts and improving drafts already available. If raw order predicts finished order, refining only the raw winner is attractive. When improvement depends strongly on draft structure, that ordering can be misleading. A longer draft may expose a rewrite unavailable in a shorter draft. But noticing inversions does not settle the decision: finishing additional candidates costs time, and a cheap classical proposer can outperform an expensive learned portfolio.
+
+We separate two decisions. Empirical allocation under a measured budget depends on the joint raw--finished score distribution. Safe elimination under a fixed finished ranking requires an admissible bound rather than calibration. An admissible lower bound on a raw draft or isolated subproblem need not lower-bound unrestricted whole-circuit optimization. This distinction motivates the paper's three contributions:
+\begin{enumerate}[leftmargin=*]
+\item Characterize raw--finished rank disagreement and prospectively calibrate proposer and finisher counts, with strong classical comparisons. Derive idealized order-statistic expressions and a counterexample to a rule using only cost ratio, inversion frequency and finisher variance.
+\item Prove a missing-control lower bound, combine it with the LMC bound of Bu, Fan and Joo~\cite{bfj}, and evaluate tightness on the complete exact-distance populations at four and five wires. The maximum is tight on 924,180 additional five-wire maps relative to our literal LMC implementation.
+\item Apply candidate-specific bounds to schedule two expensive stages under an immutable compiler interface, exactly preserving the finished top-eight identities and sequences while reducing measured work and wall time.
+\end{enumerate}
+We make no claim of global optimality at larger widths, universal neural advantage, or exact preservation of unrestricted compilation.
+
+\section{Problem and experimental interface}
+Let \(M\in\GL(n,\F)\) and \(e_i\) be row \(i\) of identity. A CNOT with control \(c\) and target \(t\ne c\) adds row \(c\) to row \(t\) over \(\F\). It is an involution. We use all-to-all, ancilla-free, unit-gate-cost synthesis with fixed input and output labels. A valid sequence reduces \(M\) to identity (reversing it synthesizes \(M\)); denote the minimum possible length by \(s(M)\). Equality of the linear maps implies equality on every binary input vector, so independent row replay is exact verification.
+
+\paragraph{Candidates and finishing.}
+For a fixed matrix, let raw and finished lengths of draft \(i\) be \(R_i\) and \(C_i\). A deterministic finisher preserves the linear map and does not increase length. Invalid proposals cannot be admitted; their proposal and verifier work is charged. The GL8 mean-score analysis uses penalty 100 for unsuccessful drafts. Deployment ties are ordered by fixed frame index. Schedule \((N,m)\) generates the first \(N\) candidates of a predetermined portfolio, ranks by raw length and index, finishes the first \(m\) valid ranked candidates, and selects the best finished output. Full finishing is \(m=N\), raw-winner finishing is \(m=1\). The choice of proposer, \(N,m\), and any budget thresholds is frozen before held-out evaluation.
+
+The neural proposer is the released AlphaCNOT eight-wire checkpoint, greedily decoded in a fixed portfolio of algebraic frames (matrix inversion, transposition and wire relabelings). Each candidate is transported back to the original target. For wider matrices, deterministic outer elimination exposes an eight-wire residual; the neural policy operates only on that residual. The public classical proposer uses PyZX's direct binary matrix elimination, not generic ZX extraction. Qiskit PMH and public CliffordOpt greedy and Brugiere routines are evaluated under fixed labels, counting SWAP as three CNOTs.
+
+The common local finisher performs exact replacement of short windows, with legal commutation-based collection. Its five-wire lookup table consists of BFS distances to all \(9{,}999{,}360\) invertible five-wire maps. Replacement preserves the map and reduces length; repetition attains a local fixed point rather than a certified global optimum. All returned whole-circuit maps are independently verified.
+
+\section{Allocating proposal and finishing work}
+\subsection{Rank disagreement and limits of scalar predictors}
+A strict inversion occurs if even the best finished candidate among all raw-length minima is worse than the best finished candidate in the portfolio. This excludes inversions caused merely by choosing the wrong equal-length raw draft.
+
+Suppose for an idealized model that proposals are i.i.d., generation costs \(g>0\), finishing costs \(f>0\), and the budget is \(B\). Raw selection then a single finish admits \(N=\lfloor(B-f)/g\rfloor\), while finishing before selection admits \(K=\lfloor B/(g+f)\rfloor\). Assume both are at least one.
+\begin{proposition}
+For discrete raw score \(R\), nonnegative finished score \(C\), and uniform ties among raw minima, the expected finished costs are
+\begin{align}
+\E[C_{\mathrm{raw}}(N)]&=\sum_r \E[C\mid R=r]
+  [\Pr(R\ge r)^N-\Pr(R>r)^N],\\
+\E[\min_{i\le K} C_i]&=\int_0^\infty\Pr(C>u)^K\,du.
+\end{align}
+\end{proposition}
+\begin{proof}
+The bracket is the probability that the minimum raw score is \(r\). Given that event, exchangeability and uniform ties give the selected finished-score distribution conditional on \(R=r\). The second identity is the tail integral of the nonnegative minimum, whose survival function factors under independence.
+\end{proof}
+Real algebraic frames are correlated and candidate computation can be batched; these expressions are not substitutes for measurement.
+
+\begin{proposition}
+Cost ratio, rank-inversion probability, and deterministic-finisher variance together are insufficient to determine the better schedule.
+\end{proposition}
+\begin{proof}
+Consider equiprobable types \(A,B,C\) with raw scores \((10,20,30)\). In two populations the finished scores are \((5,4.9,25)\) and \((5,0,5.1)\). Both have strict finished ordering \(B<A<C\) and zero finisher randomness; every fixed-size sample has identically distributed inversion events under the same tie rule. Let \(g=f=1,B=4\); then \(N=3,K=2\). Raw selection picks the types with probabilities \((19,7,1)/27\); finish selection picks them with probabilities \((3,5,1)/9\). Their expected difference is \((10C_A-8C_B-2C_C)/27\), negative in the first population and positive in the second. Thus the preferred schedule reverses.
+\end{proof}
+
+The joint score distribution and inversion magnitudes matter. For actual finite correlated pools, we use empirical calibration. A separate descriptive sensitivity calculation on stored CNOT and TSP pools uses uniform subsets: the \(i\)th item in sorted order, with \(m\) total items, has probability \(\binom{m-i}{k-1}/\binom{m}{k}\) of being first in a uniform \(k\)-subset. For raw ties the finished score is averaged over the tie group. This is not a wall-time experiment.
+
+\subsection{Locked neural comparison and public classical parity}
+Table~\ref{tab:locked} compares four schedules on 100 previously untouched uniformly sampled GL8 matrices (seed 191765). Finishing eight drafts gives comparable mean gate count to generating fifty and finishing one. Against fifty uncompiled drafts, the eight-finished schedule produces 54 shorter, 38 tied and 8 longer circuits. On 35/100 targets, even all tied raw minima miss the best finished candidate. For locked target 56, a 20-gate raw winner remains 20, while a 26-gate draft finishes at 19.
+\begin{table}[htbp]\centering\small
+\caption{Locked GL8 neural panel. Same-finisher baseline: 50 raw proposals, finish the raw winner. Logical decisions count active policy evaluations; warm wall from original schedule runs.}
+\label{tab:locked}
+\begin{tabular}{lrrr}\toprule
+Schedule&Mean gates&Logical decisions&Warm seconds\\\midrule
+50 raw, no finish&18.83&111,379&11.10\\
+50 raw, finish winner&18.31&111,379&10.24\\
+8 raw, finish winner&18.90&17,982&1.52\\
+8 raw, finish all&18.26&17,982&2.17\\\bottomrule
+\end{tabular}
+\end{table}
+
+Logical decisions are not comparable to the calls of a different algorithm. We subsequently measured public classical proposers on the same target matrices with exact fixed-label verification and common finisher. A simple public PyZX portfolio with fifty frames and eight finishes is faster and shorter on average on the locked GL8 and aggregate 108 larger public matrices (Table~\ref{tab:parity}). It shows strict inversion on 72/100 locked maps. Thus raw-to-finished disagreement is not unique to learned models.
+\begin{table}[htbp]\centering\small
+\caption{Same-host public comparator. Two warm timing runs in reversed method order. At larger widths, Neural8 means eight residual neural trajectories selected from fifty classical outer layouts.}
+\label{tab:parity}
+\begin{tabular}{lrrrr}\toprule
+Panel&Neural8 gates&PyZX50-top8 gates&Neural8 s&PyZX50-top8 s\\\midrule
+GL8 locked (100)&18.260&18.020&.873/.750&.623/.620\\
+Public 9 (36)&15.917&16.361&.374/.373&.291/.299\\
+Public 12 (36)&30.056&30.028&.569/.567&.497/.500\\
+Public 15 (36)&50.028&47.833&.825/.847&.753/.759\\
+Public aggregate (108)&32.000&31.407&1.769/1.786&1.541/1.558\\\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Prospective scheduling under wall budgets}
+We measure the fixed schedule grid on 64 independently sampled GL8 calibration instances. Prior public, development and confirmation roots are excluded. A timing anchor (PyZX50-top8) is repeated before fixing three per-panel warm-wall budgets equal to half, one and twice its median. Select the lowest calibration mean cost among schedules predicted to fit 90\% of the budget using a fixed tie rule. The joint family allows intermediate finishing counts, whereas the restricted family allows only raw-winner and all-finish schedules. A pure-PyZX family and fixed PyZX50-top8 and neural8-all are additional controls. Choices are locked before test.
+
+The initial shared-Mac experiment found quality gains but failed wall-budget feasibility. Its anchor measured .885, 1.802 and 1.929 seconds. We retain this negative result, then perform the separately registered fresh-panel follow-up on a dedicated Trillium node with one pinned application core. The anchor measures .371, .371 and .411 seconds. Hardware, resource isolation and seeds all differ, so this does not identify contention as a sole cause. Three disjoint panels of 64 fresh roots constitute the held-out test.
+
+\begin{table}[htbp]\centering\small
+\caption{Prospective isolated CPU allocation. Quality is mean gate count across 192 roots; each listed wall time is one panel of 64. Every selected and restricted schedule meets its budget on all three panels.}
+\label{tab:sched}
+\begin{tabular}{rllrrl}\toprule
+Budget s&Calibrated&Restricted&Cal. gates&Restr. gates&Cal. time s\\\midrule
+.186&PyZX16-top4&PyZX16-top1&18.917&19.719&.149/.147/.144\\
+.371&PyZX32-top8&PyZX8-all&18.469&19.141&.288/.282/.279\\
+.743&Neural16-top8&Neural8-all&18.250&18.552&.652/.653/.637\\\bottomrule
+\end{tabular}
+\end{table}
+
+All three registered advancement criteria pass (Table~\ref{tab:sched}). Gains are .802, .672 and .302 gates, with paired shorter/tied/longer counts of 89/103/0, 88/89/15 and 48/136/8. The two smaller-budget winners are entirely classical. At the middle budget, fixed PyZX50-top8 has slightly lower mean 18.406 but exceeds the threshold by .005 seconds on one panel. At the largest budget, the neural schedule gains only .156 gates over fixed PyZX50-top8 at roughly 1.7 times its warm wall. There is no absolute neural Pareto claim or hard real-time guarantee. Setup (2.248 seconds) is separately recorded. Independent replay audits 88,785 valid raw paths, 943 failed proposals and 30,253 compiled paths in the isolated experiment. Repeated candidate work is actually charged.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/allocation.pdf}
+\caption{Raw-to-finished allocation. Left: the within-neural call-saving result and a stronger public classical competitor. Right: three held-out panel times for each locked schedule plotted against aggregate mean quality. Vertical lines are the locked per-panel wall budgets; shared-host failure is separate.}
+\end{figure}
+
+\section{A complementary admissible bound}
+Let \(I(M)=\{i:M_i\ne e_i\}\), \(r=|I(M)|\), and
+\[
+D(M)=\{M_i+e_i:i\in I(M)\}\setminus
+(\{e_1,\ldots,e_n\}\cup\{M_1,\ldots,M_n\}),\quad d=|D(M)|.
+\]
+All sums are over \(\F\). A changed row written exactly once must use a control form \(M_i+e_i\). If that form is absent from the initial and final rows, some temporary computation is required.
+\begin{theorem}[Missing-control bound]
+In the fixed-wire ancilla-free CNOT model,
+\[
+s(M)\ge b(M)=\max\left\{r(M)+\left\lceil d(M)/2\right\rceil,
+r(M^\top)+\left\lceil d(M^\top)/2\right\rceil\right\}.
+\]
+\end{theorem}
+\begin{proof}
+For any sequence from identity to \(M\), designate the final write to each changed row as mandatory. There are \(r\) such writes. All others are extra; let their number be \(q\).
+
+For each missing form \(v\) choose one changed row requiring it. If that row is written more than once, charge \(v\) to an extra write on that row preceding its mandatory write. Distinct forms cannot share such a row, since a row has only one required form. At most \(q\) forms receive this first type of charge. Otherwise the row is written exactly once; its control contains \(v\) at that write. Since \(v\) appears in neither the initial nor the final rows, it must have been produced by a nonfinal write. This write is extra (all writes to unchanged rows are extra). One extra write produces at most one distinct form, so at most \(q\) forms receive this second charge. Thus \(d\le 2q\), proving the directional bound.
+
+Transposition interchanges control and target in each elementary CNOT matrix and reverses product order. It preserves attainable length, so applying the directional bound to \(M^\top\) and taking the maximum gives the statement.
+\end{proof}
+The bound uses inexpensive row comparisons and set membership with fixed-width bit encoding. Its pointwise maximum with the LMC bound~\cite{bfj} is also admissible; no asymptotic optimum approximation is implied.
+
+\subsection{Complete exact-distance census}
+Breadth-first search from identity enumerates invertible maps linked by elementary row additions. Every edge is its own reverse and costs one, so visit depth is shortest length. These operations generate the group; census size must equal \(\prod_{i=0}^{n-1}(2^n-2^i)\). We check all lower bounds against exact distances, not merely an easy subset.
+\begin{table}[htbp]\centering
+\caption{Complete exact-distance census. Counts are maps on which a lower bound equals known exact BFS distance, not newly synthesized solutions. No tested bound exceeds the exact distance.}
+\label{tab:bounds}
+\begin{tabular}{lrr}\toprule
+Bound&GL(4), 20,160 maps&GL(5), 9,999,360 maps\\\midrule
+Changed rows&1,797&48,771\\
+Missing control&10,841&1,907,851\\
+Literal LMC&13,684&2,376,038\\
+Maximum of LMC and missing control&\textbf{15,844}&\textbf{3,300,218}\\
+Additional tight cases&2,160&924,180\\\bottomrule
+\end{tabular}
+\end{table}
+Our LMC implementation follows Theorem 5.3 of Bu, Fan and Joo with the transpose-strengthened middle-gate contribution. Its GL5 tightness is 23.7619\%, versus their reported 23.1\% (2,313,398 cases in Figure XII). A single-orientation implementation reproduces every published GL4 histogram cell, but yields 2,344,718 tight GL5 maps, still differing from their reported histogram. Exact distance histograms agree at both widths. We retain the stronger literal transcription as comparator, both variants and cell discrepancies; this is not a claim that the authors' proof or implementation is incorrect. The combined bound is tight on 33.0043\% of GL5 under the literal comparator (Table~\ref{tab:bounds}).
+\begin{figure}[htbp]\centering
+\includegraphics[width=.82\linewidth]{figures/bounds.pdf}
+\caption{Lower-bound tightness on complete exact-distance populations, not a measure of all-width solver performance.}
+\end{figure}
+
+\subsection{Effect on exact local search}
+We compare bounds within a six-wire replacement search on 773 fixed drafts. A common radius-four BFS table and radius-eight search reconstruct shortest replacements within the cap. Both solvers return identical circuits. Against cached LMC alone, combining bounds cuts node visits from 4,548,646 to 1,024,045 and expensive LMC calls from 1,409,495 to 50,416. End-to-end wall drops from .342--.346 to .085--.086 seconds, including verification. This measured consequence concerns local exact replacement, not globally optimal six- or eight-wire synthesis.
+
+\section{Certified selection of finished candidates}
+\subsection{Immutable interfaces}
+For fixed frame \(i\), deterministic outer elimination provides known sequences \(L_i,R_i\) and eight-wire residual \(M_i\). A valid residual draft \(C_i\) reduces \(M_i\) to identity; residual finishing preserves that map. Legal frame transport preserves gate count.
+
+First consider an interface that compiles each known outer sequence to \(L'_i,R'_i\), holds it immutable, and separately finishes the residual. Then \(|L'_i|+|R'_i|+b(M_i)\) is a lower bound on constrained finished cost. It is not a bound for unrestricted rewriting across segment boundaries. Preparing every outer sequence can itself overwhelm the cost saved by pruning neural proposals.
+
+Instead partition the known outer sequences into deterministic contiguous chunks using at most eight physical wires per chunk. Let \(\mathcal S_i\) be the ordered chunks and \(A(S)\) the exact local map padded by identity to eight wires. The chunk compiler cannot return an output using an unallocated wire; otherwise it retains the original chunk. All chunks and the residual are finished independently and immutable thereafter.
+\begin{theorem}[Two-stage exact finished selection]
+Under the fixed-chunk interface, for each candidate define
+\begin{align}
+\ell_i^{(0)}&=\sum_{S\in\mathcal S_i}b(A(S))+b(M_i),\\
+\ell_i^{(1)}&=\sum_{S\in\mathcal S_i}|F_{\mathrm{chunk}}(S)|+b(M_i).
+\end{align}
+For any valid candidate with final constrained length \(c_i\), \(\ell_i^{(0)}\le\ell_i^{(1)}\le c_i\). A best-first scheduler using these bounds and unique fixed frame indices preserves exactly the finished top-\(k\) identities and sequences of exhaustive deterministic constrained evaluation.
+\end{theorem}
+\begin{proof}
+Every valid finished chunk realizes its local padded map and has length at least \(b(A(S))\); every finished residual has length at least \(b(M_i)\). Since cross-chunk rewriting is prohibited, lengths add and transport preserves them. Hence both inequalities.
+
+Use lexicographic keys \((\ell_i,i)\) for incomplete candidates and \((c_i,i)\) after valid completion. Failures have infinite final cost and remain charged. Each incomplete current key is at most its final key. When \(k\) valid completed candidates exist and the smallest incomplete key is no smaller than the \(k\)th completed key, no incomplete candidate can displace them. Determinism fixes the sequences and tie identities, proving exact equality to exhaustive constrained evaluation. If the queue exhausts with fewer than \(k\) valid candidates, all valid completions are returned.
+\end{proof}
+
+\paragraph{Algorithm.}
+Initialize a priority queue with \((\ell_i^{(0)},i)\) for every frame. When popping an unrefined frame, compile its known chunks and reinsert using \((\ell_i^{(1)},i)\). When popping a refined frame, generate and finish the residual, verify the complete circuit, and insert into the ordered top-\(k\) completion list if valid. Repeat until the stopping criterion or exhaustion. This is an admissible lazy evaluation pattern; the result depends on the lower bound for the actual constrained objective, not a newly invented general branch-and-bound principle. There is no learned ranker, model update, or global optimum claim.
+
+\subsection{Actual cost accounting}
+The archival panel consists of 15 predetermined public targets (six width16, six width32, three width64), each with fifty fixed frozen frames. 729/750 were valid. All raw and finished valid paths are independently replayed. Freezing raw outer segments increases aggregate best length 5,425 to 5,582. Precompiling known outer sequences separately reduces it to 5,439 and prunes 48.5\% of neural calls at exact corresponding top-eight selection, but outer preparation takes 34.24 seconds on this local run. This motivates lazy outer compilation.
+
+The stricter fixed-chunk interface yields best-cost total 5,474 (+0.90\% relative to unrestricted 5,425). Two-stage scheduling preserves the eight exact finished identities for every one of the 15 roots, reducing outer compilation calls 45,446 to 14,527 and neural decisions 15,789 to 7,341. A first Python bound implementation spends more on bounds than avoided compilation; a packed implementation matches every one of the 45,446 original chunk-bound evaluations while reducing overhead.
+
+\begin{table}[htbp]\centering\small
+\caption{Live paired 64-wire test, three predetermined targets, identical fixed-chunk objective. All 24 finalist sequences match byte-for-byte; preparation, bounds, generation, compilation and verification are charged.}
+\label{tab:prune}
+\begin{tabular}{lrr}\toprule
+&Exhaustive constrained&Two-stage certified\\\midrule
+Logical neural decisions&3,162&855\\
+Outer chunk compiler calls&31,572&7,728\\
+Outer candidates prepared&150&42\\
+Neural candidates generated&150&36\\
+Preparation seconds&4.759&4.188\\
+Outer compilation seconds&8.168&2.410\\
+Inner compilation seconds&.869&.211\\
+Neural seconds&.365&.308\\
+Total wall seconds&14.169&\textbf{7.119}\\
+Sum of best gate counts&3,705&3,705\\\bottomrule
+\end{tabular}
+\end{table}
+
+Actual frozen model inference and finishing are replayed live on three width64 roots, alternating order (Table~\ref{tab:prune}). Wall time improves 1.99-fold without losing an exact finalist. Unrestricted compile-all gives 3,690 gates on these targets, hence the constraint has a +0.41\% gate-count cost. The previous unrestricted raw-top8 heuristic reaches unrestricted best length on 14/15 archival roots including all three width64 roots, and is likely cheaper; it cannot certify identical finished rankings. It misses two gates on one width16 root. We therefore compare acceleration against exhaustive constrained evaluation, not claim a better unrestricted deployment.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/pruning.pdf}
+\caption{Scoped systems consequence. Left: relative cost with identical fixed-chunk ranking objective and 24 identical finalist sequences. Right: aggregate best count on the three width64 targets. The interface constrains optimization; certified scheduling adds no quality loss relative to exhaustive constrained evaluation.}
+\end{figure}
+
+\section{Related work and limitations}
+Efficient linear reversible synthesis includes the classical elimination algorithm of Patel, Markov and Hayes~\cite{pmh}, topology-constrained Steiner-tree elimination~\cite{steiner}, and recent exact, A* and greedy circuit synthesis~\cite{webster}. Optimal small Clifford databases~\cite{database} provide complementary exact baselines. Local template and peephole optimization are established~\cite{bravyi}; PyZX~\cite{pyzx} supports a broad set of algebraic routines. We test direct linear synthesis rather than general ZX extraction. AlphaCNOT~\cite{alpha} learns planning policies; our frozen frame decoder is not a comparison to every variant of its published MCTS method. LMC~\cite{bfj} bounds link, middle and cut gates. Recent work studies explicit-family lower bounds and Clifford extensions~\cite{jorgensen1,jorgensen2}. Our argument uses mandatory and extra writes and is complementary in the exact census. Compilation-pass autotuning is independently established~\cite{tuniq}. We do not claim novelty of local rewriting, order statistics, best-of-many selection, or branch-and-bound in isolation.
+
+The study concerns ancilla-free, all-to-all fixed-label CNOT count, not routing, depth, or general Clifford synthesis. Wall is hardware and implementation dependent. Three measured 64-wire roots are a concrete systems witness, not a population estimate. The classical competitor is strong but not an optimized-solver lower bound. The prospective comparison deliberately permits intermediate counts unavailable to the restricted family; not every alternative schedule has been measured. The immutable interface may impose a larger quality cost on other matrices. Neither the lower-bound tightness nor the constrained exact shortlist guarantee implies unrestricted global optimality.
+
+Negative controls delimit generality. A stochastic SAT finish can exhibit a lucky inversion that disappears on independent repeats; clustered TSP rank inversion does not imply equal-work racing superiority; simple terminal compiled-cost training and explicit best-of-eight objectives fail their registered improvement gates. Architectural hardware cost may disagree with gate count. We retain these outcomes in Appendix~\ref{app:negative}, rather than pool them into a universal rule.
+
+\section{Conclusion}
+Empirical allocation and certified elimination address different uncertainty. The joint score distribution and actual cost govern how many drafts should receive finishing. An admissible bound on the exact ranking objective governs which incomplete candidates can safely be skipped. In linear reversible synthesis, intermediate finisher counts improve verified quality under prospectively locked warm budgets, including when the proposer is entirely classical. Complementary admissible bounds and an immutable compiler interface enable a verified finished shortlist with less measured work. These consequences justify scoped design choices without universal neural or synthesis-optimality claims.
+
+\appendix
+\section{Boundary controls}\label{app:negative}
+\begin{itemize}[leftmargin=*]
+\item Stochastic SAT: nine of thirteen selected single-run reversal witnesses fail independent continuation confirmation. At 64 fresh seeds, selected candidates solve 97/832 versus 131/832 for raw minima. Single observed continuation success is not a stable finisher property.
+\item Clustered TSP: despite observed crossings, first-move racing loses 8--13 at equal work; the classical LKH rival is stronger on this regime. Uniform TSP has little absolute inversion benefit.
+\item Compiled-reward training: an expected-best-of-eight leave-one-out objective on 200 fresh GL8 targets achieves best 18.590 at eight versus frozen 18.605 and matched mean objective 18.580. No registered advance. Nonzero max-objective advantage occurs on 383--447 of 8,192 training proposals, versus about 7,500 for mean reward. Exact commutation-equivalence diversity stays near maximal; the data do not establish diversity collapse.
+\item Native costs: of 679 CNOT-reducing rewrites, 134 increase ARM instructions and 229 increase AMD bytes (60 worsen both). A generic AMD GFNI affine kernel beats the tested classical XOR portfolios on that separate native objective.
+\end{itemize}
+
+\section{Reproducibility and availability}
+The artifact index accompanying this manuscript maps each figure, table and theorem to predeclared protocols, source/input digests, independent exact-verification code, compact raw candidate records, and scheduler evidence. The code is maintained at \url{https://github.com/memo-ozdincer/restriction}, branch \texttt{work/coding-state-exposure}. Large model binaries and recovery artifacts may remain in separate pinned storage. Reproducers need the stated model, code and dependencies; aggregate numbers alone do not recreate the experiment. Manuscript assembly adds no new experiments.
+
+\begin{thebibliography}{20}
+\bibitem{pmh} K. N. Patel, I. L. Markov, and J. P. Hayes. Efficient synthesis of linear reversible circuits. \emph{Quantum Information and Computation}, 8(3--4):282--294, 2008. \url{https://arxiv.org/abs/quant-ph/0302002}.
+\bibitem{bfj} K. Bu, Y. Fan, and H. Joo. Minimum synthesis cost of CNOT circuits. \url{https://arxiv.org/abs/2408.07898}, 2024. DOI: \url{https://doi.org/10.1007/s11128-025-04831-5}.
+\bibitem{alpha} J. Cossio, D. Lizzio Bosco, R. Romanello, G. Serra, and C. Piazza. AlphaCNOT: Learning CNOT minimization with model-based planning. \url{https://arxiv.org/abs/2604.13812}, 2026.
+\bibitem{pyzx} A. Kissinger and J. van de Wetering. PyZX: Large scale automated diagrammatic reasoning. \url{https://arxiv.org/abs/1904.04735}, 2019.
+\bibitem{webster} M. Webster, S. Koutsioumpas, and D. E. Browne. Heuristic and optimal synthesis of CNOT and Clifford circuits. \emph{Quantum}, 10:2212, 2026. \url{https://doi.org/10.22331/q-2026-09-21-2212}.
+\bibitem{bravyi} S. Bravyi, R. Shaydulin, S. Hu, and D. Maslov. Clifford circuit optimization with templates and symbolic Pauli gates. \emph{Quantum}, 5:580, 2021. \url{https://doi.org/10.22331/q-2021-11-16-580}.
+\bibitem{steiner} A. Kissinger and A. Meijer-van de Griend. CNOT circuit extraction for topologically-constrained quantum memories. \emph{Quantum Information and Computation}, 20(7--8):581--596, 2020. \url{https://doi.org/10.26421/QIC20.7-8-4}.
+\bibitem{database} S. Bravyi, J. A. Latone, and D. Maslov. 6-qubit optimal Clifford circuits. \url{https://arxiv.org/abs/2012.06074}.
+\bibitem{jorgensen1} S. F. Jørgensen. Lower bounds for the CNOT-complexity of linear reversible operators. \url{https://arxiv.org/abs/2607.22248}, 2026.
+\bibitem{jorgensen2} S. F. Jørgensen. Link--middle--cut lower bounds for Clifford circuit synthesis. \url{https://arxiv.org/abs/2609.16208}, 2026.
+\bibitem{tuniq} M. A. Hasanat, J. Ludmir, T. Patel, and R. B. Roy. TuniQ: Autotuning compilation passes for quantum workloads at scale for effectiveness and efficiency. \url{https://arxiv.org/abs/2605.11375}, 2026.
+\end{thebibliography}
+\end{document}
