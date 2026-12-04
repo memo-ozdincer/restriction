@@ -29,3 +29,6 @@ Each gate is OPEN, PASS, FAIL, BLOCKED, or SUPERSEDED; the default is OPEN (unru
 - **Cross-frontier exact replay: selected causal witness** ([results](../experiments/frontier_tac_optimizer_replay_20261203/RESULTS.md), CPU3014415): full signed and zero-current gradient reproduce collapse and seven identical rare high-q acquisitions. Clearing first moments preserves competence at cost of tail acquisition. New negative term not necessary. F01 scale race remains parked; any follow-up must prospectively target whether inherited productive/destructive movement can be separated.
 - **Repaired Ouro BLOCKED / UNQUALIFIED** ([results](../experiments/frontier_l0_ouro_repaired_20261203/RESULTS.md), H1001481281): arithmetic and locked fallback failed native competence after whitespace repair; no swap/projection. Retire this model/task assay; use already demonstrated native competent published model/task before further architecture work.
 No further allocations from this round.
+
+## Third revision — active exploratory gates
+[Registration](panel_20261203/THIRD_REVISION.md): transport attribution + geometric separation, disposable overcook-and-harvest + matched consolidation, native-competent selective stability. All OPEN pending verified outcomes; new Lean/GPU excavation conditional on a successful CPU consequence.
