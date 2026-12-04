@@ -59,3 +59,7 @@ Run the one bounded CPU Experiment A native age/role calibration on Kohli and De
 
 ### Calibration gate closed — FAIL, no more tuning
 [Kohli native calibration](../experiments/frontier_kohli_common_mode_20261203/RESULTS.md): fresh native144/144, same-age92/96 changed, fixed training-only mean shift improves raw1→67/96 changed and3→66/96 equivalent; strict reliability FAIL. [Deep Thinking calibration](../experiments/frontier_dt_role_age_mean_20261203/RESULTS.md), CPU3014988: all fixed arms tie settled191/192; selected stale root never recovers, unchanged controls exact; native hidden donor transport unqualified due recall. Close unification claim; no further calibration. Flagship B design awaits sign-off; A optimizer track parked, manuscript scope unchanged.
+
+## Moonshot strategic reset — council commissioned
+
+[New charter](moonshot_reorientation_20261203/CHARTER.md): reverse the exclusive graph-first focus and manuscript-dependent embargo on independent discovery. Three independent exploratory panels commissioned; no training launched by this decision alone. Existing results and specific failed recipes remain recorded above. New experiments need their own discovery-first registration, not permission from an unrelated historical gate.

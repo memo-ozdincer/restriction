@@ -1,5 +1,7 @@
 # Research frontier — December 3, 2026
 
+**Latest strategic directive:** [Moonshot council charter](moonshot_reorientation_20261203/CHARTER.md) supersedes the exclusive focus lock and approval sequencing below; historical evidence and manuscript locks are unchanged.
+
 **Governing big-picture charter:** [Capability geometry and stability–composability](RESEARCH_CHARTER.md). Individual optimizer/latent mechanisms are narrow experimental probes, not research goals.
 
 **Start here, not at the chronological project log.** Current branch: `work/coding-state-exposure`. The released Lean trainer remains a controlled historical baseline, not the place to implement unrelated frontier experiments.

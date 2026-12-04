@@ -3027,3 +3027,6 @@ User reopens Paper1 toward higher scientific consequence, independent of venue. 
 
 ### Focus lock calibration complete (2026-12-03)
 Fresh Kohli native fixed role/age mean shift restores67/96 changed and66/96 same from1/96,3/96 raw; strict gate FAIL. Deep Thinking CPU3014988 all arms match settled191/192 and preserve unchanged outputs, root2876 remains completely stale at both ages; native donor transport unqualified. No universal drift law, calibration closed, no training. [Flagship specification](research/frontier/DYNAMIC_REASONING_FLAGSHIP.md) awaits design sign-off, Track A parked and AlphaBound deferred. Paper scope locks unchanged.
+
+### Moonshot strategic reset (2026-12-03)
+User reverses exclusive dynamic-graph focus and requests a fresh independent ambitious council. [Charter](research/frontier/moonshot_reorientation_20261203/CHARTER.md): active latent backtracking, sparse-reward discovery (including certified bounds), reversible interactive world models. Prior failed recipes remain failed; no unrelated gate or manuscript dependency blocks a new discriminating experiment. Manuscript evidence and Lean baseline invariants untouched. Council design in progress; local preflight lacks cluster-only CUDA/Ray/Lean paths, no training launched.
