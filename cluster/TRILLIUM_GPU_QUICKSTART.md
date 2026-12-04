@@ -16,3 +16,5 @@ Verified on 2026-12-03: trig-login01, association def-zhijing, H100 resources. F
 
 ## Environment preference (2026-12-03)
 Use `uv` on Trillium for new Python environments and execution. For exact historical replay, preserve the pinned interpreter/package versions (use `uv run --no-project --python <pinned-python>` where appropriate rather than silently resolving new packages). Never record Hugging Face download credentials in source, scheduler logs, manifests, shell history, or Git; use authenticated pinned caches when available and transient credential handling only when an authorized download actually requires it.
+
+Compute-node home cache may be read-only; set `UV_CACHE_DIR` to a writable run-specific scratch directory before `uv run`. On Trillium the executable may be at `$HOME/.local/bin/uv` even when absent from login PATH. Keep cache path changes operational (no package re-resolution or scientific parameter changes).
