@@ -7,7 +7,9 @@ torch.set_num_threads(48);torch.set_num_interop_threads(1);torch.use_determinist
 torch.backends.cuda.matmul.allow_tf32=False;torch.backends.cudnn.allow_tf32=False
 pre=int(sys.argv[1]);out=Path(f'pre{pre}.jsonl')
 assert not out.exists()
-m,opt,v,cfg=baseline.load();m.eval();st=torch.load(f'pre{pre}.pt',map_location='cpu',weights_only=True)
+m,opt,v,cfg=baseline.load();m.eval()
+with torch.serialization.safe_globals([torch.torch_version.TorchVersion]):
+ st=torch.load(f'pre{pre}.pt',map_location='cpu',weights_only=True)
 td=baseline.test_dataset(v);seen={};ids=[]
 for i,r in enumerate(td.data):
  h=int(r['type'].split('hop')[0]);seen[h]=seen.get(h,0)+1

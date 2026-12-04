@@ -1,0 +1,57 @@
+NVIDIA H100 80GB HBM3, 81559 MiB
+5087e39b6963a4bcdef518d071f8e1bfb2d24b501175d4ad2d3ce6e5482f1306  PLAN.md
+7de5b53665cd2e58cf09683a70da0c7652ba4d5ccb253de2e5c656413e4633cf  run.py
+876490475abef0c0f46b585024e1c6e7faebcf0398752ec3f8a604816dd962f2  job.sbatch
+config.json: OK
+configuration_ouro.py: OK
+merges.txt: OK
+model.safetensors: OK
+modeling_ouro.py: OK
+special_tokens_map.json: OK
+tokenizer.json: OK
+tokenizer_config.json: OK
+vocab.json: OK
+`torch_dtype` is deprecated! Use `dtype` instead!
+qualification 2 0.0
+qualification 8 0.0
+done False 8.61780834197998
+
+scontrol show job 1481095
+JobId=1481095 JobName=ouro-native-L0
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=572873 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:41 TimeLimit=00:20:00 TimeMin=N/A
+   SubmitTime=2026-12-03T19:39:59 EligibleTime=2026-12-03T19:39:59
+   AccrueTime=2026-12-03T19:39:59
+   StartTime=2026-12-03T19:40:05 EndTime=2026-12-03T19:41:46 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T19:40:05 Scheduler=Backfill
+   Partition=compute AllocNode:Sid=trig-login01:1503111
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=trig0016
+   BatchHost=trig0016
+   NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=4,mem=187.50G,node=1,billing=1,gres/gpu=1
+   AllocTRES=cpu=4,mem=187.50G,node=1,billing=1,gres/gpu=1
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=4 MinMemoryNode=187.50G MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/frontier-l0-ouro-20261203/job.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --output=%j.log job.sbatch --export=NONE --get-user-env --parsable --output=%j.log job.sbatch
+   WorkDir=/scratch/memoozd/rrl/frontier-l0-ouro-20261203
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --output=%j.log job.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/frontier-l0-ouro-20261203/1481095.log
+   TresPerNode=gres/gpu:1
+   TresPerTask=cpu=4
+
+sacct -j 1481095
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+1481095      ouro-nati+ def-zhiji+   00:01:41                        00:03.134  00:09.660      0:0 
+1481095.bat+      batch def-zhiji+   00:01:41          0   4875412K  00:03.134  00:09.660      0:0 
+1481095.ext+     extern def-zhiji+   00:01:41                         00:00:00   00:00:00      0:0 
+
