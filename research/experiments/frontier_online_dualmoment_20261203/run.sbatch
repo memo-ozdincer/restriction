@@ -14,6 +14,8 @@ sha256sum -c source.sha256
 (cd source;sha256sum -c input.sha256;sha256sum -c final.sha256)
 PYTHON="$(command -v python)"
 UV="$HOME/.local/bin/uv"
+export UV_CACHE_DIR="$PWD/.uv-cache"
+mkdir -p "$UV_CACHE_DIR"
 "$UV" run --no-project --python "$PYTHON" python -c 'import sys,numpy;print(sys.version,numpy.__version__)'
 mkdir results
 for s in 812603 947221; do
