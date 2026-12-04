@@ -1,0 +1,71 @@
+tri0310
+2026-12-03T22:02:16-05:00
+/scratch/memoozd/rrl/ut-published-progressive-20261202/model_best.pth: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/prefix_sums_data.tar.gz: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/vendor/LICENSE.deep-thinking: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/vendor/LICENSE.easy-to-hard-data: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/vendor/__init__.py: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/vendor/blocks.py: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/vendor/dt_net_1d.py: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/vendor/easy_to_hard_data.py: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/vendor/make_prefixsums.py: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/vendor/prefix_sums_data.py: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/vendor/testing.py: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/vendor/training.py: OK
+/scratch/memoozd/rrl/paper2-deep-thinking-w2-20261203/results/ordinary/final.pth: OK
+/scratch/memoozd/rrl/paper2-deep-thinking-w2-20261203/results/progressive/final.pth: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/data/prefix_sums_data/32_data.pth: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/data/prefix_sums_data/32_targets.pth: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/data/prefix_sums_data/128_data.pth: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/data/prefix_sums_data/128_targets.pth: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/data/prefix_sums_data/512_data.pth: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/data/prefix_sums_data/512_targets.pth: OK
+/scratch/memoozd/rrl/frontier-dt-premise-change-20261203/results/ordinary/raw.npz: OK
+/scratch/memoozd/rrl/frontier-dt-premise-change-20261203/results/ordinary/summary.json: OK
+/scratch/memoozd/rrl/frontier-dt-premise-change-20261203/results/progressive/raw.npz: OK
+/scratch/memoozd/rrl/frontier-dt-premise-change-20261203/results/progressive/summary.json: OK
+/scratch/memoozd/rrl/frontier-dt-premise-change-20261203/results/published/raw.npz: OK
+/scratch/memoozd/rrl/frontier-dt-premise-change-20261203/results/published/summary.json: OK
+PLAN.md: OK
+run.py: OK
+run.sbatch: OK
+2026-12-03T22:03:41-05:00
+
+scontrol show job 3014988
+JobId=3014988 JobName=dt-age-shift
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2215784 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:29 TimeLimit=00:30:00 TimeMin=N/A
+   SubmitTime=2026-12-03T22:02:11 EligibleTime=2026-12-03T22:02:11
+   AccrueTime=2026-12-03T22:02:11
+   StartTime=2026-12-03T22:02:12 EndTime=2026-12-03T22:03:41 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T22:02:12 Scheduler=Main
+   Partition=compute AllocNode:Sid=tri-login04:1477413
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0310
+   BatchHost=tri0310
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/frontier-dt-role-age-mean-20261203/run.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/frontier-dt-role-age-mean-20261203 --output=/scratch/memoozd/rrl/frontier-dt-role-age-mean-20261203/%j.log run.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/frontier-dt-role-age-mean-20261203 --output=/scratch/memoozd/rrl/frontier-dt-role-age-mean-20261203/%j.log run.sbatch
+   WorkDir=/scratch/memoozd/rrl/frontier-dt-role-age-mean-20261203
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/frontier-dt-role-age-mean-20261203 --output=/scratch/memoozd/rrl/frontier-dt-role-age-mean-20261203/%j.log run.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/frontier-dt-role-age-mean-20261203/3014988.log
+   TresPerTask=cpu=192
+
+sacct -j 3014988
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3014988      dt-age-sh+ def-zhiji+   00:01:29                        00:15.634   01:50:14      0:0 
+3014988.bat+      batch def-zhiji+   00:01:29          0   2182124K  00:15.634   01:50:14      0:0 
+3014988.ext+     extern def-zhiji+   00:01:29                         00:00:00   00:00:00      0:0 
+

@@ -674,10 +674,11 @@
       "secondary": [],
       "status": "frozen_evidence",
       "summary": "Kohli same-age prefix donor90/94 vs late→early0/94 changed and1/94 equivalent retained. Full all-slot rewind restores exact native loop10; prefix attention still56% late, norms keep growing. Training-only single handoff 8+8 raw7/144, shift98, align130, align+own argnorm142=hard/soft. Fresh 3×8/4×8 decoder-free unnormalized alignment74/80,66/80; fixed global norm66/80,68/80; raw all-stage0, hard/soft80/80 both, direct native0/80,2/80.",
-      "limit": "Single handoff argnorm uses own decoded scalar; fresh fixed offset decoder-free but within5pp hard/soft gate fails. Center-only similar to aligned constant norm; not a proven clock vector. External embedding interface, not native recurrence or general reentry proof.",
+      "limit": "Single handoff argnorm uses own decoded scalar; fresh fixed offset decoder-free but within5pp hard/soft gate fails. Center-only similar to aligned constant norm; not a proven clock vector. External embedding interface, not native recurrence or general reentry proof. Subsequent fresh native cross-age mean correction partially restores transfer (changed67/96 vs raw1/96; equivalent66/96 vs raw3/96), but fails near-native reliability gate. No common-mode universal law.",
       "sources": [
         "research/experiments/frontier_kohli_phase_20261203/RESULTS.md",
-        "research/experiments/frontier_kohli_phase_20261203/multistage_result.json"
+        "research/experiments/frontier_kohli_phase_20261203/multistage_result.json",
+        "research/experiments/frontier_kohli_common_mode_20261203/RESULTS.md"
       ]
     },
     {
@@ -700,9 +701,10 @@
       "secondary": [],
       "status": "frozen_evidence",
       "summary": "Public Deep Thinking and paired width64 prefix parity models;191/192 settled edit cases recover, all unchanged prefix bits exact at all ticks. Progressive512 late flip median24 vs153 restart loops, ordinary59.5 vs450, public128 late9 vs48. Exceptional progressive128 root2876 flip index64: early age16 persistent22 ticks, reset38, settled ages64/128 keep all64 changed bits wrong across129 ticks with prefix exact.",
-      "limit": "Known recall architecture accepts updated input each loop; not same task/interface as Kohli. 2 failures on one root, no prevalence claim. Large nonreentry gate fails, counterexample to universal latch; genuine input-dependent hysteresis remains. No training.",
+      "limit": "Known recall architecture accepts updated input each loop; not same task/interface as Kohli. 2 failures on one root, no prevalence claim. Large nonreentry gate fails, counterexample to universal latch; genuine input-dependent hysteresis remains. No training. Subsequent fixed training-only role/age corrections leave root2876 stale across all129 ticks at both late ages; every arm ties settled191/192. Same-age hidden donor transport is unqualified under native input recall. Close calibration hypothesis.",
       "sources": [
-        "research/experiments/frontier_dt_premise_change_20261203/RESULTS.md"
+        "research/experiments/frontier_dt_premise_change_20261203/RESULTS.md",
+        "research/experiments/frontier_dt_role_age_mean_20261203/RESULTS.md"
       ]
     }
   ]

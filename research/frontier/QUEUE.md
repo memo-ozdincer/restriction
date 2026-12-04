@@ -56,3 +56,6 @@ No further compute from this round.
 
 ## Focus lock — calibration only, flagship design review
 Run the one bounded CPU Experiment A native age/role calibration on Kohli and Deep Thinking; train-only fit and fixed controls, no tuning, ≤48h. [Flagship design spec](DYNAMIC_REASONING_FLAGSHIP.md) replaces dynamic graph speed-race: non-monotone deletions, actual sparse work, neural streaming-revision transfer. DESIGN REVIEW ONLY, no B implementation or training before sign-off. Track A functional projection PARKED; AlphaBound deferred until Paper 1 submission. Paper 1/2 scope locks unchanged.
+
+### Calibration gate closed — FAIL, no more tuning
+[Kohli native calibration](../experiments/frontier_kohli_common_mode_20261203/RESULTS.md): fresh native144/144, same-age92/96 changed, fixed training-only mean shift improves raw1→67/96 changed and3→66/96 equivalent; strict reliability FAIL. [Deep Thinking calibration](../experiments/frontier_dt_role_age_mean_20261203/RESULTS.md), CPU3014988: all fixed arms tie settled191/192; selected stale root never recovers, unchanged controls exact; native hidden donor transport unqualified due recall. Close unification claim; no further calibration. Flagship B design awaits sign-off; A optimizer track parked, manuscript scope unchanged.

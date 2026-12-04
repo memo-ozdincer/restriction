@@ -3024,3 +3024,6 @@ User reopens Paper1 toward higher scientific consequence, independent of venue. 
 
 ### Flagship focus lock (2026-12-03)
 [Design](research/frontier/DYNAMIC_REASONING_FLAGSHIP.md): non-monotone invalidation, actual sparse work and explicit interruptible looped reasoning transfer. User requests design sign-off before implementation/training; only one bounded frozen calibration launched on Kohli/Deep Thinking. Track A parked, AlphaBound deferred until Paper 1 submission; Paper 1/2 scope locks unchanged.
+
+### Focus lock calibration complete (2026-12-03)
+Fresh Kohli native fixed role/age mean shift restores67/96 changed and66/96 same from1/96,3/96 raw; strict gate FAIL. Deep Thinking CPU3014988 all arms match settled191/192 and preserve unchanged outputs, root2876 remains completely stale at both ages; native donor transport unqualified. No universal drift law, calibration closed, no training. [Flagship specification](research/frontier/DYNAMIC_REASONING_FLAGSHIP.md) awaits design sign-off, Track A parked and AlphaBound deferred. Paper scope locks unchanged.

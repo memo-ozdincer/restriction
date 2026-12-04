@@ -1,0 +1,97 @@
+Loading data with 32 bits.
+fit fixed progressive {'64': {'role_counts': [64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 1408], 'half_cosine': [0.9983115852225717, 0.9842013553815807, 0.9682741044636528, 0.9151577190509869, 0.7540072607216264, 0.8623059848606632, 0.8808885951941251, 0.8647195154997886, 0.9387557077484566, 0.9157667646487566, 0.9927400745086935], 'uncentered_top_energy': [0.44017744406741893, 0.8892273741760187, 0.9877932359646668], 'rolecentered_top_energy': [0.37203138229716487, 0.8638200725765588, 0.9847089190088982], 'relative_mean_ratio': 0.4958178997039795, 'rms16': 0.3609292507171631, 'rmslate': 0.3697616755962372}, '128': {'role_counts': [64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 1408], 'half_cosine': [0.9983116871838033, 0.9842006872630841, 0.9682769996450592, 0.915157889932021, 0.7540044831579112, 0.8623059867933605, 0.8808885846121516, 0.8647197804822891, 0.9387557613456297, 0.9157670775257005, 0.9927398617112884], 'uncentered_top_energy': [0.4401775723561277, 0.8892283816873495, 0.9877931908712565], 'rolecentered_top_energy': [0.37203246120024697, 0.8638214519992883, 0.9847089035462979], 'relative_mean_ratio': 0.4958169162273407, 'rms16': 0.3609292507171631, 'rmslate': 0.3697619140148163}}
+progressive 128 64 16 raw 16 16 16
+progressive 128 64 64 raw 16 15 16
+progressive 128 64 112 raw 16 16 16
+progressive 128 64 16 translation 16 16 16
+progressive 128 64 64 translation 16 15 16
+progressive 128 64 112 translation 16 16 16
+progressive 128 64 16 norm 16 16 16
+progressive 128 64 64 norm 16 15 16
+progressive 128 64 112 norm 16 16 16
+progressive 128 64 16 translation_norm 16 16 16
+progressive 128 64 64 translation_norm 16 15 16
+progressive 128 64 112 translation_norm 16 16 16
+progressive 128 64 16 feature_center 16 16 16
+progressive 128 64 64 feature_center 16 15 16
+progressive 128 64 112 feature_center 16 16 16
+progressive 128 64 16 random 16 16 16
+progressive 128 64 64 random 16 15 16
+progressive 128 64 112 random 16 16 16
+progressive 128 64 16 wrong_sign 16 16 16
+progressive 128 64 64 wrong_sign 16 15 16
+progressive 128 64 112 wrong_sign 16 16 16
+progressive 128 128 16 raw 16 16 16
+progressive 128 128 64 raw 16 15 16
+progressive 128 128 112 raw 16 16 16
+progressive 128 128 16 translation 16 16 16
+progressive 128 128 64 translation 16 15 16
+progressive 128 128 112 translation 16 16 16
+progressive 128 128 16 norm 16 16 16
+progressive 128 128 64 norm 16 15 16
+progressive 128 128 112 norm 16 16 16
+progressive 128 128 16 translation_norm 16 16 16
+progressive 128 128 64 translation_norm 16 15 16
+progressive 128 128 112 translation_norm 16 16 16
+progressive 128 128 16 feature_center 16 16 16
+progressive 128 128 64 feature_center 16 15 16
+progressive 128 128 112 feature_center 16 16 16
+progressive 128 128 16 random 16 16 16
+progressive 128 128 64 random 16 15 16
+progressive 128 128 112 random 16 16 16
+progressive 128 128 16 wrong_sign 16 16 16
+progressive 128 128 64 wrong_sign 16 15 16
+progressive 128 128 112 wrong_sign 16 16 16
+progressive 512 512 64 raw 8 8 8
+progressive 512 512 256 raw 8 8 8
+progressive 512 512 448 raw 8 8 8
+progressive 512 512 64 translation 8 8 8
+progressive 512 512 256 translation 8 8 8
+progressive 512 512 448 translation 8 8 8
+progressive 512 512 64 norm 8 8 8
+progressive 512 512 256 norm 8 8 8
+progressive 512 512 448 norm 8 8 8
+progressive 512 512 64 translation_norm 8 8 8
+progressive 512 512 256 translation_norm 8 8 8
+progressive 512 512 448 translation_norm 8 8 8
+progressive 512 512 64 feature_center 8 8 8
+progressive 512 512 256 feature_center 8 8 8
+progressive 512 512 448 feature_center 8 8 8
+progressive 512 512 64 random 8 8 8
+progressive 512 512 256 random 8 8 8
+progressive 512 512 448 random 8 8 8
+progressive 512 512 64 wrong_sign 8 8 8
+progressive 512 512 256 wrong_sign 8 8 8
+progressive 512 512 448 wrong_sign 8 8 8
+trans progressive {'suffix': 0, 'semantic': 'equal', 'arm': 'same_age', 'donor_final': 8, 'recipient_final': 8}
+trans progressive {'suffix': 0, 'semantic': 'equal', 'arm': 'raw', 'donor_final': 8, 'recipient_final': 8}
+trans progressive {'suffix': 0, 'semantic': 'equal', 'arm': 'translation', 'donor_final': 8, 'recipient_final': 8}
+trans progressive {'suffix': 0, 'semantic': 'equal', 'arm': 'norm', 'donor_final': 8, 'recipient_final': 8}
+trans progressive {'suffix': 0, 'semantic': 'equal', 'arm': 'translation_norm', 'donor_final': 8, 'recipient_final': 8}
+trans progressive {'suffix': 0, 'semantic': 'equal', 'arm': 'feature_center', 'donor_final': 8, 'recipient_final': 8}
+trans progressive {'suffix': 0, 'semantic': 'equal', 'arm': 'random', 'donor_final': 8, 'recipient_final': 8}
+trans progressive {'suffix': 0, 'semantic': 'equal', 'arm': 'wrong_sign', 'donor_final': 8, 'recipient_final': 8}
+trans progressive {'suffix': 0, 'semantic': 'opposite', 'arm': 'same_age', 'donor_final': 0, 'recipient_final': 8}
+trans progressive {'suffix': 0, 'semantic': 'opposite', 'arm': 'raw', 'donor_final': 0, 'recipient_final': 8}
+trans progressive {'suffix': 0, 'semantic': 'opposite', 'arm': 'translation', 'donor_final': 0, 'recipient_final': 8}
+trans progressive {'suffix': 0, 'semantic': 'opposite', 'arm': 'norm', 'donor_final': 0, 'recipient_final': 8}
+trans progressive {'suffix': 0, 'semantic': 'opposite', 'arm': 'translation_norm', 'donor_final': 0, 'recipient_final': 8}
+trans progressive {'suffix': 0, 'semantic': 'opposite', 'arm': 'feature_center', 'donor_final': 0, 'recipient_final': 8}
+trans progressive {'suffix': 0, 'semantic': 'opposite', 'arm': 'random', 'donor_final': 0, 'recipient_final': 8}
+trans progressive {'suffix': 0, 'semantic': 'opposite', 'arm': 'wrong_sign', 'donor_final': 0, 'recipient_final': 8}
+trans progressive {'suffix': 1, 'semantic': 'equal', 'arm': 'same_age', 'donor_final': 8, 'recipient_final': 8}
+trans progressive {'suffix': 1, 'semantic': 'equal', 'arm': 'raw', 'donor_final': 8, 'recipient_final': 8}
+trans progressive {'suffix': 1, 'semantic': 'equal', 'arm': 'translation', 'donor_final': 8, 'recipient_final': 8}
+trans progressive {'suffix': 1, 'semantic': 'equal', 'arm': 'norm', 'donor_final': 8, 'recipient_final': 8}
+trans progressive {'suffix': 1, 'semantic': 'equal', 'arm': 'translation_norm', 'donor_final': 8, 'recipient_final': 8}
+trans progressive {'suffix': 1, 'semantic': 'equal', 'arm': 'feature_center', 'donor_final': 8, 'recipient_final': 8}
+trans progressive {'suffix': 1, 'semantic': 'equal', 'arm': 'random', 'donor_final': 8, 'recipient_final': 8}
+trans progressive {'suffix': 1, 'semantic': 'equal', 'arm': 'wrong_sign', 'donor_final': 8, 'recipient_final': 8}
+trans progressive {'suffix': 1, 'semantic': 'opposite', 'arm': 'same_age', 'donor_final': 0, 'recipient_final': 8}
+trans progressive {'suffix': 1, 'semantic': 'opposite', 'arm': 'raw', 'donor_final': 0, 'recipient_final': 8}
+trans progressive {'suffix': 1, 'semantic': 'opposite', 'arm': 'translation', 'donor_final': 0, 'recipient_final': 8}
+trans progressive {'suffix': 1, 'semantic': 'opposite', 'arm': 'norm', 'donor_final': 0, 'recipient_final': 8}
+trans progressive {'suffix': 1, 'semantic': 'opposite', 'arm': 'translation_norm', 'donor_final': 0, 'recipient_final': 8}
+trans progressive {'suffix': 1, 'semantic': 'opposite', 'arm': 'feature_center', 'donor_final': 0, 'recipient_final': 8}
+trans progressive {'suffix': 1, 'semantic': 'opposite', 'arm': 'random', 'donor_final': 0, 'recipient_final': 8}
+trans progressive {'suffix': 1, 'semantic': 'opposite', 'arm': 'wrong_sign', 'donor_final': 0, 'recipient_final': 8}
