@@ -1,0 +1,59 @@
+NVIDIA H100 80GB HBM3, 81559 MiB
+2.8.0+cu128 2.4.6 True
+PLAN.md: OK
+run.py: OK
+run.sbatch: OK
+vendor/LICENSE.deep-thinking: OK
+vendor/LICENSE.easy-to-hard-data: OK
+vendor/__init__.py: OK
+vendor/blocks.py: OK
+vendor/dt_net_1d.py: OK
+vendor/easy_to_hard_data.py: OK
+vendor/make_prefixsums.py: OK
+vendor/prefix_sums_data.py: OK
+vendor/testing.py: OK
+vendor/training.py: OK
+retry.sbatch: OK
+RETRY.md: OK
+model_best.pth: OK
+prefix_sums_data.tar.gz: OK
+
+scontrol show job 1481347
+JobId=1481347 JobName=paper2-dt-W2-gain
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=573213 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:51 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-12-03T20:29:40 EligibleTime=2026-12-03T20:29:40
+   AccrueTime=2026-12-03T20:29:40
+   StartTime=2026-12-03T20:29:50 EndTime=2026-12-03T20:31:41 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T20:29:50 Scheduler=Backfill
+   Partition=compute AllocNode:Sid=trig-login01:4036602
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=trig0038
+   BatchHost=trig0038
+   NumNodes=1 NumCPUs=8 NumTasks=1 CPUs/Task=8 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=8,mem=187.50G,node=1,billing=1,gres/gpu=1
+   AllocTRES=cpu=8,mem=187.50G,node=1,billing=1,gres/gpu=1
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=8 MinMemoryNode=187.50G MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/paper2-deep-thinking-w2-20261203/retry.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/paper2-deep-thinking-w2-20261203 --output=/scratch/memoozd/rrl/paper2-deep-thinking-w2-20261203/%j.log retry.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/paper2-deep-thinking-w2-20261203 --output=/scratch/memoozd/rrl/paper2-deep-thinking-w2-20261203/%j.log retry.sbatch
+   WorkDir=/scratch/memoozd/rrl/paper2-deep-thinking-w2-20261203
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/paper2-deep-thinking-w2-20261203 --output=/scratch/memoozd/rrl/paper2-deep-thinking-w2-20261203/%j.log retry.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/paper2-deep-thinking-w2-20261203/1481347.log
+   TresPerNode=gres/gpu:1
+   TresPerTask=cpu=8
+
+sacct -j 1481347
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+1481347      paper2-dt+ def-zhiji+   00:01:51                        00:11.099  01:25.554      0:0 
+1481347.bat+      batch def-zhiji+   00:01:51          0   1128396K  00:11.099  01:25.554      0:0 
+1481347.ext+     extern def-zhiji+   00:01:51                         00:00:00   00:00:00      0:0 
+

@@ -1,0 +1,20 @@
+Loading data with 32 bits.
+combined {'updates': 1, 'work': 0.0005124668768274853, 'term': 0.6931823492050171, 'gain': 0.0, 'exact': 0.0, 'grad': 0.0017598094418644905, 'max_grad': 0.0017598094418644905, 'seconds': 0.3439093609995325}
+combined {'updates': 100, 'work': 0.035343938459429826, 'term': 0.6929974050232859, 'gain': 0.0, 'exact': 0.0, 'grad': 0.0022428538873697623, 'max_grad': 0.006973328534513712, 'seconds': 2.5870332440026687}
+combined {'updates': 200, 'work': 0.07244774533991229, 'term': 0.6812815821170807, 'gain': 0.0, 'exact': 0.0, 'grad': 0.12814675747649745, 'max_grad': 1.6983609199523926, 'seconds': 4.9808566350038745}
+combined {'updates': 300, 'work': 0.108515625, 'term': 0.7547725313901901, 'gain': 0.0, 'exact': 0.0, 'grad': 4.911991260070354, 'max_grad': 393.6597900390625, 'seconds': 7.36071656599961}
+combined {'updates': 400, 'work': 0.14636176215277777, 'term': 0.6222632896900177, 'gain': 0.0, 'exact': 0.00015625, 'grad': 0.22076220968738197, 'max_grad': 3.230743169784546, 'seconds': 9.885988380003255}
+combined {'updates': 500, 'work': 0.1810180235745614, 'term': 0.5739514249563217, 'gain': 0.0, 'exact': 0.000625, 'grad': 0.1273826254159212, 'max_grad': 2.260988473892212, 'seconds': 12.050196272000903}
+combined {'updates': 600, 'work': 0.21730600100511696, 'term': 0.564100056886673, 'gain': 0.0, 'exact': 0.00078125, 'grad': 0.03791884037200362, 'max_grad': 0.1382603943347931, 'seconds': 14.39467923399934}
+combined {'updates': 700, 'work': 0.25493215460526314, 'term': 0.5793571311235428, 'gain': 0.0, 'exact': 0.00140625, 'grad': 0.47626936642453077, 'max_grad': 8.857632637023926, 'seconds': 16.880456185004732}
+combined {'updates': 800, 'work': 0.29478581300255846, 'term': 16.870713871121406, 'gain': 0.0, 'exact': 0.00125, 'grad': 2237.1154266083986, 'max_grad': 135809.59375, 'seconds': 19.606957007003075}
+combined {'updates': 900, 'work': 0.32959806743421055, 'term': 0.557070159316063, 'gain': 0.0, 'exact': 0.00078125, 'grad': 0.23746038514189421, 'max_grad': 9.684064865112305, 'seconds': 21.887065546005033}
+Traceback (most recent call last):
+  File "/scratch/memoozd/rrl/paper2-deep-thinking-w2-20261203/run.py", line 184, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/scratch/memoozd/rrl/paper2-deep-thinking-w2-20261203/run.py", line 183, in main
+    (train if a.phase=='train' else evaluate)(a)
+  File "/scratch/memoozd/rrl/paper2-deep-thinking-w2-20261203/run.py", line 109, in train
+    assert torch.isfinite(loss)
+AssertionError
