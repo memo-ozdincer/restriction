@@ -1,5 +1,7 @@
 # Tier 1C — Tail-capability acquisition and retention
 
+**Active execution override:** [December 3 pre-launch revision](panel_20261203/REVISION.md) supersedes earlier proposed thresholds and sequencing below. Historical evidence is unchanged.
+
 **Status: ACTIVE, CONTROL-FIRST.** This is a potentially valuable RLVR frontier, not a validated new learning primitive. It owns findings 15–19 and 23 from the 30-finding synthesis; findings 16–17 also inform the optimizer/readout and latent-interface tracks. The frozen Lean benchmark and original RRL/RTU implementation remain controlled historical evidence. No training was launched as part of this triage.
 
 ## North-star question

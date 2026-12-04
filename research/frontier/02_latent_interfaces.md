@@ -1,5 +1,7 @@
 # T1-B — Latent interfaces, computational reuse, and hidden-state semantics
 
+**Active execution override:** [December 3 pre-launch revision](panel_20261203/REVISION.md) supersedes earlier proposed thresholds and sequencing below. Historical evidence is unchanged.
+
 **Status:** active frontier, **diagnostic gate first**, then architectural test. No new launch registered here. Maintainer decision: stop polishing the small pointer, NAND and arbitrary-map witnesses. They establish a distinction worth exporting; they do not establish a general architecture, a new algorithm, or a cause of failures in frontier LLMs.
 
 **Frontier question:** can a recurrent model retain useful computational information across repeated use while exposing an input-compatible representation for the next operation, without external step boundaries, full-vocabulary projection, or intermediate answer supervision?

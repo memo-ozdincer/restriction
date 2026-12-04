@@ -1,5 +1,7 @@
 # F01 — Optimizer-induced computational loss and dynamical stability
 
+**Active execution override:** [December 3 pre-launch revision](panel_20261203/REVISION.md) supersedes earlier proposed thresholds and sequencing below. Historical evidence is unchanged.
+
 **Tier 1 · active, confirm/kill gate first.** Findings 1, 2, 4, 6, 7, 8, 9 from the user's consolidated list; F02 (latent reuse) is a related but distinct hypothesis. Owner: research frontier, not historical Lean trainer. No new experiment has been registered or launched by this organizational pass.
 
 ## Research bet
