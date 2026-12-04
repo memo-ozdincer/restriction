@@ -1,0 +1,1 @@
+Trillium CPU job3014557, def-zhijing, debug, one192-CPU allocation, cap20min, single-thread actual. Scratch /scratch/memoozd/rrl/frontier-tac-positive-projection-20261203. All pinned prior sources, bank, replay proof, previous basis record and code/PLAN checksums verified before launch.
