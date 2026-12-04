@@ -33,3 +33,7 @@ The paper's title-level hypothesis is that reachable-trajectory certificates and
 The time-boxed hybrid sprint failed decisively: exact native single-switch trajectories leave the prior homogeneous pre-wave regions even with zero disturbance. See [the obstruction](../../experiments/paper2_hybrid_wave_20261203/RESULTS.md). Do not extend the same joined suffix search. A future unrestricted proof would require a new mixed-transient relational certificate, not an assumption that semantic carry equivalence implies hidden-state equivalence. Manuscript scope is locked around demonstrated results; no further compute in this track.
 
 The final learned attention sprint passes the narrow fixed-length certificate fallback on all4 width2 inputs but both training models fail the width5 qualification. The proof does extend to actual continuous softmax and LayerNorm, not to general Transformer length extrapolation. No further training or CEGAR under this scope lock. The manuscript is assembled.
+
+## Superseding discovery decision
+
+The user reopens Paper 2 research and requires maximum ambition, breadth and general experiments. The historical PDF and previous failed tests remain preserved; the prior blanket experiment moratorium for Paper 2 and the one-gate sequential narrowing no longer govern new research. See [the open discovery portfolio](AMBITION_PORTFOLIO.md). Register separate hypotheses, preserve all live options, and do not reopen identical failed configurations without a new rationale. Paper 1 remains locked.

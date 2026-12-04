@@ -32,3 +32,7 @@ Not exhaustive novelty clearance. Strong contribution is a scientific explanatio
 ## Decision
 
 Order: class separation + native sanity → automatic *witness-driven* refinement → unrestricted arithmetic (if feasible) → transfer/growing workspace. Park other grand agenda items as future directions. Preserve current manuscripts and all prior evidence; no new experiments in this council round.
+
+## Superseding decision — user correction
+
+The sequential gate and parking policy above is withdrawn. It was too restrictive for discovery. The exact hypotheses and evidence remain useful, but they are independent research programs, not prerequisites for other ideas. See [Open discovery portfolio](AMBITION_PORTFOLIO.md) for the new mandate and 16 parallel research lanes.
