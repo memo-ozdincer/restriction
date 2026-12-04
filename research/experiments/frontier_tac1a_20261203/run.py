@@ -14,7 +14,7 @@ def make_bank(src,out):
     d=np.load(src/'train.npz'); r=np.load(src/'failure/raw.npz')
     steps,B,G,H=r['actions'].shape; X=d['states'];T=d['T'];goal=int(d['goal']);n=len(X)
     forbid=np.zeros(n,bool);forbid[d['forbid']]=True
-    full=[];easy=[];state_rows=[];summary=json.load(open(src/'failure/summary.json'))
+    full=[];easy=[];easy_roots=[];state_rows=[];summary=json.load(open(src/'failure/summary.json'))
     acts=list(__import__('itertools').permutations(range(4),2))
     for i in range(steps):
         roots=r['roots'][i];bud=r['budgets'][i];a=r['actions'][i].reshape(B*G,H)
@@ -38,6 +38,7 @@ def make_bank(src,out):
         # same positive weights exactly; RFT equal valid-hit group weights, including all successes.
         rft=((valid&success)/np.maximum(hit[:,None],1)/B).astype('f').ravel()
         validf=valid.ravel();hitf=success.ravel()&validf
+        easy_roots.extend(roots[8:][hit[8:]>0].tolist())
         for k in np.flatnonzero(hitf & (np.arange(B*G)>=8*G)):
             L=int((a[k]>=0).sum());easy.append((ss[k,:L].copy(),a[k,:L].copy()))
         use=(a>=0)&validf[:,None];s=ss[use];x=a[use];assert not forbid[s].any()
@@ -55,7 +56,8 @@ def make_bank(src,out):
     ar=np.flatnonzero(np.any(replay,axis=1));assert not forbid[anchors].any() and not forbid[ar].any()
     np.savez_compressed(out/'anchor.npz',kl_rows=anchors,replay_rows=ar,replay_counts=replay[ar],selected_easy_indices=eidx)
     # use ragged arrays as separate keys, no pickle
-    bank={'kl_rows':anchors,'replay_rows':ar,'replay_counts':replay[ar]}
+    rp=np.unique(easy_roots);panel=np.sort(rng.choice(rp,min(len(rp),256),replace=False))
+    bank={'kl_rows':anchors,'replay_rows':ar,'replay_counts':replay[ar],'competence_panel':panel}
     for i,(u,c) in enumerate(full):bank[f'rows_{i}']=u;bank[f'counts_{i}']=c
     np.savez_compressed(out/'bank.npz',**bank)
     info=dict(proposals=int(np.prod(r['success'].shape)),valid=int(r['valid'].sum()),hits=int((r['success']&r['valid']).sum()),steps=steps,logical=int((r['actions']>=0).sum()),eligible_easy_hits=len(easy),kl_rows=len(anchors),replay_rows=len(ar),sum_bank_rows=sum(state_rows))
@@ -64,6 +66,18 @@ def train(src,out,mode,scale):
     bt,ev=source_context(src);bt.LR=4e-5*scale
     d=np.load(src/'train.npz');X=d['states'];w=dict(np.load(src/'failure/initial.npz'));ref={k:x.copy() for k,x in w.items()};m={k:np.zeros_like(x) for k,x in w.items()};v={k:x.copy() for k,x in m.items()}
     bank=np.load(out/'bank.npz');kr=bank['kl_rows'];rr=bank['replay_rows'];rc=bank['replay_counts'];pref=bt.prob(bt.logits(ref,X[kr])).astype('f')
+    # Exact shortest-path closure of fixed admitted training-only easy roots. Diagnostic only.
+    panel=bank['competence_panel'];closure=set(panel.tolist());front=list(closure)
+    for a in front:
+        for x in ev.T[a]:
+            if ev.dist[x]==ev.dist[a]-1 and int(x) not in closure:closure.add(int(x));front.append(int(x))
+    crows=np.array(sorted(closure));cq=np.zeros(len(X));cq[ev.goal]=1
+    def competence(w):
+        p=bt.prob(bt.logits(w,X[crows]));cq.fill(0);cq[ev.goal]=1
+        for dd in range(1,int(ev.dist[panel].max())+1):
+            z=np.flatnonzero(ev.dist[crows]==dd);rrr=crows[z];t=ev.T[rrr];cq[rrr]=(p[z]*cq[t]*(ev.dist[t]==dd-1)).sum(1)
+        return float(cq[panel].mean())
+    cbase=competence(ref)
     arm=out/f'{mode}_{scale:g}';arm.mkdir(exist_ok=False);hist=[];diag={};start=time.monotonic();c=2 if mode.startswith('rft') else 1 if mode.startswith('signed') else 0;anchor=mode.endswith('anchor')
     for i in range(160):
         u=bank[f'rows_{i}'];cnt=bank[f'counts_{i}'][c];rows=np.union1d(np.union1d(u,kr),rr);z=bt.logits(w,X[rows]);pp=bt.prob(z).astype('f')
@@ -73,10 +87,11 @@ def train(src,out,mode,scale):
         if anchor:g[np.searchsorted(rows,kr)]+=(.1/len(kr))*(pp[np.searchsorted(rows,kr)]-pref)
         grads=bt.backward(w,X[rows],g);norm=float(np.sqrt(sum(np.sum(x.astype('d')**2) for x in grads.values())))
         old={k:x.copy() for k,x in w.items()};bt.adam(w,grads,m,v,i+1);update_norm=float(np.sqrt(sum(np.sum((x.astype("d")-old[k])**2) for k,x in w.items())))
-        hist.append(dict(step=i+1,rows=len(rows),positive=float(cnt[cnt>0].sum()),negative=float(cnt[cnt<0].sum()),gradient_norm=norm,update_norm=update_norm))
+        cp=competence(w)
+        hist.append(dict(step=i+1,training_competence=cp,delta_training_competence=cp-cbase,rows=len(rows),positive=float(cnt[cnt>0].sum()),negative=float(cnt[cnt<0].sum()),gradient_norm=norm,update_norm=update_norm))
         if i==0:diag['0']=ev.metrics(ref)
         if (i+1)%40==0:diag[str(i+1)]=ev.metrics(w);print(mode,scale,i+1,diag[str(i+1)]['test']['mean'],diag[str(i+1)]['all']['mean'],flush=True)
-    bt.save(w,arm/'final.npz');(arm/'report.json').write_text(json.dumps(dict(mode=mode,lr_scale=scale,source_lr=4e-5,updates=160,wall=time.monotonic()-start,history=hist,metrics=diag),indent=2)+'\n')
+    bt.save(w,arm/'final.npz');(arm/'report.json').write_text(json.dumps(dict(mode=mode,lr_scale=scale,source_lr=4e-5,updates=160,training_competence_panel_n=len(panel),training_competence_closure_rows=len(crows),training_competence_baseline=cbase,wall=time.monotonic()-start,history=hist,metrics=diag),indent=2)+'\n')
 if __name__=='__main__':
     a=argparse.ArgumentParser();a.add_argument('--source',type=Path,required=True);a.add_argument('--out',type=Path,required=True);a.add_argument('--prepare',action='store_true');a.add_argument('--mode',choices=MODES);a.add_argument('--scale',type=float,choices=SCALES);p=a.parse_args();p.source=p.source.resolve();p.out=p.out.resolve()
     if p.prepare:make_bank(p.source,p.out)
