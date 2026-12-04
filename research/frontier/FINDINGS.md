@@ -100,6 +100,22 @@ Generated from `findings.json` by `python3 scripts/project/frontier.py markdown`
 
 [PORTFOLIO_DIAGNOSTIC.md](../../research/experiments/frontier_f01_g1a_20261203/PORTFOLIO_DIAGNOSTIC.md) · [portfolio_diagnostic.json](../../research/experiments/frontier_f01_g1a_20261203/portfolio_diagnostic.json)
 
+### F45 — Fixed capability-projection recipe fails prospective checkpoint gate
+
+**Disposition:** frozen_evidence. Eight fixed LR1/LR3 checkpoints,7 rank-qualified,5 competent; zero competent passes. Broad scores exclude373–1327 anchor closure IDs. Competent LR3 pre5 combined rare6.56/nonanchor96.04 vs frozen.845/97.94, five new greedy; degraded pre15 combined14.30/77.80 vs frozen2.83/75.88, positive alone10.00/74.24; pre25 rivals dominate.
+
+**Limit:** Formal cross-LR gate FAIL. Scored IDs disjoint from anchor closure but strict descendant-disjoint subset empty; reused universe. Useful interference suppression witnesses, not universally effective projection or causal algorithm identification.
+
+[RESULTS.md](../../research/experiments/frontier_tac_projection_validation_20261203/RESULTS.md)
+
+### F46 — Online asymmetric moment variants fail retention/acquisition gate
+
+**Disposition:** culled. Six online variants×2 paired seeds,3.93M verified proposals. Signed rare19.31/22.48 broad96.28/96.09; first-only rare23.55/23.51 broad93.50/94.91; dual12.21/17.91,95.15/95.63. No eligible final. Independent dual EMA finds same exclusive training root13609 route [5,11,2,10,8,3] in both seeds, not controls.
+
+**Limit:** Strict original historical bitwise assertion failed in two action slots of one invalid failed proposal; admitted paths/rewards exact and final q deviations <2.1e-7. Actual-run recovery bitwise exact. Online histories differ; not proof of universal cancellation or benefit. Cull particular asymmetric optimizer, no GPU scale.
+
+[RESULTS.md](../../research/experiments/frontier_online_dualmoment_20261203/RESULTS.md) · [summary.json](../../research/experiments/frontier_online_dualmoment_20261203/summary.json)
+
 ## 1B — [latent](02_latent_interfaces.md) (active)
 
 ### F08 — Primitive competence vs reuse
@@ -149,6 +165,30 @@ Generated from `findings.json` by `python3 scripts/project/frontier.py markdown`
 **Limit:** Whole block retains token history, not compressed state proof. Long 8+8 native126/144 unqualified; only1 genuine wrong-prefix dual-suffix event. Selective-stability deficiency gate FAIL; simple rewind FAIL, no equivalence training. Age-specific contextual incompatibility, not general architectural impossibility.
 
 [RESULTS.md](../../research/experiments/frontier_kohli_native_stability_20261203/RESULTS.md) · [prefix_block_summary.json](../../research/experiments/frontier_kohli_native_stability_20261203/prefix_block_summary.json) · [reopen_summary.json](../../research/experiments/frontier_kohli_native_stability_20261203/reopen_summary.json)
+
+### F47 — Age compatibility and frozen mean alignment restore much latent chaining
+
+**Disposition:** frozen_evidence. Kohli same-age prefix donor90/94 vs late→early0/94 changed and1/94 equivalent retained. Full all-slot rewind restores exact native loop10; prefix attention still56% late, norms keep growing. Training-only single handoff 8+8 raw7/144, shift98, align130, align+own argnorm142=hard/soft. Fresh 3×8/4×8 decoder-free unnormalized alignment74/80,66/80; fixed global norm66/80,68/80; raw all-stage0, hard/soft80/80 both, direct native0/80,2/80.
+
+**Limit:** Single handoff argnorm uses own decoded scalar; fresh fixed offset decoder-free but within5pp hard/soft gate fails. Center-only similar to aligned constant norm; not a proven clock vector. External embedding interface, not native recurrence or general reentry proof.
+
+[RESULTS.md](../../research/experiments/frontier_kohli_phase_20261203/RESULTS.md) · [multistage_result.json](../../research/experiments/frontier_kohli_phase_20261203/multistage_result.json)
+
+### F48 — Qualified pretrained Ouro transports late prefill premise edits
+
+**Disposition:** frozen_evidence. Official-format BBH Boolean native original and edited22/24 each. Eight changed pairs both native correct: early loop1 and late loop3 native causal question-block donor8/8 correct edited, random/no-op0/8. Unchanged12/12 all arms; late all changed11/12 vs early10/12.
+
+**Limit:** Native prefill before answer generation, subsequent AR computation and mixed cache may recompute. Refutes broad late-prefill edit deficit, not completed-answer latch specifically. No universal claim or architecture training.
+
+[RESULTS.md](../../research/experiments/frontier_ouro_official_edit_20261203/RESULTS.md) · [result.json](../../research/experiments/frontier_ouro_official_edit_20261203/result.json)
+
+### F49 — Native recurrent recall supports fast premise revision with isolated hysteresis
+
+**Disposition:** frozen_evidence. Public Deep Thinking and paired width64 prefix parity models;191/192 settled edit cases recover, all unchanged prefix bits exact at all ticks. Progressive512 late flip median24 vs153 restart loops, ordinary59.5 vs450, public128 late9 vs48. Exceptional progressive128 root2876 flip index64: early age16 persistent22 ticks, reset38, settled ages64/128 keep all64 changed bits wrong across129 ticks with prefix exact.
+
+**Limit:** Known recall architecture accepts updated input each loop; not same task/interface as Kohli. 2 failures on one root, no prevalence claim. Large nonreentry gate fails, counterexample to universal latch; genuine input-dependent hysteresis remains. No training.
+
+[RESULTS.md](../../research/experiments/frontier_dt_premise_change_20261203/RESULTS.md)
 
 ## 1C — [tail](03_tail_acquisition.md) (control_first)
 

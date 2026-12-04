@@ -1,0 +1,66 @@
+tri0140
+2026-12-03T21:27:25-05:00
+/scratch/memoozd/rrl/ut-published-progressive-20261202/model_best.pth: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/prefix_sums_data.tar.gz: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/vendor/LICENSE.deep-thinking: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/vendor/LICENSE.easy-to-hard-data: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/vendor/__init__.py: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/vendor/blocks.py: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/vendor/dt_net_1d.py: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/vendor/easy_to_hard_data.py: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/vendor/make_prefixsums.py: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/vendor/prefix_sums_data.py: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/vendor/testing.py: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/vendor/training.py: OK
+/scratch/memoozd/rrl/paper2-deep-thinking-w2-20261203/results/ordinary/final.pth: OK
+/scratch/memoozd/rrl/paper2-deep-thinking-w2-20261203/results/progressive/final.pth: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/data/prefix_sums_data/32_data.pth: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/data/prefix_sums_data/32_targets.pth: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/data/prefix_sums_data/128_data.pth: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/data/prefix_sums_data/128_targets.pth: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/data/prefix_sums_data/512_data.pth: OK
+/scratch/memoozd/rrl/ut-published-progressive-20261202/data/prefix_sums_data/512_targets.pth: OK
+PLAN.md: OK
+run.py: OK
+run.sbatch: OK
+excluded.json: OK
+2026-12-03T21:28:03-05:00
+
+scontrol show job 3014775
+JobId=3014775 JobName=dt-premise
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2215784 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:43 TimeLimit=00:20:00 TimeMin=N/A
+   SubmitTime=2026-12-03T21:27:19 EligibleTime=2026-12-03T21:27:19
+   AccrueTime=2026-12-03T21:27:19
+   StartTime=2026-12-03T21:27:20 EndTime=2026-12-03T21:28:03 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T21:27:20 Scheduler=Main
+   Partition=compute AllocNode:Sid=tri-login04:1040588
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0140
+   BatchHost=tri0140
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/frontier-dt-premise-change-20261203/run.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/frontier-dt-premise-change-20261203 --output=/scratch/memoozd/rrl/frontier-dt-premise-change-20261203/%j.log run.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/frontier-dt-premise-change-20261203 --output=/scratch/memoozd/rrl/frontier-dt-premise-change-20261203/%j.log run.sbatch
+   WorkDir=/scratch/memoozd/rrl/frontier-dt-premise-change-20261203
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/frontier-dt-premise-change-20261203 --output=/scratch/memoozd/rrl/frontier-dt-premise-change-20261203/%j.log run.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/frontier-dt-premise-change-20261203/3014775.log
+   TresPerTask=cpu=192
+
+sacct -j 3014775
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3014775      dt-premise def-zhiji+   00:00:44                         00:00:00   00:00:00      0:0 
+3014775.bat+      batch def-zhiji+   00:00:44                         00:00:00   00:00:00      0:0 
+3014775.ext+     extern def-zhiji+   00:00:44                         00:00:00   00:00:00      0:0 
+

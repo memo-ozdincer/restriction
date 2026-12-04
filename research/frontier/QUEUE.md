@@ -42,3 +42,11 @@ No further compute from this round.
 
 ## Fourth revision — active validation and online gates
 [Registration](panel_20261203/FOURTH_REVISION.md): prospective disjoint-anchor separation; online asymmetric first/second-moment RL; native phase-role probes and competent-only Ouro qualification. All OPEN. GPU escalation requires relevant evidence; no new Lean baseline edits.
+
+### Fourth-round verified closure
+- **Prospective fixed projection FAIL** ([results](../experiments/frontier_tac_projection_validation_20261203/RESULTS.md), CPU3014740): zero competent pass, one useful partial competent witness, degraded mixed effects. Do not keep tuning this fixed recipe. Broader capability geometry question remains.
+- **Asymmetric dual-moment online FAIL/CULL** ([results](../experiments/frontier_online_dualmoment_20261203/RESULTS.md), CPU3014752 plus technical recovery3014763): no final eligible, conventional signed retains best. Exclusive repeated route in dual but no global advantage. Historical bitwise mismatch documented. No RLVR GPU scale.
+- **Kohli phase/role diagnosis and mean alignment** ([results](../experiments/frontier_kohli_phase_20261203/RESULTS.md)): actual attention does not shut off; cross-age state exchange fails, full rewind restart-equivalent. Single-handoff long PASS, fresh multistage strict FAIL with large raw recovery; preserve fixed-vector consequence, no training launch.
+- **Ouro official native competence PASS, late prefill deficit FAIL** ([results](../experiments/frontier_ouro_official_edit_20261203/RESULTS.md), GPU1481585 plus no-inference operational retry): both early/late8/8 edited; not post-answer test.
+- **Deep Thinking dynamic premise revision: large deficit FAIL, isolated exact hysteresis** ([results](../experiments/frontier_dt_premise_change_20261203/RESULTS.md), CPU3014775):191/192 settled edits recover, generally faster than restart, one root two ages never revise. Strong counterexample to universal stability–composability incompatibility.
+[General charter](RESEARCH_CHARTER.md) governs future work, not the now-culled optimizer or universal latch hypotheses. No additional jobs from this round.

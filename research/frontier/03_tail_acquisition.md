@@ -134,3 +134,6 @@ TAC-1 earns Tier 1 because it resolves a real empirical ambiguity with fast cont
 
 ## Third round: disposable coast harvest culled (F42)
 [Equal complete-proposal access/distillation](../experiments/frontier_overcook_20261203/RESULTS.md): zero incremental roots, all18,432 coast vs last-update-extrap actions identical under shared random quantiles, best eligible T4 distill beats coast. Strong search rival advantage; no Lean weight-excavator escalation. Online rejected-proof exploration remains separate.
+
+## Fourth round — online optimizer memory variants culled (F46)
+[Actual online trials](../experiments/frontier_online_dualmoment_20261203/RESULTS.md) independently sampled3.93M verified proposals, two paired seeds. Asymmetric variants fail rare/retention gate; dual independent EMA uniquely discovers same root13609 six-action route in both seeds but worse finish. Online access remains distinct from optimizer memory.
