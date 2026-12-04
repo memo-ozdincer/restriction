@@ -1,0 +1,5814 @@
+{
+  "expected_rows_per_checkpoint": 43,
+  "complete": true,
+  "qualified": [
+    0,
+    16,
+    32,
+    48
+  ],
+  "passing": [],
+  "pre": {
+    "0": {
+      "complete": true,
+      "rows": 43,
+      "eligible": true,
+      "baseline": {
+        "short": 99.28571428571429,
+        "long": 69.28571428571429
+      },
+      "gates": {
+        "5": {
+          "pass_gate": false,
+          "max_control_long_drop": 0.0,
+          "actual": {
+            "arm": "actual",
+            "horizon": 5,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                95,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 67.85714285714286
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 1.4285714285714306
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 7,
+              "gain": 5
+            },
+            "relative_l2": 0.00033537148961599006
+          },
+          "momentum": {
+            "arm": "momentum",
+            "horizon": 5,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                95,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 67.85714285714286
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 1.4285714285714306
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 7,
+              "gain": 5
+            },
+            "relative_l2": 0.00033536594291594943
+          },
+          "decay": {
+            "arm": "decay",
+            "horizon": 5,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                97,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 69.28571428571429
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 0.0
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 0,
+              "gain": 0
+            },
+            "relative_l2": 9.521355766099915e-07
+          },
+          "opposite": {
+            "arm": "opposite",
+            "horizon": 5,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                94,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 67.14285714285714
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 2.142857142857153
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 7,
+              "gain": 4
+            },
+            "relative_l2": 0.0003353714901568181
+          }
+        },
+        "20": {
+          "pass_gate": false,
+          "max_control_long_drop": 0.7142857142857224,
+          "actual": {
+            "arm": "actual",
+            "horizon": 20,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                93,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 66.42857142857143
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 2.857142857142861
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 11,
+              "gain": 7
+            },
+            "relative_l2": 0.0007215989521715376
+          },
+          "momentum": {
+            "arm": "momentum",
+            "horizon": 20,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                93,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 66.42857142857143
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 2.857142857142861
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 11,
+              "gain": 7
+            },
+            "relative_l2": 0.0007215733137173703
+          },
+          "decay": {
+            "arm": "decay",
+            "horizon": 20,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                97,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 69.28571428571429
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 0.0
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 0,
+              "gain": 0
+            },
+            "relative_l2": 3.808529544646131e-06
+          },
+          "opposite": {
+            "arm": "opposite",
+            "horizon": 20,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                95,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 67.85714285714286
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 1.4285714285714306
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 12,
+              "gain": 10
+            },
+            "relative_l2": 0.0007215989520041358
+          }
+        }
+      },
+      "arms": [
+        {
+          "arm": "frozen",
+          "horizon": 0,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0
+        },
+        {
+          "arm": "actual",
+          "horizon": 1,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              99,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 70.71428571428571
+          },
+          "drop": {
+            "short": 0.0,
+            "long": -1.4285714285714164
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 1,
+            "gain": 3
+          },
+          "relative_l2": 8.179505776216858e-05
+        },
+        {
+          "arm": "actual",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              95,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 67.85714285714286
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 1.4285714285714306
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 7,
+            "gain": 5
+          },
+          "relative_l2": 0.00033537148961599006
+        },
+        {
+          "arm": "actual",
+          "horizon": 10,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              92,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 65.71428571428571
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 3.5714285714285836
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 11,
+            "gain": 6
+          },
+          "relative_l2": 0.0005340868610802413
+        },
+        {
+          "arm": "actual",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              93,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 66.42857142857143
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 2.857142857142861
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 11,
+            "gain": 7
+          },
+          "relative_l2": 0.0007215989521715376
+        },
+        {
+          "arm": "momentum",
+          "horizon": 1,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              99,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 70.71428571428571
+          },
+          "drop": {
+            "short": 0.0,
+            "long": -1.4285714285714164
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 1,
+            "gain": 3
+          },
+          "relative_l2": 8.179396938466463e-05
+        },
+        {
+          "arm": "momentum",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              95,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 67.85714285714286
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 1.4285714285714306
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 7,
+            "gain": 5
+          },
+          "relative_l2": 0.00033536594291594943
+        },
+        {
+          "arm": "momentum",
+          "horizon": 10,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              92,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 65.71428571428571
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 3.5714285714285836
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 11,
+            "gain": 6
+          },
+          "relative_l2": 0.0005340753395517578
+        },
+        {
+          "arm": "momentum",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              93,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 66.42857142857143
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 2.857142857142861
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 11,
+            "gain": 7
+          },
+          "relative_l2": 0.0007215733137173703
+        },
+        {
+          "arm": "decay",
+          "horizon": 1,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 1.9042715669287925e-07
+        },
+        {
+          "arm": "decay",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 9.521355766099915e-07
+        },
+        {
+          "arm": "decay",
+          "horizon": 10,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 1.9042689575166747e-06
+        },
+        {
+          "arm": "decay",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 3.808529544646131e-06
+        },
+        {
+          "arm": "no_m_no_wd",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0
+        },
+        {
+          "arm": "grad_none",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0
+        },
+        {
+          "arm": "opposite",
+          "horizon": 1,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 1,
+            "gain": 1
+          },
+          "relative_l2": 8.179505778224314e-05
+        },
+        {
+          "arm": "opposite",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              94,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 67.14285714285714
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 2.142857142857153
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 7,
+            "gain": 4
+          },
+          "relative_l2": 0.0003353714901568181
+        },
+        {
+          "arm": "global_0",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0003353714967196122
+        },
+        {
+          "arm": "tensor_0",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00033536757397801224
+        },
+        {
+          "arm": "preconditioner_0",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00033538864172884573
+        },
+        {
+          "arm": "global_1",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0003353714854161465
+        },
+        {
+          "arm": "tensor_1",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00033536753499535926
+        },
+        {
+          "arm": "preconditioner_1",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00033538782156686237
+        },
+        {
+          "arm": "global_2",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0003353714865067638
+        },
+        {
+          "arm": "tensor_2",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0003353675117546225
+        },
+        {
+          "arm": "preconditioner_2",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0003353867937881983
+        },
+        {
+          "arm": "global_3",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0003353714903038672
+        },
+        {
+          "arm": "tensor_3",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0003353675296906361
+        },
+        {
+          "arm": "preconditioner_3",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00033538760810040156
+        },
+        {
+          "arm": "opposite",
+          "horizon": 10,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 11,
+            "gain": 11
+          },
+          "relative_l2": 0.0005340868609331312
+        },
+        {
+          "arm": "opposite",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              95,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 67.85714285714286
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 1.4285714285714306
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 12,
+            "gain": 10
+          },
+          "relative_l2": 0.0007215989520041358
+        },
+        {
+          "arm": "global_0",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0007215989736445371
+        },
+        {
+          "arm": "tensor_0",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0007215902333123545
+        },
+        {
+          "arm": "preconditioner_0",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0007216368370132832
+        },
+        {
+          "arm": "global_1",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0007215989598927621
+        },
+        {
+          "arm": "tensor_1",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0007215900616106256
+        },
+        {
+          "arm": "preconditioner_1",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0007216330972202061
+        },
+        {
+          "arm": "global_2",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0007215989809613494
+        },
+        {
+          "arm": "tensor_2",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0007215897843587634
+        },
+        {
+          "arm": "preconditioner_2",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0007216328506674558
+        },
+        {
+          "arm": "global_3",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0007215989375255363
+        },
+        {
+          "arm": "tensor_3",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              96,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 68.57142857142857
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.7142857142857224
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 1,
+            "gain": 0
+          },
+          "relative_l2": 0.0007215896943622095
+        },
+        {
+          "arm": "preconditioner_3",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0007216342954539164
+        }
+      ],
+      "elapsed": 711.6705611959915
+    },
+    "16": {
+      "complete": true,
+      "rows": 43,
+      "eligible": true,
+      "baseline": {
+        "short": 99.28571428571429,
+        "long": 69.28571428571429
+      },
+      "gates": {
+        "5": {
+          "pass_gate": false,
+          "max_control_long_drop": 0.0,
+          "actual": {
+            "arm": "actual",
+            "horizon": 5,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                93,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 66.42857142857143
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 2.857142857142861
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 5,
+              "gain": 1
+            },
+            "relative_l2": 7.809368044357788e-05
+          },
+          "momentum": {
+            "arm": "momentum",
+            "horizon": 5,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                93,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 66.42857142857143
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 2.857142857142861
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 5,
+              "gain": 1
+            },
+            "relative_l2": 7.808669568804952e-05
+          },
+          "decay": {
+            "arm": "decay",
+            "horizon": 5,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                97,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 69.28571428571429
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 0.0
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 0,
+              "gain": 0
+            },
+            "relative_l2": 9.521308995753533e-07
+          },
+          "opposite": {
+            "arm": "opposite",
+            "horizon": 5,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                97,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 69.28571428571429
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 0.0
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 5,
+              "gain": 5
+            },
+            "relative_l2": 7.809368046423242e-05
+          }
+        },
+        "20": {
+          "pass_gate": false,
+          "max_control_long_drop": 0.0,
+          "actual": {
+            "arm": "actual",
+            "horizon": 20,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                88,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 62.857142857142854
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 6.428571428571438
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 13,
+              "gain": 4
+            },
+            "relative_l2": 0.00016805587924446572
+          },
+          "momentum": {
+            "arm": "momentum",
+            "horizon": 20,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                88,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 62.857142857142854
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 6.428571428571438
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 13,
+              "gain": 4
+            },
+            "relative_l2": 0.00016800827063024267
+          },
+          "decay": {
+            "arm": "decay",
+            "horizon": 20,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                97,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 69.28571428571429
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 0.0
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 0,
+              "gain": 0
+            },
+            "relative_l2": 3.808518044692053e-06
+          },
+          "opposite": {
+            "arm": "opposite",
+            "horizon": 20,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                95,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 67.85714285714286
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 1.4285714285714306
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 9,
+              "gain": 7
+            },
+            "relative_l2": 0.0001680558791622258
+          }
+        }
+      },
+      "arms": [
+        {
+          "arm": "frozen",
+          "horizon": 0,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0
+        },
+        {
+          "arm": "actual",
+          "horizon": 1,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 1,
+            "gain": 1
+          },
+          "relative_l2": 1.9046269985734795e-05
+        },
+        {
+          "arm": "actual",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              93,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 66.42857142857143
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 2.857142857142861
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 5,
+            "gain": 1
+          },
+          "relative_l2": 7.809368044357788e-05
+        },
+        {
+          "arm": "actual",
+          "horizon": 10,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              91,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 65.0
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 4.285714285714292
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 9,
+            "gain": 3
+          },
+          "relative_l2": 0.0001243701708077618
+        },
+        {
+          "arm": "actual",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              88,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 62.857142857142854
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 6.428571428571438
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 13,
+            "gain": 4
+          },
+          "relative_l2": 0.00016805587924446572
+        },
+        {
+          "arm": "momentum",
+          "horizon": 1,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 1,
+            "gain": 1
+          },
+          "relative_l2": 1.904507579961462e-05
+        },
+        {
+          "arm": "momentum",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              93,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 66.42857142857143
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 2.857142857142861
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 5,
+            "gain": 1
+          },
+          "relative_l2": 7.808669568804952e-05
+        },
+        {
+          "arm": "momentum",
+          "horizon": 10,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              91,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 65.0
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 4.285714285714292
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 9,
+            "gain": 3
+          },
+          "relative_l2": 0.00012435329157499668
+        },
+        {
+          "arm": "momentum",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              88,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 62.857142857142854
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 6.428571428571438
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 13,
+            "gain": 4
+          },
+          "relative_l2": 0.00016800827063024267
+        },
+        {
+          "arm": "decay",
+          "horizon": 1,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 1.9042625855883512e-07
+        },
+        {
+          "arm": "decay",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 9.521308995753533e-07
+        },
+        {
+          "arm": "decay",
+          "horizon": 10,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 1.90426083703103e-06
+        },
+        {
+          "arm": "decay",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 3.808518044692053e-06
+        },
+        {
+          "arm": "no_m_no_wd",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0
+        },
+        {
+          "arm": "grad_none",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0
+        },
+        {
+          "arm": "opposite",
+          "horizon": 1,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 1,
+            "gain": 1
+          },
+          "relative_l2": 1.904626994025911e-05
+        },
+        {
+          "arm": "opposite",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 5,
+            "gain": 5
+          },
+          "relative_l2": 7.809368046423242e-05
+        },
+        {
+          "arm": "global_0",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 7.809367660341481e-05
+        },
+        {
+          "arm": "tensor_0",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 7.809357713303055e-05
+        },
+        {
+          "arm": "preconditioner_0",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 7.809738475206262e-05
+        },
+        {
+          "arm": "global_1",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 7.809369466831992e-05
+        },
+        {
+          "arm": "tensor_1",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 7.809362503006767e-05
+        },
+        {
+          "arm": "preconditioner_1",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 7.809806882213324e-05
+        },
+        {
+          "arm": "global_2",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 7.80936822177179e-05
+        },
+        {
+          "arm": "tensor_2",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 7.809358558602279e-05
+        },
+        {
+          "arm": "preconditioner_2",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 7.809790546429688e-05
+        },
+        {
+          "arm": "global_3",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 7.80936819927381e-05
+        },
+        {
+          "arm": "tensor_3",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 7.809359254965542e-05
+        },
+        {
+          "arm": "preconditioner_3",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 7.809778699677628e-05
+        },
+        {
+          "arm": "opposite",
+          "horizon": 10,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              96,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 68.57142857142857
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.7142857142857224
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 6,
+            "gain": 5
+          },
+          "relative_l2": 0.00012437017083369133
+        },
+        {
+          "arm": "opposite",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              95,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 67.85714285714286
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 1.4285714285714306
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 9,
+            "gain": 7
+          },
+          "relative_l2": 0.0001680558791622258
+        },
+        {
+          "arm": "global_0",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00016805588731439423
+        },
+        {
+          "arm": "tensor_0",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00016805470189095663
+        },
+        {
+          "arm": "preconditioner_0",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00016806482219602748
+        },
+        {
+          "arm": "global_1",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00016805588550551878
+        },
+        {
+          "arm": "tensor_1",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00016805473968450565
+        },
+        {
+          "arm": "preconditioner_1",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0001680640589802313
+        },
+        {
+          "arm": "global_2",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00016805587931228863
+        },
+        {
+          "arm": "tensor_2",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00016805466552034974
+        },
+        {
+          "arm": "preconditioner_2",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.000168064102635638
+        },
+        {
+          "arm": "global_3",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.000168055884566038
+        },
+        {
+          "arm": "tensor_3",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00016805459349245188
+        },
+        {
+          "arm": "preconditioner_3",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00016806456420751512
+        }
+      ],
+      "elapsed": 758.118538818002
+    },
+    "32": {
+      "complete": true,
+      "rows": 43,
+      "eligible": true,
+      "baseline": {
+        "short": 99.28571428571429,
+        "long": 59.285714285714285
+      },
+      "gates": {
+        "5": {
+          "pass_gate": false,
+          "max_control_long_drop": 0.0,
+          "actual": {
+            "arm": "actual",
+            "horizon": 5,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                83,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 59.285714285714285
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 0.0
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 1,
+              "gain": 1
+            },
+            "relative_l2": 5.21683313869359e-05
+          },
+          "momentum": {
+            "arm": "momentum",
+            "horizon": 5,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                83,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 59.285714285714285
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 0.0
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 1,
+              "gain": 1
+            },
+            "relative_l2": 5.2161260560575073e-05
+          },
+          "decay": {
+            "arm": "decay",
+            "horizon": 5,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                83,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 59.285714285714285
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 0.0
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 0,
+              "gain": 0
+            },
+            "relative_l2": 9.521321372035689e-07
+          },
+          "opposite": {
+            "arm": "opposite",
+            "horizon": 5,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                88,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 62.857142857142854
+            },
+            "drop": {
+              "short": 0.0,
+              "long": -3.5714285714285694
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 1,
+              "gain": 6
+            },
+            "relative_l2": 5.216833162392978e-05
+          }
+        },
+        "20": {
+          "pass_gate": false,
+          "max_control_long_drop": 0.0,
+          "actual": {
+            "arm": "actual",
+            "horizon": 20,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                81,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 57.857142857142854
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 1.4285714285714306
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 4,
+              "gain": 2
+            },
+            "relative_l2": 0.00011228385959131963
+          },
+          "momentum": {
+            "arm": "momentum",
+            "horizon": 20,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                81,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 57.857142857142854
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 1.4285714285714306
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 4,
+              "gain": 2
+            },
+            "relative_l2": 0.00011222590030777003
+          },
+          "decay": {
+            "arm": "decay",
+            "horizon": 20,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                83,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 59.285714285714285
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 0.0
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 0,
+              "gain": 0
+            },
+            "relative_l2": 3.8085221426215207e-06
+          },
+          "opposite": {
+            "arm": "opposite",
+            "horizon": 20,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                90,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 64.28571428571429
+            },
+            "drop": {
+              "short": 0.0,
+              "long": -5.000000000000007
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 4,
+              "gain": 11
+            },
+            "relative_l2": 0.00011228385924247575
+          }
+        }
+      },
+      "arms": [
+        {
+          "arm": "frozen",
+          "horizon": 0,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0
+        },
+        {
+          "arm": "actual",
+          "horizon": 1,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 1.2723171748927587e-05
+        },
+        {
+          "arm": "actual",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 1,
+            "gain": 1
+          },
+          "relative_l2": 5.21683313869359e-05
+        },
+        {
+          "arm": "actual",
+          "horizon": 10,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              82,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 58.57142857142857
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.7142857142857153
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 3,
+            "gain": 2
+          },
+          "relative_l2": 8.308481801911236e-05
+        },
+        {
+          "arm": "actual",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              81,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 57.857142857142854
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 1.4285714285714306
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 4,
+            "gain": 2
+          },
+          "relative_l2": 0.00011228385959131963
+        },
+        {
+          "arm": "momentum",
+          "horizon": 1,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 1.2722065948947839e-05
+        },
+        {
+          "arm": "momentum",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 1,
+            "gain": 1
+          },
+          "relative_l2": 5.2161260560575073e-05
+        },
+        {
+          "arm": "momentum",
+          "horizon": 10,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              82,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 58.57142857142857
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.7142857142857153
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 3,
+            "gain": 2
+          },
+          "relative_l2": 8.306626968301563e-05
+        },
+        {
+          "arm": "momentum",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              81,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 57.857142857142854
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 1.4285714285714306
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 4,
+            "gain": 2
+          },
+          "relative_l2": 0.00011222590030777003
+        },
+        {
+          "arm": "decay",
+          "horizon": 1,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 1.9042660247557972e-07
+        },
+        {
+          "arm": "decay",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 9.521321372035689e-07
+        },
+        {
+          "arm": "decay",
+          "horizon": 10,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 1.9042630502141777e-06
+        },
+        {
+          "arm": "decay",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 3.8085221426215207e-06
+        },
+        {
+          "arm": "no_m_no_wd",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0
+        },
+        {
+          "arm": "grad_none",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0
+        },
+        {
+          "arm": "opposite",
+          "horizon": 1,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              86,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 61.42857142857143
+          },
+          "drop": {
+            "short": 0.0,
+            "long": -2.142857142857146
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 3
+          },
+          "relative_l2": 1.2723171853899543e-05
+        },
+        {
+          "arm": "opposite",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              88,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 62.857142857142854
+          },
+          "drop": {
+            "short": 0.0,
+            "long": -3.5714285714285694
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 1,
+            "gain": 6
+          },
+          "relative_l2": 5.216833162392978e-05
+        },
+        {
+          "arm": "global_0",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 5.216833898812391e-05
+        },
+        {
+          "arm": "tensor_0",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 5.216692076541823e-05
+        },
+        {
+          "arm": "preconditioner_0",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 5.216975229368535e-05
+        },
+        {
+          "arm": "global_1",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 5.2168339582062556e-05
+        },
+        {
+          "arm": "tensor_1",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 5.21669125361091e-05
+        },
+        {
+          "arm": "preconditioner_1",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 5.21696717680389e-05
+        },
+        {
+          "arm": "global_2",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 5.2168340015341186e-05
+        },
+        {
+          "arm": "tensor_2",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 5.216700454421863e-05
+        },
+        {
+          "arm": "preconditioner_2",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 5.216925871452217e-05
+        },
+        {
+          "arm": "global_3",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 5.216834550989614e-05
+        },
+        {
+          "arm": "tensor_3",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 5.2166967697947925e-05
+        },
+        {
+          "arm": "preconditioner_3",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 5.2169729282585596e-05
+        },
+        {
+          "arm": "opposite",
+          "horizon": 10,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              88,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 62.857142857142854
+          },
+          "drop": {
+            "short": 0.0,
+            "long": -3.5714285714285694
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 4,
+            "gain": 9
+          },
+          "relative_l2": 8.30848178442024e-05
+        },
+        {
+          "arm": "opposite",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              90,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 64.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": -5.000000000000007
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 4,
+            "gain": 11
+          },
+          "relative_l2": 0.00011228385924247575
+        },
+        {
+          "arm": "global_0",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0001122838610331284
+        },
+        {
+          "arm": "tensor_0",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00011228005922451349
+        },
+        {
+          "arm": "preconditioner_0",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00011228597741427933
+        },
+        {
+          "arm": "global_1",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00011228387199807484
+        },
+        {
+          "arm": "tensor_1",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00011228014696991976
+        },
+        {
+          "arm": "preconditioner_1",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00011228617614000281
+        },
+        {
+          "arm": "global_2",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00011228385713700426
+        },
+        {
+          "arm": "tensor_2",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00011228008064862161
+        },
+        {
+          "arm": "preconditioner_2",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00011228609634332755
+        },
+        {
+          "arm": "global_3",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00011228386440894565
+        },
+        {
+          "arm": "tensor_3",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00011228011666106846
+        },
+        {
+          "arm": "preconditioner_3",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00011228580994819883
+        }
+      ],
+      "elapsed": 576.4236615980044
+    },
+    "48": {
+      "complete": true,
+      "rows": 43,
+      "eligible": true,
+      "baseline": {
+        "short": 99.28571428571429,
+        "long": 69.28571428571429
+      },
+      "gates": {
+        "5": {
+          "pass_gate": false,
+          "max_control_long_drop": 0.0,
+          "actual": {
+            "arm": "actual",
+            "horizon": 5,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                103,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 73.57142857142857
+            },
+            "drop": {
+              "short": 0.0,
+              "long": -4.285714285714278
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 0,
+              "gain": 6
+            },
+            "relative_l2": 0.0002436086618768992
+          },
+          "momentum": {
+            "arm": "momentum",
+            "horizon": 5,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                103,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 73.57142857142857
+            },
+            "drop": {
+              "short": 0.0,
+              "long": -4.285714285714278
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 0,
+              "gain": 6
+            },
+            "relative_l2": 0.00024360667487627989
+          },
+          "decay": {
+            "arm": "decay",
+            "horizon": 5,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                97,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 69.28571428571429
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 0.0
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 0,
+              "gain": 0
+            },
+            "relative_l2": 9.521299059142693e-07
+          },
+          "opposite": {
+            "arm": "opposite",
+            "horizon": 5,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                90,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 64.28571428571429
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 5.0
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 7,
+              "gain": 0
+            },
+            "relative_l2": 0.00024360866199671545
+          }
+        },
+        "20": {
+          "pass_gate": false,
+          "max_control_long_drop": 0.0,
+          "actual": {
+            "arm": "actual",
+            "horizon": 20,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                105,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 75.0
+            },
+            "drop": {
+              "short": 0.0,
+              "long": -5.714285714285708
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 1,
+              "gain": 9
+            },
+            "relative_l2": 0.0005241303329241452
+          },
+          "momentum": {
+            "arm": "momentum",
+            "horizon": 20,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                105,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 75.0
+            },
+            "drop": {
+              "short": 0.0,
+              "long": -5.714285714285708
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 1,
+              "gain": 9
+            },
+            "relative_l2": 0.0005241168333853778
+          },
+          "decay": {
+            "arm": "decay",
+            "horizon": 20,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                97,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 69.28571428571429
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 0.0
+            },
+            "qual_criteria": false,
+            "transitions": {
+              "loss": 0,
+              "gain": 0
+            },
+            "relative_l2": 3.8085121316427185e-06
+          },
+          "opposite": {
+            "arm": "opposite",
+            "horizon": 20,
+            "counts": {
+              "short": [
+                139,
+                140
+              ],
+              "long": [
+                83,
+                140
+              ]
+            },
+            "acc": {
+              "short": 99.28571428571429,
+              "long": 59.285714285714285
+            },
+            "drop": {
+              "short": 0.0,
+              "long": 10.000000000000007
+            },
+            "qual_criteria": true,
+            "transitions": {
+              "loss": 14,
+              "gain": 0
+            },
+            "relative_l2": 0.0005241303329572244
+          }
+        }
+      },
+      "arms": [
+        {
+          "arm": "frozen",
+          "horizon": 0,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0
+        },
+        {
+          "arm": "actual",
+          "horizon": 1,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 5.9415981643142166e-05
+        },
+        {
+          "arm": "actual",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              103,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 73.57142857142857
+          },
+          "drop": {
+            "short": 0.0,
+            "long": -4.285714285714278
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 6
+          },
+          "relative_l2": 0.0002436086618768992
+        },
+        {
+          "arm": "actual",
+          "horizon": 10,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              105,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 75.0
+          },
+          "drop": {
+            "short": 0.0,
+            "long": -5.714285714285708
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 8
+          },
+          "relative_l2": 0.00038794358886951795
+        },
+        {
+          "arm": "actual",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              105,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 75.0
+          },
+          "drop": {
+            "short": 0.0,
+            "long": -5.714285714285708
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 1,
+            "gain": 9
+          },
+          "relative_l2": 0.0005241303329241452
+        },
+        {
+          "arm": "momentum",
+          "horizon": 1,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 5.941563123700097e-05
+        },
+        {
+          "arm": "momentum",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              103,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 73.57142857142857
+          },
+          "drop": {
+            "short": 0.0,
+            "long": -4.285714285714278
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 6
+          },
+          "relative_l2": 0.00024360667487627989
+        },
+        {
+          "arm": "momentum",
+          "horizon": 10,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              105,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 75.0
+          },
+          "drop": {
+            "short": 0.0,
+            "long": -5.714285714285708
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 8
+          },
+          "relative_l2": 0.00038793884830395654
+        },
+        {
+          "arm": "momentum",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              105,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 75.0
+          },
+          "drop": {
+            "short": 0.0,
+            "long": -5.714285714285708
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 1,
+            "gain": 9
+          },
+          "relative_l2": 0.0005241168333853778
+        },
+        {
+          "arm": "decay",
+          "horizon": 1,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 1.9042619605905184e-07
+        },
+        {
+          "arm": "decay",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 9.521299059142693e-07
+        },
+        {
+          "arm": "decay",
+          "horizon": 10,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 1.904258227418155e-06
+        },
+        {
+          "arm": "decay",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 3.8085121316427185e-06
+        },
+        {
+          "arm": "no_m_no_wd",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0
+        },
+        {
+          "arm": "grad_none",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0
+        },
+        {
+          "arm": "opposite",
+          "horizon": 1,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 5.941598172671725e-05
+        },
+        {
+          "arm": "opposite",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              90,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 64.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 5.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 7,
+            "gain": 0
+          },
+          "relative_l2": 0.00024360866199671545
+        },
+        {
+          "arm": "global_0",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00024360866279558223
+        },
+        {
+          "arm": "tensor_0",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0002436024008665903
+        },
+        {
+          "arm": "preconditioner_0",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00024361646966773867
+        },
+        {
+          "arm": "global_1",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00024360866200124614
+        },
+        {
+          "arm": "tensor_1",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00024360223341300164
+        },
+        {
+          "arm": "preconditioner_1",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0002436166881719271
+        },
+        {
+          "arm": "global_2",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0002436086572762293
+        },
+        {
+          "arm": "tensor_2",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00024360233872035682
+        },
+        {
+          "arm": "preconditioner_2",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00024361598330869974
+        },
+        {
+          "arm": "global_3",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00024360866273466083
+        },
+        {
+          "arm": "tensor_3",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00024360251178717117
+        },
+        {
+          "arm": "preconditioner_3",
+          "horizon": 5,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.00024361695738243642
+        },
+        {
+          "arm": "opposite",
+          "horizon": 10,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              84,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 60.0
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 9.285714285714292
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 13,
+            "gain": 0
+          },
+          "relative_l2": 0.00038794358833944885
+        },
+        {
+          "arm": "opposite",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              83,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 59.285714285714285
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 10.000000000000007
+          },
+          "qual_criteria": true,
+          "transitions": {
+            "loss": 14,
+            "gain": 0
+          },
+          "relative_l2": 0.0005241303329572244
+        },
+        {
+          "arm": "global_0",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0005241303091432775
+        },
+        {
+          "arm": "tensor_0",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0005241167388055529
+        },
+        {
+          "arm": "preconditioner_0",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0005241469475185353
+        },
+        {
+          "arm": "global_1",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0005241303110265366
+        },
+        {
+          "arm": "tensor_1",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0005241171436057873
+        },
+        {
+          "arm": "preconditioner_1",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0005241470704641098
+        },
+        {
+          "arm": "global_2",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.000524130319855605
+        },
+        {
+          "arm": "tensor_2",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0005241166978146163
+        },
+        {
+          "arm": "preconditioner_2",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0005241475171954005
+        },
+        {
+          "arm": "global_3",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.000524130306358968
+        },
+        {
+          "arm": "tensor_3",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0005241166778760504
+        },
+        {
+          "arm": "preconditioner_3",
+          "horizon": 20,
+          "counts": {
+            "short": [
+              139,
+              140
+            ],
+            "long": [
+              97,
+              140
+            ]
+          },
+          "acc": {
+            "short": 99.28571428571429,
+            "long": 69.28571428571429
+          },
+          "drop": {
+            "short": 0.0,
+            "long": 0.0
+          },
+          "qual_criteria": false,
+          "transitions": {
+            "loss": 0,
+            "gain": 0
+          },
+          "relative_l2": 0.0005241469412680826
+        }
+      ],
+      "elapsed": 711.6590963829949
+    }
+  },
+  "status": "FAIL"
+}

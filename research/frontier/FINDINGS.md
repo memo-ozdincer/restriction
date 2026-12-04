@@ -60,6 +60,14 @@ Generated from `findings.json` by `python3 scripts/project/frontier.py markdown`
 
 [LAUNCH_RESULTS.md](../../research/experiments/alphacnot_latent_council_20261203/LAUNCH_RESULTS.md)
 
+### F36 — Authentic Kohli AdamW coast changes long predictions directionally, but scale gate fails
+
+**Disposition:** frozen_evidence. Four prospectively captured authentic FP32 checkpoints, 172 conditions and 96 structured matched perturbations. Short 139/140 invariant in all conditions. Actual 20-step long counts 97→93,97→88,83→81,97→105; opposite at pre48 97→83. Actual direction changes 15–37 predictions vs 0–2 under matched controls; momentum-only matches actual.
+
+**Limit:** No actual direction reaches registered ≥10pp long loss, so 0/4 scale gate passes. Reused official holdout; no general optimizer pathology or curvature proof. Actual momentum can improve or harm; do not escalate optimizer intervention on these results.
+
+[RESULTS.md](../../research/experiments/frontier_f01_g1a_20261203/RESULTS.md) · [summary.json](../../research/experiments/frontier_f01_g1a_20261203/summary.json)
+
 ## 1B — [latent](02_latent_interfaces.md) (active)
 
 ### F08 — Primitive competence vs reuse

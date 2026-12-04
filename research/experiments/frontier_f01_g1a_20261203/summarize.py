@@ -1,5 +1,5 @@
 """Read immutable per-root logs; do not select any checkpoint, root or depth."""
-import json,sys
+import json,sys,gzip
 from pathlib import Path
 from statistics import mean
 p=Path(sys.argv[1]) if len(sys.argv)>1 else Path('.')
@@ -18,8 +18,10 @@ def criteria(s,l):
 out={};qualified=[];passing=[];expected=1+4*3+2+4+2*3*4
 for pre in (0,16,32,48):
  f=p/f'pre{pre}.jsonl'
- if not f.exists():continue
- rows=[json.loads(l) for l in f.read_text().splitlines() if l.strip()]
+ if f.exists(): data=f.read_text()
+ elif f.with_suffix('.jsonl.gz').exists(): data=gzip.open(f.with_suffix('.jsonl.gz'),'rt').read()
+ else:continue
+ rows=[json.loads(l) for l in data.splitlines() if l.strip()]
  if not rows:continue
  assert len({(r['arm'],r['horizon']) for r in rows})==len(rows)
  ref=rows[0]

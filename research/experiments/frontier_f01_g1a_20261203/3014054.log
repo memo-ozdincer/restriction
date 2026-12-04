@@ -1,0 +1,48 @@
+tri0371
+2026-12-03T19:44:43-05:00
+coast.py: OK
+retry.sbatch: OK
+pre0.pt: OK
+pre16.pt: OK
+pre32.pt: OK
+pre48.pt: OK
+2026-12-03T19:57:42-05:00
+
+scontrol show job 3014054
+JobId=3014054 JobName=f01-coast
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12237152 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:13:04 TimeLimit=00:45:00 TimeMin=N/A
+   SubmitTime=2026-12-03T19:43:13 EligibleTime=2026-12-03T19:43:13
+   AccrueTime=2026-12-03T19:43:13
+   StartTime=2026-12-03T19:44:38 EndTime=2026-12-03T19:57:42 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T19:44:38 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login04:3835115
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0371
+   BatchHost=tri0371
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/frontier-f01-g1a-20261203/retry.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/frontier-f01-g1a-20261203 --output=/scratch/memoozd/rrl/frontier-f01-g1a-20261203/%j.log retry.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/frontier-f01-g1a-20261203 --output=/scratch/memoozd/rrl/frontier-f01-g1a-20261203/%j.log retry.sbatch
+   WorkDir=/scratch/memoozd/rrl/frontier-f01-g1a-20261203
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/frontier-f01-g1a-20261203 --output=/scratch/memoozd/rrl/frontier-f01-g1a-20261203/%j.log retry.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/frontier-f01-g1a-20261203/3014054.log
+   TresPerTask=cpu=192
+
+sacct -j 3014054
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3014054       f01-coast def-zhiji+   00:13:04                         00:00:00   00:00:00      0:0 
+3014054.bat+      batch def-zhiji+   00:13:04                         00:00:00   00:00:00      0:0 
+3014054.ext+     extern def-zhiji+   00:13:04                         00:00:00   00:00:00      0:0 
+

@@ -126,3 +126,5 @@ TAC-1 earns Tier 1 because it resolves a real empirical ambiguity with fast cont
 
 ## Revised TAC-1a — completed, finite-grid PASS
 [Registered result and raw trajectories](../experiments/frontier_tac1a_20261203/RESULTS.md). F35: signed+anchor 16.19% held-out rare native q / 96.80% all-state, strongest eligible RFT 8.55% / 96.51%, positive-only 3.14% / 97.84%. At LR1 controls exceed rare acquisition but narrowly breach retention. Six new q≥.9 roots vs RFT and none lost; structural dependence possible. Next discriminating test should distinguish true signed advantage from an intermediate-LR positive-only/RFT retention match using training-only calibration and disjoint test, not immediately scale Lean training. Online sampling remains unresolved.
+
+[Cross-frontier raw update note](../experiments/frontier_tac1a_20261203/CROSS_FRONTIER.md): signed 3× unanchored training-panel q falls 28.60→23.96% during literal zero gradient step29 (positive 89.28→88.58%); active signed losses preceded it, so differing moments and weights prohibit causal attribution. Replay trigger satisfied; no extra job submitted.

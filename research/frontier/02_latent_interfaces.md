@@ -86,3 +86,5 @@ User proposal: train internal hidden-state noise or bounded perturbations betwee
 
 ## Revised L-0 — blocked by measurement format
 [Qualification result](../experiments/frontier_l0_ouro_20261203/RESULTS.md). Job 1481095: every one of 384 native immediate next tokens was standalone whitespace; all intermediate marker top1 predictions literal question mark. Native stock parity and causality checks passed, but the assay did not measure semantic competence. L-0b/c/d not executed. No inference about drift or architectural benefit; fix whitespace-aware output and semantic marker before any new qualification.
+
+[Future corrected assay](../experiments/frontier_l0_ouro_20261203/REVISED_ASSAY.md) locks fresh panels, strict bounded full-vocabulary first-content output, independent semantic marker competence, counterfactual directional swap criteria and wrong-readout distinctions. Proposed only. No further GPU.

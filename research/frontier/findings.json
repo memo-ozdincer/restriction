@@ -498,6 +498,21 @@
         "research/experiments/frontier_tac1a_20261203/paired_roots.csv",
         "research/experiments/frontier_tac1a_20261203/diagnostics.json"
       ]
+    },
+    {
+      "id": "F36",
+      "title": "Authentic Kohli AdamW coast changes long predictions directionally, but scale gate fails",
+      "track": "optimizer",
+      "secondary": [
+        "latent"
+      ],
+      "status": "frozen_evidence",
+      "summary": "Four prospectively captured authentic FP32 checkpoints, 172 conditions and 96 structured matched perturbations. Short 139/140 invariant in all conditions. Actual 20-step long counts 97→93,97→88,83→81,97→105; opposite at pre48 97→83. Actual direction changes 15–37 predictions vs 0–2 under matched controls; momentum-only matches actual.",
+      "limit": "No actual direction reaches registered ≥10pp long loss, so 0/4 scale gate passes. Reused official holdout; no general optimizer pathology or curvature proof. Actual momentum can improve or harm; do not escalate optimizer intervention on these results.",
+      "sources": [
+        "research/experiments/frontier_f01_g1a_20261203/RESULTS.md",
+        "research/experiments/frontier_f01_g1a_20261203/summary.json"
+      ]
     }
   ]
 }

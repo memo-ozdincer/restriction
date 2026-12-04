@@ -1,6 +1,6 @@
 # Next gates — no jobs submitted by this consolidation
 
-**Active December 3 revision:** [pre-launch gate corrections](panel_20261203/REVISION.md) supersede the [original panel](panel_20261203/README.md). TAC-1a offline signed credit and F01-G1a authentic optimizer displacement are CPU-first; Ouro native competence precedes independent L-0b/c, with artificial L-0a secondary. All gates OPEN until verified outcomes.
+**Active December 3 revision:** [pre-launch gate corrections](panel_20261203/REVISION.md) supersede the [original panel](panel_20261203/README.md). TAC-1a offline signed credit and F01-G1a authentic optimizer displacement are CPU-first; Ouro native competence precedes independent L-0b/c, with artificial L-0a secondary. See execution ledger below for verified outcomes.
 
 | Order | Gate | Required before launch | Decision |
 |---|---|---|---|
@@ -17,4 +17,6 @@ Each gate is OPEN, PASS, FAIL, BLOCKED, or SUPERSEDED; the default is OPEN (unru
 ## Revised gate execution (2026-12-03)
 - **TAC-1a PASS (finite registered grid)**: [results](../experiments/frontier_tac1a_20261203/RESULTS.md), CPU3014047. Advance narrowed offline signed-credit question; calibrate retention and confirm disjoint before large training.
 - **L-0 BLOCKED (unqualified readout)**: [results](../experiments/frontier_l0_ouro_20261203/RESULTS.md), GPU1481095. No native intervention or architecture work; output-format and semantic-marker assay needs repair.
-- **F01-G1a OPEN**: [registration](../experiments/frontier_f01_g1a_20261203/PLAN.md). Original replay exact, retrying snapshot loader technical failure; no results yet.
+- **F01-G1a FAIL (scale threshold)**: [verified results](../experiments/frontier_f01_g1a_20261203/RESULTS.md), CPU3014045/3014054. All four eligible; 0/4 ≥10pp actual selective loss. Short invariant; directional effects include gains. Freeze GPU escalation.
+- **Cross-frontier replay now eligible, not launched**: [raw TAC witness](../experiments/frontier_tac1a_20261203/CROSS_FRONTIER.md), high-LR signed retention harm versus matched positive. Same-weight/moment counterfactual replay is a discriminating follow-up, not an optimizer race.
+- **Latent assay repair ready, not launched**: [future protocol](../experiments/frontier_l0_ouro_20261203/REVISED_ASSAY.md). No split-stream/soft-anchor architecture training.
