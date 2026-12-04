@@ -19,3 +19,5 @@ Current 64-wire safe filter preserves top raw-ranked candidates, NOT the post-co
 ## D. Training
 
 Direct expected-best-of-eight marginal objective failed and exact commutation-class diversity remains high. Park scaling; reopen only if a new concrete observation identifies learnable high-quality trajectories inaccessible to both expected-mean and max objective. High-LR K1 collapse does not itself establish capability acquisition.
+
+**Second-cycle update:** §A passes isolated fresh CPU panels after shared-host failure; §C passes two-stage constrained exact finished shortlist with 1.99× paired wall gain. [Scope lock](SCOPE_LOCK.md) freezes the paper's evidence; no Lean or portfolio training prerequisite. Higher-n exact global search a separate optional algorithms study, not a blocker.

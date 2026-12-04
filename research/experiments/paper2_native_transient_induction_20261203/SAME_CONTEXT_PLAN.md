@@ -1,0 +1,3 @@
+# Same-context wrong-region gate
+
+The slanted exact proof now certifies stream2 all(1,0), carry1 for every width, with actual carry propagation. Stronger question: does this very same local input/predecessor condition admit a wrong invariant region? Prior B000 wrong boxes concern a different tag. Fix correct predecessor in the proven terminal phase B24, sample 4096 random parent starts (seed121307), 512 steps at exact representative midpoint (numerical synthesis); identify a wrong stable endpoint. Exact dyadic checker must verify strict incorrect output and F(box, B24)⊆box under arbitrary per-coordinate disturbance1e-5; only then claim native theorem and wrong region coexist under the same local grammar. No training; failures retained.

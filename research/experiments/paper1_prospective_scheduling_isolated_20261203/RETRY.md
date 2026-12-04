@@ -1,0 +1,1 @@
+Job 3014615 exited 141 before data or timing due to set -o pipefail and lscpu|head (SIGPIPE). Change hardware logging to complete lscpu. No scientific change or sampled data. Retry within same 15-minute cap.

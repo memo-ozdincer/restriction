@@ -1,0 +1,3 @@
+# Mixed-propagate uniform-time candidate screen
+
+After observing exact homogeneous phase proofs and failure of the smaller mixed K3 hull, independently test whether longer fixed predecessor context suffices to verify arbitrary mixed propagate inputs (01 or 10 at every cell) with initial carry0 for stream2, whose two homogeneous tags have default carry0. Use fixed K=6,8,10,12, native all-zero, interval time-indexed update through 64 ticks; candidate stationary boxes checked for inclusion and positive margins numerically before exact proof. If none qualifies, do not tune K further. This constitutes exponential input variety if successful, but not full adder with generate/kill inputs.

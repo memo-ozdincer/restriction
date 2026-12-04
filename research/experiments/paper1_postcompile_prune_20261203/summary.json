@@ -1,0 +1,272 @@
+{
+  "16": {
+    "roots": 6,
+    "total_calls": 6468,
+    "valid": 294,
+    "unrestricted": 406,
+    "unrestricted_compile_wall": 1.4865579600445926,
+    "known_outer_wall": 0.9039975308114663,
+    "arms": {
+      "fixed_outer": {
+        "best_gates": 437,
+        "mean_relative_diff": 0.07928953638234444,
+        "paired": [
+          0,
+          1,
+          5
+        ],
+        "1": {
+          "calls": 4113,
+          "layouts": 185,
+          "inner_compile_seconds": 0.21502933569718152
+        },
+        "4": {
+          "calls": 4437,
+          "layouts": 200,
+          "inner_compile_seconds": 0.23209666996262968
+        }
+      },
+      "optimized_outer": {
+        "best_gates": 411,
+        "mean_relative_diff": 0.01265717857044013,
+        "paired": [
+          1,
+          1,
+          4
+        ],
+        "1": {
+          "calls": 4342,
+          "layouts": 196,
+          "inner_compile_seconds": 0.24185441294685006
+        },
+        "4": {
+          "calls": 4588,
+          "layouts": 208,
+          "inner_compile_seconds": 0.2562686639139429
+        }
+      }
+    }
+  },
+  "32": {
+    "roots": 6,
+    "total_calls": 6159,
+    "valid": 289,
+    "unrestricted": 1329,
+    "unrestricted_compile_wall": 3.0732652141014114,
+    "known_outer_wall": 2.6152861278969795,
+    "arms": {
+      "fixed_outer": {
+        "best_gates": 1419,
+        "mean_relative_diff": 0.07907825622248547,
+        "paired": [
+          0,
+          0,
+          6
+        ],
+        "1": {
+          "calls": 2287,
+          "layouts": 107,
+          "inner_compile_seconds": 0.09897228144109249
+        },
+        "4": {
+          "calls": 2573,
+          "layouts": 120,
+          "inner_compile_seconds": 0.11099665868096054
+        }
+      },
+      "optimized_outer": {
+        "best_gates": 1333,
+        "mean_relative_diff": 0.0039549670956584015,
+        "paired": [
+          2,
+          2,
+          2
+        ],
+        "1": {
+          "calls": 2381,
+          "layouts": 109,
+          "inner_compile_seconds": 0.09795378742273897
+        },
+        "4": {
+          "calls": 2611,
+          "layouts": 120,
+          "inner_compile_seconds": 0.10824645461980253
+        }
+      }
+    }
+  },
+  "64": {
+    "roots": 3,
+    "total_calls": 3162,
+    "valid": 146,
+    "unrestricted": 3690,
+    "unrestricted_compile_wall": 37.70553911488969,
+    "known_outer_wall": 30.722554535837844,
+    "arms": {
+      "fixed_outer": {
+        "best_gates": 3726,
+        "mean_relative_diff": 0.009830597390883137,
+        "paired": [
+          0,
+          0,
+          3
+        ],
+        "1": {
+          "calls": 855,
+          "layouts": 36,
+          "inner_compile_seconds": 0.14135245780926198
+        },
+        "4": {
+          "calls": 1029,
+          "layouts": 44,
+          "inner_compile_seconds": 0.16664666449651122
+        }
+      },
+      "optimized_outer": {
+        "best_gates": 3695,
+        "mean_relative_diff": 0.0014131454694280936,
+        "paired": [
+          1,
+          0,
+          2
+        ],
+        "1": {
+          "calls": 882,
+          "layouts": 37,
+          "inner_compile_seconds": 0.1576968329027295
+        },
+        "4": {
+          "calls": 939,
+          "layouts": 40,
+          "inner_compile_seconds": 0.1641130408970639
+        }
+      }
+    }
+  },
+  "all": {
+    "roots": 15,
+    "total_calls": 15789,
+    "valid": 729,
+    "unrestricted": 5425,
+    "unrestricted_compile_wall": 42.26536228903569,
+    "known_outer_wall": 34.24183819454629,
+    "arms": {
+      "fixed_outer": {
+        "best_gates": 5582,
+        "mean_relative_diff": 0.06531323652010859,
+        "paired": [
+          0,
+          1,
+          14
+        ],
+        "1": {
+          "calls": 7255,
+          "layouts": 328,
+          "inner_compile_seconds": 0.455354074947536
+        },
+        "4": {
+          "calls": 8039,
+          "layouts": 364,
+          "inner_compile_seconds": 0.5097399931401014
+        }
+      },
+      "optimized_outer": {
+        "best_gates": 5439,
+        "mean_relative_diff": 0.0069274873603250315,
+        "paired": [
+          4,
+          3,
+          8
+        ],
+        "1": {
+          "calls": 7605,
+          "layouts": 342,
+          "inner_compile_seconds": 0.49750503327231854
+        },
+        "4": {
+          "calls": 8138,
+          "layouts": 368,
+          "inner_compile_seconds": 0.5286281594308093
+        }
+      }
+    }
+  },
+  "live": {
+    "50": {
+      "logical": 3162,
+      "unique": 3077,
+      "layouts": 150,
+      "wall": 0.7840944168856367,
+      "shared_prepare": 32.52953874995001
+    },
+    "4": {
+      "logical": 939,
+      "unique": 938,
+      "layouts": 40,
+      "wall": 0.2435617499286309,
+      "shared_prepare": 32.52953874995001
+    }
+  },
+  "staged": {
+    "16": {
+      "roots": 6,
+      "gates": 415,
+      "unrestricted": 406,
+      "outer_queries": 219,
+      "outer_query_total": 300,
+      "chunk_total": 2872,
+      "chunks_used": 1980,
+      "calls": 4304,
+      "call_total": 6468,
+      "outer_time_total": 0.6366394571959972,
+      "outer_time_used": 0.4486243323190138,
+      "inner_time_used": 0.5099994597258046,
+      "prebound_seconds": 0.6884321240941063
+    },
+    "32": {
+      "roots": 6,
+      "gates": 1354,
+      "unrestricted": 1329,
+      "outer_queries": 147,
+      "outer_query_total": 300,
+      "chunk_total": 11002,
+      "chunks_used": 4819,
+      "calls": 2182,
+      "call_total": 6159,
+      "outer_time_total": 2.5259663314791396,
+      "outer_time_used": 1.141962083755061,
+      "inner_time_used": 0.28852941025979817,
+      "prebound_seconds": 2.432536874897778
+    },
+    "64": {
+      "roots": 3,
+      "gates": 3705,
+      "unrestricted": 3690,
+      "outer_queries": 42,
+      "outer_query_total": 150,
+      "chunk_total": 31572,
+      "chunks_used": 7728,
+      "calls": 855,
+      "call_total": 3162,
+      "outer_time_total": 6.647765494999476,
+      "outer_time_used": 1.6499621641123667,
+      "inner_time_used": 0.19764095696154982,
+      "prebound_seconds": 5.5696773760719225
+    },
+    "all": {
+      "roots": 15,
+      "gates": 5474,
+      "unrestricted": 5425,
+      "outer_queries": 408,
+      "outer_query_total": 750,
+      "chunk_total": 45446,
+      "chunks_used": 14527,
+      "calls": 7341,
+      "call_total": 15789,
+      "outer_time_total": 9.810371283674613,
+      "outer_time_used": 3.2405485801864415,
+      "inner_time_used": 0.9961698269471526,
+      "prebound_seconds": 8.690646375063807
+    }
+  }
+}
