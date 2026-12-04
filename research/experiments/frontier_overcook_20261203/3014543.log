@@ -1,0 +1,82 @@
+tri0027
+2026-12-03T20:41:49-05:00
+PLAN.md: OK
+run.py: OK
+run.sbatch: OK
+bank.npz: OK
+anchor.npz: OK
+base_commit.txt: OK
+base_dirty.txt: OK
+input.sha256: OK
+replay.sha256: OK
+train.py: OK
+base_train.py: OK
+evaluate.py: OK
+train.npz: OK
+eval.npz: OK
+failure/raw.npz: OK
+failure/initial.npz: OK
+failure/summary.json: OK
+ordinary_final.npz: OK
+signed_final.npz: OK
+3.11.5 (main, Oct 28 2026, 12:48:11) [GCC 12.3.1 20230526] 2.4.2
+discovery cp 4 seconds 28.756012268990162
+discovery cp 8 seconds 34.21120021700335
+discovery cp 16 seconds 39.66568776599888
+discovery cp 32 seconds 45.1297361899924
+discovery cp 64 seconds 50.52290971299226
+discovery cp 12 seconds 55.97708478200366
+coverage {'coast': {'hit_roots': 12, 'unique_paths': 14, 'roots': [7724, 6787, 6723, 7705, 7720, 7919, 7997, 12850, 15402, 15518, 12757, 11711], 'selected_witness_roots': 10, 'selected_witness_unique_paths': 10}, 'random': {'hit_roots': 9, 'unique_paths': 9, 'roots': [7724, 7705, 7720, 7997, 12850, 15402, 15518, 12757, 11711], 'selected_witness_roots': 3, 'selected_witness_unique_paths': 3}, 'extrap': {'hit_roots': 12, 'unique_paths': 14, 'roots': [7724, 6787, 6723, 7705, 7720, 7919, 7997, 12850, 15402, 15518, 12757, 11711], 'selected_witness_roots': 10, 'selected_witness_unique_paths': 10}, 'frozen': {'hit_roots': 0, 'unique_paths': 0, 'roots': [], 'selected_witness_roots': 0, 'selected_witness_unique_paths': 0}, 'frozen4': {'hit_roots': 3, 'unique_paths': 3, 'roots': [6060, 7997, 14765], 'selected_witness_roots': 0, 'selected_witness_unique_paths': 0}, 'frozen8': {'hit_roots': 22, 'unique_paths': 29, 'roots': [6060, 6189, 6236, 6723, 7492, 7531, 7705, 7919, 7997, 12850, 13609, 15173, 9035, 12814, 14765, 15459, 9688, 13597, 11210, 12757, 15052, 11711], 'selected_witness_roots': 10, 'selected_witness_unique_paths': 12}, 'ordinary': {'hit_roots': 21, 'unique_paths': 24, 'roots': [7724, 6787, 3359, 5117, 6189, 6236, 6723, 7705, 7720, 7919, 6484, 7997, 12850, 13708, 15296, 15537, 15402, 15518, 9688, 12757, 11711], 'selected_witness_roots': 6, 'selected_witness_unique_paths': 7}, 'signed': {'hit_roots': 9, 'unique_paths': 9, 'roots': [7724, 7705, 7720, 7997, 12850, 15402, 15518, 12757, 11711], 'selected_witness_roots': 3, 'selected_witness_unique_paths': 3}, 'temp4': {'hit_roots': 20, 'unique_paths': 26, 'roots': [7724, 6787, 5117, 6723, 7531, 7705, 7720, 7919, 7997, 12850, 13730, 9035, 14765, 15402, 15518, 9688, 12757, 11711, 12756, 14668], 'selected_witness_roots': 6, 'selected_witness_unique_paths': 7}, 'temp8': {'hit_roots': 26, 'unique_paths': 43, 'roots': [7724, 6787, 5117, 6723, 7492, 7531, 7705, 7720, 7919, 7997, 12850, 15173, 9035, 14765, 15459, 15402, 15518, 9688, 13597, 11210, 12757, 13599, 15052, 11711, 12756, 14668], 'selected_witness_roots': 17, 'selected_witness_unique_paths': 22}, 'kbest': {'hit_roots': 40, 'unique_paths': 103, 'roots': [7724, 6787, 3359, 5117, 6060, 6189, 6236, 6260, 6723, 7492, 7531, 7705, 7720, 7919, 5822, 6484, 7183, 7997, 11713, 12850, 15206, 13609, 14973, 15173, 9035, 12912, 14672, 14765, 15537, 15402, 15518, 9688, 13597, 11210, 12757, 13599, 15052, 11711, 12756, 14668], 'selected_witness_roots': 34, 'selected_witness_unique_paths': 67}, 'symmetry': {'hit_roots': 34, 'unique_paths': 57, 'roots': [7724, 6787, 6189, 6236, 6723, 7705, 7720, 7919, 4054, 5822, 6484, 7183, 7997, 10773, 12850, 15284, 10298, 11204, 11741, 11759, 15173, 14672, 15459, 15537, 15402, 15518, 9688, 13597, 12757, 13599, 15052, 11711, 12756, 14668], 'selected_witness_roots': 30, 'selected_witness_unique_paths': 44}} coast incremental []
+distill coast 0.13683131588186587 0.9690871421603279
+distill random 0.10141760923390324 0.972229678711271
+distill extrap 0.13683131588186587 0.9690871421603279
+distill frozen 0.010875044928828981 0.9803835228293983
+distill frozen4 0.03153584754180325 0.9806682875318998
+distill frozen8 0.10297544209810706 0.9713454147750265
+distill ordinary 0.19858406923678817 0.9615647639100102
+distill signed 0.10141760923390324 0.972229678711271
+distill temp4 0.17336990007220868 0.9649382909777221
+distill temp8 0.20196847859342273 0.9617231194916331
+distill kbest 0.2963931192724974 0.9506061681390022
+distill symmetry 0.1820417781946446 0.962207487296506
+distill samehit_a 0.13683131588186587 0.9690871421603279
+distill samehit_b 0.13683131588186587 0.9690871421603279
+
+scontrol show job 3014543
+JobId=3014543 JobName=overcook-harvest
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2217311 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:03:48 TimeLimit=00:30:00 TimeMin=N/A
+   SubmitTime=2026-12-03T20:41:30 EligibleTime=2026-12-03T20:41:30
+   AccrueTime=2026-12-03T20:41:30
+   StartTime=2026-12-03T20:41:44 EndTime=2026-12-03T20:45:32 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T20:41:44 Scheduler=Main
+   Partition=compute AllocNode:Sid=tri-login04:485363
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0027
+   BatchHost=tri0027
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/frontier-overcook-20261203/run.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/frontier-overcook-20261203 --output=/scratch/memoozd/rrl/frontier-overcook-20261203/%j.log run.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/frontier-overcook-20261203 --output=/scratch/memoozd/rrl/frontier-overcook-20261203/%j.log run.sbatch
+   WorkDir=/scratch/memoozd/rrl/frontier-overcook-20261203
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/frontier-overcook-20261203 --output=/scratch/memoozd/rrl/frontier-overcook-20261203/%j.log run.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/frontier-overcook-20261203/3014543.log
+   TresPerTask=cpu=192
+
+sacct -j 3014543
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3014543      overcook-+ def-zhiji+   00:03:48                         00:00:00   00:00:00      0:0 
+3014543.bat+      batch def-zhiji+   00:03:48                         00:00:00   00:00:00      0:0 
+3014543.ext+     extern def-zhiji+   00:03:48                         00:00:00   00:00:00      0:0 
+
