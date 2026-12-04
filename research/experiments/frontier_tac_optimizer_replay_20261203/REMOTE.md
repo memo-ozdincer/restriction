@@ -1,0 +1,1 @@
+Trillium CPU job 3014415, account def-zhijing, partition debug, 1 node/192 allocated CPUs, 20min cap. Scratch /scratch/memoozd/rrl/frontier-tac-optimizer-replay-20261203. Inputs source, frozen bank and signed/positive archived final states/histories all verified against original SHA256 before submission. No GPU. Full original artifact retained read-only.
