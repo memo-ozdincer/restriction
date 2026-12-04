@@ -1,0 +1,14 @@
+# W2: The proposed three-scalar universal phase law is insufficient
+
+Let R be the raw score and C the final score after a deterministic finisher (lower is better). Assume i.i.d. drafts, constant generation cost g and fine-tuning/compilation cost f, and a budget B. Generate–select–finish admits N=floor((B−f)/g) drafts; generate–finish–select admits K=floor(B/(g+f)). This is a simplified cost model, not an assertion of actual hardware batching.
+
+For discrete raw levels, uniform tie selection gives
+E[C_raw(N)] = sum_r E[C | R=r] [P(R≥r)^N − P(R>r)^N].
+For nonnegative C, E[min_{1..K} C_i] = integral_0^∞ P(C>t)^K dt.
+The first schedule wins if the former is smaller, the second otherwise. For arbitrary correlated frames, substitute the actual joint law of the whole proposal set; the i.i.d. expression cannot simply be assumed.
+
+**Counterexample to a boundary based only on cost ratio, rank-inversion rate, and finisher variance.** Three equiprobable types A,B,C have raw scores (10,20,30); finished scores respectively (5,4.9,25) in universe X and (5,0,5.1) in universe Y. Each improves or preserves its raw score, and both universes have identical strict raw/finished rank ordering (B<A<C), identical inversion probability for any group size under the same tie convention, and zero finisher seed variance. Take g=f=1 and B=4: N=3, K=2. Raw-selected type probabilities are (19,7,1)/27, finished-selected type probabilities (3,5,1)/9. Their expected finished-value difference is (10 A−8 B−2 C)/27. In X it is negative; in Y positive. The same three proposed scalar statistics therefore admit opposite optimal schedules. Inversion *severity*, marginal tail and joint score calibration matter. Stochastic finishers additionally require separating observed noisy score from independent repeat performance.
+
+This is a useful negative theoretical result: a paper should not promise a universal three-number decision rule. A stronger and testable alternative is cost-calibrated joint score modeling on a small calibration set, with a locked held-out decision on which schedule to run. Compare measured wall, not just nominal costs; include pure-classical competitors. The accompanying finite-pool curves evaluate exact expected outcomes of uniform subsets from already logged 50-draft pools. They are descriptive sensitivity curves, not prospective validation. A failed proposal receives cost100 in GL8 and remains in the pool. Random uniform raw tie handling differs from original deterministic first-winner reporting. Gold8 and fresh GL8 are development banks, not the seed191765 untouched confirmation. No claim of a calibrated stochastic SAT phase boundary follows from these deterministic curves.
+
+The original high-level W2 target is superseded only in interpretation, not abandoned: cost ratio and rank-inversion rate remain useful diagnostics, not sufficient statistics.

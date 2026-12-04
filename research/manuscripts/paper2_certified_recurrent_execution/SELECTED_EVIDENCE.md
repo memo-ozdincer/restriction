@@ -1,0 +1,74 @@
+# Paper 2 — Selected Evidence Packet (Curated, Zero Bloat)
+
+Only the **high-signal, exhaustively verified** results that anchor [NARRATIVE_AND_DRAFT.md](NARRATIVE_AND_DRAFT.md). Do not dump the full 1,585-run sweep tables into the main paper—keep only these sharp witnesses and put raw manifests in the Appendix/supplementary archive.
+
+---
+
+## Evidence 1 — The $15 + 5D$ Rational-Interval Certificate (Main Theorem & Table 1)
+* **Source:** [CERTIFICATE.md](../../experiments/noise_nand_timing_certificate/CERTIFICATE.md) (exact rational checker `certificate.py`, machine-readable `certificate.json` with SHA-256).
+* **Model:** Unmodified archived 2-channel, **22-parameter** terminal-RL NAND checkpoint (`noise seed42`), trained only on trees with ≤8 leaves.
+* **Theorem Statement:** Under $h_v(t+1) = \tanh(h_v(t)S + (h_a(t)+h_b(t))L + o_v) + e_v(t)$ with $\|e_v(t)\|_\infty \le 10^{-5}$ and initialization anywhere in $[-1.00002, 1.00002]^2$, for *every* finite acyclic NAND DAG (arbitrary size, fanout, repeated operands, numbering), every node at depth $d$ enters a certified correct-readout invariant box by tick **$15 + 5d$** and retains strictly correct greedy logits forever.
+
+| Certified Region | Lower Bound | Upper Bound | Entry Ticks (from Global Box) | Correct Bit |
+| :--- | :--- | :--- | ---: | ---: |
+| `L0` (leaf 0) | `(0.938, -0.921)` | `(0.940, -0.919)` | ≤ 5 | 0 |
+| `L1` (leaf 1) | `(-0.980, -0.144)` | `(-0.978, -0.138)` | ≤ 15 | 1 |
+| `G00` (both children 0) | `(-1.00002, -1.00002)` | `(-0.9999, -0.99)` | ≤ 3 | 1 |
+| `G01` (children 0 & 1) | `(-0.998, -0.995)` | `(-0.970, -0.825)` | ≤ 5 | 1 |
+| `G11` (both children 1) | `(0.984, 0.967)` | `(0.998, 0.996)` | ≤ 4 | 0 |
+
+* **Verification Rigor:** All **25 ordered predecessor-region pairs** verified in exact dyadic rational arithmetic (`Fraction` + directed-rounding `Decimal.exp`). Minimum real logit margin = **0.1782021167**. Machine-arithmetic corollary: worst-case float32 affine rounding error $\le 2.299 \times 10^{-6}$, leaving $7.701 \times 10^{-6}$ headroom for platform `tanh` error inside the $10^{-5}$ allowance.
+* **Explicit Scope Limit:** Proved for this specific trained checkpoint, greedy decoding, and supplied acyclic NAND DAGs; does *not* prove global Jacobian contraction or cover cyclic graphs.
+
+---
+
+## Evidence 2 — Extreme Frozen Circuit Execution & Parameter Efficiency (Main Table 2)
+* **Source:** [NOISE_SYSTEMATIC_STUDY_2026-11-30.md](../../NOISE_SYSTEMATIC_STUDY_2026-11-30.md) · [noise_frozen_scale/RESULTS.md](../../experiments/noise_frozen_scale/RESULTS.md) · [noise_capacity_comparison/RESULTS.md](../../experiments/noise_capacity_comparison/RESULTS.md)
+* **Headline (curated 6-row subset for Main Table 2 — four paired seeds, zero circuit-task training):**
+
+| Frozen Target Circuit | Total Gates | Ordinary RL Exact | Noise RL Exact |
+| :--- | ---: | ---: | ---: |
+| 64-bit carry-save multiply | 73,511 | 0/32 | **32/32** |
+| 1024-bit ripple add (depth 4,099) | 15,360 | 0/8 | **8/8** |
+| 64-element sort (4-bit keys) | 56,448 | 0/32 | **32/32** |
+| 100,000-gate DAG (all outputs, depth 100) | 100,000 | 3/16 | **16/16** |
+| 32×32 reflexive transitive closure | 163,841 | 0/16 | **16/16** |
+| **22-param model** on 100k-gate DAG (256 outputs) | 100,000 | 0/12 | **12/12** |
+
+* **Parameter Efficiency (399 runs, widths 2–32):** Both Noise RL and Noise CE hit ≥99% joint native+OOD across all 3 seeds at **width 2 (22 params)**; Ordinary RL and Ordinary CE **never** meet this criterion even at **2,242 parameters** (width 32).
+* **Direct-Large-Task Control:** Training directly on 4-bit multiply / 16-bit popcount at matched (1×) and 5× compute reaches only **9.07% / 3.81%** vs. **99.96% / 99.59%** for frozen tiny-trained noise transfer ([noise_direct_circuit_learning/RESULTS.md](../../experiments/noise_direct_circuit_learning/RESULTS.md)).
+* **Emergent Short-Circuiting Witness (F03):** A known-0 child forces a NAND parent to output 1 within 2 ticks regardless of the other subtree; an actual depth-120 gate settles at tick 3 ([historical_arithmetic.md](../../experiments/original_method_council/historical_arithmetic.md)).
+
+---
+
+## Evidence 3 — Non-Supplied-Graph Extrapolation: 5-Bit → 256-Bit Full-Word Addition (Main Figure 2)
+* **Source:** [NOISE_EXTRAPOLATION_RESULTS_2026-11-30.md](../../NOISE_EXTRAPOLATION_RESULTS_2026-11-30.md) · [noise_addition_selected/RESULTS.md](../../experiments/noise_addition_selected/RESULTS.md)
+* **Why essential:** Unlike NAND circuits, the addition algorithm/carry chain is *not* handed to the network as a DAG. Trained strictly on widths 1–5 (6 ticks) with exact whole-word terminal reward from one curriculum-qualified seed43 across 3 continuation streams:
+
+| Test Width ($2w$ ticks) | Ordinary | Noise 0.1 | **Noise 0.3** | Calibrated Logit Noise |
+| :--- | ---: | ---: | ---: | ---: |
+| 64-bit | ~0% | ~0% | **99.76%** | 70.31% |
+| 128-bit | ~0% | ~0% | **99.52%** | 50.52% |
+| **256-bit** | ~0% | ~0% | **99.04%** *(192/192 exact)* | 29.69% |
+
+* **Honest Caveat:** Starts from 1 curriculum-qualified base seed (the other 3 base seeds failed to learn 5-bit addition); logit noise also helps substantially (87.57% at 32-bit), so hidden noise is not the *only* stabilizing perturbation.
+
+---
+
+## Evidence 4 — The Systematic Boundary: 109-Operation Census & Negative Controls (Figure 3 & Table 3)
+* **Source:** [NOISE_SYSTEMATIC_STUDY_2026-11-30.md](../../NOISE_SYSTEMATIC_STUDY_2026-11-30.md) · [noise_finite_operation_tables/RESULTS.md](../../experiments/noise_finite_operation_tables/RESULTS.md) · [noise_supervised_negative_controls/RESULTS.md](../../experiments/noise_supervised_negative_controls/RESULTS.md)
+* **109-Operation Census (1,152 runs, cardinalities 2–32, irregular-256 OOD):**
+
+| Cardinality | Distinct Tables | Ord RL | Noise RL | Ord CE | Noise CE |
+| :---: | ---: | ---: | ---: | ---: | ---: |
+| 2 | 16 | 87.0% | **92.8%** | 89.0% | **95.9%** |
+| 3 | 19 | 67.7% | **73.9%** | 66.1% | **78.4%** |
+| 4 | 20 | 52.4% | **58.0%** | 48.8% | **59.2%** |
+| 8 | 18 | 26.6% | 30.2% | 21.4% | 24.5% |
+| 16 | 18 | 17.8% | 19.2% | 17.2% | 17.8% |
+| 32 | 18 | 13.9% | 14.9% | 12.9% | 12.6% |
+
+* **Three Sharp Boundary Lessons:**
+  1. **Not RL-exclusive:** On the diagnostic subset natively learned to ≥95%, Noise RL gains **78.7% → 92.3%** and Noise CE gains **58.0% → 73.2%**.
+  2. **Not universal for arbitrary tables or capacity:** Width 64 lifts native C8 CE from 17.6% → 84.2% yet OOD remains **14.1%**.
+  3. **Fails on multi-object planning & higher arity:** Negative/mixed on sliding-tile, Lights Out, push-Sokoban, and direct 8-way arity (0/96 vs. 96/96 with binary folding). Stability $\neq$ correctness (ordinary dataflow stabilizes in 47/48 cases while being wrong in 48/48).
