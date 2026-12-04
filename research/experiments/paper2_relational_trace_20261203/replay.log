@@ -1,0 +1,16 @@
+blocks-1-1-0.json {'proved': True, 'entry': 48, 'margin': '6142238389583832383916307/671088640000000000000000', 'modes': 3, 'edges': 6, 'epsilon': '1e-5'}
+blocks-1-1-1.json {'proved': True, 'entry': 48, 'margin': '1648040704826452282630757/167772160000000000000000', 'modes': 3, 'edges': 6, 'epsilon': '1e-5'}
+blocks-2-1-0.json {'proved': True, 'entry': 48, 'margin': '1568434032408552075744933/167772160000000000000000', 'modes': 3, 'edges': 6, 'epsilon': '1e-5'}
+blocks-2-1-1.json {'proved': True, 'entry': 48, 'margin': '13426213766317645347183/1342177280000000000000', 'modes': 3, 'edges': 6, 'epsilon': '1e-5'}
+periodic-1-00101101-0.json {'proved': True, 'entry': 'max(52,W+24)', 'margin': '1535556900260717963992313/167772160000000000000000', 'epsilon': '1e-5', 'pattern': ((0, 0), (1, 0), (1, 1), (0, 1)), 'carry': 0, 'stream': 1}
+periodic-1-00101101-1.json {'proved': True, 'entry': 'max(52,W+24)', 'margin': '3296130026469859205394557/335544320000000000000000', 'epsilon': '1e-5', 'pattern': ((0, 0), (1, 0), (1, 1), (0, 1)), 'carry': 1, 'stream': 1}
+periodic-1-0011-0.json {'proved': True, 'entry': 'max(50,W+24)', 'margin': '6142227666418141541681283/671088640000000000000000', 'epsilon': '1e-5', 'pattern': ((0, 0), (1, 1)), 'carry': 0, 'stream': 1}
+periodic-1-0011-1.json {'proved': True, 'entry': 'max(50,W+24)', 'margin': '7362351837798328437733137/671088640000000000000000', 'epsilon': '1e-5', 'pattern': ((0, 0), (1, 1)), 'carry': 1, 'stream': 1}
+periodic-1-0110-0.json {'proved': True, 'entry': 'max(50,W+24)', 'margin': '677073239027231696430373/67108864000000000000000', 'epsilon': '1e-5', 'pattern': ((0, 1), (1, 0)), 'carry': 0, 'stream': 1}
+Traceback (most recent call last):
+  File "/Users/memoozdincer/Documents/Research/human/rrl/research/experiments/paper2_relational_trace_20261203/replay.py", line 10, in <module>
+    r=read(p)
+  File "/Users/memoozdincer/Documents/Research/human/rrl/research/experiments/paper2_relational_trace_20261203/replay.py", line 5, in read
+    with (gzip.open(p,'rt') if p.endswith('.gz') else open(p)) as f:return json.load(f)
+                                                      ~~~~^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'periodic-2-00101101-0.json'
