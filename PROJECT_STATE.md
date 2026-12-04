@@ -2976,3 +2976,6 @@ Three parallel investigators plus root, authenticated both Trillium clusters. CP
 
 ### Frontier experimental design council (2026-12-03)
 [Panel](research/frontier/panel_20261203/README.md): three independent reviews + chair, fourteen designs, three initial gates. TAC-1a same-hit matched positive/signed×anchor factorial on actual CNOT (behavior likelihood reconstruction required for clipped arm); F01-G1a prospective authenticated Kohli CPU coast, FP32 with structured per-tensor controls; L-0a cached Ouro frozen external interface with exact task/native/direct-work/norm controls, then L-0b native intervention before architecture. No jobs submitted; all gates OPEN.
+
+### Frontier gate revision (2026-12-03)
+[Registered corrections](research/frontier/panel_20261203/REVISION.md): offline TAC signed-credit scope and locked LR Pareto sweep, prospective FP32 optimizer coast with disproportionate-depth gate and directional branches, native Ouro competence before independent swaps/dual-suffix tests. Three delegated implementations in progress; no verified new results yet.

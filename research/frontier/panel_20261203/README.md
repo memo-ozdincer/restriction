@@ -2,6 +2,8 @@
 
 **Status: design council complete; no experiments submitted.** User requested an extremely diverse and focused panel and supplied the proposed TAC-1 → F01-G1 → L-0 sequence. Three independent reviewers and the chair challenged each gate; feasibility/source audit only. Tier-2 engineering and Tier-3 frozen witnesses remain parked. This is not a new compute queue of every idea.
 
+**Superseding pre-launch revision:** [REVISION.md](REVISION.md). The original design below is retained as historical context; use revised gates for execution.
+
 ## Verdict
 
 Keep the three-gate ordering, with important changes. Run **TAC-1a** and **F01-G1a** in parallel on CPU after authenticating evidence; run **L-0a** as a bounded inference-only GPU qualification, not architecture training. Do not launch the larger optimizer race, Lean training, or split-stream training before the relevant gate qualifies.
