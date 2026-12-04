@@ -78,3 +78,5 @@ Every item below directly upgrades a narrow claim in the Abstract/Introduction i
 
 ## First execution correction
 [Prior-art audit and conditional theory caveat](analysis/POSITIONING.md), [actual 2D certified region figure](analysis/certified_regions.pdf). Expected noisy loss alone cannot guarantee a worst-case invariant margin; W4 must specify coverage/geometry or prove actual inclusions. RNN invariant inference and verified recurrent programs have direct precedents.
+
+W1a [VERIFIED] [automated census](../../experiments/paper2_automated_certification_20261203/RESULTS.md): 11/63, 11/26 strict competent, width32 certificate at 1e−4 disturbance. W1b [INCOMPLETE]: adders strong context-conditioned readout/invariance, no finite-entry proof yet; next test actual alternate attractor vs interval wrapping. W2b [VERIFIED NEGATIVE]: [published architecture frozen recovery](../../experiments/paper2_deep_thinking_w2_20261203/frozen_recovery/RESULTS.md) clean model matches or exceeds noisy robustness; do not claim unique stability.

@@ -72,3 +72,11 @@ Only the **high-signal, exhaustively verified** results that anchor [NARRATIVE_A
   1. **Not RL-exclusive:** On the diagnostic subset natively learned to ≥95%, Noise RL gains **78.7% → 92.3%** and Noise CE gains **58.0% → 73.2%**.
   2. **Not universal for arbitrary tables or capacity:** Width 64 lifts native C8 CE from 17.6% → 84.2% yet OOD remains **14.1%**.
   3. **Fails on multi-object planning & higher arity:** Negative/mixed on sliding-tile, Lights Out, push-Sokoban, and direct 8-way arity (0/96 vs. 96/96 with binary folding). Stability $\neq$ correctness (ordinary dataflow stabilizes in 47/48 cases while being wrong in 48/48).
+
+## New evidence — Automated certification beyond 2D [VERIFIED]
+
+[Full certificate census](../../experiments/paper2_automated_certification_20261203/RESULTS.md): 11/63 archived NAND policies certified (11/26 empirically qualified), widths2/4/8/32. Nine full arbitrary bounded initialization, two native-zero source variants. Five terminal RL, six terminal-label CE; H32 is CE and certifies 32+8D with 1e−4 coordinatewise disturbance (conditional binary32 tanh error budget4.67e−5; no unconditional libm claim). Original 15+5D bound remains tighter for its exact checkpoint. All candidate failures retained, serialized proof recheck and reversed-readout controls. [Census figure](../../experiments/paper2_automated_certification_20261203/figure_certification_census.pdf)
+
+W1b remains unresolved: no arbitrary-width adder proof. Context-refined K2/K3 changes readout separation from ~−18 to +9 on several candidates but finite-time entry at first bit still fails. This is an abstraction limitation, not an observed arithmetic failure.
+
+[Actual released Deep Thinking width400 frozen recovery](../../experiments/paper2_deep_thinking_w2_20261203/frozen_recovery/RESULTS.md): common competent 32/32 at width512 and tick237; clean continuation is exactly correct at every one of 65 ticks even after relative L2 perturbation 2×. Released and noise have transient errors. Noise is not uniquely required for post-settlement recovery, nor can samples certify a uniform region. The previous observed inference settling-speed gain remains separate.

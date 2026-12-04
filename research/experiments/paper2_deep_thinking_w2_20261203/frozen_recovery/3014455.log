@@ -1,0 +1,59 @@
+PLAN.md: OK
+run.py: OK
+run.sbatch: OK
+input.sha256: OK
+model_best.pth: OK
+prefix_sums_data.tar.gz: OK
+results/train-clean.pth: OK
+results/train-noise.pth: OK
+vendor/LICENSE.deep-thinking: OK
+vendor/LICENSE.easy-to-hard-data: OK
+vendor/__init__.py: OK
+vendor/blocks.py: OK
+vendor/dt_net_1d.py: OK
+vendor/easy_to_hard_data.py: OK
+vendor/make_prefixsums.py: OK
+vendor/prefix_sums_data.py: OK
+vendor/testing.py: OK
+vendor/training.py: OK
+results/frozen-512.json: OK
+sha256sum: WARNING: 2 lines are improperly formatted
+
+scontrol show job 3014455
+JobId=3014455 JobName=paper2-W2-recovery
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2217311 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:10 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-12-03T20:26:14 EligibleTime=2026-12-03T20:26:14
+   AccrueTime=2026-12-03T20:26:14
+   StartTime=2026-12-03T20:26:15 EndTime=2026-12-03T20:27:25 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-03T20:26:15 Scheduler=Main
+   Partition=compute AllocNode:Sid=tri-login04:276850
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0057
+   BatchHost=tri0057
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/paper2-w2-recovery-20261203/run.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/paper2-w2-recovery-20261203 --output=/scratch/memoozd/rrl/paper2-w2-recovery-20261203/%j.log run.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/paper2-w2-recovery-20261203 --output=/scratch/memoozd/rrl/paper2-w2-recovery-20261203/%j.log run.sbatch
+   WorkDir=/scratch/memoozd/rrl/paper2-w2-recovery-20261203
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/paper2-w2-recovery-20261203 --output=/scratch/memoozd/rrl/paper2-w2-recovery-20261203/%j.log run.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/paper2-w2-recovery-20261203/3014455.log
+   TresPerTask=cpu=192
+
+sacct -j 3014455
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3014455      paper2-W2+ def-zhiji+   00:01:10                         00:00:00   00:00:00      0:0 
+3014455.bat+      batch def-zhiji+   00:01:10                         00:00:00   00:00:00      0:0 
+3014455.ext+     extern def-zhiji+   00:01:10                         00:00:00   00:00:00      0:0 
+
