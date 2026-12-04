@@ -71,3 +71,7 @@ Reproduce: restore historical archives described in ../noise_capacity_comparison
 [Certification census](figure_certification_census.png) ([vector PDF](figure_certification_census.pdf)) shows full denominator and empirical qualification, with separate hatch for native-zero-only results.
 
 Paper 2 W1a advances: multi-seed, higher-dimensional exact certification is demonstrated, with explicit finite-radius machine conditions and scope. W1b remains incomplete, so do not describe the framework as a general certified algorithm paradigm yet. Register a stronger proof abstraction as the next consequence test. No looped architecture scale escalation follows from the NAND result alone.
+
+### Mechanistic follow-up after initial gate
+
+[W1b first-bit reachability diagnostic and finite-prefix theorem](adder_entry_diagnostic/RESULTS.md) distinguishes genuine off-trajectory wrong invariant regions from interval wrapping. Both high-performing archived 16D adder controllers exhibit formally certified wrong regions for B000 even when the predecessor is correct. Native all-zero execution avoids those regions; exact time-indexed tubes certify every carry/operand prefix of lengths1–3 for both controllers, including the first three sum positions in arbitrary longer words. It is not an arbitrary-width full-addition proof. No further scale run.

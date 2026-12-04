@@ -1,0 +1,19 @@
+# Next research frontier after first-round experiments
+
+Best scientific target: automated formally checked execution of actual learned recurrent dynamics, not another noise method. The 11 NAND certificates (including H32) and strong negative controls make a sharp result without global contractivity. Central unsolved gap is native algorithm proof beyond supplied DAGs.
+
+## A. Native transient induction (W1b)
+
+Actual wrong adder attractors are certified under bounded disturbance while native all-zero trajectories enter correct regions. Time-indexed interval proof has now certified widths1–3 and first three positions at arbitrary width. Next prove a *width-independent* finite abstraction of transient state before and after carry arrival. Propagate allowed native histories rather than demand convergence from impossible coordinate-box combinations. Actual archived weights, native initialization, bounded disturbances. Cover all operand strings by induction, not testing more widths or calling length3 a complete proof. Separate sufficiency from necessity; preserve wrong attractors as explicit counterexamples to arbitrary-state proof formulations.
+
+## B. Certification of published recurrence (W2 extension)
+
+Strong Deep Thinking progressive comparator is faster than ordinary/noise across all paired long roots and robust after settlement. A frontier contribution would certify learned standard recurrence directly rather than train a weak substitute. Convolutional architecture finite-radius translation-equivariant update plus input recall. First characterize local state classes around propagation fronts in actual frozen trajectories; attempt finite-context proof with variable time-to-entry and checked padding. If not closed, find actual counterexamples and distinguish interval wrapping from alternate attractors. Start actual width64 progressive, then released width400 only if tractable. Compare competence-matched ordinary/noise, verifier budget and soundness rather than assume noise helps.
+
+## C. Looped Transformer bridge (W3)
+
+No architecture training simply to repeat hidden noise. Broader paper needs transferable certification or selective semantic-dynamics consequence. For transformer recurrence, exact compositional target, native competence on long inputs, frozen intervention semantics must qualify; separate team owns generic latent-interface frontier. This paper focuses on whether verified inductive abstractions transfer to weight-shared computation (or fail for a concrete reason), not reuse the same frontier experiments under a new name.
+
+## D. Formal theory
+
+Expected noisy loss does not ensure worst-case invariant margins. Pursue independently checked sufficient conditions: finite family of sets closed and reachable under all permitted predecessor variations plus readout separation. Numerical soundness assumptions explicit. Any learning theorem needs extra quantified coverage and geometry; do not promise noise minimization alone yields contraction.
