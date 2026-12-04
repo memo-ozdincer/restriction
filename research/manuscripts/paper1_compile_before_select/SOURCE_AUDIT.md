@@ -17,13 +17,13 @@ Learned synthesis offers a second source of candidate circuits; AlphaCNOT [9] is
 3. Bravyi, S., Shaydulin, R., Hu, S., Maslov, D. *Clifford circuit optimization with templates and symbolic Pauli gates*. Quantum 5, 580 (2021). https://quantum-journal.org/papers/q-2021-11-16-580/
 4. Webster, M., Koutsioumpas, S., Browne, D. E. *Heuristic and Optimal Synthesis of CNOT and Clifford Circuits*. Quantum 10, 2212 (2026). https://quantum-journal.org/papers/q-2026-09-21-2212/
 5. Kissinger, A., Meijer van de Griend, A. *CNOT circuit extraction for topologically-constrained quantum memories*. Quantum Information and Computation 20(7–8) (2020). https://doi.org/10.26421/QIC20.7-8-4
-6. Bu, K., Fan, Y., Joo, H. *Minimum Synthesis Cost of CNOT Circuits*. arXiv:2408.07898 (2024); Quantum Information Processing (2025). https://arxiv.org/abs/2408.07898 ; https://doi.org/10.1007/s11128-025-04831-5
+6. Bu, A., Fan, E., Joo, R. S. *Minimum Synthesis Cost of CNOT Circuits*. arXiv:2408.07898 (2024); Quantum Information Processing (2025). https://arxiv.org/abs/2408.07898 ; https://doi.org/10.1007/s11128-025-04831-5
 7. Jørgensen, S. F. *Lower bounds for the CNOT-complexity of linear reversible operators*. arXiv:2607.22248 (2026). https://arxiv.org/abs/2607.22248
 8. Jørgensen, S. F. *Link–middle–cut lower bounds for Clifford circuit synthesis*. arXiv:2609.16208 (2026). https://arxiv.org/abs/2609.16208
 9. *AlphaCNOT*. arXiv:2604.13812 (2026). https://arxiv.org/abs/2604.13812
 10. Hasanat, M. A., Ludmir, J., Patel, T., Roy, R. B. *TuniQ: Autotuning Compilation Passes for Quantum Workloads at Scale for Effectiveness and Efficiency*. arXiv:2605.11375 (2026). https://arxiv.org/abs/2605.11375
 
-Metadata for references [4], [6] and [9] should be imported from publisher/arXiv BibTeX rather than relying on these abbreviated notes.
+Publisher/arXiv title and author metadata for [4], [6]–[10] checked directly during manuscript assembly; [6] is Alan Bu, Evan Fan, Robert Sanghyeon Joo.
 
 ## Mathematical review
 
