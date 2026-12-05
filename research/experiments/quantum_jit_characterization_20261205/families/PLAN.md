@@ -1,0 +1,14 @@
+# Wider graph census and join families
+Hypothesis after the wheel W6 positive: universal JIT graphs beyond complete multipartite include C5 joined with universal vertices; other positive families could emerge. Exact automorphism-orbit criterion allows full connected seven-vertex atlas and targeted width8/9 families, not suffix-state caps. Test joins of C5/P4 with independent or clique vertices, cycles and small blowups. Record all counterexamples with exact orbit distances and first-swap sets. No proof by finite induction; criterion theorem remains separate.
+
+## Width 8 registered follow-up
+Width7 exhaustive 853 graphs finds 16 positive, all complete multipartite or C5 joined with complete multipartite. The revised conjecture allows arbitrary joins of C5 and independent parts, plus isolated P4 as a connected exception. Test all 11,117 connected width8 graphs (Brendan McKay graph8c.g6, CC BY 4.0, https://users.cecs.anu.edu.au/~bdm/data/graphs.html); use same exact criterion, no caps. This tests whether larger nontrivial complement components appear, not replication. Also preserve targeted 6–9 family outcomes. The initial uv project sync failed due CUDA dependency; use --no-project with networkx==3.4.2.
+
+## Anticipation budget
+Hypothesis: a small per-gate budget of non-distance-decreasing SWAPs restores optimality on many negative graphs. Exact DP over shortest paths to target orbit minimizes count of nondecreasing swaps before each requested target edge becomes adjacent. By the same forcing-target argument, the max over placements and target edges is the exact least uniform per-gate anticipation budget sufficient for all ordered streams. This measures required number of anticipatory swaps, not arbitrary tie-breaking or cost ratio. Evaluate all width7 graph types; retain maximizers.
+
+## Short-witness characterization
+The width6 audit found 99/101 negative graphs have an orbit obstruction at distance2, remaining P6/C6 distance3. Hypothesis: any negative graph has such a short witness (<=3), a potentially tractable route to necessary structure theorem. Scan in nondecreasing exact orbit distance for all width7/8 graphs; record minimum witness distance. This is a finite computational test of a new characterization conjecture.
+
+## Polynomial radius-two criterion and width9
+New theorem: for diameter≤2, a failure exists iff one exists at orbit distance2. Enumerate two edge swaps from target identity, quotient by logical adjacency signature, and check which first moves return to the one-swap orbit set. This avoids factorial BFS and also gives exact negative certificates for any diameter. Validate on entire width8 census; then use on all 261,080 connected width9 graphs to test the structural conjecture at new scale, with diameter>2 no-witness cases kept unresolved unless independently classified. This serves the proof conjecture: test whether every nonfamily graph has a two-swap witness except longer paths/cycles.

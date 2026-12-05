@@ -78,3 +78,7 @@ All tracked files are present in this worktree. Original experiment paths, code,
 - [Temporal routing projections](research/experiments/quantum_temporal_projection_20261205/RESULTS.md): partitions do not improve 65-swap adder28 lower bound.
 
 These results are new branch-local evidence, not additions to the historical F-number registry. Mathematical priority remains to be checked.
+
+## 6. Universal JIT routing — complete structural classification (December 5, second round)
+
+[Main results](research/experiments/quantum_jit_characterization_20261205/RESULTS.md) · [Complete proof](research/experiments/quantum_jit_characterization_20261205/CLASSIFICATION.md) · [Orbit equivalence](research/experiments/quantum_jit_characterization_20261205/ORBIT_CRITERION.md). All 17 capped six-vertex graphs closed (16 negative, wheel W6 positive); full classification proved: complement disjoint cliques and five-cycles, or P4. Exact census 273,192 connected graph types through width9, 100 positive. Independent local proof checkers and all graph witnesses retained. Additional exact anticipation-budget and disjoint-gate competitive-ratio theorems linked from results. The previous narrower conjecture is superseded; no claim of established literature priority.
