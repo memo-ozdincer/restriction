@@ -3088,3 +3088,7 @@ Trillium 1489028 continues under its original registration. [Independent audit 1
 ### Fir fallback staged for the Qwen momentum fork (2026-12-05)
 
 [Dispatch, scratch provenance and runtime](research/experiments/adam_qwen4b_forks_20261205/fir/README.md). Verified the user's existing four-H100 Fir reservation 8644661 under rrg-zhijing_gpu. Local tmux watches the existing Trillium job and Fir; Fir execution uses nested SSH from login2 into the allocated host, then compute-node tmux. Pinned inputs and scratch runtime verified; five tests passed. GPU execution is pending allocation. No second Fir batch job was submitted.
+
+### Qwen momentum fork cancelled at user request
+
+User closed this research direction before allocation. Slurm confirmed CANCELLED with elapsed 00:00:00 for Trillium training 1489028, Trillium audit 1489294, and Fir reservation 8644661. The local dispatch watcher was stopped. No GPU execution or experimental results.

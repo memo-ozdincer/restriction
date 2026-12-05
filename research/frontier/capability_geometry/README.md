@@ -53,3 +53,5 @@ Three independent workers commissioned. The negative-only audit tests the specif
 ### Qwen optimizer decision (2026-12-05)
 
 The behavior-aware 4-bit first-moment proposal is closed at the user's direction. No compression job was submitted. The active test is the Qwen3-4B momentum fork and its [dependent completion audit](../../experiments/adam_qwen4b_forks_20261205/completion_audit/PLAN.md). Any online selector must compete with a tuned, permanently momentum-free RMSProp arm, SGD and WAPO at equal GPU hours. A failure of both independent selection and repeated-draw specialization closes this selector chapter. Future allocation priorities are Quantum Paper 1, Certified Paper 2, or looped hysteresis.
+
+User closed this research direction before allocation. Slurm confirmed CANCELLED with elapsed 00:00:00 for Trillium training 1489028, Trillium audit 1489294, and Fir reservation 8644661. The local dispatch watcher was stopped. No GPU execution or experimental results.
