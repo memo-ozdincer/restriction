@@ -1,0 +1,46 @@
+tri0302
+2026-12-05T11:05:09-05:00
+4669be7aff551411bb05fe724389300818625205
+82d8cc6910419298e713a46644ed59fd3df53038
+c6822b1926ae5a54d784de7d5474f0ea75ecccb2cbbb227a0d50ea84a2ae89fc  run.py
+c48317a92744d1a15d3443bbca7c2781e2dc6f44004764512ed079a3b5d8a912  PLAN.md
+036d08d2e97fd07e02e0392d85558283156ce5d5f1ba39ad45787b4d5964bb8d  sweep.sbatch
+
+scontrol show job 3027705
+JobId=3027705 JobName=p1-abc-construct
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12216269 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=NonZeroExitCode Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=2:0
+   RunTime=00:00:26 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-12-05T11:05:00 EligibleTime=2026-12-05T11:05:00
+   AccrueTime=2026-12-05T11:05:00
+   StartTime=2026-12-05T11:05:02 EndTime=2026-12-05T11:05:28 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-05T11:05:02 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login06:3870941
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0302
+   BatchHost=tri0302
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/p1-abc-constructive-20261205/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/p1-abc-constructive-20261205 --output=/scratch/memoozd/rrl/p1-abc-constructive-20261205/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/p1-abc-constructive-20261205 --output=/scratch/memoozd/rrl/p1-abc-constructive-20261205/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/p1-abc-constructive-20261205
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/p1-abc-constructive-20261205 --output=/scratch/memoozd/rrl/p1-abc-constructive-20261205/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/p1-abc-constructive-20261205/3027705.log
+   TresPerTask=cpu=192
+
+sacct -j 3027705
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3027705      p1-abc-co+ def-zhiji+   00:00:26                         00:00:00   00:00:00      0:0 
+3027705.bat+      batch def-zhiji+   00:00:26                         00:00:00   00:00:00      0:0 
+3027705.ext+     extern def-zhiji+   00:00:26                         00:00:00   00:00:00      0:0 
+

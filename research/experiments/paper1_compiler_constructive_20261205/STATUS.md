@@ -1,0 +1,6 @@
+# Submitted, no results yet
+Slurm job 3027705 on def-zhijing / debug: initial queue PENDING (Resources). Snapshot scripts, exact source pins, and submission logs tracked. Remote path /scratch/memoozd/rrl/p1-abc-constructive-20261205. No local experiment fallback. Job first builds genuine ABC then uses uv run for the bounded 48-cell pilot. Check:
+`ssh trillium-cpu "bash -lc 'sacct -j 3027705 -nP -o JobID,Account,Partition,State,Elapsed,NodeList,ExitCode'"`
+Retrieve job log, build.log, and any per-cell *.json.gz files (each atomically committed on the compute node after cell completion). Summarize with summarize.py on the modest compact artifacts or on Trillium. Treat missing cells as censored and report every completed root/arm, including CEC timeout and SAT-only audit counters. No assertion of experimental success before results arrive.
+
+First reservation 3027705 failed in 26s before candidate execution: gcc wrapper ccache could not create /home/memoozd/.cache/ccache/tmp. Archived original sbatch, full job log and build log. Only correction: specify writable scratch CCACHE_DIR, CCACHE_TEMPDIR and UV_CACHE_DIR; original experimental runner/settings unchanged. Retry reservation **3027709** (same account / partition / 15min cap). Use retry ID in above retrieval command; retry overwrites no evidence from first build, archived build log renamed on both hosts.
