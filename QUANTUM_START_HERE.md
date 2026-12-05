@@ -86,3 +86,7 @@ These results are new branch-local evidence, not additions to the historical F-n
 ## 7. JIT proof refinement and competitive bounds (December 5)
 
 [Research results](research/experiments/quantum_jit_refinement_20261205/RESULTS.md): human local obstruction proofs and hand-checkable 12-row base tables eliminate reliance on executable case enumeration. Lean kernel independently proves the exact 2/2/6 finite repair patterns (no axioms), not the full arbitrary-graph theorem. Multi-C5 joins at 10/15/20 widths pass exact radius2 and independent arbitrary-layout checks. New all-width line bound 2(n−2)OPT (linear, replacing quadratic); factor3 certified through width9, general constant question open. [Closest prior art and terminology audit](research/experiments/quantum_jit_refinement_20261205/multi_join/LITERATURE.md). No manuscript modifications.
+
+## 8. Parallel models, anticipation, line competitiveness and CNOT coherence (December 5)
+
+[Four-thread research results](research/experiments/quantum_jit_next_20261205/RESULTS.md), with independent proof packets, exact finite records and hypotheses. Exact all-width quadratic line anticipation, preservation of universal JIT under free initial layouts and disjoint-gate scheduling, new parallel-layer families, locality-sensitive line competitiveness, and a CNOT global-versus-proper-subspace obstruction. No manuscript work.
