@@ -1,0 +1,49 @@
+NVIDIA H100 80GB HBM3, 81559 MiB
+run.py: OK
+run.sbatch: OK
+PLAN.md: OK
+lineage 0 code 18 joint True qualified True step 50
+lineage 1 code 6 joint True qualified True step 50
+lineage 2 code 8 joint True qualified True step 50
+lineage 3 code 16 joint True qualified True step 50
+done 23.035783811996225
+
+scontrol show job 1488951
+JobId=1488951 JobName=adam-private-rule
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=10578342 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:41 TimeLimit=00:50:00 TimeMin=N/A
+   SubmitTime=2026-12-05T00:08:26 EligibleTime=2026-12-05T00:08:26
+   AccrueTime=2026-12-05T00:08:26
+   StartTime=2026-12-05T00:08:27 EndTime=2026-12-05T00:09:08 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-05T00:08:27 Scheduler=Main
+   Partition=debug AllocNode:Sid=trig-login01:1200990
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=trig0001
+   BatchHost=trig0001
+   NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=4,mem=187.50G,node=1,billing=1,gres/gpu=1
+   AllocTRES=cpu=4,mem=187.50G,node=1,billing=1,gres/gpu=1
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=4 MinMemoryNode=187.50G MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/adam-private-rule-20261205/run.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable run.sbatch --export=NONE --get-user-env --parsable run.sbatch
+   WorkDir=/scratch/memoozd/rrl/adam-private-rule-20261205
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable run.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/adam-private-rule-20261205/slurm-1488951.out
+   TresPerNode=gres/gpu:1
+   TresPerTask=cpu=4
+
+sacct -j 1488951
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+1488951      adam-priv+ def-zhiji+   00:00:41                        00:02.087  00:21.343      0:0 
+1488951.bat+      batch def-zhiji+   00:00:41          0   1751948K  00:02.087  00:21.343      0:0 
+1488951.ext+     extern def-zhiji+   00:00:41                         00:00:00   00:00:00      0:0 
+

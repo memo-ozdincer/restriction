@@ -1,0 +1,44 @@
+verify_native.py: OK
+verify.sbatch: OK
+run.py: OK
+corridor.py: OK
+0 reconstruction discrepancies of 409344
+
+scontrol show job 3025126
+JobId=3025126 JobName=timing-verify
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12221890 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:08 TimeLimit=00:05:00 TimeMin=N/A
+   SubmitTime=2026-12-05T00:11:41 EligibleTime=2026-12-05T00:11:41
+   AccrueTime=2026-12-05T00:11:41
+   StartTime=2026-12-05T00:11:46 EndTime=2026-12-05T00:11:54 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-05T00:11:46 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login05:2892893
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0022
+   BatchHost=tri0022
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/adam-signal-timing-20261205/verify.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable verify.sbatch --export=NONE --get-user-env --parsable verify.sbatch
+   WorkDir=/scratch/memoozd/rrl/adam-signal-timing-20261205
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable verify.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/adam-signal-timing-20261205/slurm-3025126.out
+   TresPerTask=cpu=192
+
+sacct -j 3025126
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3025126      timing-ve+ def-zhiji+   00:00:08                         00:00:00   00:00:00      0:0 
+3025126.bat+      batch def-zhiji+   00:00:08                         00:00:00   00:00:00      0:0 
+3025126.ext+     extern def-zhiji+   00:00:08                         00:00:00   00:00:00      0:0 
+
