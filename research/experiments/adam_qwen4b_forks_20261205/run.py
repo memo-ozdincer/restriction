@@ -10,6 +10,7 @@ from pathlib import Path
 import numpy as np
 import torch
 import transformers
+from preserve import paired, save_weights
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
 ROOT = Path.cwd()
@@ -190,14 +191,19 @@ def main():
                 fingerprints.append([digest(t) for t in (net.ps[2],net.ps[2].grad,
                                       net.master[2],net.m[2],net.v[2])])
             assert fingerprints[0]==fingerprints[1]==fingerprints[2]
+            location = Path("weights") / f"fork-{fork}"
+            save_weights(location / "source", base.model.named_parameters(), base.master, base.t)
             def run(item):
                 net,arm=item
                 delta=net.update(arm,True)
+                save_weights(location / arm / "immediate", net.model.named_parameters(), net.master, net.t)
                 for s in range(fork+1,fork+1+CFG["horizon"]):
                     net.grad(s,f"{fork}-{arm}")
                     net.update("carry",False)
+                save_weights(location / arm / "evaluated", net.model.named_parameters(), net.master, net.t)
                 return delta,net.evaluate(fork,arm)
             branches=list(pool.map(run,zip(nets,arms)))
+            paired(fork, arms, banks, rows)
             result=dict(fork=fork,branches=dict(zip(arms,branches)),sample_hashes=fingerprints[0])
             results.append(result)
             record("forks.jsonl",result)

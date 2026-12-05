@@ -3076,3 +3076,7 @@ The [timing test](research/experiments/adam_signal_timing_20261205/RESULTS.md) f
 ### Qwen3-4B optimizer-history fork test (2026-12-05)
 
 [Registered experiment](research/experiments/adam_qwen4b_forks_20261205/PLAN.md) submitted as Trillium GPU 1489028 under def-zhijing. Measures whether choosing carry versus equal-norm removal of the inherited first-moment contribution at fixed genuine training steps improves independently confirmed math accuracy over either fixed action. Three arms, shared fresh gradient, three subsequent ordinary updates. [Allocation and input provenance](research/experiments/adam_qwen4b_forks_20261205/STATUS.md).
+
+### Qwen fork composition evidence (2026-12-05)
+
+[Pre-run preservation amendment](research/experiments/adam_qwen4b_forks_20261205/COMPOSITION.md) records both fork stages for every branch plus shared-source weights and paired native outputs on both panels. This permits a composition follow-up even if aggregate selection fails. The registered tournament remains primary. Trillium job 1489028 was released after checksum and round-trip verification.
