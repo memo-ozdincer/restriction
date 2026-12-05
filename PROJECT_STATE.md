@@ -3048,3 +3048,6 @@ Three independent reviewers audited all 49 IDs, plus Paper 1/2 followups. [Decis
 
 ### Independent Quantum Circuit Mathematics and AlphaBound programs (2026-12-04)
 User separates mathematical circuit research from learned mathematical discovery. [Quantum charter](research/frontier/QUANTUM_CIRCUIT_MATHEMATICS_CHARTER.md) owns F29/F32 and original synthesis/routing/bounds/construction/complexity mathematics, no AI requirement. [AlphaBound charter](research/frontier/ALPHABOUND_CHARTER.md) owns improved methods of mathematical discovery across domains, no mandatory circuit-first gate or quantum record. Shared evidence, independent priorities/success criteria; coordinated barrier crossing and Track I unchanged. No new compute or manuscript changes.
+
+### Paper 1 moonshot discovery round (2026-12-05)
+[Round evidence and open consequences](research/manuscripts/paper1_compile_before_select/DISCOVERY_ROUND_20261205.md). New Trillium CPU/H100 probes for bounds, shared evidence, learned constructions, hardware frontiers, coordinated departures, native revision and learned attention certification. Checkpoint v1 preserved. Live shared scheduling exposed a 95% preparation bottleneck; prior proxy gains are not wall gains. No blanket track culls or manuscript claims from these pilots.
