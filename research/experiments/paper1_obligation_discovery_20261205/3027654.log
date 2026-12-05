@@ -1,0 +1,49 @@
+tri0004
+2026-12-05T10:50:57-05:00
+a64cfedebee346310a89e3a8ef4ac99c2092f5fd3d2bb56bedc88d91b5d9db3a  solver_sym.cpp
+3cab2b2d04ec469ead855b10f90a4c76797a512fd7acbddbaa57996eb408ce77  obligation.hpp
+fde6ac738fa34e6536a1ff74bcc11f7579be857d1e34f637032275e89c0e0eef  symmetric_projected.hpp
+792db6ec62d542ea05a9650dcb4feb1ec830058124bac21a720d31e0e2b11daa  roots.txt
+2026-12-05T10:51:14-05:00
+4a67502620bdbc12721585762edae96157f91c52d1a3b2776734398757b1ab40  search-sym-6.jsonl
+6a3a02b341cfa2ef7aca61cb8130edf842946acf4b40f6113da38336d6b3bddf  search-sym-7.jsonl
+7573aa4003b23fb57223aa60159d060645664621be2dac110964826d13df7652  search-sym-8.jsonl
+
+scontrol show job 3027654
+JobId=3027654 JobName=p1-orbit-quotient
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12213606 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:21 TimeLimit=00:10:00 TimeMin=N/A
+   SubmitTime=2026-12-05T10:50:52 EligibleTime=2026-12-05T10:50:52
+   AccrueTime=2026-12-05T10:50:52
+   StartTime=2026-12-05T10:50:53 EndTime=2026-12-05T10:51:14 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-05T10:50:53 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login06:3680900
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0004
+   BatchHost=tri0004
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/p1-obligation-symmetry-20261205/symmetry.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/p1-obligation-symmetry-20261205 --output=/scratch/memoozd/rrl/p1-obligation-symmetry-20261205/%j.log symmetry.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/p1-obligation-symmetry-20261205 --output=/scratch/memoozd/rrl/p1-obligation-symmetry-20261205/%j.log symmetry.sbatch
+   WorkDir=/scratch/memoozd/rrl/p1-obligation-symmetry-20261205
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/p1-obligation-symmetry-20261205 --output=/scratch/memoozd/rrl/p1-obligation-symmetry-20261205/%j.log symmetry.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/p1-obligation-symmetry-20261205/3027654.log
+   TresPerTask=cpu=192
+
+sacct -j 3027654
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3027654      p1-orbit-+ def-zhiji+   00:00:21                         00:00:00   00:00:00      0:0 
+3027654.bat+      batch def-zhiji+   00:00:21                         00:00:00   00:00:00      0:0 
+3027654.ext+     extern def-zhiji+   00:00:21                         00:00:00   00:00:00      0:0 
+

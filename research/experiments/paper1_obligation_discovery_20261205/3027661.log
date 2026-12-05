@@ -1,0 +1,48 @@
+tri0778
+2026-12-05T10:53:09-05:00
+9bd3c46d54bbf7d7ab7b67c7d2573deec964121ef840c180c57b2f14e56fddc6  solver_orbit.cpp
+3cab2b2d04ec469ead855b10f90a4c76797a512fd7acbddbaa57996eb408ce77  obligation.hpp
+d85ab5ee463c10806e8041b2e54f4896d2757cb34370ddf2bd150538cf52daf0  orbit_projected.hpp
+792db6ec62d542ea05a9650dcb4feb1ec830058124bac21a720d31e0e2b11daa  roots.txt
+2026-12-05T10:54:23-05:00
+6f3b8bb4e02be0d312df1fe79fec40dd6cabb7bc6f0e0b36c5a412d9cac85d10  search-k5-6.jsonl
+2324cc18e50a25631d3b255b522b9a663b7e2cc9988a330916e769063a7212dc  search-k5-7.jsonl
+
+scontrol show job 3027661
+JobId=3027661 JobName=p1-k5-quotient
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12213606 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:19 TimeLimit=00:10:00 TimeMin=N/A
+   SubmitTime=2026-12-05T10:53:03 EligibleTime=2026-12-05T10:53:03
+   AccrueTime=2026-12-05T10:53:03
+   StartTime=2026-12-05T10:53:05 EndTime=2026-12-05T10:54:24 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-05T10:53:05 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login06:3711276
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0778
+   BatchHost=tri0778
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/p1-obligation-k5-20261205/k5.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/p1-obligation-k5-20261205 --output=/scratch/memoozd/rrl/p1-obligation-k5-20261205/%j.log k5.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/p1-obligation-k5-20261205 --output=/scratch/memoozd/rrl/p1-obligation-k5-20261205/%j.log k5.sbatch
+   WorkDir=/scratch/memoozd/rrl/p1-obligation-k5-20261205
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/p1-obligation-k5-20261205 --output=/scratch/memoozd/rrl/p1-obligation-k5-20261205/%j.log k5.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/p1-obligation-k5-20261205/3027661.log
+   TresPerTask=cpu=192
+
+sacct -j 3027661
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3027661      p1-k5-quo+ def-zhiji+   00:01:19                         00:00:00   00:00:00      0:0 
+3027661.bat+      batch def-zhiji+   00:01:19                         00:00:00   00:00:00      0:0 
+3027661.ext+     extern def-zhiji+   00:01:19                         00:00:00   00:00:00      0:0 
+

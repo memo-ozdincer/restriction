@@ -1,0 +1,54 @@
+tri0460
+2026-12-05T10:47:37-05:00
+63e7ebad18e431da811c1cf7a3b3ccfb1f2ba97935d06ead1d081226b9cb34ce  solver.cpp
+3cab2b2d04ec469ead855b10f90a4c76797a512fd7acbddbaa57996eb408ce77  obligation.hpp
+939566ad2fc9c1f8a00c3f5737a993f061519300b8500fc6d71ea096ed028b32  projected.hpp
+792db6ec62d542ea05a9650dcb4feb1ec830058124bac21a720d31e0e2b11daa  roots.txt
+g++ (Gentoo 12.3.1_p20230526 p2) 12.3.1 20230526
+Copyright (C) 2022 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+2026-12-05T10:47:50-05:00
+046a01257ec2fc30af8fb80cb03e2de812be6a6a5ca663c65f79f34089c17cde  search-6.jsonl
+d23206ca6b3c88038a29ae038308261159b77a68236897458d2f19e25d57b3f0  search-7.jsonl
+0a18388e062a6db11e8cfe4e59f07a9de8d0066c8dfb1ae7a9ddda48c1947951  search-8.jsonl
+
+scontrol show job 3027633
+JobId=3027633 JobName=p1-quotient-exact
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12216269 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:17 TimeLimit=00:10:00 TimeMin=N/A
+   SubmitTime=2026-12-05T10:47:05 EligibleTime=2026-12-05T10:47:05
+   AccrueTime=2026-12-05T10:47:05
+   StartTime=2026-12-05T10:47:33 EndTime=2026-12-05T10:47:50 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-05T10:47:33 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login06:3630738
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0460
+   BatchHost=tri0460
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/p1-obligation-discovery-20261205/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/p1-obligation-discovery-20261205 --output=/scratch/memoozd/rrl/p1-obligation-discovery-20261205/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/p1-obligation-discovery-20261205 --output=/scratch/memoozd/rrl/p1-obligation-discovery-20261205/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/p1-obligation-discovery-20261205
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/p1-obligation-discovery-20261205 --output=/scratch/memoozd/rrl/p1-obligation-discovery-20261205/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/p1-obligation-discovery-20261205/3027633.log
+   TresPerTask=cpu=192
+
+sacct -j 3027633
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3027633      p1-quotie+ def-zhiji+   00:00:17                         00:00:00   00:00:00      0:0 
+3027633.bat+      batch def-zhiji+   00:00:17                         00:00:00   00:00:00      0:0 
+3027633.ext+     extern def-zhiji+   00:00:17                         00:00:00   00:00:00      0:0 
+
