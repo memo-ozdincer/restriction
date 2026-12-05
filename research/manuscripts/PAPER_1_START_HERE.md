@@ -1,5 +1,5 @@
 # Paper 1 research headquarters
-**Evidence cutoff:** December 5, 2026. **Owner:** Paper 1A and Paper 1B, not an agent thread. This is the controlling navigation for research and writing. Original tagged checkpoint `paper1-checkpoint-v1` remains an immutable fallback; existing PDFs are source drafts, not final combined manuscripts.
+**Evidence cutoff:** December 5, 2026. **Owner:** Paper 1A and Paper 1B, not an agent thread. This is the controlling navigation for research and writing. Original tagged checkpoint `paper1-checkpoint-v1` remains an immutable fallback. New combined mathematical PDFs are author-review drafts; see the [build audit](PAPER_1_MANUSCRIPT_BUILD_AUDIT.md).
 
 ## The two papers in one minute
 
@@ -10,7 +10,7 @@
 | Strong engineering witness | 773 same repairs, 4.55M→265,875 nodes; seven-wire PDB 72.8× warm node reduction; exact constrained scheduler 1.99× live and packed prep 1.9×. Cost regimes differ. | O(m) exact star cost evaluation; complete ten-vertex pentagon-join orbit audit; optional ordered-routing projected A* witness. |
 | High-ceiling ambition | Learn constructions that an actual downstream solver optimizes exceptionally well, discover proof-bearing bounds and remove unnecessary computational work without changing final objective. | Understand the limits and necessity of anticipatory computation, find tight locality/parallel laws and connect structural theorems to real algorithms. |
 | Current limitation | Neither projection tightness nor reduced neural calls proves an end-to-end win over strongest classical solvers. Cold table cost, incumbent ranking, and the fixed-chunk interface matter. | Exact theorem is an existence statement for unit SWAPs and zero-cost interactions. No general constant path ratio, full parallel class or real-device speed claim. |
-| Writing status | Checkpoint PDF plus mathematical source supplement. Need deliberate new combined draft; exact hypothesis framing depends on unresolved construction outcomes. | Strong self-contained scope locked; editable base proof draft plus later quantum theorems. Can assemble complete manuscript now without new research. |
+| Writing status | [Math-first combined review draft](paper1_compile_before_select/math_first/manuscript.pdf) (9 pp); checkpoint remains preserved. Learned construction is a separate open track. | [Combined full review draft](paper1b_jit_qubit_routing/manuscript.pdf) (29 pp); scope locked, no new experimental prerequisite. |
 
 ## Where to go
 - **Paper 1A:** [container](paper1_compile_before_select/README.md) · [claim and evidence ledger](paper1_compile_before_select/EVIDENCE_LEDGER.md) · [unified quantitative evidence and proofs](paper1_compile_before_select/QUANTUM_INTEGRATION_1A.md) · [mathematical source draft](math/paper1a_cnot/manuscript.md).

@@ -69,8 +69,8 @@ This crosswalk is a status register, not a new queue. Each original hypothesis, 
 
 ## Immediate editorial / operational actions
 - **No speculative claims:** two registered clusters jobs3027713,3027709 remain last-known queued; recover logs and exact results if/when cluster access available. Update ledger, raw artifacts and claim disposition only after verification. Do not resubmit blindly. Those outcomes decide weight of actual learned solver-guided construction, not whether mathematics is valid.
-- **1B:** assemble manuscript from its proof draft, scope lock and B ledger; no full parallel or constant-ratio prerequisite.
-- **1A:** merge proofs and final evidence, keep bound family intersections and cold costs explicit. Aim to make proof and strongest measured consequence the central spine. A broader general compiler/ML thesis must earn itself through further discriminating results, not rhetoric.
+- **1B:** [combined manuscript assembled](paper1b_jit_qubit_routing/manuscript.pdf); author proof/literature/venue review now, no full parallel or constant-ratio prerequisite.
+- **1A:** [math-first manuscript assembled](paper1_compile_before_select/math_first/manuscript.pdf), with bound-family intersections and cold costs explicit. Broader learned compiler-aware construction remains independent research; no need to wait for it before reviewing the math paper.
 - Keep original checkpoint and all evidence, and expand/change future discovery as new raw trajectories warrant. Do not narrow to an arbitrary venue or require a single branch to win before exploring others.
 
 ## Reviewer challenge map (venue-independent)

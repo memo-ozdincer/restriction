@@ -1,7 +1,9 @@
 # Paper 1B — Just-in-Time Qubit Routing Theory
-**Owner:** Paper 1B, independent of Paper 1A CNOT synthesis. **Evidence source:** quantum branch commit `21e03b13`, imported unchanged except this paper-owned index and copied scope lock. **Status:** theory scope locked; AlphaBound star evaluator and independent complete join audit imported. An editable mathematical base draft is available; the full combined manuscript is not yet assembled. No new routing computation is required to draft.
+**Owner:** Paper 1B, independent of Paper 1A CNOT synthesis. **Evidence source:** quantum branch commit `21e03b13`, imported unchanged except this paper-owned index and copied scope lock. **Status:** theory scope locked; AlphaBound star evaluator and independent complete join audit imported. The full combined manuscript has been assembled for author review. No new routing computation is required to draft.
 
 **Start here:** [Paper 1 research headquarters](../PAPER_1_START_HERE.md) · [Paper 1B claim/evidence ledger](EVIDENCE_LEDGER.md) · [ambitions](../PAPER_1_AMBITIONS.md) · [prior work](../PAPER_1_PRIOR_WORK.md).
+
+**Full manuscript:** [PDF (29 pages)](manuscript.pdf) · [LaTeX](manuscript.tex) · [editable Markdown](manuscript.md) · [build](build.sh). Includes the complete classification proof, elementary base tables, star evaluator, model invariance, anticipation, locality and parallel results. Build with Pandoc, XeLaTeX, latexmk, STIX Two Text and matplotlib. No new experiments were required. This is a review draft, not externally submitted.
 
 ## Read in this order
 1. [Scope lock: exact claims, assumptions and numerical checks](SCOPE_LOCK.md).
