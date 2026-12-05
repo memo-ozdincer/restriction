@@ -1,0 +1,50 @@
+tri0004
+2026-12-05T00:52:51-05:00
+c++ (Gentoo 12.3.1_p20230526 p2) 12.3.1 20230526
+16be047254a276453a9fee4ca835979ef5ab7edf159742866ab1474f9fa8a9c2  census.cpp
+9db6815c71a71b08b6aefee7e1674cf8b2fa91d6e9dba90283a51e8f37e0a4b1  bound.hpp
+ab767c8a1b0057927b4169b7eb169671c8e4319673aae87875f4fc9a813858f8  ../selection_safe_prune/bound.hpp
+f5c27142a5e4f851bb592d61b7143330f5b0ee63755bbb5f34af498d98913537  ../selection_safe_prune/lmc.hpp
+{"width":5,"graph":0,"states":9999360,"tight":[3300218,3300218,3303923,3307343],"strict":[0,0,3975,7665],"gap":[7702202,7702202,7698227,7694537],"witness":271376898,"witness_distance":6,"witness_bounds":[5,5,6,6],"seconds":53.357}
+{"width":5,"graph":1,"states":9999360,"tight":[12274,12274,13427,14576],"strict":[0,0,1782921,2849119],"gap":[81293782,81293782,79438086,78309975],"witness":270561409,"witness_distance":3,"witness_bounds":[2,2,2,3],"seconds":27.359}
+{"width":5,"graph":2,"states":9999360,"tight":[65773,65773,73688,81063],"strict":[0,0,1287990,2102420],"gap":[40581404,40581404,39257839,38413244],"witness":270561409,"witness_distance":3,"witness_bounds":[2,2,2,3],"seconds":29.907}
+2026-12-05T00:53:45-05:00
+
+scontrol show job 3025357
+JobId=3025357 JobName=q-obligation
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12219607 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:00 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-12-05T00:52:46 EligibleTime=2026-12-05T00:52:46
+   AccrueTime=2026-12-05T00:52:46
+   StartTime=2026-12-05T00:52:47 EndTime=2026-12-05T00:53:47 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-05T00:52:47 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login05:3300109
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0004
+   BatchHost=tri0004
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/quantum-obligations-20261205/run/compute.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable compute.sbatch --export=NONE --get-user-env --parsable compute.sbatch
+   WorkDir=/scratch/memoozd/rrl/quantum-obligations-20261205/run
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable compute.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/quantum-obligations-20261205/run/slurm-3025357.out
+   TresPerTask=cpu=192
+
+sacct -j 3025357
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3025357      q-obligat+ def-zhiji+   00:01:00                        00:00.101  01:50.833      0:0 
+3025357.bat+      batch def-zhiji+   00:01:00          0    261600K  00:00.101  01:50.833      0:0 
+3025357.ext+     extern def-zhiji+   00:01:00                         00:00:00   00:00:00      0:0 
+
