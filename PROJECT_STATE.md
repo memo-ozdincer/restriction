@@ -8,6 +8,8 @@ A symbolically selected GL4 rule was exact on all 24 matches and overestimated 6
 
 **AlphaBound missing-control pairing.** The equality case of F29 supplies a width-independent pairing certificate. It closes 1,261,860 further GL5 optima beyond the one-host portfolio and cuts six-wire repair nodes by 26.0%. [Proof, controls and seven-wire boundary](research/experiments/alphabound_temporal_20261205/RESULTS.md)
 
+**Paper 1A/1B, December 5.** General two-surplus histories certify 6,129,653 GL5 optima; exact path crossing costs cut nodes on fresh panels but lose elapsed time. Routing draft includes the star evaluator, seven-vertex support proof and every layout of the double pentagon. [Evidence](research/experiments/alphabound_papers_20261205/RESULTS.md) · [Mathematical manuscripts](research/manuscripts/math/README.md).
+
 **Active frontier (start here):** [research/frontier/README.md](research/frontier/README.md). Three Tier-1 tracks, two engineering packaging tracks, explicit frozen/cull register, and next gates. This file is the chronological evidence ledger, not the active queue.
 
 The frontier registry now links the paired SAT replays, equal-work tour and allocation controls, native CPU comparisons, and exact circuit certificates under [F28–F30 and F34](research/frontier/FINDINGS.md#f28--compile-before-select).

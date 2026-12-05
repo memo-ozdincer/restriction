@@ -45,9 +45,11 @@ Quantum and code-specific research are separate worker threads; their mathematic
 - [Historical discovery council](../frontier/moonshot_reorientation_20261203/discovery.md): proposals, not findings.
 - [Current steering](../frontier/thread_amendments_20261204/new_math_alphabound.md), [earlier amendment](../frontier/ALPHABOUND_AMENDMENT_20261204.md), [Track II charter](../frontier/TRACK_II_CHARTER.md).
 
-## Open experimental question
+## Active discovery policy, December 5
 
-Can a discovery system produce new, independently certified mathematical knowledge that reduces exact search on genuine unresolved residuals? Compare symbolic enumeration, counterexample-guided synthesis, evolutionary proposals and learned proposals at matched discovery cost; distinguish theorem validity, novelty, solver benefit and learned-discovery benefit. No specific first-contact target is selected by this handoff. No new compute or training launched.
+Use reasoning-model proposals for structural, width-general theorems on the GL residual. Give the proposer both positive residual witnesses and verified counterexamples. Require an algebraic derivation or an appropriately scoped SMT proof before search-speed scoring. The original one-move target has 90,730 still-unrecovered exact states after the two-write test. Maintain the broader base-portfolio residual separately. Retire burnt-pancake tuning and small-width empirical rule enumeration as discovery tracks. The labeled constant-weight code shell is a secondary note absent a family-level result or a record consequence.
+
+[Paper 1A, temporary row values](../manuscripts/math/paper1a_cnot/manuscript.pdf) · [Paper 1B, universal JIT routing](../manuscripts/math/paper1b_routing/manuscript.pdf) · [Proofs, matched controls and reproducibility](../experiments/alphabound_papers_20261205/RESULTS.md).
 
 ## Name
 
