@@ -1,0 +1,63 @@
+PLAN.md: OK
+live.py: OK
+sweep.sbatch: OK
+scale.py: OK
+packed.py: OK
+windows.cpp: OK
+shared.py: OK
+128 local 205140 {'outer': 0.1037, 'shared': 0.0925, 'exhaustive': 0.1316, 'residual': 0.0927}
+128 local 205141 {'exhaustive': 0.1364, 'residual': 0.0925, 'shared': 0.0917, 'outer': 0.089}
+128 block 205140 {'outer': 0.2476, 'shared': 0.2377, 'exhaustive': 0.2555, 'residual': 0.2537}
+128 block 205141 {'exhaustive': 0.2726, 'residual': 0.2609, 'shared': 0.2414, 'outer': 0.2464}
+128 shallow 205140 {'outer': 0.2351, 'shared': 0.2358, 'exhaustive': 0.2864, 'residual': 0.2411}
+128 shallow 205141 {'exhaustive': 0.2341, 'residual': 0.1809, 'shared': 0.1925, 'outer': 0.1905}
+128 dense 205140 {'outer': 0.5547, 'shared': 0.5545, 'exhaustive': 0.6339, 'residual': 0.5466}
+128 dense 205141 {'exhaustive': 0.6162, 'residual': 0.5225, 'shared': 0.5267, 'outer': 0.5178}
+256 local 205140 {'outer': 0.2287, 'residual': 0.251, 'exhaustive': 0.3456, 'shared': 0.2582}
+256 local 205141 {'shared': 0.2243, 'residual': 0.2256, 'exhaustive': 0.3254, 'outer': 0.2083}
+256 block 205140 {'outer': 0.8792, 'residual': 0.9248, 'exhaustive': 0.9383, 'shared': 0.8947}
+256 block 205141 {'shared': 0.9166, 'residual': 0.9512, 'exhaustive': 0.9516, 'outer': 0.8944}
+256 shallow 205140 {'outer': 0.5287, 'residual': 0.5304, 'exhaustive': 0.6599, 'shared': 0.5487}
+256 shallow 205141 {'shared': 0.5805, 'residual': 0.5474, 'exhaustive': 0.696, 'outer': 0.5515}
+256 dense 205140 {'outer': 2.193, 'residual': 2.2023, 'exhaustive': 2.719, 'shared': 2.2288}
+256 dense 205141 {'shared': 2.0913, 'residual': 2.0969, 'exhaustive': 2.6031, 'outer': 2.1044}
+01b990d1f7deab88cbd8e0c1f7130a6dbd63163347e62322f973871906395e38  results.json.gz
+
+scontrol show job 3027673
+JobId=3027673 JobName=p1-share-live
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2212845 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:25 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-12-05T10:57:15 EligibleTime=2026-12-05T10:57:15
+   AccrueTime=2026-12-05T10:57:15
+   StartTime=2026-12-05T10:57:27 EndTime=2026-12-05T10:57:52 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-05T10:57:27 Scheduler=Main
+   Partition=compute AllocNode:Sid=tri-login06:3763339
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0926
+   BatchHost=tri0926
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/paper1-share-live-20261205/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/paper1-share-live-20261205 --output=/scratch/memoozd/rrl/paper1-share-live-20261205/%j.log sweep.sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/paper1-share-live-20261205 --output=/scratch/memoozd/rrl/paper1-share-live-20261205/%j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/paper1-share-live-20261205
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable --chdir=/scratch/memoozd/rrl/paper1-share-live-20261205 --output=/scratch/memoozd/rrl/paper1-share-live-20261205/%j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/paper1-share-live-20261205/3027673.log
+   TresPerTask=cpu=192
+
+sacct -j 3027673
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3027673      p1-share-+ def-zhiji+   00:00:25                        00:00.373  00:48.105      0:0 
+3027673.bat+      batch def-zhiji+   00:00:25          0   1138916K  00:00.373  00:48.105      0:0 
+3027673.ext+     extern def-zhiji+   00:00:25                         00:00:00   00:00:00      0:0 
+
