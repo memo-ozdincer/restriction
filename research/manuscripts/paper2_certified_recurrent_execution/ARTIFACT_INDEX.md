@@ -30,3 +30,7 @@ Figures are copied byte-for-byte from their already tracked source PDFs, except 
 | Deep Thinking moving-front sprint | [exact directional lower bound, finite native entry and proof artifacts](../../experiments/paper2_dt_front_20261205/RESULTS.md) |
 
 All experiment directories contain source identities, exact proof objects, checker scripts, negatives, and SHA256 manifests. Use the reproduction commands in their result files. The public repository file index is available at https://github.com/memo-ozdincer/restriction/tree/work/coding-state-exposure/research/manuscripts/paper2_certified_recurrent_execution.
+
+## Paper 1 handoff, retained under Paper 2 ownership
+
+[Handoff](HANDOFF_FROM_PAPER1_20261205.md) maps the original commits and exact proof/checker objects. [Progressive learned attention](../../experiments/paper2_progressive_transformer_20261205/RESULTS.md) supplies both the native arbitrary-length reset-zero theorem and separate permanent-wrong 011 prefix theorem, plus negative CEGAR controls. [Native selective local reset](../../experiments/paper2_stuck_local_reset_20261205/RESULTS.md) supplies selected, historical and fresh prospective raw trajectories and fixed-trigger outcomes. Both SHA256 manifests pass. Existing files and authorship provenance preserved, no duplicated experiments or new compute. Manuscript integration deferred to next deliberate revision; current PDF remains its prior snapshot.
