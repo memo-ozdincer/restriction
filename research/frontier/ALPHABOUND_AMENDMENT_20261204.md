@@ -1,5 +1,7 @@
 # AlphaBound — new steering only (2026-12-04)
 
+**Program split (2026-12-04):** [Quantum Circuit Mathematics](QUANTUM_CIRCUIT_MATHEMATICS_CHARTER.md) and [AlphaBound](ALPHABOUND_CHARTER.md) are independent. This document retains historical evidence and context; its mandatory quantum-first AlphaBound sequencing and joint success criteria are superseded. Coordinated barrier crossing remains unchanged.
+
 The [Track II charter](TRACK_II_CHARTER.md) remains the baseline. This is a delta, not a replacement specification.
 
 - **Expand the prize:** not merely faster routing or better lower bounds, but automated discovery of new, reusable mathematical knowledge that changes which exact problems are practically solvable. Bounds and infeasibility certificates are the first wedge; structural, symmetry and decomposition theorems remain legitimate destinations. Do not require success on an unrelated toy before attempting an ambitious real target.

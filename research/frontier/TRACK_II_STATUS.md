@@ -1,5 +1,7 @@
 # Track II — current position (2026-12-04)
 
+**Program split (2026-12-04):** [Quantum Circuit Mathematics](QUANTUM_CIRCUIT_MATHEMATICS_CHARTER.md) and [AlphaBound](ALPHABOUND_CHARTER.md) are independent. This document retains historical evidence and context; its mandatory quantum-first AlphaBound sequencing and joint success criteria are superseded. Coordinated barrier crossing remains unchanged.
+
 **Owner scope:** [Track II charter](TRACK_II_CHARTER.md), automated search-reducing mathematics and coordinated barrier crossing. No new runs in this charter revision.
 
 | Evidence / infrastructure | Current status | Next consequential use |

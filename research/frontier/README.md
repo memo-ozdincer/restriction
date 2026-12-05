@@ -6,7 +6,9 @@
 
 **Track I:** [charter](TRACK_I_CHARTER.md). Its two first-contact proposals remain untested.
 
-**Track II (2026-12-04):** [charter](TRACK_II_CHARTER.md) · [current status](TRACK_II_STATUS.md). Two flagships, one first-contact wedge each; this controls Track II execution.
+**Independent mathematical programs (2026-12-04):** [Quantum Circuit Mathematics](QUANTUM_CIRCUIT_MATHEMATICS_CHARTER.md) pursues new mathematics; [AlphaBound](ALPHABOUND_CHARTER.md) pursues better learned mathematical discovery across domains. Neither gates the other.
+
+**Coordinated barrier crossing:** [Track II-B historical charter](TRACK_II_CHARTER.md) · [status](TRACK_II_STATUS.md). Its existing scope is unchanged; former II-A is governed by the independent AlphaBound charter.
 
 **Latest strategic directive:** [Moonshot council charter](moonshot_reorientation_20261203/CHARTER.md) supersedes the exclusive focus lock and approval sequencing below; historical evidence and manuscript locks are unchanged.
 

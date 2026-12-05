@@ -1,5 +1,7 @@
 # Ambition reset — preserve the prizes, not the failed recipes
 
+**Program split (2026-12-04):** [Quantum Circuit Mathematics](QUANTUM_CIRCUIT_MATHEMATICS_CHARTER.md) and [AlphaBound](ALPHABOUND_CHARTER.md) are independent. This document retains historical evidence and context; its mandatory quantum-first AlphaBound sequencing and joint success criteria are superseded. Coordinated barrier crossing remains unchanged.
+
 User directive, 2026-12-04: **the broader and more extreme claims remain in our sights and in the direction of the experiments we actually do.** Originality triage ranks completed evidence; it is not a restriction on future scientific ambition. Do not turn a failed intervention into a topic-wide prohibition. Equally, do not promote a hypothesis to an established finding.
 
 ## Frontier prizes

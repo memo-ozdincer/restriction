@@ -70,3 +70,7 @@ Run the one bounded CPU Experiment A native age/role calibration on Kohli and De
 ## Originality audit (2026-12-04)
 
 [Decision](originality_audit_20261204/README.md): six retained provisional claims; 43 archived as standalone findings. Historical gate labels do not authorize reruns. Track I/II wedges are untested proposals, not achievements. No new compute.
+
+## Independent Quantum Circuit Mathematics / AlphaBound programs (2026-12-04)
+
+[Quantum charter](QUANTUM_CIRCUIT_MATHEMATICS_CHARTER.md) owns F29/F32 and original mathematical circuit results. [AlphaBound charter](ALPHABOUND_CHARTER.md) owns learned mathematical discovery across domains. Neither waits for the other; quantum is optional for AlphaBound and learning is optional for quantum. Existing II-B and Track I remain unchanged. No new runs registered or launched.
