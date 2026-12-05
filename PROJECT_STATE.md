@@ -3084,3 +3084,7 @@ The [timing test](research/experiments/adam_signal_timing_20261205/RESULTS.md) f
 ### Qwen completion audit queued; first-moment compression closed (2026-12-05)
 
 Trillium 1489028 continues under its original registration. [Independent audit 1489294](research/experiments/adam_qwen4b_forks_20261205/completion_audit/PLAN.md) is queued with afterok:1489028. Includes A→B paired uncertainty, two independent four-draw halves for each endpoint, FP32/BF16 and fixed-prefix logit divergence, and follow-up rollout comparison. Five synthetic statistical tests passed on the cluster. A missing result is unscored. No quantization job was submitted; proposal cancelled. Primary and audit job outcomes are pending.
+
+### Fir fallback staged for the Qwen momentum fork (2026-12-05)
+
+[Dispatch, scratch provenance and runtime](research/experiments/adam_qwen4b_forks_20261205/fir/README.md). Verified the user's existing four-H100 Fir reservation 8644661 under rrg-zhijing_gpu. Local tmux watches the existing Trillium job and Fir; Fir execution uses nested SSH from login2 into the allocated host, then compute-node tmux. Pinned inputs and scratch runtime verified; five tests passed. GPU execution is pending allocation. No second Fir batch job was submitted.
