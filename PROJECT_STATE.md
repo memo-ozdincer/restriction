@@ -2,7 +2,7 @@
 
 Last updated 2026-12-05 (AlphaBound branch)
 
-**Classical mathematical refutations, December 5.** The five-bit Gold cube and fifth power each cost seven unrestricted ANDs. A full Trillium CPU exhaustion rules out eight ANDs for five-bit inversion. A family of two-symbol MDS maps has exact unrestricted XOR cost 2m+2 under the stated trinomial conditions, and the AES-field two-symbol example costs 22. All five proposed directions have recorded results. [Evidence and replay](research/experiments/classical_refutations_20261205/RESULTS.md)
+**Classical mathematical refutations, December 5.** The five-bit Gold cube and fifth power each cost seven unrestricted ANDs. A full Trillium CPU exhaustion rules out eight ANDs for five-bit inversion; Jeon et al.’s nine-gate circuit closes the interval. Their 2024 paper already claimed APN optimality. The published unrestricted AES MixColumns floor is 60. [Priority correction](research/experiments/classical_refutations_20261205/PRIOR_ART.md) A family of two-symbol MDS maps has exact unrestricted XOR cost 2m+2 under the stated trinomial conditions, and the AES-field two-symbol example costs 22. All five proposed directions have recorded results. [Evidence and replay](research/experiments/classical_refutations_20261205/RESULTS.md)
 
 **AlphaBound, December 5.** The temporary-row certificate closes 377,675 further GL5 optima and reduces six- and seven-wire search work. A four-vertex paw defeats JIT routing, a five-cycle certifies it, and a six-cycle defeats it. All 529,396 code-core triple releases are excluded; an independent solver confirmed all 1,616 filter survivors. [Evidence](research/experiments/alphabound_residual_20261205/RESULTS.md)
 
