@@ -100,3 +100,7 @@ User proposal: train internal hidden-state noise or bounded perturbations betwee
 
 ## Final timeboxed common-mode check
 [Native Kohli](../experiments/frontier_kohli_common_mode_20261203/RESULTS.md) fixed mean offset gives strong partial causal restoration, but cannot attain near-native reliability. [Deep Thinking](../experiments/frontier_dt_role_age_mean_20261203/RESULTS.md) same rule does not unfreeze stale root, all arms tie, native same-age donor replaced by recall. No cross-architecture law and no additional calibration. [Flagship design](DYNAMIC_REASONING_FLAGSHIP.md) emphasizes non-monotone revision and neural active work, not classical graph speed race.
+
+### Looped-reasoning comparator retained (2026-12-05)
+
+Keep [Gated Answer Resampling](https://arxiv.org/abs/2610.16427) with the Kohli answer-register and Deep Thinking studies. Compare answer-state resampling, reasoning-state resampling, continuation, and cold restart under matched loop and verifier budgets. The [existing branch review](capability_geometry/LATENT_INDEPENDENT_REVIEW_20261204.md) records model-specific evidence and relevant GAR baselines. This reference belongs to looped reasoning.

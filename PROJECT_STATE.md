@@ -3080,3 +3080,7 @@ The [timing test](research/experiments/adam_signal_timing_20261205/RESULTS.md) f
 ### Qwen fork composition evidence (2026-12-05)
 
 [Pre-run preservation amendment](research/experiments/adam_qwen4b_forks_20261205/COMPOSITION.md) records both fork stages for every branch plus shared-source weights and paired native outputs on both panels. This permits a composition follow-up even if aggregate selection fails. The registered tournament remains primary. Trillium job 1489028 was released after checksum and round-trip verification.
+
+### Qwen completion audit queued; first-moment compression closed (2026-12-05)
+
+Trillium 1489028 continues under its original registration. [Independent audit 1489294](research/experiments/adam_qwen4b_forks_20261205/completion_audit/PLAN.md) is queued with afterok:1489028. Includes A→B paired uncertainty, two independent four-draw halves for each endpoint, FP32/BF16 and fixed-prefix logit divergence, and follow-up rollout comparison. Five synthetic statistical tests passed on the cluster. A missing result is unscored. No quantization job was submitted; proposal cancelled. Primary and audit job outcomes are pending.
