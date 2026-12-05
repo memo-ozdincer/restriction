@@ -1,0 +1,6 @@
+/Users/memoozdincer/Documents/Research/human/rrl/research/experiments/paper2_attention_upgrade_20261205/train.py:69: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:821.)
+  if (i+1)%1000==0:print(i+1,float(loss),flush=True)
+1000 0.0028647244907915592
+2000 0.0022740024141967297
+2000 {'8:64': {'n': 256, 'correct': 256, 'min_margin': 5.149520397186279}, '8:128': {'n': 256, 'correct': 256, 'min_margin': 5.149520397186279}, '16:64': {'n': 136, 'correct': 136, 'min_margin': 5.149520397186279}, '16:128': {'n': 136, 'correct': 136, 'min_margin': 5.149520397186279}, '16:256': {'n': 136, 'correct': 136, 'min_margin': 5.149519920349121}}

@@ -1,0 +1,11 @@
+/Users/memoozdincer/Documents/Research/human/rrl/research/experiments/paper2_attention_upgrade_20261205/train.py:69: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:821.)
+  if (i+1)%1000==0:print(i+1,float(loss),flush=True)
+1000 0.07690733671188354
+2000 0.582297146320343
+2000 {'8:64': {'n': 256, 'correct': 33, 'min_margin': -4.60628080368042}, '8:128': {'n': 256, 'correct': 33, 'min_margin': -4.60628080368042}, '16:64': {'n': 136, 'correct': 4, 'min_margin': -4.60628080368042}, '16:128': {'n': 136, 'correct': 4, 'min_margin': -4.60628080368042}, '16:256': {'n': 136, 'correct': 4, 'min_margin': -4.606280326843262}}
+3000 0.4755280315876007
+4000 0.0010643672430887818
+5000 0.00023688710643909872
+6000 0.00017553902580402792
+6000 {'8:64': {'n': 256, 'correct': 256, 'min_margin': 8.113350868225098}, '8:128': {'n': 256, 'correct': 256, 'min_margin': 8.113350868225098}, '16:64': {'n': 136, 'correct': 136, 'min_margin': 8.113350868225098}, '16:128': {'n': 136, 'correct': 136, 'min_margin': 8.113350868225098}, '16:256': {'n': 136, 'correct': 136, 'min_margin': 8.113350868225098}}
