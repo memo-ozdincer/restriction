@@ -1,4 +1,6 @@
-# Paper 1 — Selected Evidence Packet (Curated, Zero Bloat)
+# Paper 1 — Selected Evidence Packet (historical checkpoint v1)
+
+This packet is preserved as baseline provenance. For active paper ownership, see [1A ledger](EVIDENCE_LEDGER.md) and [1B routing ledger](../paper1b_jit_qubit_routing/EVIDENCE_LEDGER.md). F32 routing is now 1B, not an active 1A contribution.
 
 Only the **high-signal, exhaustively verified** results that directly anchor a claim in [NARRATIVE_AND_DRAFT.md](NARRATIVE_AND_DRAFT.md). Every excluded experiment stays in the repo archive; do not dump uncurated runs into the manuscript.
 

@@ -1,4 +1,6 @@
-# Artifact index
+# Artifact index — historical checkpoint v1
+
+For the active organization across Papers 1A and 1B, including quantum/AlphaBound additions, use [master inventory](../PAPER_1_ARTIFACTS.md) and [1A evidence ledger](EVIDENCE_LEDGER.md).
 
 All claims are scoped to [SCOPE_LOCK.md](SCOPE_LOCK.md). Original source and verification paths are retained below; large externally recovered weights and raw archives are not implicitly published by this index.
 

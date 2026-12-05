@@ -1,6 +1,8 @@
 # Paper 1B — Just-in-Time Qubit Routing Theory
 **Owner:** Paper 1B, independent of Paper 1A CNOT synthesis. **Evidence source:** quantum branch commit `21e03b13`, imported unchanged except this paper-owned index and copied scope lock. **Status:** theory scope locked; AlphaBound star evaluator and independent complete join audit imported. An editable mathematical base draft is available; the full combined manuscript is not yet assembled. No new routing computation is required to draft.
 
+**Start here:** [Paper 1 research headquarters](../PAPER_1_START_HERE.md) · [Paper 1B claim/evidence ledger](EVIDENCE_LEDGER.md) · [ambitions](../PAPER_1_AMBITIONS.md) · [prior work](../PAPER_1_PRIOR_WORK.md).
+
 ## Read in this order
 1. [Scope lock: exact claims, assumptions and numerical checks](SCOPE_LOCK.md).
 2. [Canonical quantum handoff — proof/implementation/certificate index](../paper1_quantum_handoff/README.md).
