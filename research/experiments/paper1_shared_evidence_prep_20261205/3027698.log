@@ -1,0 +1,64 @@
+run.py: OK
+PLAN.md: OK
+sweep.sbatch: OK
+live.py: OK
+scale.py: OK
+shared.py: OK
+packed.py: OK
+windows.cpp: OK
+128 local 205142 {'packed': 0.0645, 'shared': 0.0847, 'numpy': 0.0763}
+128 local 205143 {'shared': 0.0887, 'packed': 0.0623, 'numpy': 0.0711}
+128 block 205142 {'packed': 0.0887, 'shared': 0.1419, 'numpy': 0.2074}
+128 block 205143 {'shared': 0.149, 'packed': 0.0851, 'numpy': 0.2016}
+128 shallow 205142 {'packed': 0.1363, 'shared': 0.1816, 'numpy': 0.2027}
+128 shallow 205143 {'shared': 0.1849, 'packed': 0.1328, 'numpy': 0.1819}
+128 dense 205142 {'packed': 0.657, 'shared': 0.9095, 'numpy': 0.5271}
+128 dense 205143 {'shared': 0.8959, 'packed': 0.6468, 'numpy': 0.5004}
+256 local 205142 {'packed': 0.202, 'numpy': 0.196, 'shared': 0.2668}
+256 local 205143 {'numpy': 0.2085, 'packed': 0.2049, 'shared': 0.2665}
+256 block 205142 {'packed': 0.3112, 'numpy': 0.7885, 'shared': 0.54}
+256 block 205143 {'numpy': 0.7769, 'packed': 0.3041, 'shared': 0.5229}
+256 shallow 205142 {'packed': 0.4215, 'numpy': 0.4644, 'shared': 0.5838}
+256 shallow 205143 {'numpy': 0.4867, 'packed': 0.4235, 'shared': 0.5747}
+256 dense 205142 {'packed': 4.7804, 'numpy': 2.074, 'shared': 6.0011}
+256 dense 205143 {'numpy': 2.1485, 'packed': 4.7844, 'shared': 6.1541}
+aef231d5bbaeb0e941c0a2ee1cb97888837f8b01a66e2c7f81b4c375558bfba9  results.json.gz
+
+scontrol show job 3027698
+JobId=3027698 JobName=p1-evidence-prep
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2216269 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:26 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-12-05T11:02:10 EligibleTime=2026-12-05T11:02:10
+   AccrueTime=2026-12-05T11:02:10
+   StartTime=2026-12-05T11:03:30 EndTime=2026-12-05T11:03:56 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-05T11:03:30 Scheduler=Main
+   Partition=compute AllocNode:Sid=tri-login06:3826352
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0058
+   BatchHost=tri0058
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/paper1-evidence-prep-20261205/sweep.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable -o %j.log sweep.sbatch --export=NONE --get-user-env --parsable -o %j.log sweep.sbatch
+   WorkDir=/scratch/memoozd/rrl/paper1-evidence-prep-20261205
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable -o %j.log sweep.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/paper1-evidence-prep-20261205/3027698.log
+   TresPerTask=cpu=192
+
+sacct -j 3027698
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3027698      p1-eviden+ def-zhiji+   00:00:27                         00:00:00   00:00:00      0:0 
+3027698.bat+      batch def-zhiji+   00:00:27                         00:00:00   00:00:00      0:0 
+3027698.ext+     extern def-zhiji+   00:00:27                         00:00:00   00:00:00      0:0 
+

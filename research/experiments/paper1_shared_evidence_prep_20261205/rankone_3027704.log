@@ -1,0 +1,64 @@
+rankone.py: OK
+PLAN.md: OK
+rankone.sbatch: OK
+live.py: OK
+scale.py: OK
+shared.py: OK
+packed.py: OK
+windows.cpp: OK
+128 local 205142 {'packed': 0.0591, 'shared': 0.0778, 'numpy': 0.073}
+128 local 205143 {'shared': 0.0823, 'packed': 0.0566, 'numpy': 0.0678}
+128 block 205142 {'packed': 0.09, 'shared': 0.1171, 'numpy': 0.2032}
+128 block 205143 {'shared': 0.1175, 'packed': 0.088, 'numpy': 0.1982}
+128 shallow 205142 {'packed': 0.103, 'shared': 0.1193, 'numpy': 0.1945}
+128 shallow 205143 {'shared': 0.1284, 'packed': 0.0997, 'numpy': 0.1768}
+128 dense 205142 {'packed': 0.2275, 'shared': 0.2501, 'numpy': 0.5168}
+128 dense 205143 {'shared': 0.2554, 'packed': 0.2178, 'numpy': 0.4826}
+256 local 205142 {'packed': 0.1841, 'numpy': 0.1901, 'shared': 0.2536}
+256 local 205143 {'numpy': 0.2021, 'packed': 0.1855, 'shared': 0.2522}
+256 block 205142 {'packed': 0.3271, 'numpy': 0.7879, 'shared': 0.4122}
+256 block 205143 {'numpy': 0.7605, 'packed': 0.3163, 'shared': 0.4072}
+256 shallow 205142 {'packed': 0.3179, 'numpy': 0.4593, 'shared': 0.4063}
+256 shallow 205143 {'numpy': 0.4785, 'packed': 0.3283, 'shared': 0.3951}
+256 dense 205142 {'packed': 0.9099, 'numpy': 2.0195, 'shared': 1.0424}
+256 dense 205143 {'numpy': 2.0843, 'packed': 0.9134, 'shared': 1.0568}
+75a27293a8ba70a1d2553a2baa3f903f5dd4da52a8d993907bfa3e6121086449  results.json.gz
+
+scontrol show job 3027704
+JobId=3027704 JobName=p1-evidence-prep
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=2216269 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:17 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-12-05T11:03:58 EligibleTime=2026-12-05T11:03:58
+   AccrueTime=2026-12-05T11:03:58
+   StartTime=2026-12-05T11:04:44 EndTime=2026-12-05T11:05:01 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-05T11:04:44 Scheduler=Main
+   Partition=compute AllocNode:Sid=tri-login06:3856550
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0302
+   BatchHost=tri0302
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/paper1-evidence-prep-rankone-20261205/rankone.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable -o %j.log rankone.sbatch --export=NONE --get-user-env --parsable -o %j.log rankone.sbatch
+   WorkDir=/scratch/memoozd/rrl/paper1-evidence-prep-rankone-20261205
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable -o %j.log rankone.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/paper1-evidence-prep-rankone-20261205/3027704.log
+   TresPerTask=cpu=192
+
+sacct -j 3027704
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3027704      p1-eviden+ def-zhiji+   00:00:17                         00:00:00   00:00:00      0:0 
+3027704.bat+      batch def-zhiji+   00:00:17                         00:00:00   00:00:00      0:0 
+3027704.ext+     extern def-zhiji+   00:00:17                         00:00:00   00:00:00      0:0 
+
