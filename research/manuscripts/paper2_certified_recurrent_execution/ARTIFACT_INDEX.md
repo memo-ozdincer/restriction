@@ -34,3 +34,7 @@ All experiment directories contain source identities, exact proof objects, check
 ## Paper 1 handoff, retained under Paper 2 ownership
 
 [Handoff](HANDOFF_FROM_PAPER1_20261205.md) maps the original commits and exact proof/checker objects. [Progressive learned attention](../../experiments/paper2_progressive_transformer_20261205/RESULTS.md) supplies both the native arbitrary-length reset-zero theorem and separate permanent-wrong 011 prefix theorem, plus negative CEGAR controls. [Native selective local reset](../../experiments/paper2_stuck_local_reset_20261205/RESULTS.md) supplies selected, historical and fresh prospective raw trajectories and fixed-trigger outcomes. Both SHA256 manifests pass. Existing files and authorship provenance preserved, no duplicated experiments or new compute. Manuscript integration deferred to next deliberate revision; current PDF remains its prior snapshot.
+
+## Portfolio F12/F13 handoff
+
+[Portfolio Paper 2 handoff](../../handoffs/portfolio_20261205/PAPER_2.md) links [native wrong-readout recovery](../../experiments/consequence_council_20261203/latent/RESULTS.md), [external latent reuse](../../experiments/moonshot_council_20261203/reuse_llm_pilot/RESULTS.md), [atomic competence](../../experiments/moonshot_council_20261203/reuse_llm_pilot/atomic_transfer/RESULTS.md) and [native cross-age control](../../experiments/frontier_kohli_native_stability_20261203/RESULTS.md). Complementary empirical evidence, not a new formal certificate or a fresh experiment. Use original traces and interface qualifications.

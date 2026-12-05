@@ -3068,3 +3068,7 @@ Pinned quantum handoff at `21e03b13` imported into this worktree by exact select
 
 ### Cross-thread portfolio handoffs (2026-12-05)
 [Four recipient-specific evidence notes](research/handoffs/portfolio_20261205/README.md) deliver F30 and newer synthesis evidence to Paper 1A, independent routing and star recurrence to Paper 1B, F12–13 to Paper 2, and F17–18 plus inherited-moment trajectory evidence to the optimizer thread. Cross-branch sources pinned to exact commits. No experimental or manuscript changes.
+
+### Paper 2 portfolio handoff F12/F13 (2026-12-05)
+
+[Handoff](research/handoffs/portfolio_20261205/PAPER_2.md) absorbed into Paper2 [evidence](research/manuscripts/paper2_certified_recurrent_execution/SELECTED_EVIDENCE.md): F13 wrong intermediate readout but correct native query and next destination recovery, with query/value interventions; F12 correct atomic/decoded competency but raw externally segmented transfer87/192 vs hard/soft192/192, distinct same-decoded histories downstream. Treat as complementary empirical separation of readout from computational reuse, not formal invariant certificates or native impossibility. No new runs, current PDF preserved, source provenance and latent track links retained.
