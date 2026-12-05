@@ -1,0 +1,8 @@
+2026-12-05 11:01:57.667362 user requests no local heavy work; stopping owned process tree
+71806 21426 /opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/Resources/Python.app/Contents/MacOS/Python research/experiments/paper1_abc_logic_20261205/run.py --workers 3
+71812 71806 /opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/Resources/Python.app/Contents/MacOS/Python -c from multiprocessing.resource_tracker import main;main(8)
+71813 71806 /opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/Resources/Python.app/Contents/MacOS/Python -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=9, pipe_handle=17) --multiprocessing-fork
+71814 71806 /opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/Resources/Python.app/Contents/MacOS/Python -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=9, pipe_handle=19) --multiprocessing-fork
+71815 71806 /opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/Resources/Python.app/Contents/MacOS/Python -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=9, pipe_handle=21) --multiprocessing-fork
+74960 71814 /tmp/p1-yosys-bottle/yosys/0.71/bin/yosys-abc -c cec /tmp/p1-epfl-benchmarks/arithmetic/log2.aig /var/folders/gl/jbfgp0h17c9bs0z0jyq9sk940000gn/T/p1abc-2w20rfc7/final.blif
+74973 71815 /tmp/p1-yosys-bottle/yosys/0.71/bin/yosys-abc -c cec /tmp/p1-epfl-benchmarks/random_control/voter.aig /var/folders/gl/jbfgp0h17c9bs0z0jyq9sk940000gn/T/p1abc-hp5u87kd/final.blif
