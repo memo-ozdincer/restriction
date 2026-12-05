@@ -19,6 +19,8 @@ Run from this directory with Python 3 and a C++17 compiler. The local measuremen
 
 The compressed XOR table format is a space-separated list of distinct target masks, a tab and the minimum gate count. Bit i selects input i. An empty list is allowed. JSONL files hold one result per case or tested budget. A cap returns UNKNOWN. Wall times are sampled measurements and are machine-dependent.
 
+Run `python3 verify_field.py` for both explicit seven-gate circuits and their 14-gate inversion composition. Run `python3 check_shards.py` to check the completed budget totals and shard inventory.
+
 ## External inputs
 
 - The benchmark digest of the full upstream certified JSONL file is `68886f6bd0d4604c31927981a5b317202d703612fbabeebad462121b9b3e29db`. The compact extract here retains the instance name, generation settings, published optimum and fingerprint needed for every replay. [Benchmark snapshot](https://github.com/Rohan-Pandey1729/refutation-gap/tree/01349f1b0ee39aef4d9bcf9d75233df6f859eab8)
