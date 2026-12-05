@@ -1,0 +1,55 @@
+{
+  "eligible_modes": [
+    "fixed",
+    "independent",
+    "permute",
+    "same",
+    "root-only",
+    "late-only",
+    "all-shared"
+  ],
+  "development_seeds": [
+    42,
+    44,
+    46,
+    48
+  ],
+  "sealed_forecast_seeds": [
+    43,
+    45,
+    47,
+    49
+  ],
+  "ages": [
+    450,
+    550
+  ],
+  "future_steps": 20,
+  "lr": 0.003,
+  "train_batch": 24,
+  "train_group": 4,
+  "ordinary_training_mode": "fixed",
+  "train_tick": 6,
+  "train_cap": 10,
+  "long_ticks": 18,
+  "n_per_long_bank": 128,
+  "long_banks": [
+    51205111,
+    51205112
+  ],
+  "short_bank": 51205113,
+  "n_short": 64,
+  "continuation_seed_prefix": 51205101,
+  "crossover_min_pp": 5,
+  "min_material_pairs": 6,
+  "min_independent_seeds": 3,
+  "min_distinct_modes": 2,
+  "baseline_and_endpoint_scores": [
+    "first_junction",
+    "second_junction_given_true_prefix",
+    "mean_whole_route_probability",
+    "greedy_whole_route"
+  ],
+  "training_reference": "/scratch/memoozd/rrl/snapshot-coast-20261130-d520eca/reference",
+  "git_head": "142e44ddf8a11d201488e1962043f7b536a5726d"
+}
