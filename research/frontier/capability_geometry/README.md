@@ -33,3 +33,5 @@ Three independent workers commissioned. The negative-only audit tests the specif
 
 ### Sign-component closure completed
 [Exact prospective audit](../../experiments/adam_signed_momentum_closure_20261204/RESULTS.md), CPU3024546. All 85 historical comparison arrays match bitwise; 0/5 pass jointly, 1/5 directional sign split. Negative-only matched motion at LR1 pre15 acquires +.634pp rare with -.029pp broad; positive +.560/-.864. Sign is not universally productive/destructive. Close the optimizer-specific flagship and keep the broader capability-control question; no further optimizer recipe tuning from this audit.
+
+[Post-closure research options and prior-art audit](RESEARCH_OPTIONS_20261204.md) distinguish three new hypotheses from the archived rescues, forecasting precedents, and rule-recovery controls. Includes proposed experiments and criteria for retiring them.

@@ -3054,3 +3054,7 @@ Dedicated work/capability-geometry branch and worktree created at user request f
 
 ### ADAM closure audit completed (2026-12-04)
 CPU3024546 [results](research/experiments/adam_signed_momentum_closure_20261204/RESULTS.md): 0/5 prospective competent checkpoints pass sign-separation gate, 1/5 directional split, negative-only counterexample at ordinary LR. All 85 historical arrays bitwise exact. No new training. Optimizer-specific recipe closed; latent and AlphaBound research workers proceed independently.
+
+### Capability geometry research options (2026-12-04)
+
+[Three proposed experiments and closest prior work](research/frontier/capability_geometry/RESEARCH_OPTIONS_20261204.md) document a causal test of signal spillover, a forecast with identical first updates, and blind recovery of historical rules for new compositions. These are proposals. No run was launched and no evidence status changed.
