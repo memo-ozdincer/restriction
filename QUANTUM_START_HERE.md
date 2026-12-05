@@ -1,5 +1,5 @@
 # Quantum circuit mathematics — evidence handoff
-2026-12-05 | Branch `work/quantum-circuit-mathematics` | Forked from `708b440f`.
+2026-12-05 | Branch `quantum` | Forked from `708b440f`.
 
 This is an independent mathematical research program. Discover new results about circuit synthesis, routing, lower bounds, optimal constructions and complexity. AI is optional. [Charter](research/frontier/QUANTUM_CIRCUIT_MATHEMATICS_CHARTER.md) · [User steering](research/frontier/thread_amendments_20261204/quantum.md).
 
