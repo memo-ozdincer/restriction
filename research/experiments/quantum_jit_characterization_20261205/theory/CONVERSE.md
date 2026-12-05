@@ -1,0 +1,56 @@
+# Full characterization: necessity
+
+The proof reduces arbitrary graph size to three finite-support cases, checked exhaustively by `local_checker.py`. This is NOT extrapolation from graph-size enumeration. Every witness layout below is at distance at most two from identity via two physical swaps. For a violated pair presently at graph distance two, every JIT first move swaps one operand with a common neighbor of both operands. If universal JIT holds, the orbit criterion in THEOREM.md forces an orbit correction of length at most two beginning with such a swap s. Its second swap t can be omitted if orbit distance is one. Thus p s t is an automorphism. Each witness permutes at most the four named vertices; s introduces at most one additional vertex and t at most two. Their union is invariant under p s t. Enumerate 4–7 vertices, all choices s,t (including t=None), and force each required/forbidden edge to its orbit under q=p s t. Every realizable global automorphism appears in this finite relaxation, up to renaming extra vertices. Reject conflicting edge/nonedge constraints and forced triangles/pentagons forbidden in the case. Other edges remain unrestricted; q fixes every unnamed external vertex. The exact survivors are in local_repairs.json (2 paw, 2 P4, 6 claw including one-swap); deductions below use forced edges and the full automorphism, not any assumption about unspecified edges.
+
+## Case 1: paw lemma, and graphs with an induced paw
+
+Write induced paw vertices physical 0,1,2,3 with center0, triangle0,1,2, pendant3. Required edges01,02,03,12; nonedges13,23. Layout p=[2,1,3,0], identity elsewhere; next logical gate01 lies at positions3,1 (distance2 via0). Correct with swaps02,03 in that order. Checker gives only two repair patterns, swaps03 and14 in either order for an additional vertex4; their common q=(14)(23) is an automorphism. Thus transposition23 is equivalent modulo automorphism to edge14. By symmetry the same holds for nonedge13.
+
+In complement H the paw lemma says every induced P3 with isolated witness a forces both path edges to be replaceable by nonedge transpositions as in the strong-metric lemma. Write path b-d-c. The non-twin edge db has exclusive neighbors c and x (one each) and automorphism f=(db)(cx), where x is adjacent to b but not d or c. Likewise edge dc has exclusive neighbors b,y and automorphism h=(dc)(by), where y adjacent to c but not d or b. Necessarily x≠y, since x adjacent b but not c and y vice versa. Reflection f fixes y and preserves c-y, yielding x-y. These five vertices induce C5 x-b-d-c-y-x (all other pairs forbidden by exclusive-neighbor constraints). The distinct reflections f,h generate a transitive action on the five vertices and fix every outside vertex. Every external vertex is therefore adjacent in H either to all five (type Y) or to none (type X). The original isolated witness a belongs to X.
+
+If z of type Y is nonadjacent in H to any w of type X, choose two nonadjacent cycle vertices u,v. Then u-z-v is an induced H P3 with isolated witness w. Paw rule forces edge uz to be replaceable. Impossible: z has at least two exclusive neighbors relative to u among cycle vertices (u has only two internal neighbors while z adjacent to all five). Consequently H has every edge between Y and X and between Y and the cycle, so Y has no G-edge to the cycle or X. Connectedness of G and nonempty cycle imply Y empty. The cycle is a whole H component.
+
+All remaining non-twin H edges have an exclusive neighbor yielding induced P3 in their own component. Any vertex of the isolated C5 component is an isolated witness to the P3. Paw rule makes all such edges replaceable. Edges inside C5 satisfy replacement property, and twin H edges are automorphic transpositions. Thus G has strong metric, whose characterization in THEOREM.md gives H disjoint union of cliques and C5.
+
+## Case 2: paw-free graphs
+
+A connected paw-free graph is triangle-free or complete multipartite (Olariu, [Paw-free graphs](https://www.sciencedirect.com/science/article/abs/pii/0020019088901433)). Elementary proof: if a triangle exists, choose maximal induced complete multipartite vertex set S with at least three parts. Any outside vertex v attached to S has uniform adjacency within each part: otherwise choose adjacent u and nonadjacent w of one part and y,z from two other parts. Triangles u,y,z and w,y,z and paw-freeness force v adjacent to both y,z; then triangle v,u,y and pendant w induces a paw. Given uniformity, v can be nonadjacent to at most one part (one neighbor part and two nonneighbor parts would induce paw). Add v as singleton or into its unique nonneighbor part, contradict maximality. Connectedness forces S to be whole graph. Complete multipartite already covered; assume triangle-free for remainder.
+
+## Case 3: triangle-free graphs containing C5
+
+Every induced P4 on vertices a-c-d-b (physical labels0=a,1=b,2=c,3=d), whose endpoints a,b are distance2, admits witness p=(a c)(b d) physical swaps, layout [c,d,a,b]; next logical gate cd at positions a,b. Two-swap correction to identity, but neither original swap alone makes endpoints adjacent. Checker `p4` enforces triangle-freeness and gives only two possible repair pairs: swap a with common neighbor x then a,c; or swap b with common neighbor x then b,d. Resulting automorphisms (b d)(c x) fixing a, and (a c)(d x) fixing b, respectively. Here x and the four vertices form induced C5 (a-x,b-x required; c-x,d-x forbidden by triangle-free).
+
+For a P4 obtained by omitting vertex x_0 from existing C5, endpoints a,b already have common neighbor x_0, hence distance2. Checker requires some common neighbor x and reflection q. Necessarily x=x_0: if a different x used, x_0 fixed by q, which swaps at least one endpoint (say b) with its internal path neighbor d. Then x_0 adjacent both to b and d, forming triangle as b-d edge. Each of five P4s in original C5 therefore requires one of its two endpoint-fixing reflections to extend as automorphism fixing all vertices outside cycle. At least two distinct reflections are required (one fixed vertex cannot be endpoint of every P4). Their compositions generate nonidentity rotation of prime-length C5, hence transitive action. External vertices must be adjacent either to all or none of C5; all would create triangle. Connectedness forces whole G=C5.
+
+## Case 4: triangle-free and C5-free graphs with degree >=3
+
+Choose induced claw with center b and arbitrary leaves a,c,e (labels a=0,b=1,c=2,e=3). Layout p=[b,c,a,e], identity elsewhere; next logical gate b-e presently at a,e distance2 via b. Two-swap correction exists (b,c then a,b). Local checker `claw` enforces triangle-free and C5-free and yields these possibilities for q=p s t:
+
+| n support | q (image list) | Consequence |
+|---|---|---|
+|4|[2,1,0,3]|(a c) automorphism ⇒ false twins|
+|4|[3,1,0,2]|three-cycle on leaves a,c,e ⇒ external adjacencies equal, false twins|
+|5|[2,4,0,3,1]|(a c)(b x), both a,c adjacent to both b,x (forced), other vertices fixed ⇒ false twins|
+|6|[2,1,0,3,5,4]|(a c)(x y), x-y edge; false twins or impossible|
+|6|[1,2,5,4,3,0]|forced K3,3, two nontrivial automorphism cycles lengths4 and2, each contains edge|
+|6|[1,2,4,5,0,3]|same K3,3 up to x,y exchange|
+
+Fourth row: if a,c are not false twins, differing adjacencies occur only between them and x,y (all other vertices fixed by q). Since x-y edge and G triangle-free, reflection forces a to one of x,y and c to other, cross adjacencies absent. Then a-x-y-c-b-a is forbidden C5 (swap x,y names if necessary). Thus a,c false twins.
+
+Last two rows: forced K3,3. Every outside vertex fixed by q is adjacent either to all or none of each nontrivial vertex orbit. Both orbits contain a G-edge, so triangle-freeness requires no outside adjacency to either orbit. Connectedness forces whole G=K3,3. Leaves a,c false twins there. Forced complete-bipartite edges exhaust possible edges within support since any within-part edge would form triangle.
+
+Hence for every center b of degree>=3, every pair of neighbors are false twins (identical open neighborhoods). Let T=N(b); vertices in T have identical neighborhood S containing b. Every v in S is adjacent precisely to all T: since |T|>=3, v has degree>=3 and all its neighbors are false twins; any additional neighbor w would satisfy N(w)=S=N(t) for t∈T, implying w adjacent b and belongs to T, contradiction. Vertices in T have neighborhood exactly S by construction. So S∪T is a connected component K_{|S|,|T|}; connected G is this complete bipartite graph.
+
+## Case 5: maximum degree at most 2
+
+Connected graphs are paths/cycles (including one-vertex trivial case). P1/P2/P3 complete multipartite, P4 universally JIT by exact finite closure, C3/C4 complete multipartite and C5 by finite check. Every P_n with n>=5 and C_n with n>=6 fails by the single-support layout [1,3,0,2] on four consecutive positions, identity elsewhere, next logical gate12 at positions0,3, whose unique identity-shortest first swap is middle edge12, touching neither operand. All-n proof and finite cycle orbit checks in [../unresolved/path_cycle.py](../unresolved/path_cycle.py): path n>=5 only nonidentity automorphism reversal at distance C(n,2)-3>3 by Kendall inversion metric. For cycles n>=13 every nonidentity automorphism moves >=n-2 vertices, and composing four-support witness leaves >=n-6>6 moved vertices, requiring >3 arbitrary swaps. Cycles n=6..12 excluded by exact finite orbit computation. Within length3 identity correction, every transposition must split a cycle and stay on four-vertex support (all other positions fixed); support is induced P4. Inversion count3, so only middle edge reduces it first. No JIT-optimal correction exists.
+
+## Final characterization
+
+**Theorem.** For any finite connected undirected simple hardware graph, unit edge SWAPs, arbitrary initial placement, free final placement, and a prescribed finite sequence of logical two-qubit interactions, universal just-in-time optimality holds **iff its complement is a disjoint union of cliques and five-cycles, or it is exactly P4.**
+
+Proof: sufficiency by strong-metric and join theorems in THEOREM.md, with finite P4 suffix closure established. Necessity: if induced paw, Case1 gives strong family; if no paw and triangle, Case2 gives complete multipartite; triangle-free with C5 Case3 gives C5; triangle-free C5-free with degree>=3 Case4 gives complete bipartite; remaining degree<=2 classified in Case5.
+
+**Corollary:** Every negative graph has an orbit obstruction at distance≤3. Except paths/cycles all negative graphs have an orbit obstruction at distance≤2: if no such obstruction exists, the local-case deductions above would force a positive family. This also gives a polynomial witness generator: enumerate all ≤3 edge-swap products, all violated target pairs, and all JIT-first completions within the correction budget; test graph automorphism by edge preservation. For a failing layout, its actual d may be determined by checking all edge-swap sequences of length≤3; the repeated edge-list criterion produces a concrete finite gate stream. Avoid n! orbit BFS.
+
+These are arbitrary-size mathematical claims using complete finite combinatorial lemmas, not extrapolation from census through nine vertices. Priority against published theory remains unestablished.

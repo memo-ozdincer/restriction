@@ -1,0 +1,71 @@
+tri1039
+2026-12-05T10:07:34-05:00
+Lean (version 4.9.0-rc1, x86_64-unknown-linux-gnu, commit be6c4894e0a6, Release)
+41663b816f89a32820cebdc40ed0cada450f1a1f70797085ec9553b2a0a8dbcf  LocalRepair.lean
+'JITCert.propagated_conflict' does not depend on any axioms
+'JITCert.paw_exact' does not depend on any axioms
+'JITCert.p4_exact' does not depend on any axioms
+'JITCert.claw_exact' does not depend on any axioms
+	Command being timed: "/scratch/memoozd/.elan/toolchains/leanprover--lean4---v4.9.0-rc1/bin/lean LocalRepair.lean"
+	User time (seconds): 92.54
+	System time (seconds): 0.50
+	Percent of CPU this job got: 93%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:39.43
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 5091092
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 5772
+	Minor (reclaiming a frame) page faults: 328379
+	Voluntary context switches: 8848
+	Involuntary context switches: 124
+	Swaps: 0
+	File system inputs: 938384
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+2026-12-05T10:09:14-05:00
+
+scontrol show job 3027444
+JobId=3027444 JobName=q-jit-lean
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12216649 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:01:45 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-12-05T10:06:18 EligibleTime=2026-12-05T10:06:18
+   AccrueTime=2026-12-05T10:06:18
+   StartTime=2026-12-05T10:07:29 EndTime=2026-12-05T10:09:14 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-05T10:07:29 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login06:3098002
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri1039
+   BatchHost=tri1039
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/quantum-jit-lean-20261205/verify.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable verify.sbatch --export=NONE --get-user-env --parsable verify.sbatch
+   WorkDir=/scratch/memoozd/rrl/quantum-jit-lean-20261205
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable verify.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/quantum-jit-lean-20261205/slurm-3027444.out
+   TresPerTask=cpu=192
+
+sacct -j 3027444
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3027444      q-jit-lean def-zhiji+   00:01:45                         00:00:00   00:00:00      0:0 
+3027444.bat+      batch def-zhiji+   00:01:45                         00:00:00   00:00:00      0:0 
+3027444.ext+     extern def-zhiji+   00:01:45                         00:00:00   00:00:00      0:0 
+

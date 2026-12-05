@@ -1,0 +1,2 @@
+# Independent finite support proof audit
+Hypothesis: the local paw/claw/P4 counterexample conditions rely only on at most seven vertices because repair uses at most two swaps, first incident to an operand. Independently enumerate every completion of each four-vertex induced motif on seven vertices, every admissible first move and optional second edge, and verify possible full-support automorphisms. Cases are necessary conditions because all outside support vertices are fixed. This checks the local finite lemmas used in structural proof, not random graph evidence.

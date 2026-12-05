@@ -29,3 +29,5 @@ Substantial training and scale experiments use Trillium allocations under the sp
 - Trained recurrent attention and premise revision have been transferred to [Paper 2 handoff](../paper2_certified_recurrent_execution/HANDOFF_FROM_PAPER1_20261205.md). They are no longer Paper 1A evidence. Original artifact directories and commit provenance are immutable.
 - [Coordinated departures](../../experiments/obstruction_guided_departure_20261205/RESULTS.md) is retained as a separate exploratory optimization artifact, not a Paper 1A claim or a routing-theory result.
 - F32 and other JIT routing theory belong to Paper 1B; the historical checkpoint remains intact. See [routing map](PAPER_CONTAINER_ROUTING.md).
+
+**Subsequent consolidation:** [Quantum integration (deduplicated bounds, witness and timing)](QUANTUM_INTEGRATION_1A.md) is the controlling shared numerical analysis; the discovery round is retained for own-run provenance. [Paper 1B](../paper1b_jit_qubit_routing/README.md) owns JIT routing.

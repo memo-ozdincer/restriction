@@ -1,0 +1,2 @@
+# Analytic potential search
+Motivation: exact moving-reference game supports factor3 through width9 but the existing analytic upper bound is O(n²). Test whether simple additive potentials combining inversions, consecutive-target adjacency gaps and rank variation satisfy every gate-meeting inequality (not just sampled routes), and determine reference-swap Lipschitz cost. A positive candidate at finite width motivates proof, not a general theorem; negative witnesses constrain possible potentials.

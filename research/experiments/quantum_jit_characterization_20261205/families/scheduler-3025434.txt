@@ -1,0 +1,45 @@
+tri0195
+2026-12-05T01:19:35-05:00
+dc333fb64413e98109d94b352941d63cb31764579e80bd21c862681839af7abf  census.cpp
+c8d9f9181c6e822c98f6cfdf800361fa15fed0a91a26f69d9083e917dc9fca46  inputs8.txt
+0002354f1ab3344a2706626a037ad15367bf23a2163aa68f552c3a169ca9a036  graph8c.g6
+2026-12-05T01:19:38-05:00
+
+scontrol show job 3025434
+JobId=3025434 JobName=q-jit8
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=12219607 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:08 TimeLimit=00:15:00 TimeMin=N/A
+   SubmitTime=2026-12-05T01:19:29 EligibleTime=2026-12-05T01:19:29
+   AccrueTime=2026-12-05T01:19:29
+   StartTime=2026-12-05T01:19:30 EndTime=2026-12-05T01:19:38 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-05T01:19:30 Scheduler=Main
+   Partition=debug AllocNode:Sid=tri-login05:3733255
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=tri0195
+   BatchHost=tri0195
+   NumNodes=1 NumCPUs=192 NumTasks=1 CPUs/Task=192 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=192,mem=767000M,node=1,billing=192
+   AllocTRES=cpu=192,mem=767000M,node=1,billing=192
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=192 MinMemoryNode=767000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/quantum-jit8-20261205/graph8.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable graph8.sbatch --export=NONE --get-user-env --parsable graph8.sbatch
+   WorkDir=/scratch/memoozd/rrl/quantum-jit8-20261205
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env --parsable graph8.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/quantum-jit8-20261205/slurm-3025434.out
+   TresPerTask=cpu=192
+
+sacct -j 3025434
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+3025434          q-jit8 def-zhiji+   00:00:08                        00:00.526  00:16.384      0:0 
+3025434.bat+      batch def-zhiji+   00:00:08          0    954772K  00:00.526  00:16.384      0:0 
+3025434.ext+     extern def-zhiji+   00:00:08                         00:00:00   00:00:00      0:0 
+
