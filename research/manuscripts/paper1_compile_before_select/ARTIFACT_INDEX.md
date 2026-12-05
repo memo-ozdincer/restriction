@@ -14,3 +14,5 @@ All claims are scoped to [SCOPE_LOCK.md](SCOPE_LOCK.md). Original source and ver
 | Scientific scope/related literature | [source audit](SOURCE_AUDIT.md) |
 
 The linked run directories contain the pinned inputs, commands, verification and provenance records where tracked. Consult their recovery inventories before reproducing; local-only checkpoint and raw-candidate files are not guaranteed publicly retrievable. Dependencies and licenses are inherited from the respective upstream packages, not relicensed in this manuscript. Full public artifact release and venue-specific metadata remain separate editorial work.
+
+The [AlphaBound writer handoff](ALPHABOUND_HANDOFF.md) maps the later CNOT bounds, JIT routing results and classical priority corrections to pinned proofs, raw runs, and replay instructions.

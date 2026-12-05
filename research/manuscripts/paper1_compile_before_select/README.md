@@ -2,6 +2,7 @@
 
 - [Read the complete manuscript (PDF)](manuscript.pdf)
 - [LaTeX source](manuscript.tex)
+- [AlphaBound writer handoff for Papers 1A, 1B and the separate classical results](ALPHABOUND_HANDOFF.md)
 - [Artifact and reproducibility index](ARTIFACT_INDEX.md)
 - [Independent claim and source audit](SOURCE_AUDIT.md)
 - [Experimental scope lock](SCOPE_LOCK.md)
