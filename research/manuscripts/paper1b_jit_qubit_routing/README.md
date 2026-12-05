@@ -1,5 +1,5 @@
 # Paper 1B — Just-in-Time Qubit Routing Theory
-**Owner:** Paper 1B, independent of Paper 1A CNOT synthesis. **Evidence source:** quantum branch commit `21e03b13`, imported unchanged except this paper-owned index and copied scope lock. **Status:** theory scope locked, manuscript not yet drafted; awaiting math's star evaluator supplement. No new routing computation is required to draft.
+**Owner:** Paper 1B, independent of Paper 1A CNOT synthesis. **Evidence source:** quantum branch commit `21e03b13`, imported unchanged except this paper-owned index and copied scope lock. **Status:** theory scope locked; AlphaBound star evaluator and independent complete join audit imported. An editable mathematical base draft is available; the full combined manuscript is not yet assembled. No new routing computation is required to draft.
 
 ## Read in this order
 1. [Scope lock: exact claims, assumptions and numerical checks](SCOPE_LOCK.md).
@@ -8,12 +8,15 @@
 4. [Model invariance and parallel layer contrast](../../experiments/quantum_jit_next_20261205/models/THEOREMS.md), [path anticipation](../../experiments/quantum_jit_next_20261205/anticipation/PATH_THEOREM.md), [broom](../../experiments/quantum_jit_next_20261205/anticipation/BROOM_STRONG.md), [locality](../../experiments/quantum_jit_next_20261205/line_ratio/THEOREM.md).
 5. [Full finite evidence](../../experiments/quantum_jit_characterization_20261205/RESULTS.md), [Lean local checks](../../experiments/quantum_jit_refinement_20261205/lean_certificate/RESULTS.md), [multi-pentagon audit](../../experiments/quantum_jit_refinement_20261205/multi_join/RESULTS.md), [literature positioning](../../experiments/quantum_jit_refinement_20261205/multi_join/LITERATURE.md).
 
+6. [AlphaBound evidence and star evaluator](ALPHABOUND_EVIDENCE.md), [editable base draft](../math/paper1b_routing/manuscript.md) · [rendered base draft](../math/paper1b_routing/manuscript.pdf). The base draft is not the full final manuscript (later quantum extensions belong in the consolidated version).
+
 ## Proposed paper narrative
 **Working title:** When Does Optimal Qubit Routing Need to Anticipate? A Structural Characterization of Just-in-Time Routing.
 
 - **Problem:** Is anticipation of future interactions required to minimize SWAP count? Define existential optimum, distinguish arbitrary tie-breaking, fix unit SWAPs and uncharged interactions.
 - **Main theorem:** for every fixed layout and ordered stream, an optimal JIT route exists iff complement components are cliques or five-cycles, or the graph is P4. Recognition O(n²).
 - **Proof architecture:** reduce streams to automorphism-orbit geodesics, establish sufficient join structure, deduce converse from bounded-support obstructions. Two small elementary tables and kernel-checked local survivors are supporting proof artifacts, not a claim of fully Lean-formalized theorem.
+- **Constructive star corollary:** exact O(m)-time, O(1)-auxiliary-space optimal SWAP cost for m requests, using only center-token suffix cost k+[c∉S]; distinguish evaluating optimum from returning an entire route. Independent full C5∨C5 orbit enumeration strengthens finite verification.
 - **Model invariance:** same universal zero-anticipation class for free initial placement, precedence DAGs and disjoint commutation. Do not extend positive-budget formula to free placement.
 - **Quantify anticipation:** exact path A(P_n) and asymptotically sharp maximum coefficient via broom witnesses; fixed initial placement. Distinguish absolute budget from competitive ratio.
 - **Path-locality competitive bound:** (3m−5)OPT with reference-route interval decomposition and stronger finite factors; path-specific. Factor two for disjoint interactions, no universal constant-factor conclusion.

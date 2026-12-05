@@ -1,6 +1,6 @@
 # Paper 1A — Exact CNOT synthesis and compiler-aware construction
 
-**Active development:** [Unified quantum evidence](QUANTUM_INTEGRATION_1A.md) · [Paper ownership](PAPER_CONTAINER_ROUTING.md) · [Discovery round](DISCOVERY_ROUND_20261205.md). Routing theory is now [Paper 1B](../paper1b_jit_qubit_routing/README.md); learned recurrent computation is Paper 2. The following is the immutable checkpoint-v1 manuscript package, not the new paper scope.
+**Active development:** [Unified quantum and AlphaBound evidence](QUANTUM_INTEGRATION_1A.md) · [Paper ownership](PAPER_CONTAINER_ROUTING.md) · [Discovery round](DISCOVERY_ROUND_20261205.md). Routing theory is now [Paper 1B](../paper1b_jit_qubit_routing/README.md); learned recurrent computation is Paper 2. The following is the immutable checkpoint-v1 manuscript package, not the new paper scope.
 
 - [Read the complete manuscript (PDF)](manuscript.pdf)
 - [LaTeX source](manuscript.tex)

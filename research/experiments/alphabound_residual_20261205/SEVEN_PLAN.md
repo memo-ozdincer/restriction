@@ -1,0 +1,3 @@
+# Seven-wire decision boundary
+
+Both six-wire timing orders improved and the 773-output digest matched. Test generalization to whole-map minimum-length synthesis rather than another sample of the same windows. Generate 32 seven-gate seven-wire targets using Python Random(70507), requiring every wire to appear, and freeze them for all arms. Solve by increasing depth, exact goal ball of radius three, cache F29/BFJ, add the host test only after those bounds. Reverse the arm order and independently verify every optimum by an unpruned bidirectional BFS up to the returned length. Report nodes and wall; a slowdown disqualifies a general speed claim. Short constructed targets only.

@@ -53,3 +53,6 @@ Serial census: 273,192 graphs, 100 positive, zero unresolved. Width9 radius-two 
 - No new computation needed to draft; author proof review, literature priority review, venue decision and paper writing remain author tasks.
 
 [Original quantum writer evidence index](../paper1_quantum_handoff/README.md)
+
+## Imported AlphaBound supplement (2026-12-05)
+[Exact star evaluator and stronger independent ten-vertex audit](ALPHABOUND_EVIDENCE.md). Include the linear-time star value algorithm as a constructive corollary of the universal class, with fixed initial-center charge and free terminal layout. Independent full C5∨C5 enumeration covers 18,144 orbit representatives / 141,120 violated target queries; use this stronger count for ten vertices, retain 15- and 20-vertex finite radius audits separately. [Editable mathematical draft](../math/paper1b_routing/manuscript.md) supplies the theorem proof skeleton but must be joined with the later locked quantum results. These are evidence integration changes only; no new routing research prerequisite.
