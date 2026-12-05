@@ -69,3 +69,12 @@ Adder10 optimized integral projection control 4,363 expansions; fractional 810. 
 All tracked files are present in this worktree. Original experiment paths, code, proofs and outputs are unchanged. Untracked large weights and bulk archives are not copied; consult source run inventories for external paths and checksums. Local preflight lacks cluster-only CUDA/Ray/Lean paths; those are not prerequisites for classical quantum mathematics. Use `cluster/TRILLIUM_CPU_QUICKSTART.md` or GPU quickstart if appropriate. No scheduler allocations made.
 
 [Prior-art audit](research/frontier/originality_audit_20261204/combinatorial.md) is available as background, not a binding ranking of questions. Mathematical priority remains provisional. No new claim of record or novelty follows from these measurements alone. Separate fixed-order routing from free scheduling, and ancilla-free unit CNOT from alternate gate models. Start with a fresh hypothesis grounded in the evidence.
+
+## 5. New experiments — December 5
+
+- [Routing graph theorem and complete small-graph classification](research/experiments/quantum_routing_graphs_20261205/RESULTS.md): all complete multipartite graphs JIT-optimal by deductive proof; all 30 connected graphs through width5 classified; width6 85 exact negatives,10 covered by theorem,17 unresolved. [Proof](research/experiments/quantum_routing_graphs_20261205/THEOREM.md).
+- [Causal CNOT obligations](research/experiments/quantum_obligations_20261205/RESULTS.md): universal sound extra-write relaxation; GL5 +7,125 exact optima on complete, +2,302 path, +15,290 cycle; inverse alone no gain.
+- [Path cut ranks](research/experiments/quantum_cut_ranks_20261205/RESULTS.md): GL5 path tight12,274→18,032; per-target mandatory row combination redundant.
+- [Temporal routing projections](research/experiments/quantum_temporal_projection_20261205/RESULTS.md): partitions do not improve 65-swap adder28 lower bound.
+
+These results are new branch-local evidence, not additions to the historical F-number registry. Mathematical priority remains to be checked.

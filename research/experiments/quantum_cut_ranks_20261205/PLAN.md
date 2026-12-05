@@ -1,0 +1,2 @@
+# Topology-constrained CNOT cut ranks
+Hypothesis: on trees, per-direction rank of each off-diagonal cut block certifies minimum traffic on that edge. Combining mandatory changed-row writes with the per-direction cut ranks may strengthen ordinary all-to-all bounds and pure cut sum. Test full GL4 and GL5 on paths; verify zero violations and quantify tightness. Literature comparison pending: cut-rank is an established technique, not presumed novel. Test whether row-target combination creates additional exact certificates.
