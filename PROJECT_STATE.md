@@ -3072,3 +3072,7 @@ The [timing test](research/experiments/adam_signal_timing_20261205/RESULTS.md) f
 
 ### ADAM / latent and AlphaBound followups complete (2026-12-05)
 [Evidence index](research/frontier/capability_geometry/README.md). Nonisomorphic TRM70/70 cold vs0 warm, known semantic given-slot template68/70 with GAR vs old0/random1/init64 and native cold70. Shared-parent true latent causal signal but trained ~657k adapter and frozen reuse both lose total-cost gate. ICS v2 direct prior art. Spillover predictor fails64% vs calibration100%, isolated distance/timing reversal retained. AlphaBound five additional exact public routing cases including118-wire2248 swaps in12.99s; width5 counterexample to universal temporal relaxation exactness. No learned-discovery or SOTA claim. All submitted cluster jobs finished; raw and bulk inventories retained.
+
+### Qwen3-4B optimizer-history fork test (2026-12-05)
+
+[Registered experiment](research/experiments/adam_qwen4b_forks_20261205/PLAN.md) submitted as Trillium GPU 1489028 under def-zhijing. Measures whether choosing carry versus equal-norm removal of the inherited first-moment contribution at fixed genuine training steps improves independently confirmed math accuracy over either fixed action. Three arms, shared fresh gradient, three subsequent ordinary updates. [Allocation and input provenance](research/experiments/adam_qwen4b_forks_20261205/STATUS.md).
