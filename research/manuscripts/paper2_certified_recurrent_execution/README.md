@@ -8,6 +8,7 @@
 |---|---|
 | [Master findings and evidence ledger](FINDINGS.md) | Canonical current research map: ranked findings, exact theorem scopes, empirical witnesses, negative controls and source links (P2-01–19). |
 | [Research agenda and ambitions](RESEARCH_AGENDA.md) | Reviewer objections, open proof obligations, all A–P programs and long-horizon research consequences. |
+| [Council synthesis](COUNCIL_SYNTHESIS.md) | Cross-disciplinary synthesis, proposed theory, ambitious experiments and manuscript revision plan. |
 | [Prior-art map](PRIOR_ART_MAP.md) | Established work, distinguishing contributions, strong controls and limits of novelty claims. |
 | [Detailed selected evidence](SELECTED_EVIDENCE.md) | Chronological evidence packet with exact numbers and later handoffs; retained as source detail. |
 | [Independent source and mathematical audit](SOURCE_AUDIT.md) | Precise proof semantics and verified literature metadata. |

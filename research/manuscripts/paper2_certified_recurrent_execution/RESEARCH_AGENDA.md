@@ -2,6 +2,8 @@
 
 This document distinguishes the **current manuscript**, the **active scientific frontier**, and the **longer-horizon research program**. No new results or run authorizations are implied. [Master findings](FINDINGS.md) are the evidence baseline; [original A–P portfolio](AMBITION_PORTFOLIO.md) remains intact.
 
+The [December 5 synthesis council](COUNCIL_SYNTHESIS.md) develops this agenda into concrete designs and candidate mathematical results.
+
 ## The ambition
 
 Learn computational systems from experience, discover their internal implementation, and establish exactly where and why they work, fail, compose, recover, and scale. Ultimately: a trained network can be turned into a proof-carrying algorithm or a verified executable, with a known input domain, computational resource bound, and physical error tolerance. This is more ambitious than verifying stable RNNs, and more precise than generic length extrapolation.
