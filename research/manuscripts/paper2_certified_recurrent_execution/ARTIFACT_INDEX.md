@@ -18,3 +18,15 @@ Original source directories, registrations and checkpoint identities are preserv
 | Prior art and exact claim audit | [Source audit](SOURCE_AUDIT.md); [positioning](analysis/POSITIONING.md) |
 
 Figures are copied byte-for-byte from their already tracked source PDFs, except the Deep Thinking geometry figure, which is reproduced with `python3 figures/make_geometry.py` from archived JSON (Matplotlib and NumPy, no model calls). Use originals' source scripts for the three archived diagrams. The trained width64 Deep Thinking dyadic weights are in the compact window-certificate artifact; bulk model archives for earlier studies may remain in prior release or scratch inventories. The links document what is required and where it lives, not a promise that all bulk files have been uploaded. Upstream software and datasets retain their respective licenses. 
+
+## Targeted 2026-12-05 proof sprint
+
+| Result | Reproducible artifacts |
+|---|---|
+| Exact nested coarse/fine certificate separation | [definition, proof, independent replay and endpoints](../../experiments/paper2_abstraction_separation_20261205/RESULTS.md) |
+| Genuine permanent native adder error and semantic-equivalent edit | [full exact proof and replay, numerical geometry controls](../../experiments/paper2_adder_geometry_20261205/RESULTS.md) |
+| OOD and arbitrary-width periodic learned continuous attention, nonconvergent native computation | [full exact proofs, trained weights, serialized replay and phase audit](../../experiments/paper2_attention_upgrade_20261205/RESULTS.md) |
+| Proof-directed scheduling | [schedule theorem, actual work and corrected timing control](../../experiments/paper2_certified_scheduling_20261205/RESULTS.md) |
+| Deep Thinking moving-front sprint | [exact directional lower bound, finite native entry and proof artifacts](../../experiments/paper2_dt_front_20261205/RESULTS.md) |
+
+All experiment directories contain source identities, exact proof objects, checker scripts, negatives, and SHA256 manifests. Use the reproduction commands in their result files. The public repository file index is available at https://github.com/memo-ozdincer/restriction/tree/work/coding-state-exposure/research/manuscripts/paper2_certified_recurrent_execution.

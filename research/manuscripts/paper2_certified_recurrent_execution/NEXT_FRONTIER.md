@@ -37,3 +37,7 @@ The final learned attention sprint passes the narrow fixed-length certificate fa
 ## Superseding discovery decision
 
 The user reopens Paper 2 research and requires maximum ambition, breadth and general experiments. The historical PDF and previous failed tests remain preserved; the prior blanket experiment moratorium for Paper 2 and the one-gate sequential narrowing no longer govern new research. See [the open discovery portfolio](AMBITION_PORTFOLIO.md). Register separate hypotheses, preserve all live options, and do not reopen identical failed configurations without a new rationale. Paper 1 remains locked.
+
+## 2026-12-05 targeted sprint decision
+
+The actual results are substantially sharper than the requested proof attempts: three distinct outcomes (specific abstraction failure, exact class nonexistence with correct fine proof, true permanent native failure with semantic-equivalent input edit). Do not attempt to prove false unrestricted theorem on stream2. Stream1 remains open with stronger numerical tests and negative transformed-box screen. Deep Thinking native upper bound remains open; weighted exact localized lower bound and L161 native entry now verified. F gate passes; no longer a length2 main-text fallback. L schedule succeeds as scoped theorem, not systems superiority. Other programs remain live but deferred from this manuscript. All substantive future compute must use Trillium and uv (user clarification); no further local research experiments. [Sprint report](SPRINT_20261205.md).
