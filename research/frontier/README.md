@@ -1,5 +1,7 @@
 # Research frontier — December 4, 2026
 
+**Ambition directive:** [Preserve the frontier prizes, not failed recipes](AMBITION_RESET_20261204.md). Originality archival is not research-topic closure.
+
 **[Originality audit and retained shortlist](originality_audit_20261204/README.md): six of 49 numbered findings retained as provisional candidates; 43 archived.** [Full findings archive](FINDINGS.md). Historical experimental statuses do not authorize new work.
 
 **Track I:** [charter](TRACK_I_CHARTER.md). Its two first-contact proposals remain untested.

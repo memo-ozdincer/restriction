@@ -1,5 +1,7 @@
 # Track II — Beyond Accessible Solutions
 
+**Ambition directive:** [Preserve the frontier prizes, not failed recipes](AMBITION_RESET_20261204.md). Originality archival is not research-topic closure.
+
 **Originality audit (2026-12-04):** [retained shortlist and archive](originality_audit_20261204/README.md). Archived observations in this charter are motivating evidence/controls, not novel contributions. Proposed first-contact experiments remain untested. No archived finding alone warrants a new run.
 **Charter and execution policy, 2026-12-04.** This is the controlling Track II document following the two-track reorientation. Track I owns neural latent search and interactive experimental intelligence; Track II owns discovery of mathematical knowledge and inaccessible computational strategies. Manuscript evidence and the controlled Lean baseline remain independent.
 
