@@ -1,0 +1,305 @@
+{
+  "source_sha256": "f8cde69bc05342072548f4b96381ccb287a77ebc3a5b51f80c86fbbd71d0bf40",
+  "banks": [
+    {
+      "bank": "adder-64-prefix",
+      "meta": {
+        "depth": 28,
+        "gate_count": 2887,
+        "output_count": 65,
+        "inputs": 16,
+        "input_sha256": "4045795452b6be17e0cd8addf1ac67d05605cee61f91df1e11f9a056d109f140",
+        "operand_types": [
+          "random",
+          "random",
+          "random",
+          "random",
+          "random",
+          "random",
+          "random",
+          "random",
+          "carry64",
+          "carry56",
+          "carry48",
+          "carry40",
+          "carry64",
+          "carry56",
+          "carry48",
+          "carry40"
+        ]
+      },
+      "rows": [
+        {
+          "arm": "dense",
+          "deadline": 155,
+          "elapsed": 1.2510214999783784,
+          "node_updates": 7479680,
+          "first_all_correct_or_certified": 29,
+          "all_nodes_correct": 48256,
+          "all_nodes_total": 48256,
+          "all_examples_exact": 16,
+          "inputs": 16,
+          "early_short_circuit_freezes": 0
+        },
+        {
+          "arm": "static",
+          "deadline": 155,
+          "elapsed": 1.406717750011012,
+          "node_updates": 3418880,
+          "first_all_correct_or_certified": null,
+          "all_nodes_correct": 48256,
+          "all_nodes_total": 48256,
+          "all_examples_exact": 16,
+          "inputs": 16,
+          "early_short_circuit_freezes": 0
+        },
+        {
+          "arm": "membership",
+          "deadline": 155,
+          "elapsed": 0.8627160000614822,
+          "node_updates": 1188886,
+          "first_all_correct_or_certified": 42,
+          "all_nodes_correct": 48256,
+          "all_nodes_total": 48256,
+          "all_examples_exact": 16,
+          "inputs": 16,
+          "early_short_circuit_freezes": 0
+        },
+        {
+          "arm": "short",
+          "deadline": 155,
+          "elapsed": 0.8787153749726713,
+          "node_updates": 775513,
+          "first_all_correct_or_certified": 41,
+          "all_nodes_correct": 48256,
+          "all_nodes_total": 48256,
+          "all_examples_exact": 16,
+          "inputs": 16,
+          "early_short_circuit_freezes": 9486
+        }
+      ]
+    },
+    {
+      "bank": "adder-64-ripple",
+      "meta": {
+        "depth": 259,
+        "gate_count": 960,
+        "output_count": 65,
+        "inputs": 16,
+        "input_sha256": "4045795452b6be17e0cd8addf1ac67d05605cee61f91df1e11f9a056d109f140",
+        "operand_types": [
+          "random",
+          "random",
+          "random",
+          "random",
+          "random",
+          "random",
+          "random",
+          "random",
+          "carry64",
+          "carry56",
+          "carry48",
+          "carry40",
+          "carry64",
+          "carry56",
+          "carry48",
+          "carry40"
+        ]
+      },
+      "rows": [
+        {
+          "arm": "dense",
+          "deadline": 1310,
+          "elapsed": 3.1666236250894144,
+          "node_updates": 22825440,
+          "first_all_correct_or_certified": 42,
+          "all_nodes_correct": 17424,
+          "all_nodes_total": 17424,
+          "all_examples_exact": 16,
+          "inputs": 16,
+          "early_short_circuit_freezes": 0
+        },
+        {
+          "arm": "static",
+          "deadline": 1310,
+          "elapsed": 2.520325000048615,
+          "node_updates": 5709040,
+          "first_all_correct_or_certified": null,
+          "all_nodes_correct": 17424,
+          "all_nodes_total": 17424,
+          "all_examples_exact": 16,
+          "inputs": 16,
+          "early_short_circuit_freezes": 0
+        },
+        {
+          "arm": "membership",
+          "deadline": 1310,
+          "elapsed": 1.7762899160152301,
+          "node_updates": 1307684,
+          "first_all_correct_or_certified": 273,
+          "all_nodes_correct": 17424,
+          "all_nodes_total": 17424,
+          "all_examples_exact": 16,
+          "inputs": 16,
+          "early_short_circuit_freezes": 0
+        },
+        {
+          "arm": "short",
+          "deadline": 1310,
+          "elapsed": 1.4352641659788787,
+          "node_updates": 580444,
+          "first_all_correct_or_certified": 270,
+          "all_nodes_correct": 17424,
+          "all_nodes_total": 17424,
+          "all_examples_exact": 16,
+          "inputs": 16,
+          "early_short_circuit_freezes": 3797
+        }
+      ]
+    },
+    {
+      "bank": "multiplier-8",
+      "meta": {
+        "depth": 70,
+        "gate_count": 1306,
+        "output_count": 16,
+        "inputs": 16,
+        "input_sha256": "0dbb6e4ac43eb559ea28e1ec1020c2d35cd88364019c8d6782af44bf230e17e4",
+        "operand_types": [
+          "random",
+          "random",
+          "random",
+          "random",
+          "random",
+          "random",
+          "random",
+          "random",
+          "random",
+          "random",
+          "random",
+          "random",
+          "random",
+          "random",
+          "random",
+          "random"
+        ]
+      },
+      "rows": [
+        {
+          "arm": "dense",
+          "deadline": 370,
+          "elapsed": 1.0383640830405056,
+          "node_updates": 7832160,
+          "first_all_correct_or_certified": 53,
+          "all_nodes_correct": 21168,
+          "all_nodes_total": 21168,
+          "all_examples_exact": 16,
+          "inputs": 16,
+          "early_short_circuit_freezes": 0
+        },
+        {
+          "arm": "static",
+          "deadline": 370,
+          "elapsed": 1.1323843749705702,
+          "node_updates": 2935600,
+          "first_all_correct_or_certified": null,
+          "all_nodes_correct": 21168,
+          "all_nodes_total": 21168,
+          "all_examples_exact": 16,
+          "inputs": 16,
+          "early_short_circuit_freezes": 0
+        },
+        {
+          "arm": "membership",
+          "deadline": 370,
+          "elapsed": 0.6834250419633463,
+          "node_updates": 808884,
+          "first_all_correct_or_certified": 85,
+          "all_nodes_correct": 21168,
+          "all_nodes_total": 21168,
+          "all_examples_exact": 16,
+          "inputs": 16,
+          "early_short_circuit_freezes": 0
+        },
+        {
+          "arm": "short",
+          "deadline": 370,
+          "elapsed": 0.39829258306417614,
+          "node_updates": 370254,
+          "first_all_correct_or_certified": 62,
+          "all_nodes_correct": 21168,
+          "all_nodes_total": 21168,
+          "all_examples_exact": 16,
+          "inputs": 16,
+          "early_short_circuit_freezes": 6456
+        }
+      ]
+    },
+    {
+      "bank": "dag-10000",
+      "meta": {
+        "depth": 20,
+        "gate_count": 10000,
+        "output_count": 10000,
+        "inputs": 4,
+        "input_sha256": "f2791ab4eaf8af9b6384206d1d467b2079705c4b6e2890660dfc0f432789b0db",
+        "operand_types": [
+          "random",
+          "random",
+          "random",
+          "random"
+        ]
+      },
+      "rows": [
+        {
+          "arm": "dense",
+          "deadline": 115,
+          "elapsed": 0.7348813340067863,
+          "node_updates": 4629900,
+          "first_all_correct_or_certified": 21,
+          "all_nodes_correct": 40260,
+          "all_nodes_total": 40260,
+          "all_examples_exact": 4,
+          "inputs": 4,
+          "early_short_circuit_freezes": 0
+        },
+        {
+          "arm": "static",
+          "deadline": 115,
+          "elapsed": 0.8165310840122402,
+          "node_updates": 2703900,
+          "first_all_correct_or_certified": null,
+          "all_nodes_correct": 40260,
+          "all_nodes_total": 40260,
+          "all_examples_exact": 4,
+          "inputs": 4,
+          "early_short_circuit_freezes": 0
+        },
+        {
+          "arm": "membership",
+          "deadline": 115,
+          "elapsed": 0.7258861670270562,
+          "node_updates": 977380,
+          "first_all_correct_or_certified": 34,
+          "all_nodes_correct": 40260,
+          "all_nodes_total": 40260,
+          "all_examples_exact": 4,
+          "inputs": 4,
+          "early_short_circuit_freezes": 0
+        },
+        {
+          "arm": "short",
+          "deadline": 115,
+          "elapsed": 0.7267472500680014,
+          "node_updates": 682040,
+          "first_all_correct_or_certified": 34,
+          "all_nodes_correct": 40260,
+          "all_nodes_total": 40260,
+          "all_examples_exact": 4,
+          "inputs": 4,
+          "early_short_circuit_freezes": 5472
+        }
+      ]
+    }
+  ]
+}
