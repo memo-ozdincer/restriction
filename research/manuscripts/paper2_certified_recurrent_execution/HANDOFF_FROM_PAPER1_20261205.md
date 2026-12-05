@@ -1,0 +1,38 @@
+# Paper 2 evidence handoff — learned attention and native revision
+**Owner:** Paper 2, Certified Learned Recurrent Computation. **Origin:** Paper 1 exploration thread, December 5. **Status:** verified artifacts committed, no new experiment needed for transfer. This is a handoff, not an automatic edit to the recipient's manuscript or a claim of priority. Keep the original fixed-length results as controls, not the primary attention claim.
+
+## A. Replace the length-2 fallback as the primary attention result
+[Full result and theorem](../../experiments/paper2_progressive_transformer_20261205/RESULTS.md) · [proof plan](../../experiments/paper2_progressive_transformer_20261205/TAIL_PROOF_PLAN.md) · [manifest](../../experiments/paper2_progressive_transformer_20261205/STAGE_LIST.txt) · [SHA256](../../experiments/paper2_progressive_transformer_20261205/SHA256SUMS). Source commit `f19d8221`. Actual local-causal two-key softmax shared-layer Transformer with post-residual LayerNorm, ReLU FFN and native input recall; frozen learned dyadic weights, 633 parameters, terminal-label BCE, not RL. Training widths 2–8. Eight arms across H8/H16, pure/reset parity, ordinary/progressive, seed42 matched work; three qualify all finite banks L5–128. H8 reset-progressive passes all 64,192 registered sample-horizon evaluations, plus 256/256 additional structured/random banks at L256–2048. H16 reset-progressive passes the initial gate but fails isolated leading-one cases on longer tests (240/256); retain this counterexample.
+
+**Positive theorem:** for every finite L≥1, all bits zero, first-position reset flag1, all other flags0, exact-real native execution is strictly correct at every position forever after
+`T=max(104,L+40)`.
+The learned weight map is unchanged, no arbitrary perturbation or IEEE32 guarantee for the entire theorem. It is NOT unrestricted parity or arbitrary mixed-word correctness. By finite causal cone, the same checkpoint has a wrong unreset interior before boundary influence: at tick63 native bulk enters a certified positive-logit region; strict wrong margin >9.29093. Thus a width-independent constant-tick guarantee is impossible on this input family; the correct result requires actual boundary propagation.
+
+**Proof ingredients:** finite slanted phase boxes (J=64, p=0..39), 4096-bit validated native boundary entry, repeating spatial template, interval-AD time-varying K=8 Jacobian products bounded by .500494 and return inside inner region, strict solved margin >9.43104. Independent serialized replay at 256/4096-bit precision, corrupted phase-zero-radius control rejected. Earlier narrower box attempt fails; retain. Three nonzero-prefix/zero-tail attempts obtain conditional persistence but do not close native entry. Distinguish verification failure from model failure.
+
+### Program D / abstraction separation: certified permanent failure
+On a **different** failed pure-progressive H8 checkpoint, prefix `011` native entry tick12; third output incorrect permanently, for every finite right extension owing to causal local attention. Inner radius 2.5e−5, outer 1e−4, two-step norm <.438, strict wrong margin >1.363, post-entry coordinate disturbance ≤1e−10 tolerated. No claim about all models. Serialized replay rejects K=1 corruption. This witnesses actual execution failure, rather than just an enclosure failure. Compare explicitly with the positive checkpoint's transient wrong bulk and subsequent native correction; don't equate these two checkpoints. CEGAR targeting the wrong region alone, center-only, or native-only fails at both tested learning rates; do not claim a successful repair or general impossibility.
+
+### Replay/artifact entry points
+All relative to `research/experiments/paper2_progressive_transformer_20261205/`:
+- `PLAN.md`, `DIAGNOSTIC_PLAN.md`, `CEGAR_PLAN.md`, `train.py`, `train_reset.py`, actual frozen weights and raw trajectories indexed in STAGE_LIST.
+- `wave_proof.py`, `wave_replay.py`, `wave-proof.json`, `wave-proof-replay.json`: positive theorem and independent checker.
+- `wrong_prefix.py`, `wrong_prefix_replay.py`, `wrong-prefix.json`, `wrong-prefix-replay.json`: negative theorem and replay.
+- `tail_proof.py`, `tail-proof-*.json`: conditional broader-family results and native wrapping failures.
+- CEGAR and long stress outcome files indexed by STAGE_LIST, all original models and selected trajectories retained. Slurm H100 jobs 1492230, 1492269, 1492313, total allocation 15m09s. See logs and RESULT file for exact panel denominators.
+Suggested main figure: actual learned boundary wave in space-time (pre-wave wrong → correct), with strict certified region and separate native permanent-wrong prefix illustrated. Show architecture/locality assumptions. Keep length-2 fallback as baseline, not as a claim about this new checkpoint.
+
+## B. Native premise revision: selective local reset
+[Full result](../../experiments/paper2_stuck_local_reset_20261205/RESULTS.md) · [plan](../../experiments/paper2_stuck_local_reset_20261205/PLAN.md) · [SHA256](../../experiments/paper2_stuck_local_reset_20261205/SHA256SUMS). Source commit `2f8ee018`. Unchanged learned Deep Thinking checkpoint; no training. Paper 2 / latent-reasoning engineering appendix or separate study; empirical, not a formal certificate.
+
+Historical selected root2876 width128, ages64 and128: after edit at bit64, every 64 suffix bit stale for129 ticks. Reset only seven hidden positions centered at edited bit to edited native projection: correct after21 further ticks, zero unchanged-prefix errors; cold38 ticks. One-site/whole-suffix and matched small random perturbations fail; three-site succeeds20 but introduces prefix error. An observable trigger (no affected suffix bit changes by 16 ticks) was fixed after the historical witness, tested on old bank (72 progressive cases; raw71/72→72/72, one activation). Combining 120 archived non-trigger cases gives historical192/192 vs191/192, not a fresh 192-case rerun.
+
+**Fresh prospective test:** Trillium CPU job3027666, 216 qualified edits; raw213/216 → conditional216/216, exactly4 triggers, rescues3 previously stale endpoints. One unnecessary trigger introduces 3 transient prefix errors, so strict no-prefix-error gate fails. Width512 late edits median23 carry loops vs156 cold (6.78× loop reduction), no triggers there; not wall/FLOPs or general LLM speedup. Selected stuck witness not formally shown to belong to existing wrong attractor. Preserve negative transient evidence.
+
+Entry points: `run.py/results.json/raw.npz` (selected), `panel.py/panel.json/panel_raw.npz` (historical), `fresh.py/fresh.json/fresh_raw.npz` (fresh), `fresh.sbatch`, scheduler and source checksums, `audit.py/audit.json`. Suggested figure: per-site validity over native time with intervention marker and cold-restart trace, label selected and fresh explicitly.
+
+## Recipient integration checklist
+1. Cite result A in Result 4 and Program D; preserve exact-real/restricted-input scope and architecture. No general first-in-literature claim.
+2. Add B as empirical native revision, separate from theorem stack; coordinate with latent-reasoning track to avoid duplicate counting.
+3. Import original two experiment commits (or select their exact paths) into recipient worktree only if absent. They are already on `work/coding-state-exposure`. Do not cherry-pick unrelated Paper 1A changes, or duplicate a result already independently registered.
+4. Update Paper 2 evidence index and manuscript at the recipient's discretion. The old scope lock and PDF are intentionally not modified by this handoff. Preserve negative controls, raw data, hashes and exact replay reports. No cluster job required to transfer.

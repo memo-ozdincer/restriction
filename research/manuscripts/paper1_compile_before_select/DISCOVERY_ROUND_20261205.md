@@ -1,5 +1,5 @@
 # Checkpoint v1 → moonshot discovery round (2026-12-05)
-The original checkpoint tag and manuscript scope remain unchanged. This is exploratory evidence, not an expanded manuscript or an assertion of novelty. The five user-requested probes were pursued in parallel, with separate research questions and controls; no entire direction is culled by one failed realization.
+The original checkpoint tag and manuscript scope remain unchanged. This is exploratory evidence, not an expanded manuscript or an assertion of novelty. The original discovery round pursued five probes in parallel. This paper-owned view retains only circuit synthesis and compiler-aware construction. Other results have been explicitly handed off; no entire direction is culled by one failed realization.
 
 ## Confirmed observations
 | Thread | Observation | Boundary / consequence |
@@ -11,16 +11,11 @@ The original checkpoint tag and manuscript scope remain unchanged. This is explo
 | Learned elimination | [32 roots](../../experiments/paper1_learned_elimination_20261205/RESULTS.md) | Training improvement does not transfer vs structural greedy. |
 | Hardware frontier | [Pareto](../../experiments/paper1_hardware_pareto_20261205/RESULTS.md), [steering](../../experiments/paper1_hardware_steering_20261205/RESULTS.md) | Raw top8 retains 46.67% mean frontier, but topology-aware KMS decisively beats AlphaCNOT candidates on line. Adaptive commute gains disappear with fresh route seeds. The downstream objective matters; current proposer cannot claim superiority. |
 | Actual logic synthesis | [EPFL ABC](../../experiments/paper1_abc_logic_20261205/RESULTS.md) | 9/11 roots complete; 238/243 CEC verified, 5 timeout, 2 censored. Exact observed Pareto recall raw top8 62.96%, fixed three 31.48%. Bounded local pilot only; future execution Trillium. |
-| Coordinated departures | [Exact witness audits](../../experiments/obstruction_guided_departure_20261205/RESULTS.md) | Pair obligations sharply reduce repair calls at n19 but not wall; n25 single blockers improve 11/24 vs 2/24 random, matched time. Local obstructions provide signal but do not yet yield 10x or a new record. |
-| Native latent repair | [Stuck reset](../../experiments/paper2_stuck_local_reset_20261205/RESULTS.md) | Seven-site reset resolves historical surgical failure. On fresh qualified edits 213/216→216/216; one unnecessary trigger causes 3 transient prefix errors. Late 512-width revision 23 vs 156 cold ticks, not wall. Real-model 3–10x salvage unestablished; separate existing [GAR recombination](../../experiments/track_i_gar_recombination_20261204/RESULTS.md) has a rare oracle-selected success, not a deployable method. |
-| Trained attention certificates | [H100 training, exact proof and CEGAR](../../experiments/paper2_progressive_transformer_20261205/RESULTS.md) | 633 parameters, exact native all-zero arbitrary length with first reset only after max(104,L+40); distinct permanently wrong 011-prefix theorem; general mixed input unresolved. CEGAR fails tested settings. Longer structured stress overturns H16 reset-progressive finite gate. |
 
 ## Open questions, not manuscript promises
 - Can exact learned proof/abstraction discovery yield substantially stronger bounds where cold table and query costs are counted?
 - Can preparation be skipped, transported or reused across frames without changing the compiler objective?
 - Can a learned construction policy discover genuinely topology-friendly inputs to an unchanged downstream compiler, outperforming strong topology-aware direct synthesis? Current neutral edit prediction and adaptive fixed-seed steering fail.
-- Can blocking structures guide multi-element coordinated departures cheaply enough for real wall improvement on established hard instances?
-- Can native computation be repaired using an observable trigger rather than a verifier-selected or retrospectively chosen state? Can the proof abstractions cover nonzero arbitrary words?
 - Keep composition-aware unrestricted evaluation, placement-aware synthesis, cross-domain allocation and new bound families open. No universal theory, published-record improvement or generalized certification claim follows from these pilots.
 
 Substantial training and scale experiments use Trillium allocations under the specified account where available; local work included source editing, small smoke tests, artifact checks, capped SAT audits and one bounded ABC pilot. User clarified subsequent substantive experiments must run on Trillium. Actual scheduler logs and compact result data live in the linked folders.
@@ -29,3 +24,8 @@ Substantial training and scale experiments use Trillium allocations under the sp
 - [Exact preparation optimization](../../experiments/paper1_shared_evidence_prep_20261205/RESULTS.md): Trillium jobs 3027698/3027704 complete. Packed rank-one updates preserve whole portfolio digest and exact outputs, reduce wall 1.90x/1.89x at128/256w. Cross-frame transition cache slower on every root; reuse only7.42%/3.99%. This is implementation improvement, not an evidence-sharing breakthrough.
 - [Solver-feedback construction on held-out EPFL](../../experiments/paper1_compiler_constructive_20261205/STATUS.md): CPU job3027709 pending, six new circuits × two seeds × four matched arms; original job3027705 failed before pilot on compiler cache permission; retry changes cache path only.
 - [Projection-guided construction](../../experiments/paper1_projection_construction_20261205/LAUNCH.md): CPU job3027713 pending, 96 held-out roots and matched classical controls. No local experiment execution or results claimed.
+
+## Cross-paper handoff (ownership, not additional evidence)
+- Trained recurrent attention and premise revision have been transferred to [Paper 2 handoff](../paper2_certified_recurrent_execution/HANDOFF_FROM_PAPER1_20261205.md). They are no longer Paper 1A evidence. Original artifact directories and commit provenance are immutable.
+- [Coordinated departures](../../experiments/obstruction_guided_departure_20261205/RESULTS.md) is retained as a separate exploratory optimization artifact, not a Paper 1A claim or a routing-theory result.
+- F32 and other JIT routing theory belong to Paper 1B; the historical checkpoint remains intact. See [routing map](PAPER_CONTAINER_ROUTING.md).
