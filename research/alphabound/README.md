@@ -7,6 +7,8 @@
 
 [Symbolic GL4 rule discovery and its explicit GL5 counterexample](../experiments/alphabound_guard_20261205/RESULTS.md).
 
+[Saturated missing-control pairing: proof, full GL5 overlap and measured repair costs](../experiments/alphabound_temporal_20261205/RESULTS.md).
+
 ## Mathematical discoveries (start here)
 
 | Evidence | Measured or proved result | Source |

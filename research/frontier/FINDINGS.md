@@ -40,7 +40,7 @@ Generated from `findings.json` by `python3 scripts/project/frontier.py markdown`
 
 **Limit:** The proof assumes unit-cost CNOTs, fixed wire labels, all-to-all connectivity and no ancillas. Timing is specific to these implementations and inputs.
 
-[README.md](../../research/experiments/selection_safe_prune/README.md) · [SELECTION_CONSEQUENCES_2026-12-03.md](../../research/SELECTION_CONSEQUENCES_2026-12-03.md) · [RESULTS.md](../../research/experiments/alphabound_residual_20261205/RESULTS.md) · [RESULTS.md](../../research/experiments/alphabound_guard_20261205/RESULTS.md)
+[README.md](../../research/experiments/selection_safe_prune/README.md) · [SELECTION_CONSEQUENCES_2026-12-03.md](../../research/SELECTION_CONSEQUENCES_2026-12-03.md) · [RESULTS.md](../../research/experiments/alphabound_residual_20261205/RESULTS.md) · [RESULTS.md](../../research/experiments/alphabound_guard_20261205/RESULTS.md) · [RESULTS.md](../../research/experiments/alphabound_temporal_20261205/RESULTS.md)
 
 ### F32 — Exact projected routing bound
 

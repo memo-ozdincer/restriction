@@ -6,6 +6,8 @@ Last updated 2026-12-05 (AlphaBound branch)
 
 A symbolically selected GL4 rule was exact on all 24 matches and overestimated 60 GL5 maps. The full one-step classical backup certified 5,936,203 GL5 optima. [Guard and witness](research/experiments/alphabound_guard_20261205/RESULTS.md)
 
+**AlphaBound missing-control pairing.** The equality case of F29 supplies a width-independent pairing certificate. It closes 1,261,860 further GL5 optima beyond the one-host portfolio and cuts six-wire repair nodes by 26.0%. [Proof, controls and seven-wire boundary](research/experiments/alphabound_temporal_20261205/RESULTS.md)
+
 **Active frontier (start here):** [research/frontier/README.md](research/frontier/README.md). Three Tier-1 tracks, two engineering packaging tracks, explicit frozen/cull register, and next gates. This file is the chronological evidence ledger, not the active queue.
 
 The frontier registry now links the paired SAT replays, equal-work tour and allocation controls, native CPU comparisons, and exact circuit certificates under [F28–F30 and F34](research/frontier/FINDINGS.md#f28--compile-before-select).
