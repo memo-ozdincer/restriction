@@ -1,5 +1,7 @@
 # Paper 2 — Selected Evidence Packet (Curated, Zero Bloat)
 
+For the current consolidated inventory (including superseding findings), start with [FINDINGS.md](FINDINGS.md). This chronological packet retains the original evidence and historical scope statements.
+
 Only the **high-signal, exhaustively verified** results that anchor [NARRATIVE_AND_DRAFT.md](NARRATIVE_AND_DRAFT.md). Do not dump the full 1,585-run sweep tables into the main paper—keep only these sharp witnesses and put raw manifests in the Appendix/supplementary archive.
 
 ---
