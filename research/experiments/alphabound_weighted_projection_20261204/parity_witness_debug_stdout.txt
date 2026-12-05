@@ -1,0 +1,19 @@
+{'name': 'adder_n10', 'nodes': 457, 'edges': 912, 'cost': np.int64(21), 'elapsed': 0.0630587920313701, 'reported_gap': 0.0, 'reported_dual_bound': 21.0, 'status': 0}
+{'name': 'adder_n28', 'nodes': 4447, 'edges': 8892, 'cost': np.int64(158), 'elapsed': 0.7358053749194369, 'reported_gap': 0.0, 'reported_dual_bound': 158.0, 'status': 0}
+Traceback (most recent call last):
+  File "/Users/memoozdincer/Documents/Research/human/rrl-capability-geometry/research/experiments/alphabound_weighted_projection_20261204/parity_witness.py", line 33, in <module>
+    Path('parity_witness.json').write_text(json.dumps(out,indent=1)+'\n')
+                                           ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/json/__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/json/encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/json/encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/json/encoder.py", line 182, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type int64 is not JSON serializable
+when serializing dict item 'cost'
+when serializing list item 0
