@@ -1,0 +1,14 @@
+{"n": 1, "graph": "complete", "edges": [], "seconds": 0.002537702996050939, "status": "closed", "states": 1, "transitions": 0}
+{"n": 2, "graph": "complete", "edges": [[0, 1]], "seconds": 0.007810957991750911, "status": "closed", "states": 1, "transitions": 1}
+{"n": 3, "graph": "complete", "edges": [[0, 1], [0, 2], [1, 2]], "seconds": 8.13209917396307e-05, "status": "closed", "states": 1, "transitions": 3}
+{"n": 3, "graph": "path", "edges": [[0, 1], [1, 2]], "seconds": 0.00024154101265594363, "status": "closed", "states": 7, "transitions": 21}
+{"n": 4, "graph": "complete", "edges": [[0, 1], [0, 2], [0, 3], [1, 2], [1, 3], [2, 3]], "seconds": 0.00012814102228730917, "status": "closed", "states": 1, "transitions": 6}
+{"n": 4, "graph": "path", "edges": [[0, 1], [1, 2], [2, 3]], "seconds": 0.04185930499807, "status": "closed", "states": 592, "transitions": 3552}
+{"n": 4, "graph": "cycle", "edges": [[0, 1], [1, 2], [2, 3], [0, 3]], "seconds": 0.0004588529991451651, "status": "closed", "states": 7, "transitions": 42}
+{"n": 4, "graph": "star", "edges": [[0, 1], [0, 2], [0, 3]], "seconds": 0.0006643730157520622, "status": "closed", "states": 11, "transitions": 66}
+{"n": 4, "graph": "paw", "edges": [[0, 1], [0, 2], [1, 2], [2, 3]], "seconds": 0.004494772001635283, "status": "fails", "initial": [0, 3, 1, 2], "stream": [[0, 2], [0, 1], [1, 2], [0, 2], [0, 1]], "free": 2, "restricted": 3, "states": 287, "transitions": 464}
+{"n": 4, "graph": "diamond", "edges": [[0, 1], [0, 2], [0, 3], [1, 2], [1, 3]], "seconds": 0.0038888189883437008, "status": "closed", "states": 69, "transitions": 414}
+{"n": 5, "graph": "complete", "edges": [[0, 1], [0, 2], [0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]], "seconds": 0.0005222029867582023, "status": "closed", "states": 1, "transitions": 10}
+{"n": 5, "graph": "path", "edges": [[0, 1], [1, 2], [2, 3], [3, 4]], "seconds": 0.0031802449957467616, "status": "fails", "initial": [0, 2, 1, 4, 3], "stream": [[0, 4], [2, 3], [0, 1]], "free": 3, "restricted": 4, "states": 106, "transitions": 174}
+{"n": 5, "graph": "cycle", "edges": [[0, 1], [1, 2], [2, 3], [3, 4], [0, 4]], "seconds": 0.06384857400553301, "status": "closed", "states": 598, "transitions": 5980}
+{"n": 5, "graph": "star", "edges": [[0, 1], [0, 2], [0, 3], [0, 4]], "seconds": 0.0018031689978670329, "status": "closed", "states": 16, "transitions": 160}

@@ -1,6 +1,8 @@
 # Project State
 
-Last updated 2026-12-03
+Last updated 2026-12-05 (AlphaBound branch)
+
+**AlphaBound, December 5.** The temporary-row certificate closes 377,675 further GL5 optima and reduces six- and seven-wire search work. A four-vertex paw defeats JIT routing, a five-cycle certifies it, and a six-cycle defeats it. All 529,396 code-core triple releases are excluded; an independent solver confirmed all 1,616 filter survivors. [Evidence](research/experiments/alphabound_residual_20261205/RESULTS.md)
 
 **Active frontier (start here):** [research/frontier/README.md](research/frontier/README.md). Three Tier-1 tracks, two engineering packaging tracks, explicit frozen/cull register, and next gates. This file is the chronological evidence ledger, not the active queue.
 

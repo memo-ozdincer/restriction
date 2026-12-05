@@ -40,7 +40,7 @@ Generated from `findings.json` by `python3 scripts/project/frontier.py markdown`
 
 **Limit:** The proof assumes unit-cost CNOTs, fixed wire labels, all-to-all connectivity and no ancillas. Timing is specific to these implementations and inputs.
 
-[README.md](../../research/experiments/selection_safe_prune/README.md) · [SELECTION_CONSEQUENCES_2026-12-03.md](../../research/SELECTION_CONSEQUENCES_2026-12-03.md)
+[README.md](../../research/experiments/selection_safe_prune/README.md) · [SELECTION_CONSEQUENCES_2026-12-03.md](../../research/SELECTION_CONSEQUENCES_2026-12-03.md) · [RESULTS.md](../../research/experiments/alphabound_residual_20261205/RESULTS.md)
 
 ### F32 — Exact projected routing bound
 
@@ -52,7 +52,7 @@ Generated from `findings.json` by `python3 scripts/project/frontier.py markdown`
 
 **Limit:** Fixed placement, topology and order; 28-wire bound loose.
 
-[README.md](../../research/experiments/consequence_routing/README.md)
+[README.md](../../research/experiments/consequence_routing/README.md) · [RESULTS.md](../../research/experiments/alphabound_residual_20261205/RESULTS.md)
 
 ### F33 — Exact local obstructions in open constructions
 
@@ -64,7 +64,7 @@ Generated from `findings.json` by `python3 scripts/project/frontier.py markdown`
 
 **Limit:** No record improvement; local not global impossibility.
 
-[OPEN_PROBLEM_CONTRIBUTION_2026-12-03.md](../../research/OPEN_PROBLEM_CONTRIBUTION_2026-12-03.md)
+[OPEN_PROBLEM_CONTRIBUTION_2026-12-03.md](../../research/OPEN_PROBLEM_CONTRIBUTION_2026-12-03.md) · [RESULTS.md](../../research/experiments/alphabound_residual_20261205/RESULTS.md)
 
 ### F38 — Inherited optimizer momentum reproduces simultaneous tail acquisition and broad forgetting
 

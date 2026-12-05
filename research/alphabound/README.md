@@ -1,6 +1,10 @@
 # New Math / AlphaBound — evidence handoff
 2026-12-05. Independent research workspace for automated discovery of search-reducing mathematics. This document indexes observations, not a ranking of research hypotheses or a launch queue. Inherited strategic judgments are historical context; consult source results directly.
 
+## December 5 experimental results
+
+[Residual CNOT census and solver tests, routing topology classification, code-shell certificates and burnt-pancake synthesis](../experiments/alphabound_residual_20261205/RESULTS.md).
+
 ## Mathematical discoveries (start here)
 
 | Evidence | Measured or proved result | Source |
