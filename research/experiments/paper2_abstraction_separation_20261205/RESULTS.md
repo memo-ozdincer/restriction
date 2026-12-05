@@ -1,0 +1,35 @@
+# D — strict, learned-weight separation of two explicit certificate classes
+
+**Verified 4/4.** For both archived 16D learned adders and either initial carry, the exact M=2 bounded-propagate theorem at tick48 and epsilon1e-5 is certifiable by the original 133-mode/492-edge suffix K3 abstraction, but **not** by the 13-mode/44-edge coarse semantic/run-counter trace-box abstraction defined below. This is mathematical nonexistence within a specified certificate class, not an incorrect native trajectory, and not failure of one synthesis algorithm.
+
+| Frozen model | Initial carry | Coarse mandatory margin at t48 | Obstruction | Exact wrong required minimum margin |
+|---|---:|---:|---|---:|
+| stream1 | 0 | -18.02570934 | native trace inclusion at t48 | -18.02570934 |
+| stream1 | 1 | -18.02570934 | native trace inclusion at t48 | -18.02570934 |
+| stream2 | 0 | +8.93019867 | 6 stationary closure iterations | -6.92790285 |
+| stream2 | 1 | +8.93019867 | 6 stationary closure iterations | -6.92790285 |
+
+The stream2 case especially separates finite entry from indefinite preservation: the *mandatory* entry hull is still strictly positive at tick48, but any stationary coarse invariant containing it must include a strictly wrong abstract state after six applications of required closure. (This does not say the mandatory entry hull is itself a sound outer reachability envelope.)
+
+## Definition and theorem
+
+Let the input language contain all finite words over tags 00,01,10,11 with at most two consecutive propagating symbols 01/10. Native initialization zero and independent additive post-tanh disturbance [-1e-5,1e-5]^16 at every node and tick. Local frozen row-vector update F_a(x,y)=tanh(x S+y N+o_a)+e, with source update omitting y. At a non-source position the coarse mode q=(tag, true incoming carry, trailing propagate run length). The source has its own mode. Graph edges are exactly all legal single-symbol steps; each source-carry graph has 13 nodes and 44 edges. Recomputing directly from that state gives the same counts as quotienting the full 133-mode graph. Refined modes retain the last three exact (tag, incoming carry) pairs including short prefixes and source.
+
+A certificate in class C(Q) assigns closed axis-aligned boxes Z_q(t), edge-specific boxes X_e(t), 0<=t<=48, and stationary boxes U_q. It must contain native zero at all appropriate initial states. Source update inclusion; for each edge e:q→r with tag a, F_a(X_e(t),Z_q(t)) subset X_e(t+1), X_e(t) subset Z_r(t). At tick48, Z_q(48) subset U_q; every edge must satisfy F_a(U_r,U_q) subset U_r. Source tail closed. Every U_q has the strictly correct sum and carry readouts (no assertion on source readout). Universal quantification on independent members of self and predecessor boxes, and perturbations. This even allows separate self tube per edge, rather than forcibly joining self histories at every transient step.
+
+**Soundness:** induction in time and fixed word position, using the exact grammar path and edge inclusion, places all native states in their corresponding tubes; thereafter stationary induction proves output correctness for every length. Disturbances need not be equal across positions. Fine graph certificates of the original study satisfy these obligations, independently replayed in that study with authenticated weights. A coarse certificate lifts to the fine graph by copying boxes onto fine modes/edges. Thus the fine class subsumes the coarse class for this specific grammar, model, horizon, readout, and disturbance model.
+
+**Mandatory-hull lemma:** A certificate must contain zero and the forced box lower bound computed recursively. For independent closed boxes A,B already forced into the proposed boxes, each coordinate's exact affine minimum and maximum occurs at an appropriate box corner. Tanh is increasing and additive disturbances independently span the stated radius. For each coordinate take an upper rigorous bound on the true minimum minus eps and a lower rigorous bound on the true maximum plus eps. This *inner* interval lies inside the coordinate projection of the exact image; the product of these intervals is included in every axis-aligned box containing the image, even if its corners are jointly unreachable. Inward rounding preserves the sound lower bound. Hull all required incoming edge tubes at each time. At t48 a stationary box must contain the resulting Z; iteratively hull these with inner obligatory images using the stationary edges. Induction over the finite recursion proves every eligible proposed certificate must contain every stored mandatory box. No candidate outer widening or heuristic approximation is involved.
+
+At the specified failure tick a coordinate corner of the mandatory box of mode (00,incoming carry1,run0) has strictly negative true sum margin (sum should be 1). Exact rational margins and forced corners serialized in panel JSONs. Because it is contained in every proposed U for that mode, no such coarse certificate can pass the universal strict readout test. For stream1 this occurs already on entry; for stream2 only after stationary closure. This proves strict expressive separation for the defined class on the four archived learned model/carry panels. It does not prohibit other coarse region geometries, dependent relations, different time horizons, or other abstractions. It does not establish a universal nesting with contraction metrics.
+
+## Replay
+
+Run OPENBLAS_NUM_THREADS=1 python3 run.py then python3 replay.py. The latter uses a separately enumerated semantic graph, separate scalar affine endpoint implementation and checks exact equality of forced terminal box and exact incorrect signed margin, with archived dyadic weight hashes. Same trusted directed Decimal tanh enclosure helper (not foundational proof assistant). All four replay independently pass, recorded replay.json. Original fine proof endpoint hashes included in each panel; full positive serialized replay archived at ../paper2_relational_trace_20261203. No new training or remote jobs. First exact evaluation completed in ~39 wall seconds four-way parallel on shared Mac CPU. No statistical claims.
+
+## Relation to other observations
+
+- The exact native switch outside old homogeneous regions is a reachable witness against reuse of those **specific** boxes, not by itself a class nonexistence theorem.
+- Certified wrong invariant regions rule out global correct attraction for arbitrary starts, but the 914/4096 count is numerical endpoints, not 914 individually certified fixed points.
+- Actual classical derivative infinity norm >1 in the Transformer and multistep product bound <1 exclude one-step contraction in that specified norm/region, not every possible metric. Deep Thinking one-step norm is nominal masked derivative. Neither gives a general strict inclusion of contraction-based and history-based proof classes.
+- This new theorem compares explicitly nested finite proof obligations under identical semantics and trained weights, rather than claiming these heterogeneous concepts constitute one total strict hierarchy.
