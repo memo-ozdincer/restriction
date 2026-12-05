@@ -24,3 +24,8 @@ The original checkpoint tag and manuscript scope remain unchanged. This is explo
 - Keep composition-aware unrestricted evaluation, placement-aware synthesis, cross-domain allocation and new bound families open. No universal theory, published-record improvement or generalized certification claim follows from these pilots.
 
 Substantial training and scale experiments use Trillium allocations under the specified account where available; local work included source editing, small smoke tests, artifact checks, capped SAT audits and one bounded ABC pilot. User clarified subsequent substantive experiments must run on Trillium. Actual scheduler logs and compact result data live in the linked folders.
+
+## Second-wave followups
+- [Exact preparation optimization](../../experiments/paper1_shared_evidence_prep_20261205/RESULTS.md): Trillium jobs 3027698/3027704 complete. Packed rank-one updates preserve whole portfolio digest and exact outputs, reduce wall 1.90x/1.89x at128/256w. Cross-frame transition cache slower on every root; reuse only7.42%/3.99%. This is implementation improvement, not an evidence-sharing breakthrough.
+- [Solver-feedback construction on held-out EPFL](../../experiments/paper1_compiler_constructive_20261205/STATUS.md): CPU job3027709 pending, six new circuits × two seeds × four matched arms; original job3027705 failed before pilot on compiler cache permission; retry changes cache path only.
+- [Projection-guided construction](../../experiments/paper1_projection_construction_20261205/LAUNCH.md): CPU job3027713 pending, 96 held-out roots and matched classical controls. No local experiment execution or results claimed.
