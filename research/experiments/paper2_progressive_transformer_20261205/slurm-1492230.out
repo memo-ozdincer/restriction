@@ -1,0 +1,45 @@
+NVIDIA H100 80GB HBM3, 81559 MiB
+2.8.0+cu128 2.4.6 True
+train.py: OK
+run.sbatch: OK
+PLAN.md: OK
+
+scontrol show job 1492230
+JobId=1492230 JobName=paper2-progattn
+   UserId=memoozd(3151331) GroupId=memoozd(3151331) MCS_label=N/A
+   Priority=601974 Nice=0 Account=def-zhijing QOS=normal
+   JobState=COMPLETING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:06:47 TimeLimit=00:40:00 TimeMin=N/A
+   SubmitTime=2026-12-05T10:41:46 EligibleTime=2026-12-05T10:41:46
+   AccrueTime=2026-12-05T10:41:46
+   StartTime=2026-12-05T10:41:49 EndTime=2026-12-05T10:48:36 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-05T10:41:49 Scheduler=Backfill
+   Partition=compute AllocNode:Sid=trig-login01:3091280
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=trig0025
+   BatchHost=trig0025
+   NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=4,mem=187.50G,node=1,billing=1,gres/gpu=1
+   AllocTRES=cpu=4,mem=187.50G,node=1,billing=1,gres/gpu=1
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=4 MinMemoryNode=187.50G MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/scratch/memoozd/rrl/paper2-progressive-transformer-20261205/run.sbatch
+   SubmitLine=SBATCH --comment /opt/slurm/bin/sbatch --export=NONE --get-user-env run.sbatch --export=NONE --get-user-env run.sbatch
+   WorkDir=/scratch/memoozd/rrl/paper2-progressive-transformer-20261205
+   Comment=/opt/slurm/bin/sbatch --export=NONE --get-user-env run.sbatch
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/scratch/memoozd/rrl/paper2-progressive-transformer-20261205/slurm-1492230.out
+   TresPerNode=gres/gpu:1
+   TresPerTask=cpu=4
+
+sacct -j 1492230
+JobID           JobName    Account    Elapsed  MaxVMSize     MaxRSS  SystemCPU    UserCPU ExitCode 
+------------ ---------- ---------- ---------- ---------- ---------- ---------- ---------- -------- 
+1492230      paper2-pr+ def-zhiji+   00:06:47                         00:00:00   00:00:00      0:0 
+1492230.bat+      batch def-zhiji+   00:06:47                         00:00:00   00:00:00      0:0 
+1492230.ext+     extern def-zhiji+   00:06:47                         00:00:00   00:00:00      0:0 
+
