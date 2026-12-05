@@ -90,3 +90,7 @@ These results are new branch-local evidence, not additions to the historical F-n
 ## 8. Parallel models, anticipation, line competitiveness and CNOT coherence (December 5)
 
 [Four-thread research results](research/experiments/quantum_jit_next_20261205/RESULTS.md), with independent proof packets, exact finite records and hypotheses. Exact all-width quadratic line anticipation, preservation of universal JIT under free initial layouts and disjoint-gate scheduling, new parallel-layer families, locality-sensitive line competitiveness, and a CNOT global-versus-proper-subspace obstruction. No manuscript work.
+
+## 9. Paper 1 writer handoff (December 5)
+
+[Controlling writer evidence packet](research/manuscripts/paper1_quantum_handoff/README.md) · [Paper 1B scope lock](research/manuscripts/paper1_quantum_handoff/SCOPE_LOCK_1B.md) · [Paper 1A supplemental math and engineering evidence](research/manuscripts/paper1_quantum_handoff/SYNTHESIS_1A.md). The multi-C5 and ≤7 local Lean checks already passed. Positive anticipation budgets remain fixed-initial-only; locality bound is path-specific. No new research or manuscript drafting needed for Paper 1B under the user's scope lock.
