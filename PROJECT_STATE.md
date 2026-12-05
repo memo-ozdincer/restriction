@@ -2,6 +2,8 @@
 
 Last updated 2026-12-05 (AlphaBound branch)
 
+**Classical mathematical refutations, December 5.** The five-bit Gold cube and fifth power each cost seven unrestricted ANDs. A full Trillium CPU exhaustion rules out eight ANDs for five-bit inversion. A family of two-symbol MDS maps has exact unrestricted XOR cost 2m+2 under the stated trinomial conditions, and the AES-field two-symbol example costs 22. All five proposed directions have recorded results. [Evidence and replay](research/experiments/classical_refutations_20261205/RESULTS.md)
+
 **AlphaBound, December 5.** The temporary-row certificate closes 377,675 further GL5 optima and reduces six- and seven-wire search work. A four-vertex paw defeats JIT routing, a five-cycle certifies it, and a six-cycle defeats it. All 529,396 code-core triple releases are excluded; an independent solver confirmed all 1,616 filter survivors. [Evidence](research/experiments/alphabound_residual_20261205/RESULTS.md)
 
 A symbolically selected GL4 rule was exact on all 24 matches and overestimated 60 GL5 maps. The full one-step classical backup certified 5,936,203 GL5 optima. [Guard and witness](research/experiments/alphabound_guard_20261205/RESULTS.md)
