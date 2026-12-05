@@ -3065,3 +3065,6 @@ B+C [permanent native error and semantic-equivalent input edit](research/experim
 
 ### Quantum evidence ingestion into paper containers (2026-12-05)
 Pinned quantum handoff at `21e03b13` imported into this worktree by exact selected paths, 268 Git blobs verified byte-for-byte, 186 relative links validated. [Paper 1A unified CNOT evidence](research/manuscripts/paper1_compile_before_select/QUANTUM_INTEGRATION_1A.md) deduplicates GL5 and causal counts, integrates global-vs-local witness, topology/cut-rank controls and reports cold/warm costs. [Paper 1B standalone](research/manuscripts/paper1b_jit_qubit_routing/README.md) owns complete routing theory with exact source scope lock and proof/artifact links. No new computation, no revision of checkpoint v1, math supplement pending. Trillium SSH denied at import, so queued construction jobs have no newly verified outcomes.
+
+### Cross-thread portfolio handoffs (2026-12-05)
+[Four recipient-specific evidence notes](research/handoffs/portfolio_20261205/README.md) deliver F30 and newer synthesis evidence to Paper 1A, independent routing and star recurrence to Paper 1B, F12–13 to Paper 2, and F17–18 plus inherited-moment trajectory evidence to the optimizer thread. Cross-branch sources pinned to exact commits. No experimental or manuscript changes.
