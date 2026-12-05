@@ -3058,3 +3058,6 @@ CPU3024546 [results](research/experiments/adam_signed_momentum_closure_20261204/
 ### Capability geometry research options (2026-12-04)
 
 [Three proposed experiments and closest prior work](research/frontier/capability_geometry/RESEARCH_OPTIONS_20261204.md) document a causal test of signal spillover, a forecast with identical first updates, and blind recovery of historical rules for new compositions. These are proposals. No run was launched and no evidence status changed.
+
+### ADAM / independent AlphaBound frontier results (2026-12-04)
+[Branch evidence index](research/frontier/capability_geometry/README.md). DT3024563 selected stale root repaired via input delta overdrive; Kohli persistent-context and gain negative; Huginn3.5B native factual revision24/24 with qualified prompts, hard prompt panel unqualified; TRM1488889 settled Sudoku edit warm0/105 at all16 steps, y reset49, 4x delta pulse73, cold105. Isomorphic edits and no efficiency win; non-isomorphic followup in progress. AlphaBound classical exact 28-wire adder optimum158 under fixed-order path contract, dual witnesses checked locally and route independently verified; no learned discovery claim. Larger independent routing followup in progress.

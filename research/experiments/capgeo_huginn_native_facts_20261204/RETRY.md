@@ -1,0 +1,1 @@
+First job1488876 cancelled by UID0 after4 seconds on trig0054, exit0:54, no script output, model not loaded, no result. Operational retry with identical source/account/partition/time, exclude failed node trig0054. No experimental changes.

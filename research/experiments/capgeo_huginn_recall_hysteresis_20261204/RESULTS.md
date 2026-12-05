@@ -1,0 +1,9 @@
+# Huginn-3.5B native recurrence premise edit: unqualified reasoning challenge, no strong late deficit
+Frozen released tomg-group-umd/huginn-0125 revision bb6621b65e90b6a4b9b29ef88dc83866d450470c; 15GB shards, exact source+artifact hashes and source manifest retained. Native per-loop recall explicitly concatenates prelude embeddings to latent state using trained adapter. No model changes or training. H100 job1488855, def-zhijing, 1m51s allocation. Actual native forward vs implemented official one-step and coda API path: **bit-identical logits**, max abs0, no-op native recurrence checked on all shared ages. 48 fixed aligned prompts, every arm executed.
+
+| Family | Old native @64 (full vocab) | Edited cold @64 | Both correct changed rows @64 | Warm edited recall @64+64 | Coordinate correction @64+64 |
+|---|---:|---:|---:|---:|---:|
+| BBH Boolean direct answer |15/24|15/24|2|2/2|2/2|
+| Arithmetic choice direct answer |15/24|12/24|4|4/4|4/4|
+
+At age32: old native14/24 both families; qualified changed rows1 Boolean and5 arithmetic; warm recall recovers all6, coordinate correction loses one arithmetic. At age8 qualified2 Boolean,7 arithmetic; warm recovery all9. Strict restricted-choice scoring (requires positive desired-minus-other logit, unlike argmax ties) also does not qualify these tasks. Native competence gate fails: direct-answer templates not sufficient for the frozen model to establish a broad outcome. No evidence for widespread late failure among these few qualified rows; cannot establish prevalence. Coordinate correction is not a general mechanism claim or gain. Zero recall is OOD. Original and edited prompts same length and differ one token, but this is final-next-token latent inference, not post-generated-answer AR revision. Include no headline comparing to actual published reasoning benchmark scores with different prompt/scorer.
