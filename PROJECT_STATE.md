@@ -3048,3 +3048,6 @@ Three independent reviewers audited all 49 IDs, plus Paper 1/2 followups. [Decis
 
 ### Independent Quantum Circuit Mathematics and AlphaBound programs (2026-12-04)
 User separates mathematical circuit research from learned mathematical discovery. [Quantum charter](research/frontier/QUANTUM_CIRCUIT_MATHEMATICS_CHARTER.md) owns F29/F32 and original synthesis/routing/bounds/construction/complexity mathematics, no AI requirement. [AlphaBound charter](research/frontier/ALPHABOUND_CHARTER.md) owns improved methods of mathematical discovery across domains, no mandatory circuit-first gate or quantum record. Shared evidence, independent priorities/success criteria; coordinated barrier crossing and Track I unchanged. No new compute or manuscript changes.
+
+### Capability Geometry branch (2026-12-04)
+Dedicated work/capability-geometry branch and worktree created at user request for the Adam-originated geometry of algorithmic capability acquisition, separation, composition and destruction. [Branch charter](research/frontier/capability_geometry/README.md) follows the ambition reset and thread amendment. No new runs. Other research branches remain untouched.
