@@ -5,6 +5,8 @@
 
 [Residual CNOT census and solver tests, routing topology classification, code-shell certificates and burnt-pancake synthesis](../experiments/alphabound_residual_20261205/RESULTS.md).
 
+[Symbolic GL4 rule discovery and its explicit GL5 counterexample](../experiments/alphabound_guard_20261205/RESULTS.md).
+
 ## Mathematical discoveries (start here)
 
 | Evidence | Measured or proved result | Source |

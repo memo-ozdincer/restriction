@@ -4,6 +4,8 @@ Last updated 2026-12-05 (AlphaBound branch)
 
 **AlphaBound, December 5.** The temporary-row certificate closes 377,675 further GL5 optima and reduces six- and seven-wire search work. A four-vertex paw defeats JIT routing, a five-cycle certifies it, and a six-cycle defeats it. All 529,396 code-core triple releases are excluded; an independent solver confirmed all 1,616 filter survivors. [Evidence](research/experiments/alphabound_residual_20261205/RESULTS.md)
 
+A symbolically selected GL4 rule was exact on all 24 matches and overestimated 60 GL5 maps. The full one-step classical backup certified 5,936,203 GL5 optima. [Guard and witness](research/experiments/alphabound_guard_20261205/RESULTS.md)
+
 **Active frontier (start here):** [research/frontier/README.md](research/frontier/README.md). Three Tier-1 tracks, two engineering packaging tracks, explicit frozen/cull register, and next gates. This file is the chronological evidence ledger, not the active queue.
 
 The frontier registry now links the paired SAT replays, equal-work tour and allocation controls, native CPU comparisons, and exact circuit certificates under [F28–F30 and F34](research/frontier/FINDINGS.md#f28--compile-before-select).
